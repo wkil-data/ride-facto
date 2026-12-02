@@ -1,0 +1,21 @@
+{
+  "name": "ride-factory-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "render:videos": "node render.mjs videos",
+    "render:stills": "node render.mjs stills",
+    "render:all": "node render.mjs all"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.548",
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": { "typescript": "5.9.3", "@types/react": "19.2.2" }
+}
