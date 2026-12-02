@@ -1,0 +1,112 @@
+[
+  {
+    "id": "A01",
+    "campagne": "notoriete",
+    "angle": "Identité : garage multimarque à ADN tout-terrain à Mons.",
+    "texte_principal": "Enduro, motocross, trail, route ou ancienne : un seul atelier à Mons, avec l'ADN tout-terrain.",
+    "titre": "Toutes motos. ADN tout-terrain.",
+    "description": "Garage moto à Mons",
+    "cta_bouton": "En savoir plus",
+    "visuel": {"kicker": "RIDE FACTORY", "titre": "Toutes motos. ADN tout-terrain.", "sousTitre": "Garage moto multimarque à Mons."},
+    "landing": "https://ride-factory.be/"
+  },
+  {
+    "id": "A02",
+    "campagne": "notoriete",
+    "angle": "Rigueur mécanique.",
+    "texte_principal": "Démonter, mesurer, remonter au couple. Chez Ride Factory, la mécanique n'est pas une approximation.",
+    "titre": "La mécanique, sans approximation",
+    "description": "Atelier moto à Mons",
+    "cta_bouton": "En savoir plus",
+    "visuel": {"kicker": "PRÉCISION", "titre": "La mécanique n'est pas une approximation.", "sousTitre": ""},
+    "landing": "https://ride-factory.be/services"
+  },
+  {
+    "id": "A03",
+    "campagne": "acquisition",
+    "angle": "Entretien d'avant-saison à anticiper.",
+    "texte_principal": "Révision, pneus, transmission, freins : prépare ta saison avant la reprise. Écris-nous pour planifier.",
+    "titre": "Prépare ta saison dès maintenant",
+    "description": "Entretien moto à Mons",
+    "cta_bouton": "Envoyer un message WhatsApp",
+    "visuel": {"kicker": "RIDE READY", "titre": "Le printemps se prépare en hiver.", "sousTitre": "Entretien, pneus, transmission, freinage."},
+    "landing": "https://ride-factory.be/contact"
+  },
+  {
+    "id": "A04",
+    "campagne": "acquisition",
+    "angle": "Diagnostic d'une panne ou d'un voyant.",
+    "texte_principal": "Voyant allumé, ralenti instable, démarrage difficile ? On cherche la cause avant de remplacer quoi que ce soit.",
+    "titre": "Diagnostic moto à Mons",
+    "description": "Électronique et mécanique",
+    "cta_bouton": "Nous contacter",
+    "visuel": {"kicker": "DIAGNOSTIC", "titre": "Chercher la cause. Pas le symptôme.", "sousTitre": ""},
+    "landing": "https://ride-factory.be/contact"
+  },
+  {
+    "id": "A05",
+    "campagne": "offroad",
+    "angle": "Spécialiste enduro et motocross : réfection moteur 2T/4T.",
+    "texte_principal": "Réfection moteur 2T et 4T, suspensions, transmission : ton enduro ou ton cross entre de bonnes mains.",
+    "titre": "Enduro et motocross à Mons",
+    "description": "Réfection moteur 2T et 4T",
+    "cta_bouton": "En savoir plus",
+    "visuel": {"kicker": "RÉFECTION MOTEUR", "titre": "Ouvert. Mesuré. Remonté.", "sousTitre": "2T et 4T."},
+    "landing": "https://ride-factory.be/services"
+  },
+  {
+    "id": "A06",
+    "campagne": "offroad",
+    "angle": "Pneus tout-terrain et bib mousse.",
+    "texte_principal": "Bib mousse ou chambre à air ? On t'aide à choisir selon ton terrain, ton niveau et ta moto.",
+    "titre": "Pneus tout-terrain et bib mousse",
+    "description": "Conseil et montage à Mons",
+    "cta_bouton": "Envoyer un message WhatsApp",
+    "visuel": {"kicker": "PNEUS", "titre": "Bib mousse ou chambre à air ?", "sousTitre": "Le bon choix dépend de ta pratique."},
+    "landing": "https://ride-factory.be/services"
+  },
+  {
+    "id": "A07",
+    "campagne": "retargeting",
+    "angle": "Visiteurs du site : passer à la prise de contact.",
+    "texte_principal": "Tu as regardé nos services. Une question sur ta moto ? Écris-nous sur WhatsApp, on te répond.",
+    "titre": "Tu roules. On s'occupe du reste.",
+    "description": "Petite Rue des Prés 1, Mons",
+    "cta_bouton": "Envoyer un message WhatsApp",
+    "visuel": {"kicker": "RIDE FACTORY", "titre": "Tu roules. On s'occupe du reste.", "sousTitre": ""},
+    "landing": "https://ride-factory.be/contact"
+  },
+  {
+    "id": "A08",
+    "campagne": "retargeting",
+    "angle": "Lecteurs du blog : contenu expert puis contact.",
+    "texte_principal": "Nos guides d'entretien tout-terrain sont sur le blog. Et si tu veux qu'on regarde ta moto, on est à Mons.",
+    "titre": "Les guides Ride Factory",
+    "description": "Entretien et préparation",
+    "cta_bouton": "En savoir plus",
+    "visuel": {"kicker": "FACTORY TIPS", "titre": "Chaque détail compte.", "sousTitre": "Les guides d'entretien Ride Factory."},
+    "landing": "https://ride-factory.be/blog"
+  },
+  {
+    "id": "A09",
+    "campagne": "saison",
+    "angle": "Remise en route après l'hiver.",
+    "texte_principal": "Après l'hiver, pas de démarrage à l'aveugle. Batterie, niveaux, freins, pneus : on contrôle avec toi.",
+    "titre": "Remise en route après l'hiver",
+    "description": "Contrôle avant la saison",
+    "cta_bouton": "Nous contacter",
+    "visuel": {"kicker": "REMISE EN ROUTE", "titre": "Pas de démarrage à l'aveugle.", "sousTitre": "Batterie, niveaux, freins, pneus."},
+    "landing": "https://ride-factory.be/contact"
+  },
+  {
+    "id": "A10",
+    "campagne": "saison",
+    "angle": "Préparation voyage trail avant les départs de printemps.",
+    "texte_principal": "Un voyage en trail au printemps ? Consommables, pneus, transmission, électricité : on prépare la moto avant.",
+    "titre": "Prête pour l'inconnu.",
+    "description": "Préparation voyage trail",
+    "cta_bouton": "Nous contacter",
+    "visuel": {"kicker": "BUILT FOR ADVENTURE", "titre": "Le voyage commence à l'atelier.", "sousTitre": "Ready for the next adventure."},
+    "landing": "https://ride-factory.be/contact"
+  }
+]

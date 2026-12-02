@@ -1,0 +1,163 @@
+[
+  {
+    "id": "R01",
+    "titre": "Une journée à l'atelier en 20 secondes",
+    "duree_s": 20,
+    "objectif": "Présenter l'atelier réel et son rythme.",
+    "plans": [
+      "Ouverture de la porte de l'atelier le matin, caméra fixe à l'intérieur.",
+      "Mains qui posent une moto tout-terrain sur le pied d'atelier.",
+      "Gros plan d'outils pris sur le panneau mural.",
+      "Plan serré d'une clé dynamométrique qui clique.",
+      "Moto propre qui sort de l'atelier en fin de journée, plaque hors champ."
+    ],
+    "texte_ecran": ["RIDE FACTORY", "Toutes motos. ADN tout-terrain.", "Mons"],
+    "son": "Son d'atelier réel (porte, outils, clic de clé), sans musique ou avec une musique libre de droits discrète à préciser au montage.",
+    "legende": "Une journée d'atelier, sans mise en scène. Entretien, diagnostic, réglages, essais. Puis la moto repart."
+  },
+  {
+    "id": "R02",
+    "titre": "Nettoyer et huiler un filtre à air enduro",
+    "duree_s": 30,
+    "objectif": "Contenu éducatif sur un geste d'entretien enduro.",
+    "plans": [
+      "Dépose de la selle et ouverture de la boîte à air, plan zénithal.",
+      "Extraction du filtre sale, gros plan sur la mousse encrassée.",
+      "Bac de nettoyage, mains gantées qui travaillent la mousse.",
+      "Filtre propre en séchage à l'air.",
+      "Application de l'huile filtre, plan serré.",
+      "Remontage sur la cage et fermeture de la boîte à air."
+    ],
+    "texte_ecran": ["Filtre à air enduro", "Nettoyer", "Sécher", "Huiler", "Remonter étanche", "Fréquence : selon terrain et constructeur"],
+    "son": "Son d'atelier réel, avec musique libre de droits légère en fond (piste à sélectionner dans une bibliothèque libre de droits, référence à noter).",
+    "legende": "Le filtre à air est la dernière barrière avant le moteur. La méthode de base en quelques étapes. La fréquence dépend de votre terrain et de votre constructeur."
+  },
+  {
+    "id": "R03",
+    "titre": "Avant / après : une pièce qui revient à la vie",
+    "duree_s": 15,
+    "objectif": "Montrer le soin du travail sur une pièce réelle.",
+    "plans": [
+      "Pièce réelle sale (carburateur, étrier ou moyeu) posée sur l'établi, caméra fixe.",
+      "Quelques plans rapides de nettoyage et de contrôle.",
+      "Même pièce, même cadrage, même lumière, propre et remontée."
+    ],
+    "texte_ecran": ["AVANT", "APRÈS", "Chaque détail compte."],
+    "son": "Son d'atelier réel ; transition sur un bruit d'outil réel, pas d'effet sonore ajouté.",
+    "legende": "Même pièce, même angle. Le résultat se voit, mais il se sent surtout à la conduite."
+  },
+  {
+    "id": "R04",
+    "titre": "Tension de chaîne : le bon geste",
+    "duree_s": 25,
+    "objectif": "Conseil transmission, renvoi aux valeurs constructeur.",
+    "plans": [
+      "Moto sur pied, plan large de la transmission.",
+      "Mesure de la flèche de chaîne à la règle, gros plan.",
+      "Desserrage de l'axe de roue, réglage des tendeurs.",
+      "Vérification de l'alignement.",
+      "Resserrage de l'axe à la clé dynamométrique."
+    ],
+    "texte_ecran": ["Tension de chaîne", "Mesurer au bon endroit", "Aligner", "Serrer au couple", "Valeurs : manuel constructeur"],
+    "son": "Son d'atelier réel, voix off facultative enregistrée à l'atelier.",
+    "legende": "Une chaîne trop tendue ou trop lâche s'use vite et use le reste. Mesure, alignement, serrage : toujours avec les valeurs de votre constructeur."
+  },
+  {
+    "id": "R05",
+    "titre": "Remise en route d'une moto ancienne",
+    "duree_s": 30,
+    "objectif": "Mettre en valeur la remise en route de motos anciennes.",
+    "plans": [
+      "Arrivée de la moto ancienne réelle à l'atelier (accord du propriétaire).",
+      "Dépose du réservoir, constat du carburant.",
+      "Carburateur démonté sur l'établi.",
+      "Contrôle des freins et des pneus.",
+      "Premier démarrage, plan sur l'échappement et le tableau de bord."
+    ],
+    "texte_ecran": ["BACK TO LIFE", "Pas de démarrage à l'aveugle", "Alimentation", "Freinage", "Premier tour de clé"],
+    "son": "Son réel du premier démarrage en point d'orgue, musique libre de droits discrète avant (référence à noter).",
+    "legende": "Une moto restée longtemps à l'arrêt se remet en route étape par étape. Le premier démarrage arrive en dernier, pas en premier."
+  },
+  {
+    "id": "R06",
+    "titre": "Les contrôles avant une sortie TT",
+    "duree_s": 20,
+    "objectif": "Routine pré-sortie, format liste rapide.",
+    "plans": [
+      "Manomètre sur la valve d'un pneu tout-terrain.",
+      "Main qui vérifie le jeu de la roue.",
+      "Contrôle du levier de frein.",
+      "Doigt qui teste la tension de chaîne.",
+      "Vérification du niveau d'huile au hublot ou à la jauge.",
+      "Moto qui part de l'atelier, plaque hors champ."
+    ],
+    "texte_ecran": ["Avant de rouler", "Pneus", "Roues", "Freins", "Chaîne", "Niveaux", "Prêt."],
+    "son": "Musique libre de droits rythmée (bibliothèque libre de droits, référence à noter) mixée avec le son réel des gestes.",
+    "legende": "Quelques minutes avant chaque sortie tout-terrain. Une routine simple qui évite beaucoup de journées gâchées."
+  },
+  {
+    "id": "R07",
+    "titre": "Réfection moteur : mesurer avant de décider",
+    "duree_s": 30,
+    "objectif": "Prouver la rigueur de la réfection moteur.",
+    "plans": [
+      "Moteur réel ouvert sur l'établi.",
+      "Piston déposé, gros plan.",
+      "Mesure au micromètre ou au comparateur, cadran lisible.",
+      "Pièces nettoyées alignées.",
+      "Remontage, serrage à la clé dynamométrique."
+    ],
+    "texte_ecran": ["Ouvert", "Mesuré", "Remonté", "La mécanique n'est pas une approximation."],
+    "son": "Son d'atelier réel uniquement.",
+    "legende": "Une réfection moteur commence par des mesures. On remplace ce qui est hors tolérance, et on remonte selon les couples du constructeur."
+  },
+  {
+    "id": "R08",
+    "titre": "Préparer une trail pour le voyage",
+    "duree_s": 30,
+    "objectif": "Positionner l'atelier sur la préparation aventure.",
+    "plans": [
+      "Trail réelle qui entre à l'atelier.",
+      "Contrôle des plaquettes et du liquide de frein.",
+      "Montage ou contrôle de pneus mixtes.",
+      "Vérification de la bagagerie et des fixations.",
+      "Kit de bord étalé sur l'établi.",
+      "Trail prête, plan 3/4 bas devant la porte de l'atelier."
+    ],
+    "texte_ecran": ["BUILT FOR ADVENTURE", "Freins", "Pneus", "Bagagerie", "Kit de bord", "Prête pour l'inconnu."],
+    "son": "Musique libre de droits ambiance voyage (référence à noter), son réel des gestes en fond.",
+    "legende": "Le voyage commence à l'atelier. Consommables, pneus, transmission, électricité, bagagerie : on passe tout en revue avant le départ."
+  },
+  {
+    "id": "R09",
+    "titre": "Laver une moto après la boue, sans l'abîmer",
+    "duree_s": 20,
+    "objectif": "Conseil nettoyage pour préserver roulements et électricité.",
+    "plans": [
+      "Moto couverte de boue réelle, plan large.",
+      "Protection de l'entrée d'air et de l'échappement.",
+      "Lavage à distance des roulements et connecteurs, angle de jet visible.",
+      "Séchage au chiffon et à l'air.",
+      "Lubrification de la chaîne."
+    ],
+    "texte_ecran": ["Après la boue", "Protéger l'admission", "Éloigner le jet", "Sécher", "Lubrifier"],
+    "son": "Son réel de lavage, sans musique.",
+    "legende": "Nettoyer, oui. Noyer les roulements, non. Les bons gestes après une sortie boueuse."
+  },
+  {
+    "id": "R10",
+    "titre": "Diagnostic : chercher la cause",
+    "duree_s": 20,
+    "objectif": "Mettre en avant le diagnostic électronique et mécanique.",
+    "plans": [
+      "Voyant allumé au tableau de bord d'une moto à injection.",
+      "Connexion de l'outil de diagnostic, gros plan sur le connecteur.",
+      "Écran de l'outil, sans donnée client.",
+      "Contrôle mécanique complémentaire (connecteur, durite, capteur).",
+      "Voyant éteint après intervention."
+    ],
+    "texte_ecran": ["Un voyant s'allume", "Lecture", "Contrôle", "Cause trouvée"],
+    "son": "Son d'atelier réel, musique libre de droits minimale (référence à noter).",
+    "legende": "Un voyant ne dit pas tout seul d'où vient le problème. Le diagnostic croise électronique et mécanique avant de remplacer quoi que ce soit."
+  }
+]

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "C01",
+    "date": "2026-12-10",
+    "titre": "Hivernage : les bons réflexes",
+    "objectif": "Guider l'hivernage pas à pas, sans règle universelle.",
+    "slides": [
+      {"titre": "Ta moto va dormir ?", "texte": "Quelques semaines d'arrêt se préparent. Voici les points à passer en revue avant de la ranger."},
+      {"titre": "Nettoyer avant de ranger", "texte": "Boue et sel retiennent l'humidité et favorisent la corrosion. Lave, sèche soigneusement, puis protège les parties métalliques exposées."},
+      {"titre": "Le carburant", "texte": "Plein, vidange ou stabilisant : la bonne méthode dépend de l'alimentation et du réservoir. Le manuel constructeur tranche."},
+      {"titre": "La batterie", "texte": "Un mainteneur de charge compatible avec la technologie de la batterie, plomb ou lithium. Débranchement selon les indications du constructeur."},
+      {"titre": "Les pneus et l'appui", "texte": "Un lève-moto soulage les pneus si possible. Sinon, contrôle la pression et évite de laisser la moto toujours sur le même point."},
+      {"titre": "Chaîne et points sensibles", "texte": "Chaîne propre et lubrifiée, câbles et articulations protégés. Un endroit sec et une housse respirante plutôt qu'une bâche étanche."},
+      {"titre": "Un doute ?", "texte": "Chaque moto a ses particularités. Le manuel constructeur reste la référence, et l'atelier peut faire le point avec toi."}
+    ],
+    "legende": "Hiverner une moto, c'est surtout éviter les mauvaises surprises au printemps. Nettoyage, carburant, batterie, pneus, chaîne : les réflexes de base, à adapter selon les préconisations de votre constructeur."
+  },
+  {
+    "id": "C02",
+    "date": "2026-12-17",
+    "titre": "Entretien chaîne : l'essentiel",
+    "objectif": "Expliquer l'entretien de la transmission secondaire.",
+    "slides": [
+      {"titre": "Ta chaîne te parle", "texte": "Bruit, à-coups, maillons raides : la transmission prévient souvent avant de lâcher. Encore faut-il savoir regarder."},
+      {"titre": "Nettoyer régulièrement", "texte": "Un produit adapté au type de chaîne, une brosse douce. Évite les solvants agressifs qui peuvent abîmer les joints toriques."},
+      {"titre": "Lubrifier après nettoyage", "texte": "Sur chaîne sèche et propre, du côté intérieur. Laisse pénétrer avant de rouler et retire l'excédent."},
+      {"titre": "Contrôler la tension", "texte": "La flèche se mesure à l'endroit et dans la position indiqués par le constructeur. Trop tendue ou trop lâche, elle s'use vite."},
+      {"titre": "Vérifier l'alignement", "texte": "Une roue mal alignée use chaîne, pignon et couronne de manière irrégulière. Les repères du bras oscillant ne suffisent pas toujours."},
+      {"titre": "Kit complet ou pas ?", "texte": "Dents en crochet, maillons grippés, allongement : on remplace généralement chaîne, pignon et couronne ensemble. Ton manuel précise les limites."},
+      {"titre": "En résumé", "texte": "Propre, lubrifiée, bien tendue, bien alignée. Une chaîne entretenue dure plus longtemps et protège le reste de la transmission."}
+    ],
+    "legende": "La chaîne travaille à chaque tour de roue, et encore plus en tout-terrain. Nettoyage, lubrification, tension, alignement : les bases d'un entretien sérieux, à caler sur les valeurs de votre constructeur."
+  },
+  {
+    "id": "C03",
+    "date": "2027-01-07",
+    "titre": "Réfection moteur : les signes à surveiller",
+    "objectif": "Aider à reconnaître les signaux d'un moteur fatigué.",
+    "slides": [
+      {"titre": "Moteur fatigué ou pas ?", "texte": "Certains signes ne trompent pas. D'autres demandent un vrai contrôle. Voici ce qui doit t'alerter."},
+      {"titre": "Perte de puissance", "texte": "Moins de reprise, moins d'allonge à réglages identiques. Une compression en baisse peut être en cause, mais pas toujours."},
+      {"titre": "Démarrage difficile", "texte": "À chaud comme à froid. Les causes possibles sont nombreuses : alimentation, allumage, compression. Le diagnostic évite de changer des pièces au hasard."},
+      {"titre": "Consommation d'huile", "texte": "Sur un 4T, un niveau qui baisse anormalement ou une fumée bleutée méritent qu'on regarde de plus près."},
+      {"titre": "Bruits inhabituels", "texte": "Claquements, cliquetis, bruit métallique nouveau. Un bruit qui change est un signal à ne pas ignorer."},
+      {"titre": "Heures et usage", "texte": "Sur les motos de compétition, les constructeurs indiquent souvent des contrôles selon les heures moteur. Ton manuel donne les échéances."},
+      {"titre": "Ouvrir, mesurer, décider", "texte": "Une réfection commence par un démontage et des mesures. On remplace ce qui est hors tolérance, pas plus, pas moins."}
+    ],
+    "legende": "Un moteur rarement lâche sans prévenir. Perte de puissance, démarrage difficile, consommation d'huile, bruits : les signaux à connaître. Les échéances d'entretien restent celles de votre constructeur."
+  },
+  {
+    "id": "C04",
+    "date": "2027-01-14",
+    "titre": "Liquide de frein : pourquoi le changer",
+    "objectif": "Expliquer le rôle et le vieillissement du liquide de frein.",
+    "slides": [
+      {"titre": "Le liquide oublié", "texte": "On pense aux plaquettes, rarement au liquide. Pourtant, c'est lui qui transmet ton effort jusqu'aux étriers."},
+      {"titre": "Il absorbe l'humidité", "texte": "Les liquides courants sont hygroscopiques. Avec le temps, ils captent l'humidité, même si la moto roule peu."},
+      {"titre": "Ce que ça change", "texte": "Un liquide chargé en eau peut voir son point d'ébullition baisser. Au freinage intense, la sensation au levier peut se dégrader."},
+      {"titre": "La couleur, un indice", "texte": "Un liquide foncé alerte, mais la couleur seule ne suffit pas à juger. Un testeur adapté donne une indication plus fiable."},
+      {"titre": "Le bon liquide", "texte": "DOT 4, DOT 5.1, huile minérale : chaque système a sa spécification. Elle est indiquée sur le bocal ou dans le manuel."},
+      {"titre": "Quand le remplacer", "texte": "La périodicité est fixée par le constructeur. Une purge s'impose aussi si le levier devient spongieux."},
+      {"titre": "À retenir", "texte": "Le freinage ne s'improvise pas. Bon liquide, bonne purge, bon contrôle. Au moindre doute, fais vérifier."}
+    ],
+    "legende": "Le liquide de frein vieillit même quand la moto dort au garage. Pourquoi il se dégrade, comment le surveiller et quand le remplacer : toujours selon la spécification et la périodicité de votre constructeur."
+  },
+  {
+    "id": "C05",
+    "date": "2027-01-21",
+    "titre": "Roulements : les détecter à temps",
+    "objectif": "Apprendre à repérer un roulement fatigué.",
+    "slides": [
+      {"titre": "Petite pièce, gros enjeu", "texte": "Roues, direction, bras oscillant, biellettes : les roulements sont partout. Et le tout-terrain les met à rude épreuve."},
+      {"titre": "Ennemi numéro un", "texte": "L'eau et la boue. La haute pression dirigée vers les moyeux pousse l'eau au-delà des joints."},
+      {"titre": "Test des roues", "texte": "Moto sur béquille, roue en l'air : un jeu latéral ou une rotation irrégulière doivent être contrôlés."},
+      {"titre": "Test de la direction", "texte": "Un point dur au centre ou un claquement au freinage avant peuvent indiquer des roulements de direction fatigués."},
+      {"titre": "Bras et biellettes", "texte": "Un jeu à l'arrière, roue soulevée, mérite un démontage. Les articulations se graissent selon les préconisations du constructeur."},
+      {"titre": "Remplacer correctement", "texte": "Extraction propre, logement contrôlé, montage avec l'outillage adapté. Un roulement mal posé s'abîme dès le départ."},
+      {"titre": "À retenir", "texte": "Contrôler souvent, laver intelligemment, remplacer au bon moment. Ta moto reste précise et sûre."}
+    ],
+    "legende": "Les roulements ne font pas de bruit jusqu'au jour où ils en font. Comment repérer un jeu ou un point dur, et pourquoi l'eau est leur premier ennemi en tout-terrain."
+  },
+  {
+    "id": "C06",
+    "date": "2027-01-28",
+    "titre": "Filtre à air enduro : la méthode",
+    "objectif": "Transmettre une méthode d'entretien du filtre mousse.",
+    "slides": [
+      {"titre": "Ce que ton moteur respire", "texte": "En enduro, poussière et boue arrivent vite à la boîte à air. Le filtre est la dernière barrière avant le moteur."},
+      {"titre": "Démonter proprement", "texte": "Nettoie l'extérieur de la boîte à air avant d'ouvrir. Obture l'entrée du conduit pour que rien ne tombe dedans."},
+      {"titre": "Nettoyer", "texte": "Un nettoyant prévu pour les filtres mousse. Évite les produits qui peuvent dégrader la mousse ou les colles."},
+      {"titre": "Sécher complètement", "texte": "Une mousse encore humide accroche mal l'huile. Laisse sécher à l'air, sans source de chaleur directe."},
+      {"titre": "Huiler uniformément", "texte": "Une huile spécifique filtre, répartie sur toute la surface. Retire l'excédent pour ne pas étouffer l'admission."},
+      {"titre": "Remonter étanche", "texte": "Bord graissé si préconisé, filtre bien positionné sur sa cage. Un filtre mal assis laisse passer la poussière."},
+      {"titre": "À quelle fréquence ?", "texte": "Elle dépend du terrain, de la poussière et du constructeur. En conditions sèches et poussiéreuses, contrôle plus souvent."}
+    ],
+    "legende": "Un filtre à air bien entretenu protège directement le moteur. Démontage, nettoyage, séchage, huilage, remontage : la méthode de base. La fréquence dépend de votre terrain et des préconisations de votre constructeur."
+  },
+  {
+    "id": "C07",
+    "date": "2027-02-04",
+    "titre": "Préparer un voyage en trail",
+    "objectif": "Accompagner la préparation des voyages de printemps.",
+    "slides": [
+      {"titre": "Prête pour l'inconnu ?", "texte": "Un voyage se prépare à l'atelier avant de se vivre sur la route. Voici les points à passer en revue."},
+      {"titre": "Les consommables", "texte": "Huile, filtres, plaquettes, liquide de frein. Fais le point sur les échéances constructeur par rapport au kilométrage prévu."},
+      {"titre": "Pneus adaptés au parcours", "texte": "Route, pistes, mixte : le choix dépend du terrain et de la distance. Vérifie aussi l'usure par rapport au trajet."},
+      {"titre": "Transmission", "texte": "Une chaîne en fin de vie ne fera pas le voyage. Contrôle tension, usure et état des dents avant de partir."},
+      {"titre": "Électricité et charge", "texte": "Batterie, charge, connecteurs, accessoires ajoutés. Les équipements supplémentaires doivent rester compatibles avec la capacité de charge."},
+      {"titre": "Charge et suspensions", "texte": "Bagages et passager changent le comportement. Les réglages de précharge se font selon les indications du constructeur."},
+      {"titre": "Kit de bord", "texte": "Outils adaptés à ta moto, réparation crevaison, fusibles, colliers. Teste-les avant de partir, pas au bord du chemin."},
+      {"titre": "Ready for the next adventure", "texte": "Une moto préparée, c'est l'esprit libre pendant le voyage. On peut faire ce point avec toi à l'atelier."}
+    ],
+    "legende": "Un voyage en trail commence bien avant le départ. Consommables, pneus, transmission, électricité, charge, outillage : la check-list de base pour partir sereinement."
+  },
+  {
+    "id": "C08",
+    "date": "2027-02-11",
+    "titre": "Pression des pneus en tout-terrain",
+    "objectif": "Expliquer les facteurs de réglage sans donner de valeur universelle.",
+    "slides": [
+      {"titre": "Pas de chiffre magique", "texte": "La pression idéale en tout-terrain n'existe pas dans l'absolu. Elle dépend de plusieurs facteurs, et c'est normal."},
+      {"titre": "Le terrain", "texte": "Boue, sable, cailloux, racines, sol dur : chaque surface réagit différemment à la pression du pneu."},
+      {"titre": "Le montage", "texte": "Chambre à air, bib mousse ou tubeless : la logique de réglage change. Un bib mousse ne se règle pas au manomètre."},
+      {"titre": "Le pilote et la moto", "texte": "Poids, rythme, type de moto et charge influencent la pression adaptée. Ce qui marche pour un autre ne marche pas forcément pour toi."},
+      {"titre": "Les risques", "texte": "Trop basse : risque de pincement, de déjantage ou d'abîmer la jante. Trop haute : moins d'adhérence et plus de rebond."},
+      {"titre": "Le point de départ", "texte": "Les recommandations du constructeur de la moto et du manufacturier du pneu. Ajuste ensuite par petites étapes, à froid."},
+      {"titre": "À retenir", "texte": "Un manomètre fiable, des réglages notés, des essais progressifs. Et une pression à froid contrôlée avant chaque sortie."}
+    ],
+    "legende": "Quelle pression mettre en tout-terrain ? La seule réponse honnête : ça dépend. Terrain, montage, poids, rythme. Partez des recommandations constructeur et manufacturier, puis ajustez progressivement."
+  },
+  {
+    "id": "C09",
+    "date": "2027-02-18",
+    "titre": "Remise en route après l'hiver",
+    "objectif": "Sécuriser la première sortie de la saison.",
+    "slides": [
+      {"titre": "Première sortie en vue ?", "texte": "Avant de démarrer après des semaines d'arrêt, quelques contrôles évitent les mauvaises surprises."},
+      {"titre": "Batterie", "texte": "Vérifie la charge avant de solliciter le démarreur. Une batterie faible peut fatiguer le circuit de démarrage."},
+      {"titre": "Niveaux et fuites", "texte": "Huile, liquide de refroidissement, liquide de frein. Regarde aussi sous la moto : une tache est un signal."},
+      {"titre": "Carburant", "texte": "Un carburant resté longtemps peut s'être dégradé. En cas de doute, on contrôle avant de forcer le démarrage."},
+      {"titre": "Pneus", "texte": "Pression à froid, état de la gomme, craquelures, déformations. Un pneu qui a dormi longtemps mérite un œil attentif."},
+      {"titre": "Freins et commandes", "texte": "Levier, pédale, câbles, gaz qui revient bien. Teste le freinage à basse vitesse avant de prendre la route."},
+      {"titre": "Transmission", "texte": "Chaîne propre, lubrifiée et tendue selon les valeurs du constructeur. Une chaîne grippée ne se relance pas toute seule."},
+      {"titre": "Prête à repartir", "texte": "Si un point te paraît anormal, ne force pas. On peut faire ce contrôle avec toi avant la saison."}
+    ],
+    "legende": "La première sortie de l'année se prépare au garage. Batterie, niveaux, carburant, pneus, freins, transmission : la remise en route se fait dans l'ordre, et selon les préconisations de votre constructeur."
+  },
+  {
+    "id": "C10",
+    "date": "2027-02-25",
+    "titre": "Contrôles avant une sortie tout-terrain",
+    "objectif": "Installer une routine de vérification avant chaque sortie TT.",
+    "slides": [
+      {"titre": "Cinq minutes avant de partir", "texte": "Une routine simple avant chaque sortie évite beaucoup de journées gâchées. Voici la nôtre."},
+      {"titre": "Pneus et roues", "texte": "Pression à froid, état des crampons, serrage des rayons, axes bien serrés. Un coup d'œil sur les jantes."},
+      {"titre": "Freins", "texte": "Épaisseur des plaquettes, niveau de liquide, sensation au levier et à la pédale. Aucun compromis ici."},
+      {"titre": "Transmission", "texte": "Tension et lubrification de la chaîne, état du pignon et de la couronne, guide et patin de chaîne."},
+      {"titre": "Filtre à air et niveaux", "texte": "Filtre propre et bien monté, niveaux d'huile et de refroidissement corrects. Pas de fuite visible."},
+      {"titre": "Commandes et visserie", "texte": "Gaz, embrayage, guidon, leviers. Fais le tour de la visserie principale selon les couples constructeur."},
+      {"titre": "Prêt à rouler", "texte": "La routine prend peu de temps et en fait gagner beaucoup. Chaque détail compte."}
+    ],
+    "legende": "Avant une sortie tout-terrain, quelques minutes de contrôle font la différence. Pneus, freins, transmission, filtre, niveaux, commandes : une routine simple, à compléter avec le manuel de votre moto."
+  }
+]
