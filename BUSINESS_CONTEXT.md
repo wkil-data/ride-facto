@@ -1,0 +1,52 @@
+# Ride Factory — Contexte business
+
+Source de vérité pour toute personne (ou agent) qui travaille sur Ride Factory.
+Dernière mise à jour : 2026-12-03.
+
+## Identité
+
+- **Nom** : RIDE FACTORY
+- **Site** : https://ride-factory.be (hébergé chez Hostinger, CDN hcdn)
+- **Adresse** : Petite Rue des Prés 1, 7000 Mons, Belgique
+- **Téléphone / WhatsApp** : 0470/55.66.96 (+32 470 55 66 96)
+- **Email** : info@ride-factory.be (boîte Hostinger, MX actifs)
+- **Horaires affichés sur le site** : lundi–samedi 09h00–18h00 — **À VALIDER**
+- **Logo officiel** : `public/assets/aistudio/logo_ride_6b371de4.png` (blanc texturé + 3 barres obliques orange sur noir). Une version vectorielle simplifiée existe dans `public/logo.svg` (à remplacer par le vrai vectoriel si disponible).
+
+## Positionnement
+
+Garage moto multimarque à Mons, ADN tout-terrain : enduro, motocross, trail, adventure, rallye, motos anciennes, motos de route.
+Proche de l'écosystème **OFF ROAD** (balades, stages techniques, aventures moto — repos `wkil-data/Off-Road`, `off-road-media`).
+
+Services : entretien, réparation, diagnostic, réfection moteur 2T/4T, pneus (dont bib mousse), transmission, freinage,
+préparation (voyage, compétition), remise en route de motos anciennes, vente de pièces et consommables.
+
+Accroches validées : « Tu roules. On s'occupe du reste. » · « Toutes motos. ADN tout-terrain. » · « Built to ride. » ·
+« Ready for the next adventure. » · « La mécanique n'est pas une approximation. » · « Moins de pannes. Plus de kilomètres. » ·
+« Prête pour l'inconnu. » · « Chaque détail compte. »
+
+## Charte
+
+- Minimaliste, premium, industriel, technique, sportif, authentique.
+- Couleurs : noir `#0B0B0B`, blanc cassé `#F4F2EE`, anthracite `#2A2A2A`, orange accent `#FF5A00`.
+- Interdits : surcharge, flammes/éclairs, promos agressives, textes longs, emojis, hashtags inutiles,
+  images IA présentées comme réelles, promesses non vérifiées.
+- Tutoiement en communication directe, vouvoiement pour une communauté large.
+
+## Outils réellement disponibles (constat du 2026-12-03)
+
+| Outil | État |
+|---|---|
+| GitHub `wkil-data/ride-facto` | Accès complet (code du site) |
+| Hébergement Hostinger | Pas d'accès panel. Mode de déploiement depuis GitHub **inconnu** (le site en ligne date du 25/11/2026, identique au dernier commit) |
+| Fleety (`wkil-data/fleety`) | Logiciel de gestion garage moto développé en interne (Next.js + Supabase). **C'est la base naturelle de « Factory OS »** — ne pas dupliquer |
+| Odoo | Aucune instance identifiée. Le site contenait seulement un aperçu de payload « Odoo » fictif |
+| Google Search Console / Analytics / Business Profile | Aucun accès, aucun tag GA présent sur le site |
+| Meta Business Suite / Ads Manager / Pixel | Aucun accès, aucun Pixel installé |
+| Comptes Instagram / Facebook | Non vérifiés — les liens du site (`ridefactory.mons`, etc.) n'ont pas pu être confirmés |
+| Avis Google | Aucune donnée accessible |
+
+## Données à ne jamais inventer
+
+Chiffre d'affaires, nombre de clients, avis, notes, années d'expérience, certifications, stock de motos,
+tarifs, partenariats. Tant qu'une donnée n'est pas confirmée par l'atelier, elle est marquée **À VALIDER**.

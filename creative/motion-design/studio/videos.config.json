@@ -1,0 +1,75 @@
+{
+  "fps": 30,
+  "formats": {
+    "vertical": { "width": 1080, "height": 1920 },
+    "portrait": { "width": 1080, "height": 1350 },
+    "carre": { "width": 1080, "height": 1080 },
+    "paysage": { "width": 1920, "height": 1080 }
+  },
+  "videos": [
+    {
+      "id": "01-brand-reveal",
+      "composition": "BrandReveal",
+      "seconds": 8,
+      "formats": ["vertical", "carre", "paysage"],
+      "props": { "tagline": "Toutes motos. ADN tout-terrain." }
+    },
+    {
+      "id": "02-the-factory",
+      "composition": "WordSequence",
+      "seconds": 15,
+      "formats": ["vertical", "carre"],
+      "props": {
+        "beatFrames": 90,
+        "tagline": "Tu roules. On s'occupe du reste.",
+        "beats": [
+          { "kicker": "Atelier", "text": "Entretien." },
+          { "kicker": "Atelier", "text": "Réparation." },
+          { "kicker": "Atelier", "text": "Préparation.", "accent": true },
+          { "kicker": "Ride Factory", "text": "Mons." }
+        ],
+        "clips": []
+      },
+      "note": "Ajouter dans clips[] des plans réels d'atelier (public/clips/xxx.mp4) : outils, pneus, moteur, suspension."
+    },
+    {
+      "id": "03-ready-to-ride",
+      "composition": "WordSequence",
+      "seconds": 12,
+      "formats": ["vertical", "carre"],
+      "props": {
+        "beatFrames": 105,
+        "tagline": "Ready for the next adventure.",
+        "beats": [
+          { "kicker": "Entretien", "text": "Moins de pannes." },
+          { "kicker": "Entretien", "text": "Plus de kilomètres.", "accent": true }
+        ],
+        "clips": []
+      }
+    },
+    {
+      "id": "04-built-for-adventure",
+      "composition": "WordSequence",
+      "seconds": 15,
+      "formats": ["vertical", "carre"],
+      "props": {
+        "beatFrames": 84,
+        "tagline": "Built to ride.",
+        "contours": true,
+        "beats": [
+          { "kicker": "Trail · Adventure", "text": "Préparée." },
+          { "kicker": "Trail · Adventure", "text": "Contrôlée." },
+          { "kicker": "Trail · Adventure", "text": "Prête pour l'inconnu.", "accent": true }
+        ],
+        "clips": []
+      }
+    },
+    {
+      "id": "05-precision",
+      "composition": "Precision",
+      "seconds": 10,
+      "formats": ["vertical", "carre"],
+      "props": { "tagline": "La mécanique n'est pas une approximation." }
+    }
+  ]
+}

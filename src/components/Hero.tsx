@@ -28,9 +28,10 @@ export function Hero({ onOpenBooking, onScrollToAtelier }: HeroProps) {
             className="font-heading font-extrabold uppercase tracking-[-0.03em] leading-[0.9] select-none mb-6 sm:mb-7"
             style={{ fontSize: 'clamp(3rem, 8vw, 6.75rem)', textWrap: 'balance' }}
           >
-            <span className="block text-[#141413]">DIRT IS</span>
-            <span className="block text-[#FF5A00]">PART OF</span>
-            <span className="block text-[#141413]">THE JOB.</span>
+            <span className="sr-only">Ride Factory, garage moto à Mons — </span>
+            <span className="block text-[#141413]">TOUTES MOTOS.</span>
+            <span className="block text-[#FF5A00]">ADN</span>
+            <span className="block text-[#141413]">TOUT-TERRAIN.</span>
           </h1>
 
           {/* Adapted Atelier Punchline */}
@@ -39,7 +40,7 @@ export function Hero({ onOpenBooking, onScrollToAtelier }: HeroProps) {
           </p>
 
           <p className="text-sm sm:text-base text-[#6E6D6A] max-w-xl mx-auto mb-9 leading-relaxed">
-            Atelier moto indépendant à Mons — entretien, réparation, montage pneus et préparation de précision toutes marques.
+            Garage moto à Mons — entretien, réparation, diagnostic, réfection moteur, pneus et préparation. Tu roules. On s’occupe du reste.
           </p>
 
           {/* Primary & Secondary Actions */}

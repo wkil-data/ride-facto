@@ -1,0 +1,176 @@
+<?php
+/**
+ * Ride Factory — réception des demandes du site (rendez-vous, devis, messages).
+ *
+ * Objectif   : transmettre chaque demande par email à l'atelier, photos jointes.
+ * Déclencheur: POST multipart depuis src/lib/leads.ts.
+ * Sécurité   : champ piège anti-spam, limite de débit par IP, validation, pièces jointes images seulement.
+ * Doublons   : une demande identique (même email + même contenu) envoyée dans les 10 minutes est ignorée.
+ * Logs       : une ligne technique par demande (sans données personnelles) dans le répertoire temporaire.
+ * Désactivation : créer un fichier "lead.disabled" à côté de ce script -> le site bascule sur WhatsApp.
+ * Aucune donnée client n'est stockée sur le serveur.
+ */
+
+header('Content-Type: application/json; charset=utf-8');
+header('X-Robots-Tag: noindex');
+header('Cache-Control: no-store');
+
+const LEAD_TO = 'info@ride-factory.be';
+const LEAD_FROM = 'site@ride-factory.be';
+const MAX_FILES = 5;
+const MAX_FILE_BYTES = 8388608; // 8 Mo
+const RATE_LIMIT = 6; // demandes / heure / IP
+
+function out(int $code, array $data): void {
+    http_response_code($code);
+    echo json_encode($data, JSON_UNESCAPED_UNICODE);
+    exit;
+}
+
+function tmpdir(): string {
+    $d = rtrim(sys_get_temp_dir(), '/') . '/rf-leads';
+    if (!is_dir($d)) { @mkdir($d, 0700, true); }
+    return $d;
+}
+
+function logline(string $msg): void {
+    @file_put_contents(tmpdir() . '/lead.log', gmdate('c') . ' ' . $msg . "\n", FILE_APPEND | LOCK_EX);
+}
+
+function clean(string $key, int $max = 500): string {
+    $v = isset($_POST[$key]) ? (string) $_POST[$key] : '';
+    $v = str_replace(["\r", "\0"], '', $v);
+    $v = trim(strip_tags($v));
+    return mb_substr($v, 0, $max);
+}
+
+function oneline(string $v): string {
+    return trim(preg_replace('/[\r\n]+/', ' ', $v));
+}
+
+if (file_exists(__DIR__ . '/lead.disabled')) {
+    out(503, ['ok' => false, 'error' => 'Formulaire temporairement indisponible']);
+}
+if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
+    out(405, ['ok' => false, 'error' => 'Méthode non autorisée']);
+}
+
+// Anti-spam : champ piège rempli = robot. On répond "ok" sans rien envoyer.
+if (clean('website') !== '') {
+    logline('honeypot');
+    out(200, ['ok' => true, 'reference' => 'RF-0']);
+}
+
+// Limite de débit par IP (empreinte hachée, pas d'IP en clair).
+$ipHash = substr(hash('sha256', ($_SERVER['REMOTE_ADDR'] ?? '') . 'rf'), 0, 16);
+$rateFile = tmpdir() . '/rate-' . $ipHash;
+$now = time();
+$hits = array_filter(
+    array_map('intval', @file($rateFile, FILE_IGNORE_NEW_LINES) ?: []),
+    fn($t) => $t > $now - 3600
+);
+if (count($hits) >= RATE_LIMIT) {
+    logline("rate-limited $ipHash");
+    out(429, ['ok' => false, 'error' => 'Trop de demandes, réessayez plus tard']);
+}
+
+$kind = clean('kind', 20) === 'message' ? 'message' : 'rendez-vous';
+$nom = oneline(clean('nom', 80));
+$prenom = oneline(clean('prenom', 80));
+$email = oneline(clean('email', 120));
+$tel = oneline(clean('telephone', 40));
+
+if ($nom === '' || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    out(422, ['ok' => false, 'error' => 'Nom et email valides requis']);
+}
+if ($kind === 'rendez-vous' && ($tel === '' || clean('motoMarque') === '')) {
+    out(422, ['ok' => false, 'error' => 'Téléphone et marque de la moto requis']);
+}
+
+$fields = [
+    'Type de demande' => $kind,
+    'Nom' => trim("$prenom $nom"),
+    'Téléphone' => $tel,
+    'Email' => $email,
+    'Sujet' => clean('sujet', 120),
+    'Intervention' => clean('typeIntervention', 60),
+    'Marque' => clean('motoMarque', 60),
+    'Modèle' => clean('motoModele', 80),
+    'Année' => clean('motoAnnee', 10),
+    'Kilométrage' => clean('kilometrage', 20),
+    'Heures moteur' => clean('heuresMoteur', 20),
+    'Date souhaitée' => clean('dateSouhaitee', 30),
+    'Page' => clean('page', 120),
+];
+$description = clean('description', 4000);
+
+// Doublons : même contenu dans les 10 dernières minutes.
+$fingerprint = hash('sha256', strtolower($email) . '|' . $description . '|' . $fields['Intervention'] . '|' . $fields['Sujet']);
+$dupFile = tmpdir() . '/dup-' . substr($fingerprint, 0, 24);
+if (file_exists($dupFile) && filemtime($dupFile) > $now - 600) {
+    logline('duplicate');
+    out(200, ['ok' => true, 'reference' => trim((string) @file_get_contents($dupFile))]);
+}
+
+$reference = 'RF-' . gmdate('ymd') . '-' . strtoupper(substr(bin2hex(random_bytes(3)), 0, 5));
+
+// Pièces jointes (images uniquement).
+$attachments = [];
+if (!empty($_FILES['photos']) && is_array($_FILES['photos']['name'])) {
+    $finfo = new finfo(FILEINFO_MIME_TYPE);
+    $n = min(count($_FILES['photos']['name']), MAX_FILES);
+    for ($i = 0; $i < $n; $i++) {
+        if (($_FILES['photos']['error'][$i] ?? 1) !== UPLOAD_ERR_OK) { continue; }
+        $tmp = $_FILES['photos']['tmp_name'][$i];
+        if (!is_uploaded_file($tmp) || filesize($tmp) > MAX_FILE_BYTES) { continue; }
+        $mime = $finfo->file($tmp);
+        if (!in_array($mime, ['image/jpeg', 'image/png', 'image/webp', 'image/heic', 'image/heif'], true)) { continue; }
+        $name = preg_replace('/[^A-Za-z0-9._-]/', '_', basename($_FILES['photos']['name'][$i])) ?: "photo-$i.jpg";
+        $attachments[] = ['name' => $name, 'mime' => $mime, 'data' => file_get_contents($tmp)];
+    }
+}
+
+// Corps de l'email.
+$lines = ["Nouvelle demande depuis ride-factory.be — $reference", ''];
+foreach ($fields as $k => $v) {
+    if ($v !== '') { $lines[] = str_pad($k, 16) . ': ' . $v; }
+}
+$lines[] = '';
+$lines[] = 'Message :';
+$lines[] = $description !== '' ? $description : '(aucun)';
+$lines[] = '';
+$lines[] = count($attachments) . ' photo(s) jointe(s).';
+$text = implode("\n", $lines);
+
+$subjectLabel = $kind === 'message' ? 'Message' : 'Rendez-vous ' . ($fields['Intervention'] ?: '');
+$subject = '=?UTF-8?B?' . base64_encode(trim("[Site] $subjectLabel — " . $fields['Nom'] . " ($reference)")) . '?=';
+
+$boundary = 'rf_' . bin2hex(random_bytes(8));
+$headers = [
+    'From: Ride Factory Site <' . LEAD_FROM . '>',
+    'Reply-To: ' . $email,
+    'MIME-Version: 1.0',
+    'Content-Type: multipart/mixed; boundary="' . $boundary . '"',
+];
+$body = "--$boundary\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n"
+    . chunk_split(base64_encode($text)) . "\r\n";
+foreach ($attachments as $a) {
+    $body .= "--$boundary\r\nContent-Type: {$a['mime']}; name=\"{$a['name']}\"\r\n"
+        . "Content-Transfer-Encoding: base64\r\nContent-Disposition: attachment; filename=\"{$a['name']}\"\r\n\r\n"
+        . chunk_split(base64_encode($a['data'])) . "\r\n";
+}
+$body .= "--$boundary--";
+
+$sent = @mail(LEAD_TO, $subject, $body, implode("\r\n", $headers), '-f' . LEAD_FROM);
+
+if (!$sent) {
+    logline("mail-failed $reference");
+    out(502, ['ok' => false, 'error' => "L'envoi a échoué"]);
+}
+
+$hits[] = $now;
+@file_put_contents($rateFile, implode("\n", $hits), LOCK_EX);
+@file_put_contents($dupFile, $reference, LOCK_EX);
+logline("sent $reference kind=$kind photos=" . count($attachments));
+
+out(200, ['ok' => true, 'reference' => $reference]);

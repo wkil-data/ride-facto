@@ -1,0 +1,512 @@
+[
+  {
+    "id": "P01",
+    "serie": "BRAND",
+    "pilier": "expertise",
+    "format": "carre",
+    "date": "2026-12-07",
+    "objectif": "Poser l'identité du garage : multimarque, ADN tout-terrain, Mons.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "RIDE FACTORY",
+      "titre": "Toutes motos. ADN tout-terrain.",
+      "sousTitre": "Garage moto multimarque à Mons.",
+      "brief_photo": ""
+    },
+    "legende": "Enduro, motocross, trail, adventure, rallye, anciennes ou motos de route : elles passent toutes par le même établi. Entretien, diagnostic, réfection moteur, pneus, transmission, préparation. Ici, la mécanique n'est pas une approximation.",
+    "cta": "Petite Rue des Prés 1, 7000 Mons"
+  },
+  {
+    "id": "P02",
+    "serie": "INSIDE THE FACTORY",
+    "pilier": "atelier",
+    "format": "portrait",
+    "date": "2026-12-09",
+    "objectif": "Montrer l'atelier réel pour installer la confiance.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "L'ATELIER",
+      "titre": "Là où tout se joue.",
+      "sousTitre": "",
+      "brief_photo": "Vue large de l'atelier, établi rangé, outils alignés, une moto tout-terrain sur pied d'atelier au premier plan. Lumière naturelle ou éclairage atelier, cadrage vertical. Aucune plaque d'immatriculation lisible, aucune personne sans son accord."
+    },
+    "legende": "Un établi propre, des outils à leur place, une moto sur le pied. C'est ici que se font l'entretien, le diagnostic et la réfection moteur. Pas de décor : c'est l'atelier tel qu'il travaille.",
+    "cta": ""
+  },
+  {
+    "id": "P03",
+    "serie": "FACTORY TIPS",
+    "pilier": "conseil",
+    "format": "portrait",
+    "date": "2026-12-11",
+    "objectif": "Conseil hivernage utile et prudent sur le carburant.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "HIVERNAGE",
+      "titre": "Le réservoir ne s'oublie pas.",
+      "sousTitre": "Plein, vidange ou stabilisant : tout dépend de ta moto.",
+      "brief_photo": ""
+    },
+    "legende": "Avant plusieurs semaines d'arrêt, le carburant mérite une décision. Carburateur ou injection, réservoir métal ou plastique : la bonne pratique n'est pas la même partout. Le manuel constructeur reste la référence. En cas de doute, demande-nous avant de ranger la moto.",
+    "cta": ""
+  },
+  {
+    "id": "P04",
+    "serie": "FACTORY DETAILS",
+    "pilier": "mecanique",
+    "format": "carre",
+    "date": "2026-12-14",
+    "objectif": "Valoriser la précision sur un détail de transmission.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "TRANSMISSION",
+      "titre": "Chaque maillon compte.",
+      "sousTitre": "",
+      "brief_photo": "Macro d'une chaîne et d'une couronne sur une moto tout-terrain à l'atelier, propres ou en cours de nettoyage. Faible profondeur de champ, fond sombre, lumière rasante qui fait ressortir les dents de la couronne."
+    },
+    "legende": "Une chaîne mal tendue ou sèche use la couronne et le pignon plus vite qu'on ne le pense. La tension et l'entretien se règlent selon les valeurs du constructeur, pas à l'œil. Chaque détail compte.",
+    "cta": ""
+  },
+  {
+    "id": "P05",
+    "serie": "FACTORY TIPS",
+    "pilier": "conseil",
+    "format": "portrait",
+    "date": "2026-12-16",
+    "objectif": "Conseil batterie en hiver, sans généralisation abusive.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "FACTORY TIPS",
+      "titre": "Batterie : l'hiver ne pardonne pas.",
+      "sousTitre": "Un mainteneur de charge adapté à sa technologie.",
+      "brief_photo": ""
+    },
+    "legende": "Une batterie qui reste branchée sans rouler se décharge, et le froid n'arrange rien. Un mainteneur de charge aide, à condition qu'il soit compatible avec le type de batterie, plomb ou lithium. Débrancher ou non : suis les indications du constructeur.",
+    "cta": ""
+  },
+  {
+    "id": "P06",
+    "serie": "BACK TO LIFE",
+    "pilier": "realisation",
+    "format": "portrait",
+    "date": "2026-12-18",
+    "objectif": "Montrer le savoir-faire sur les motos anciennes avec une vraie moto de l'atelier.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "BACK TO LIFE",
+      "titre": "Elle n'avait pas dit son dernier mot.",
+      "sousTitre": "",
+      "brief_photo": "Moto ancienne réellement présente à l'atelier, en cours de remise en route : réservoir déposé, carburateur sur l'établi ou faisceau à nu. Accord du propriétaire obligatoire. Plan 3/4 avant, lumière douce, aucune plaque lisible."
+    },
+    "legende": "Une moto restée longtemps à l'arrêt ne redémarre pas simplement avec une batterie neuve. Carburant, alimentation, freinage, pneus, faisceau : tout se contrôle avant le premier tour de clé. On avance étape par étape.",
+    "cta": ""
+  },
+  {
+    "id": "P07",
+    "serie": "COMMUNAUTE",
+    "pilier": "interaction",
+    "format": "carre",
+    "date": "2026-12-21",
+    "objectif": "Faire réagir la communauté sur ses habitudes d'hiver.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "QUESTION",
+      "titre": "Votre moto passe l'hiver comment ?",
+      "sousTitre": "Au garage, sous bâche, ou elle roule encore.",
+      "brief_photo": ""
+    },
+    "legende": "Certains rangent la moto dès les premières gelées, d'autres continuent à rouler par tous les temps. Et vous, quelle est votre méthode ? Dites-le en commentaire.",
+    "cta": ""
+  },
+  {
+    "id": "P08",
+    "serie": "INSIDE THE FACTORY",
+    "pilier": "atelier",
+    "format": "portrait",
+    "date": "2026-12-23",
+    "objectif": "Moment humain de fin d'année sans surpromesse.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "FIN D'ANNÉE",
+      "titre": "Dernières motos avant les fêtes.",
+      "sousTitre": "",
+      "brief_photo": "Atelier en fin de journée : deux ou trois motos alignées prêtes à être récupérées, lumière chaude, porte d'atelier entrouverte. Plaques floutées ou hors champ."
+    },
+    "legende": "Les dernières motos de l'année sont sur le pied ou prêtes à repartir. Merci à celles et ceux qui nous ont confié leur machine. Horaires pendant les fêtes : à confirmer en story.",
+    "cta": ""
+  },
+  {
+    "id": "P09",
+    "serie": "BRAND",
+    "pilier": "passion",
+    "format": "carre",
+    "date": "2026-12-25",
+    "objectif": "Message de fêtes sobre.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "RIDE FACTORY",
+      "titre": "Bonnes fêtes.",
+      "sousTitre": "Et de beaux kilomètres pour la suite.",
+      "brief_photo": ""
+    },
+    "legende": "Ride Factory vous souhaite de belles fêtes. Profitez de vos proches. Les motos attendront.",
+    "cta": ""
+  },
+  {
+    "id": "P10",
+    "serie": "FACTORY TIPS",
+    "pilier": "conseil",
+    "format": "portrait",
+    "date": "2026-12-28",
+    "objectif": "Conseil sur le stockage prolongé : pneus et appui.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "HIVERNAGE",
+      "titre": "Une moto immobile s'use aussi.",
+      "sousTitre": "Pneus, joints, appui : pense au stockage.",
+      "brief_photo": ""
+    },
+    "legende": "Des semaines sur le même point d'appui peuvent marquer les pneus. Un lève-moto ou un pied d'atelier soulage les roues quand c'est possible. Un endroit sec et une housse respirante limitent la corrosion. Pour le reste, le manuel constructeur fait foi.",
+    "cta": ""
+  },
+  {
+    "id": "P11",
+    "serie": "FACTORY DETAILS",
+    "pilier": "mecanique",
+    "format": "carre",
+    "date": "2026-12-30",
+    "objectif": "Montrer un geste d'entretien enduro essentiel.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "FILTRE À AIR",
+      "titre": "Ce que le moteur respire.",
+      "sousTitre": "",
+      "brief_photo": "Deux filtres à air mousse posés côte à côte sur l'établi : un sale après sortie, un propre et huilé. Vue de dessus, fond sombre, gants nitrile visibles. Les deux filtres doivent être réels."
+    },
+    "legende": "En enduro, le filtre à air arrête la poussière et la boue avant le moteur. Nettoyage, séchage, huilage, montage étanche : chaque étape compte. La fréquence dépend du terrain et des préconisations du constructeur.",
+    "cta": ""
+  },
+  {
+    "id": "P12",
+    "serie": "BRAND",
+    "pilier": "passion",
+    "format": "carre",
+    "date": "2027-01-01",
+    "objectif": "Vœux de nouvelle année avec l'accroche de marque.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "2027",
+      "titre": "Built to ride.",
+      "sousTitre": "Bonne année à tous les pilotes.",
+      "brief_photo": ""
+    },
+    "legende": "Bonne année à toutes et à tous. Que 2027 vous apporte des sentiers, des routes et des kilomètres sans mauvaise surprise. On sera là pour la mécanique.",
+    "cta": ""
+  },
+  {
+    "id": "P13",
+    "serie": "RIDE READY",
+    "pilier": "service",
+    "format": "portrait",
+    "date": "2027-01-04",
+    "objectif": "Inciter à anticiper l'entretien d'avant-saison.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "RIDE READY",
+      "titre": "Le printemps se prépare en hiver.",
+      "sousTitre": "Entretien, pneus, transmission : avant la reprise.",
+      "brief_photo": ""
+    },
+    "legende": "Profiter de l'hiver pour l'entretien, c'est éviter de rater les premières belles sorties. Révision, pneus, transmission, freinage : on fait le point avec toi. Tu roules. On s'occupe du reste.",
+    "cta": "Prends contact par WhatsApp : 0470/55.66.96"
+  },
+  {
+    "id": "P14",
+    "serie": "BACK TO LIFE",
+    "pilier": "realisation",
+    "format": "portrait",
+    "date": "2027-01-06",
+    "objectif": "Démontrer l'expertise réfection moteur.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "RÉFECTION MOTEUR",
+      "titre": "Ouvert. Mesuré. Remonté.",
+      "sousTitre": "",
+      "brief_photo": "Pièces d'un moteur réellement en réfection à l'atelier, disposées proprement sur l'établi : piston, segments, cylindre, joints. Vue de dessus, éclairage neutre, outil de mesure (comparateur ou micromètre) dans le cadre."
+    },
+    "legende": "Une réfection moteur ne se résume pas à changer un piston. On démonte, on nettoie, on mesure, puis on décide pièce par pièce. Le remontage suit les tolérances et les couples du constructeur.",
+    "cta": ""
+  },
+  {
+    "id": "P15",
+    "serie": "FACTORY TIPS",
+    "pilier": "conseil",
+    "format": "portrait",
+    "date": "2027-01-08",
+    "objectif": "Sensibiliser au remplacement du liquide de frein.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "FREINAGE",
+      "titre": "Le liquide de frein vieillit.",
+      "sousTitre": "Même quand la moto ne roule pas.",
+      "brief_photo": ""
+    },
+    "legende": "Le liquide de frein absorbe l'humidité avec le temps, ce qui peut réduire son efficacité. Sa couleur donne un indice, pas un verdict. Le type de liquide et la périodicité de remplacement sont fixés par le constructeur.",
+    "cta": ""
+  },
+  {
+    "id": "P16",
+    "serie": "BUILT FOR ADVENTURE",
+    "pilier": "aventure",
+    "format": "portrait",
+    "date": "2027-01-11",
+    "objectif": "Positionner l'atelier sur la préparation voyage trail.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "PRÉPARATION VOYAGE",
+      "titre": "Prête pour l'inconnu.",
+      "sousTitre": "",
+      "brief_photo": "Moto trail ou maxi-trail réelle à l'atelier, en cours de préparation : bagagerie montée ou posée à côté, protections, pneus mixtes. Cadrage vertical 3/4 avant, lumière de porte d'atelier."
+    },
+    "legende": "Partir loin, c'est accepter de ne pas trouver un atelier à chaque village. La préparation se fait avant : consommables, transmission, freinage, électricité, outillage de bord. Ready for the next adventure.",
+    "cta": ""
+  },
+  {
+    "id": "P17",
+    "serie": "SERVICE",
+    "pilier": "service",
+    "format": "carre",
+    "date": "2027-01-13",
+    "objectif": "Mettre en avant le service pneus, dont bib mousse.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "PNEUS",
+      "titre": "Bib mousse ou chambre à air ?",
+      "sousTitre": "Le bon choix dépend de ta pratique.",
+      "brief_photo": ""
+    },
+    "legende": "Le bib mousse limite les crevaisons, la chambre à air laisse plus de liberté sur la pression. Aucun des deux n'est meilleur partout. On en parle selon ton terrain, ton niveau et ta moto.",
+    "cta": "Demande conseil par WhatsApp"
+  },
+  {
+    "id": "P18",
+    "serie": "INSIDE THE FACTORY",
+    "pilier": "expertise",
+    "format": "portrait",
+    "date": "2027-01-15",
+    "objectif": "Illustrer la rigueur : couple de serrage.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "PRÉCISION",
+      "titre": "Le serrage n'est pas une impression.",
+      "sousTitre": "",
+      "brief_photo": "Gros plan de mains (gants mécanicien) utilisant une clé dynamométrique sur un axe de roue ou une fixation d'étrier. Arrière-plan flou de l'atelier."
+    },
+    "legende": "Un axe trop peu serré se desserre, trop serré il abîme. La clé dynamométrique et les valeurs du constructeur font partie du travail, pas d'une option. La mécanique n'est pas une approximation.",
+    "cta": ""
+  },
+  {
+    "id": "P19",
+    "serie": "COMMUNAUTE",
+    "pilier": "interaction",
+    "format": "carre",
+    "date": "2027-01-18",
+    "objectif": "Engagement simple autour d'un débat classique.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "LE DÉBAT",
+      "titre": "2T ou 4T ?",
+      "sousTitre": "Un seul choix. Argumentez en commentaire.",
+      "brief_photo": ""
+    },
+    "legende": "Le débat est vieux comme le tout-terrain. Légèreté et caractère d'un côté, couple et motricité de l'autre. Les deux passent à l'atelier. Et vous, vous êtes de quel côté ?",
+    "cta": ""
+  },
+  {
+    "id": "P20",
+    "serie": "FACTORY DETAILS",
+    "pilier": "mecanique",
+    "format": "carre",
+    "date": "2027-01-20",
+    "objectif": "Éduquer sur les roulements, pièce souvent négligée.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "ROULEMENTS",
+      "titre": "Petite pièce. Gros enjeu.",
+      "sousTitre": "",
+      "brief_photo": "Roulement de roue usé déposé sur l'établi à côté d'un roulement neuf, ou roue déposée avec moyeu visible. Macro, lumière latérale, fond sombre."
+    },
+    "legende": "Boue, eau et nettoyage haute pression finissent par atteindre les roulements. Un jeu dans la roue ou un point dur doit être contrôlé sans attendre. Chaque détail compte.",
+    "cta": ""
+  },
+  {
+    "id": "P21",
+    "serie": "FACTORY TIPS",
+    "pilier": "conseil",
+    "format": "portrait",
+    "date": "2027-01-22",
+    "objectif": "Bon geste de nettoyage après sortie boue.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "APRÈS LA BOUE",
+      "titre": "Laver, oui. Noyer, non.",
+      "sousTitre": "Éloigne la haute pression des roulements et connecteurs.",
+      "brief_photo": ""
+    },
+    "legende": "Une moto pleine de boue doit être nettoyée, mais pas n'importe comment. Évite de viser directement roulements, joints, connecteurs et prise d'air. Après lavage, sèche et lubrifie la chaîne. Ton manuel peut préciser d'autres points sensibles.",
+    "cta": ""
+  },
+  {
+    "id": "P22",
+    "serie": "SERVICE",
+    "pilier": "service",
+    "format": "portrait",
+    "date": "2027-01-25",
+    "objectif": "Mettre en avant le diagnostic sur motos modernes.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "DIAGNOSTIC",
+      "titre": "Chercher la cause. Pas le symptôme.",
+      "sousTitre": "",
+      "brief_photo": "Outil de diagnostic réellement utilisé à l'atelier branché sur une moto à injection, écran lisible mais sans donnée client. Plan serré main + écran + connecteur."
+    },
+    "legende": "Un voyant allumé ou un ralenti instable ne disent pas tout seuls d'où vient le problème. Le diagnostic croise lecture électronique et contrôles mécaniques. On cherche la cause avant de remplacer quoi que ce soit.",
+    "cta": "Décris le symptôme par WhatsApp : 0470/55.66.96"
+  },
+  {
+    "id": "P23",
+    "serie": "BUILT FOR ADVENTURE",
+    "pilier": "aventure",
+    "format": "portrait",
+    "date": "2027-01-27",
+    "objectif": "Inspirer la préparation des voyages de printemps.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "BUILT FOR ADVENTURE",
+      "titre": "Le voyage commence à l'atelier.",
+      "sousTitre": "Préparer avant. Rouler l'esprit libre après.",
+      "brief_photo": ""
+    },
+    "legende": "Un départ au printemps se prépare dès maintenant. Pneus adaptés au parcours, transmission, freins, électricité, kit de réparation : on passe la moto en revue avec toi. Ready for the next adventure.",
+    "cta": ""
+  },
+  {
+    "id": "P24",
+    "serie": "BACK TO LIFE",
+    "pilier": "realisation",
+    "format": "carre",
+    "date": "2027-01-29",
+    "objectif": "Avant/après réel d'une pièce nettoyée.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "AVANT / APRÈS",
+      "titre": "Même pièce. Autre histoire.",
+      "sousTitre": "",
+      "brief_photo": "Diptyque avant/après de la même pièce réelle (carburateur, étrier ou moyeu) : même angle, même lumière, même fond. Ne pas utiliser de pièces différentes ni de retouche trompeuse."
+    },
+    "legende": "Même pièce, même angle, quelques heures d'atelier plus tard. Nettoyage, contrôle, remplacement de ce qui doit l'être. Le résultat se voit, mais c'est surtout à la conduite qu'il se sent.",
+    "cta": ""
+  },
+  {
+    "id": "P25",
+    "serie": "RIDE READY",
+    "pilier": "conseil",
+    "format": "portrait",
+    "date": "2027-02-01",
+    "objectif": "Conseil de remise en route après hivernage.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "REMISE EN ROUTE",
+      "titre": "Pas de démarrage à l'aveugle.",
+      "sousTitre": "Batterie, niveaux, freins, pneus : d'abord les contrôles.",
+      "brief_photo": ""
+    },
+    "legende": "Après des semaines d'arrêt, la tentation est de démarrer tout de suite. Vérifie d'abord la charge de la batterie, les niveaux, les fuites, la pression des pneus et le freinage. Au moindre doute, on regarde avec toi.",
+    "cta": ""
+  },
+  {
+    "id": "P26",
+    "serie": "INSIDE THE FACTORY",
+    "pilier": "atelier",
+    "format": "carre",
+    "date": "2027-02-03",
+    "objectif": "Faire connaître la vente de pièces et consommables.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "PIÈCES",
+      "titre": "Les bonnes pièces, au bon endroit.",
+      "sousTitre": "",
+      "brief_photo": "Étagère réelle de l'atelier avec consommables rangés (huiles, filtres, plaquettes, chaînes). Plan frontal, net, sans prix visibles ni marques mises en avant sans accord."
+    },
+    "legende": "Huiles, filtres, plaquettes, transmission : l'atelier vend aussi pièces et consommables. Le plus simple reste de nous donner le modèle et l'année de la moto. On vérifie la compatibilité avant tout.",
+    "cta": ""
+  },
+  {
+    "id": "P27",
+    "serie": "FACTORY TIPS",
+    "pilier": "conseil",
+    "format": "portrait",
+    "date": "2027-02-05",
+    "objectif": "Sensibiliser à l'entretien des suspensions.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "SUSPENSIONS",
+      "titre": "L'huile de fourche s'use aussi.",
+      "sousTitre": "Usage, terrain et constructeur fixent la fréquence.",
+      "brief_photo": ""
+    },
+    "legende": "Une fourche qui perd en précision ou des joints qui suintent sont des signaux à prendre au sérieux. La vidange et l'entretien des suspensions suivent l'usage réel et les préconisations du constructeur. En tout-terrain, les sollicitations sont souvent plus fortes.",
+    "cta": ""
+  },
+  {
+    "id": "P28",
+    "serie": "FACTORY DETAILS",
+    "pilier": "mecanique",
+    "format": "carre",
+    "date": "2027-02-08",
+    "objectif": "Montrer concrètement l'usure des plaquettes.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "FREINAGE",
+      "titre": "L'usure se lit de près.",
+      "sousTitre": "",
+      "brief_photo": "Plaquette de frein usée réelle à côté d'une plaquette neuve, posées sur l'établi. Macro de profil pour comparer l'épaisseur de garniture."
+    },
+    "legende": "À gauche, une plaquette qui a beaucoup travaillé. À droite, une neuve. L'épaisseur minimale de garniture est indiquée par le fabricant ou le constructeur. Au-delà, on ne discute pas.",
+    "cta": ""
+  },
+  {
+    "id": "P29",
+    "serie": "RIDE READY",
+    "pilier": "realisation",
+    "format": "portrait",
+    "date": "2027-02-10",
+    "objectif": "Montrer une moto prête à repartir, sans données client.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "RIDE READY",
+      "titre": "Ready for the next adventure.",
+      "sousTitre": "",
+      "brief_photo": "Moto tout-terrain réelle sortie d'atelier, propre, sur pied ou devant la porte de l'atelier. Plan 3/4 bas, lumière naturelle. Accord du propriétaire, plaque floutée."
+    },
+    "legende": "Contrôles faits, réglages faits, essais faits. Elle est prête à retrouver les chemins. Moins de pannes. Plus de kilomètres.",
+    "cta": ""
+  },
+  {
+    "id": "P30",
+    "serie": "BRAND",
+    "pilier": "service",
+    "format": "portrait",
+    "date": "2027-02-12",
+    "objectif": "Rappel des coordonnées et de la promesse de marque.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "RIDE FACTORY",
+      "titre": "Tu roules. On s'occupe du reste.",
+      "sousTitre": "",
+      "brief_photo": "Façade ou entrée réelle de l'atelier Ride Factory, logo visible si présent, de jour. Cadrage vertical, sans passant identifiable."
+    },
+    "legende": "Garage moto multimarque, ADN tout-terrain, à Mons. Entretien, réparation, diagnostic, réfection moteur, pneus et préparation. Pour un rendez-vous ou une question, écris-nous.",
+    "cta": "Petite Rue des Prés 1, Mons — WhatsApp 0470/55.66.96"
+  }
+]
