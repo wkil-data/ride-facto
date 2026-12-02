@@ -1,6 +1,8 @@
 import { useState, useEffect } from 'react';
-import { X, CheckCircle2, AlertCircle, Upload, FileCode } from 'lucide-react';
+import { X, CheckCircle2, AlertCircle, Upload, MessageCircle } from 'lucide-react';
 import { AppointmentFormData } from '../data/types';
+import { submitLead, filterPhotos, whatsappFallbackUrl, LeadPayload } from '../lib/leads';
+import { SITE } from '../config/site';
 
 interface BookingModalProps {
   isOpen: boolean;
@@ -33,7 +35,11 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
 
   const [submitted, setSubmitted] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
-  const [showOdooPayload, setShowOdooPayload] = useState(false);
+  const [photoFiles, setPhotoFiles] = useState<File[]>([]);
+  const [sending, setSending] = useState(false);
+  const [fallbackUrl, setFallbackUrl] = useState('');
+  const [reference, setReference] = useState('');
+  const [honeypot, setHoneypot] = useState('');
 
   useEffect(() => {
     if (!isOpen) return;
@@ -56,52 +62,56 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
 
   if (!isOpen) return null;
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (sending) return;
     if (!formData.nom || !formData.telephone || !formData.email || !formData.motoMarque) {
       setErrorMsg('Veuillez remplir les champs obligatoires (Nom, Téléphone, Email, Marque moto).');
       return;
     }
     setErrorMsg('');
-    setSubmitted(true);
-  };
-
-  const handleSimulatePhotoUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
-    if (e.target.files && e.target.files.length > 0) {
-      const fileNames = Array.from(e.target.files).map((f) => f.name);
-      setFormData((prev) => ({
-        ...prev,
-        photos: [...prev.photos, ...fileNames],
-      }));
+    setFallbackUrl('');
+    setSending(true);
+    const payload: LeadPayload = {
+      kind: 'rendez-vous',
+      nom: formData.nom,
+      prenom: formData.prenom,
+      telephone: formData.telephone,
+      email: formData.email,
+      motoMarque: formData.motoMarque,
+      motoModele: formData.motoModele,
+      motoAnnee: formData.motoAnnee,
+      kilometrage: formData.kilometrage,
+      heuresMoteur: formData.heuresMoteur,
+      typeIntervention: preselectedService
+        ? `${formData.typeIntervention} — ${preselectedService}`
+        : formData.typeIntervention,
+      description: formData.description,
+      dateSouhaitee: formData.dateSouhaitee,
+      website: honeypot,
+    };
+    const result = await submitLead(payload, photoFiles);
+    setSending(false);
+    if (result.ok) {
+      setReference(result.reference);
+      setSubmitted(true);
+    } else {
+      setErrorMsg(
+        `La demande n’a pas pu être envoyée (${result.error}). Envoyez-la en un clic par WhatsApp ou appelez le ${SITE.phoneDisplay}.`
+      );
+      setFallbackUrl(whatsappFallbackUrl(payload));
     }
   };
 
-  const odooPayload = {
-    odoo_target_model: 'repair.order',
-    partner: {
-      name: `${formData.prenom} ${formData.nom}`.trim(),
-      phone: formData.telephone,
-      email: formData.email,
-      company_id: 'RIDE FACTORY MONS',
-    },
-    vehicle: {
-      brand: formData.motoMarque,
-      model: formData.motoModele,
-      year: formData.motoAnnee ? parseInt(formData.motoAnnee) : null,
-      odometer_km: formData.kilometrage ? parseFloat(formData.kilometrage) : null,
-      engine_hours: formData.heuresMoteur ? parseFloat(formData.heuresMoteur) : null,
-    },
-    service_request: {
-      type: formData.typeIntervention,
-      description: formData.description,
-      requested_date: formData.dateSouhaitee,
-      attachments_count: formData.photos.length,
-      location: 'Petite Rue des Prés 1, 7000 Mons',
-    },
-    meta: {
-      source: 'ride-factory-web',
-      created_at: new Date().toISOString(),
-    },
+  const handlePhotoUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
+    if (e.target.files && e.target.files.length > 0) {
+      const { kept, rejected } = filterPhotos([...photoFiles, ...Array.from(e.target.files)]);
+      setPhotoFiles(kept);
+      setFormData((prev) => ({ ...prev, photos: kept.map((f) => f.name) }));
+      if (rejected.length) {
+        setErrorMsg(`Photos ignorées (5 images de 8 Mo maximum) : ${rejected.join(', ')}`);
+      }
+    }
   };
 
   return (
@@ -141,7 +151,7 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
 
               <div>
                 <h3 className="font-heading font-bold text-2xl text-[#141413]">
-                  Votre demande est enregistrée
+                  Votre demande est envoyée
                 </h3>
                 <p className="text-sm text-[#6E6D6A] max-w-md mx-auto mt-2 leading-relaxed">
                   Merci <strong className="text-[#141413]">{formData.prenom} {formData.nom}</strong>. Nous examinons votre demande pour votre <strong className="text-[#141413]">{formData.motoMarque} {formData.motoModele}</strong> et vous recontactons rapidement au <strong className="text-[#141413]">{formData.telephone}</strong>.
@@ -151,7 +161,7 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
               <div className="bg-[#FAFAF8] border border-[#E6E4DE] rounded-xl p-4 max-w-md mx-auto text-left text-xs space-y-2">
                 <div className="flex justify-between">
                   <span className="text-[#6E6D6A]">Référence</span>
-                  <span className="font-mono font-semibold text-[#141413]">RF-{Date.now().toString().slice(-6)}</span>
+                  <span className="font-mono font-semibold text-[#141413]">{reference || '—'}</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-[#6E6D6A]">Intervention</span>
@@ -161,23 +171,6 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                   <span className="text-[#6E6D6A]">Date souhaitée</span>
                   <span className="text-[#141413]">{formData.dateSouhaitee || 'Dès que possible'}</span>
                 </div>
-              </div>
-
-              <div>
-                <button
-                  type="button"
-                  onClick={() => setShowOdooPayload(!showOdooPayload)}
-                  className="text-xs text-[#6E6D6A] hover:text-[#141413] inline-flex items-center gap-1.5 cursor-pointer"
-                >
-                  <FileCode className="w-3.5 h-3.5" />
-                  <span>{showOdooPayload ? 'Masquer payload Odoo' : 'Aperçu connecteur Odoo'}</span>
-                </button>
-
-                {showOdooPayload && (
-                  <div className="mt-3 text-left bg-[#FAFAF8] border border-[#E6E4DE] rounded-xl p-4 text-[11px] font-mono text-[#6E6D6A] overflow-x-auto max-h-44">
-                    <pre>{JSON.stringify(odooPayload, null, 2)}</pre>
-                  </div>
-                )}
               </div>
 
               <button
@@ -196,6 +189,27 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                   <span>{errorMsg}</span>
                 </div>
               )}
+              {fallbackUrl && (
+                <a
+                  href={fallbackUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#141413] hover:bg-[#FF5A00] text-white text-sm font-medium rounded-lg transition-colors"
+                >
+                  <MessageCircle className="w-4 h-4" />
+                  Envoyer ma demande par WhatsApp
+                </a>
+              )}
+              <input
+                type="text"
+                name="website"
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+                value={honeypot}
+                onChange={(e) => setHoneypot(e.target.value)}
+                className="absolute -left-[9999px] w-px h-px opacity-0"
+              />
 
               {/* Coordonnées */}
               <div>
@@ -371,7 +385,7 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                         type="file"
                         multiple
                         accept="image/*"
-                        onChange={handleSimulatePhotoUpload}
+                        onChange={handlePhotoUpload}
                         className="hidden"
                       />
                     </label>
@@ -403,12 +417,16 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
               Annuler
             </button>
 
+            <p className="hidden sm:block text-[11px] text-[#6E6D6A] max-w-[14rem] leading-snug">
+              Vos données servent uniquement à traiter cette demande.
+            </p>
             <button
               type="submit"
               form="booking-modal-form"
-              className="px-6 py-2.5 bg-[#FF5A00] hover:bg-[#E04E00] text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
+              disabled={sending}
+              className="px-6 py-2.5 bg-[#FF5A00] hover:bg-[#E04E00] disabled:opacity-60 text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
             >
-              Envoyer la demande
+              {sending ? 'Envoi…' : 'Envoyer la demande'}
             </button>
           </div>
         )}

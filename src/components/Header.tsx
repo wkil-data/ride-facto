@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 import { Logo } from './Logo';
+import { viewPath } from '../lib/routes';
 
 interface HeaderProps {
   currentView: string;
@@ -22,7 +23,7 @@ export function Header({ currentView, onNavigate, onOpenBooking }: HeaderProps) 
 
   const navLinks = [
     { label: 'Services', view: 'services', sectionId: undefined },
-    { label: 'Motos', view: 'motos', sectionId: undefined },
+    { label: 'Contrôle occasion', view: 'motos', sectionId: undefined },
     { label: 'Blog', view: 'blog', sectionId: undefined },
     { label: 'Contact', view: 'contact', sectionId: undefined },
   ];
@@ -42,22 +43,30 @@ export function Header({ currentView, onNavigate, onOpenBooking }: HeaderProps) 
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-8">
         {/* Zone 1: Brand Wordmark */}
-        <button
-          onClick={() => handleLinkClick('home')}
+        <a
+          href="/"
+          onClick={(e) => {
+            e.preventDefault();
+            handleLinkClick('home');
+          }}
           className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5A00] rounded-lg group cursor-pointer whitespace-nowrap shrink-0"
           aria-label="Ride Factory Accueil"
         >
           <Logo size="sm" tone="dark" />
-        </button>
+        </a>
 
         {/* Zone 2: Clean Single-Line Nav Links */}
         <nav className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => {
             const isActive = currentView === link.view;
             return (
-              <button
+              <a
                 key={link.label}
-                onClick={() => handleLinkClick(link.view, link.sectionId)}
+                href={viewPath(link.view)}
+                onClick={(e) => {
+                  e.preventDefault();
+                  handleLinkClick(link.view, link.sectionId);
+                }}
                 className={`text-sm font-medium transition-colors duration-150 relative py-1 cursor-pointer whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5A00] rounded ${
                   isActive
                     ? 'text-[#141413] font-semibold'
@@ -68,7 +77,7 @@ export function Header({ currentView, onNavigate, onOpenBooking }: HeaderProps) 
                 {isActive && (
                   <span className="absolute -bottom-0.5 left-0 right-0 h-[1.5px] bg-[#FF5A00]" />
                 )}
-              </button>
+              </a>
             );
           })}
         </nav>
@@ -110,15 +119,19 @@ export function Header({ currentView, onNavigate, onOpenBooking }: HeaderProps) 
             {navLinks.map((link) => {
               const isActive = currentView === link.view;
               return (
-                <button
+                <a
                   key={link.label}
-                  onClick={() => handleLinkClick(link.view, link.sectionId)}
+                  href={viewPath(link.view)}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleLinkClick(link.view, link.sectionId);
+                  }}
                   className={`text-left py-2.5 text-base font-medium border-b border-[#E6E4DE]/60 cursor-pointer ${
                     isActive ? 'text-[#FF5A00]' : 'text-[#141413]'
                   }`}
                 >
                   {link.label}
-                </button>
+                </a>
               );
             })}
           </nav>

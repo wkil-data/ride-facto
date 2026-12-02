@@ -71,7 +71,7 @@ export function WhatsAppButton({
 
           <div className="p-4 space-y-3">
             <p className="text-xs text-[#6E6D6A] leading-relaxed">
-              Écrivez directement à l’atelier pour vos pneus, entretiens ou motos à vendre.
+              Écrivez directement à l’atelier pour vos pneus, entretiens ou réparations.
             </p>
 
             <div className="space-y-1.5">

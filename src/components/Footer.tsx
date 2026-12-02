@@ -1,48 +1,15 @@
 import { useState } from 'react';
 import { Logo } from './Logo';
-import { Lock, Unlock, Eye, EyeOff, AlertCircle, X } from 'lucide-react';
+import { X } from 'lucide-react';
+import { SITE } from '../config/site';
 
 interface FooterProps {
-  isAdmin: boolean;
-  onAdminLoginSuccess: () => void;
   onNavigate: (view: string, sectionId?: string) => void;
   onOpenBooking: () => void;
 }
 
-const ADMIN_PASSWORD = 'Ride_F10';
-
-export function Footer({ isAdmin, onAdminLoginSuccess, onNavigate, onOpenBooking }: FooterProps) {
+export function Footer({ onNavigate, onOpenBooking }: FooterProps) {
   const [legalModal, setLegalModal] = useState<string | null>(null);
-  const [showAdminModal, setShowAdminModal] = useState(false);
-  const [adminPassword, setAdminPassword] = useState('');
-  const [showPasswordText, setShowPasswordText] = useState(false);
-  const [adminError, setAdminError] = useState('');
-
-  const handlePadlockClick = () => {
-    if (isAdmin) {
-      onNavigate('motos');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      return;
-    }
-    setShowAdminModal(true);
-    setAdminError('');
-    setAdminPassword('');
-  };
-
-  const handleAdminSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (adminPassword === ADMIN_PASSWORD) {
-      onAdminLoginSuccess();
-      setShowAdminModal(false);
-      setAdminPassword('');
-      setAdminError('');
-      onNavigate('motos');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    } else {
-      setAdminError('Mot de passe incorrect.');
-    }
-  };
-
   return (
     <footer className="bg-[#F2F1ED] border-t border-[#E6E4DE] pt-16 pb-12 text-[#6E6D6A] select-none">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -74,44 +41,64 @@ export function Footer({ isAdmin, onAdminLoginSuccess, onNavigate, onOpenBooking
             </h3>
             <ul className="space-y-1 text-sm">
               <li>
-                <button
-                  onClick={() => onNavigate('home', 'atelier')}
+                <a
+                  href="/#atelier"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate('home', 'atelier');
+                  }}
                   className="py-1.5 hover:text-[#141413] transition-colors cursor-pointer"
                 >
                   L’atelier
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => onNavigate('services')}
+                <a
+                  href="/services"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate('services');
+                  }}
                   className="py-1.5 hover:text-[#141413] transition-colors cursor-pointer"
                 >
                   Services & Tarifs
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => onNavigate('motos')}
+                <a
+                  href="/motos"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate('motos');
+                  }}
                   className="py-1.5 hover:text-[#141413] transition-colors cursor-pointer"
                 >
-                  Motos à vendre
-                </button>
+                  Contrôle avant achat
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => onNavigate('blog')}
+                <a
+                  href="/blog"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate('blog');
+                  }}
                   className="py-1.5 hover:text-[#141413] transition-colors cursor-pointer"
                 >
                   Guides techniques
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => onNavigate('contact')}
+                <a
+                  href="/contact"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate('contact');
+                  }}
                   className="py-1.5 hover:text-[#141413] transition-colors cursor-pointer"
                 >
                   Contact
-                </button>
+                </a>
               </li>
             </ul>
           </div>
@@ -123,56 +110,18 @@ export function Footer({ isAdmin, onAdminLoginSuccess, onNavigate, onOpenBooking
                 Réseaux & Rendez-vous
               </h3>
               <ul className="grid grid-cols-2 gap-x-4 gap-y-1 text-sm mb-5">
-                <li>
-                  <a
-                    href="https://www.instagram.com/ridefactory.mons"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-block py-1.5 hover:text-[#141413] transition-colors"
-                  >
-                    Instagram
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://www.facebook.com/ridefactorymons"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-block py-1.5 hover:text-[#141413] transition-colors"
-                  >
-                    Facebook
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://www.youtube.com/@ridefactorymons"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-block py-1.5 hover:text-[#141413] transition-colors"
-                  >
-                    YouTube
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://www.linkedin.com/company/ride-factory-mons"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-block py-1.5 hover:text-[#141413] transition-colors"
-                  >
-                    LinkedIn
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://x.com/ridefactorymons"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-block py-1.5 hover:text-[#141413] transition-colors"
-                  >
-                    X (Twitter)
-                  </a>
-                </li>
+                {SITE.socials.map((social) => (
+                  <li key={social.label}>
+                    <a
+                      href={social.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-block py-1.5 hover:text-[#141413] transition-colors"
+                    >
+                      {social.label}
+                    </a>
+                  </li>
+                ))}
               </ul>
               <button
                 onClick={onOpenBooking}
@@ -210,14 +159,6 @@ export function Footer({ isAdmin, onAdminLoginSuccess, onNavigate, onOpenBooking
               className="hover:text-[#141413] transition-colors cursor-pointer"
             >
               Confidentialité
-            </button>
-            {/* Discreet padlock icon for admin access */}
-            <button
-              onClick={handlePadlockClick}
-              aria-label="Administration"
-              className="text-[#C8C5BD] opacity-60 hover:opacity-100 hover:text-[#6E6D6A] transition-opacity p-1 rounded cursor-pointer"
-            >
-              <Lock className="w-3 h-3" />
             </button>
           </div>
         </div>
@@ -297,104 +238,6 @@ export function Footer({ isAdmin, onAdminLoginSuccess, onNavigate, onOpenBooking
         </div>
       )}
 
-      {/* Discreet Admin Login Modal */}
-      {showAdminModal && (
-        <div
-          className="fixed inset-0 z-50 bg-black/40 backdrop-blur-xs flex items-center justify-center p-4"
-          onClick={() => {
-            setShowAdminModal(false);
-            setAdminError('');
-            setAdminPassword('');
-          }}
-        >
-          <div
-            className="bg-white border border-[#E6E4DE] rounded-2xl max-w-sm w-full p-6 relative shadow-2xl"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <button
-              onClick={() => {
-                setShowAdminModal(false);
-                setAdminError('');
-                setAdminPassword('');
-              }}
-              className="absolute top-4 right-4 p-1.5 text-[#6E6D6A] hover:text-[#141413] rounded-lg hover:bg-[#F2F1ED] cursor-pointer"
-              aria-label="Fermer"
-            >
-              <X className="w-4 h-4" />
-            </button>
-
-            <div className="mb-5">
-              <div className="w-9 h-9 bg-[#F2F1ED] rounded-full flex items-center justify-center mb-3">
-                <Lock className="w-4 h-4 text-[#FF5A00]" />
-              </div>
-              <h3 className="font-heading font-bold text-lg text-[#141413]">
-                Accès gestion
-              </h3>
-              <p className="text-xs text-[#6E6D6A] mt-0.5">
-                Espace réservé à l’équipe Ride Factory
-              </p>
-            </div>
-
-            {adminError && (
-              <div className="mb-4 p-2.5 bg-red-50 border border-red-200 rounded-lg text-red-700 text-xs flex items-center gap-2">
-                <AlertCircle className="w-4 h-4 shrink-0" />
-                <span>{adminError}</span>
-              </div>
-            )}
-
-            <form onSubmit={handleAdminSubmit} className="space-y-4">
-              <div>
-                <label className="block text-xs font-medium text-[#6E6D6A] mb-1.5">
-                  Mot de passe
-                </label>
-                <div className="relative">
-                  <input
-                    type={showPasswordText ? 'text' : 'password'}
-                    autoFocus
-                    required
-                    placeholder="••••••••"
-                    value={adminPassword}
-                    onChange={(e) => {
-                      setAdminPassword(e.target.value);
-                      setAdminError('');
-                    }}
-                    className="w-full bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg px-3.5 py-2.5 text-sm text-[#141413] font-mono focus:outline-none"
-                  />
-                  <button
-                    type="button"
-                    onClick={() => setShowPasswordText(!showPasswordText)}
-                    className="absolute right-2.5 top-2.5 text-[#6E6D6A] hover:text-[#141413] cursor-pointer"
-                    aria-label="Afficher le mot de passe"
-                  >
-                    {showPasswordText ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
-                  </button>
-                </div>
-              </div>
-
-              <div className="pt-1 flex gap-2">
-                <button
-                  type="button"
-                  onClick={() => {
-                    setShowAdminModal(false);
-                    setAdminError('');
-                    setAdminPassword('');
-                  }}
-                  className="w-1/3 py-2.5 bg-[#F2F1ED] text-[#6E6D6A] hover:text-[#141413] text-xs font-medium rounded-lg cursor-pointer"
-                >
-                  Annuler
-                </button>
-                <button
-                  type="submit"
-                  className="w-2/3 py-2.5 bg-[#141413] hover:bg-[#FF5A00] text-white text-xs font-medium rounded-lg flex items-center justify-center gap-1.5 cursor-pointer transition-colors"
-                >
-                  <Unlock className="w-3.5 h-3.5" />
-                  <span>Connexion</span>
-                </button>
-              </div>
-            </form>
-          </div>
-        </div>
-      )}
     </footer>
   );
 }

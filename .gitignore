@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-ssr/
+.env
+.env.*
+!.env.example
+.DS_Store
+creative/motion-design/studio/out/
+creative/motion-design/studio/node_modules/
+*.log

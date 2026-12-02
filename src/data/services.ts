@@ -19,7 +19,7 @@ export const SERVICES_DATA: ServiceItem[] = [
       'Liquides de refroidissement sans eau (Evans) & classiques',
       'Contrôle complet des jeux, serrages au couple et roulements'
     ],
-    fullDescription: 'Un moteur entretenu avec précision ne vous laisse jamais en carafe au milieu des bois ou au fond d\'une ornière. Chez Ride Factory, chaque entretien respecte un protocole strict de vérification en 32 points, avec traçabilité complète des pièces et des fluides utilisés.',
+    fullDescription: 'Un moteur entretenu avec précision ne vous laisse jamais en carafe au milieu des bois ou au fond d\'une ornière. Chez Ride Factory, chaque entretien suit les préconisations du constructeur, adaptées à votre usage réel, et les pièces remplacées vous sont montrées.',
     leadTime: '24h à 48h sur rendez-vous',
     recommendedFor: ['Enduro 2T & 4T', 'Trail & Maxi-Trail', 'Motocross', 'Routière'],
     image: engineImg,

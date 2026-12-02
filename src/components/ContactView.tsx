@@ -1,6 +1,8 @@
 import { useState } from 'react';
-import { Navigation, CheckCircle2, ArrowLeft, AlertCircle } from 'lucide-react';
+import { Navigation, CheckCircle2, ArrowLeft, AlertCircle, MessageCircle } from 'lucide-react';
 import { AppointmentFormData } from '../data/types';
+import { submitLead, whatsappFallbackUrl, LeadPayload } from '../lib/leads';
+import { SITE } from '../config/site';
 
 interface ContactViewProps {
   onNavigateHome: () => void;
@@ -35,20 +37,99 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
   const [bookingSubmitted, setBookingSubmitted] = useState(false);
   const [bookingError, setBookingError] = useState('');
 
-  const handleMessageSubmit = (e: React.FormEvent) => {
+  const [sending, setSending] = useState(false);
+  const [messageError, setMessageError] = useState('');
+  const [fallbackUrl, setFallbackUrl] = useState('');
+  const [honeypot, setHoneypot] = useState('');
+
+  const failMessage = (err: string) =>
+    `L’envoi a échoué (${err}). Envoyez votre demande par WhatsApp ou appelez le ${SITE.phoneDisplay}.`;
+
+  const handleMessageSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSentMessage(true);
+    if (sending) return;
+    setMessageError('');
+    setFallbackUrl('');
+    setSending(true);
+    const payload: LeadPayload = {
+      kind: 'message',
+      nom: messageForm.name,
+      telephone: messageForm.phone,
+      email: messageForm.email,
+      sujet: messageForm.subject,
+      description: messageForm.message,
+      website: honeypot,
+    };
+    const result = await submitLead(payload);
+    setSending(false);
+    if (result.ok) {
+      setSentMessage(true);
+    } else {
+      setMessageError(failMessage(result.error));
+      setFallbackUrl(whatsappFallbackUrl(payload));
+    }
   };
 
-  const handleBookingSubmit = (e: React.FormEvent) => {
+  const handleBookingSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (sending) return;
     if (!bookingData.nom || !bookingData.telephone || !bookingData.email || !bookingData.motoMarque) {
       setBookingError('Veuillez remplir les champs obligatoires (Nom, Téléphone, Email, Marque moto).');
       return;
     }
     setBookingError('');
-    setBookingSubmitted(true);
+    setFallbackUrl('');
+    setSending(true);
+    const payload: LeadPayload = {
+      kind: 'rendez-vous',
+      nom: bookingData.nom,
+      prenom: bookingData.prenom,
+      telephone: bookingData.telephone,
+      email: bookingData.email,
+      motoMarque: bookingData.motoMarque,
+      motoModele: bookingData.motoModele,
+      motoAnnee: bookingData.motoAnnee,
+      kilometrage: bookingData.kilometrage,
+      heuresMoteur: bookingData.heuresMoteur,
+      typeIntervention: bookingData.typeIntervention,
+      description: bookingData.description,
+      dateSouhaitee: bookingData.dateSouhaitee,
+      website: honeypot,
+    };
+    const result = await submitLead(payload);
+    setSending(false);
+    if (result.ok) {
+      setBookingSubmitted(true);
+    } else {
+      setBookingError(failMessage(result.error));
+      setFallbackUrl(whatsappFallbackUrl(payload));
+    }
   };
+
+  const fallbackButton = fallbackUrl ? (
+    <a
+      href={fallbackUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#141413] hover:bg-[#FF5A00] text-white text-sm font-medium rounded-lg transition-colors"
+    >
+      <MessageCircle className="w-4 h-4" />
+      Envoyer par WhatsApp
+    </a>
+  ) : null;
+
+  const honeypotField = (
+    <input
+      type="text"
+      name="website"
+      tabIndex={-1}
+      autoComplete="off"
+      aria-hidden="true"
+      value={honeypot}
+      onChange={(e) => setHoneypot(e.target.value)}
+      className="absolute -left-[9999px] w-px h-px opacity-0"
+    />
+  );
 
   const addressUrl = 'https://www.google.com/maps/dir/?api=1&destination=Petite+Rue+des+Pr%C3%A9s+1+7000+Mons+Belgique';
   const openWazeUrl = 'https://waze.com/ul?q=Petite%20Rue%20des%20Pr%C3%A9s%201%207000%20Mons';
@@ -172,7 +253,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                       Demande transmise
                     </h2>
                     <p className="text-sm text-[#6E6D6A] max-w-md mx-auto leading-relaxed">
-                      Merci <strong className="text-[#141413]">{bookingData.prenom} {bookingData.nom}</strong>. Votre demande pour votre <strong className="text-[#141413]">{bookingData.motoMarque} {bookingData.motoModele}</strong> est enregistrée. Nous vous recontactons rapidement au {bookingData.telephone}.
+                      Merci <strong className="text-[#141413]">{bookingData.prenom} {bookingData.nom}</strong>. Votre demande pour votre <strong className="text-[#141413]">{bookingData.motoMarque} {bookingData.motoModele}</strong> a bien été envoyée à l’atelier. Nous vous recontactons rapidement au {bookingData.telephone}.
                     </p>
                     <div className="pt-4 flex flex-wrap justify-center gap-3">
                       <button
@@ -207,13 +288,15 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                     </div>
                   </div>
                 ) : (
-                  <form onSubmit={handleBookingSubmit} className="space-y-6">
+                  <form onSubmit={handleBookingSubmit} className="space-y-6 relative">
                     {bookingError && (
                       <div className="p-3 bg-red-50 border border-red-200 rounded-lg text-red-700 text-xs flex items-center gap-2">
                         <AlertCircle className="w-4 h-4 shrink-0" />
                         <span>{bookingError}</span>
                       </div>
                     )}
+                    {bookingError && fallbackButton}
+                    {honeypotField}
 
                     <div>
                       <h2 className="text-xs font-semibold text-[#141413] mb-3">
@@ -342,10 +425,12 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         </div>
                         <button
                           type="submit"
-                          className="w-full py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
+                          disabled={sending}
+                          className="w-full py-3 bg-[#FF5A00] hover:bg-[#E04E00] disabled:opacity-60 text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
                         >
-                          Envoyer la demande
+                          {sending ? 'Envoi…' : 'Envoyer la demande'}
                         </button>
+                        <p className="text-[11px] text-[#6E6D6A]">Vos données servent uniquement à traiter cette demande.</p>
                       </div>
                     </div>
                   </form>
@@ -372,7 +457,15 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                     </button>
                   </div>
                 ) : (
-                  <form onSubmit={handleMessageSubmit} className="space-y-4">
+                  <form onSubmit={handleMessageSubmit} className="space-y-4 relative">
+                    {messageError && (
+                      <div className="p-3 bg-red-50 border border-red-200 rounded-lg text-red-700 text-xs flex items-center gap-2">
+                        <AlertCircle className="w-4 h-4 shrink-0" />
+                        <span>{messageError}</span>
+                      </div>
+                    )}
+                    {messageError && fallbackButton}
+                    {honeypotField}
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                       <input
                         type="text"
@@ -411,9 +504,10 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
 
                     <button
                       type="submit"
-                      className="w-full py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
+                      disabled={sending}
+                      className="w-full py-3 bg-[#FF5A00] hover:bg-[#E04E00] disabled:opacity-60 text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
                     >
-                      Envoyer le message
+                      {sending ? 'Envoi…' : 'Envoyer le message'}
                     </button>
                   </form>
                 )}

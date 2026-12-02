@@ -12,84 +12,45 @@ import { AboutSection } from './components/AboutSection';
 import { LocationSection } from './components/LocationSection';
 import { Footer } from './components/Footer';
 import { WhatsAppButton } from './components/WhatsAppButton';
+import { SITE } from './config/site';
+import { parsePath, viewPath, Route, View } from './lib/routes';
+import { seoFor, applySeo } from './lib/seo';
 
 const BookingModal = lazy(() => import('./components/BookingModal').then((m) => ({ default: m.BookingModal })));
 const BikesView = lazy(() => import('./components/BikesView').then((m) => ({ default: m.BikesView })));
 const ServicesDetailView = lazy(() => import('./components/ServicesDetailView').then((m) => ({ default: m.ServicesDetailView })));
 const ContactView = lazy(() => import('./components/ContactView').then((m) => ({ default: m.ContactView })));
+const UsedBikeCheckView = lazy(() => import('./components/UsedBikeCheckView').then((m) => ({ default: m.UsedBikeCheckView })));
 const BlogView = lazy(() => import('./components/BlogView').then((m) => ({ default: m.BlogView })));
 
-export default function App() {
-  const [currentView, setCurrentView] = useState<'home' | 'services' | 'motos' | 'contact' | 'blog'>('home');
+export default function App({ initialPath }: { initialPath?: string } = {}) {
+  const [route, setRoute] = useState<Route>(() =>
+    parsePath(initialPath ?? (typeof window !== 'undefined' ? window.location.pathname : '/'))
+  );
+  const currentView = route.view;
   const [bookingModalOpen, setBookingModalOpen] = useState(false);
   const [preselectedBookingService, setPreselectedBookingService] = useState<string | undefined>(undefined);
-  const [isAdmin, setIsAdmin] = useState<boolean>(() => {
-    try {
-      return sessionStorage.getItem('ride_factory_admin_auth') === 'true';
-    } catch {
-      return false;
-    }
-  });
-
-  const handleAdminLoginSuccess = () => {
-    setIsAdmin(true);
-    try {
-      sessionStorage.setItem('ride_factory_admin_auth', 'true');
-    } catch (err) {
-      console.warn(err);
-    }
-  };
-
-  const handleAdminLogout = () => {
-    setIsAdmin(false);
-    try {
-      sessionStorage.removeItem('ride_factory_admin_auth');
-    } catch (err) {
-      console.warn(err);
-    }
-  };
 
   useEffect(() => {
-    const seoMap: Record<string, { title: string; desc: string }> = {
-      home: {
-        title: 'Ride Factory Mons — Garage & Atelier Moto Multimarques',
-        desc: 'Atelier et garage moto à Mons : entretien, réparation, pneus et préparation toutes marques. Prenez rendez-vous au 0470/55.66.96.',
-      },
-      services: {
-        title: 'Entretien, Pneus & Réparation Moto à Mons | Ride Factory',
-        desc: 'Découvrez nos prestations atelier à Mons : révision toutes marques, montage pneus & bib mousse, réparation moteur et préparation off-road.',
-      },
-      motos: {
-        title: 'Motos d’Occasion Révisées à Mons | Ride Factory',
-        desc: 'Consultez nos motos enduro, trail, motocross et adventure révisées sur 32 points et disponibles à Mons chez Ride Factory.',
-      },
-      contact: {
-        title: 'Contact & Rendez-Vous Garage Moto Mons | Ride Factory',
-        desc: 'Prenez rendez-vous à l’atelier Ride Factory à Mons (Petite Rue des Prés 1). Contact par téléphone 0470/55.66.96 ou par email à info@ride-factory.be.',
-      },
-      blog: {
-        title: 'Conseils Mécanique Moto & Tout-Terrain | Blog Ride Factory',
-        desc: 'Guides pratiques et astuces d’atelier par Ride Factory Mons : entretien enduro, montage bib mousse, suspensions et préparation rallye.',
-      },
-    };
+    applySeo(seoFor(route));
+  }, [route]);
 
-    const currentSeo = seoMap[currentView] || seoMap.home;
-    document.title = currentSeo.title;
+  useEffect(() => {
+    const onPop = () => setRoute(parsePath(window.location.pathname));
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, []);
 
-    const setMeta = (selector: string, content: string) => {
-      const el = document.querySelector(selector);
-      if (el) el.setAttribute('content', content);
-    };
-
-    setMeta('meta[name="description"]', currentSeo.desc);
-    setMeta('meta[property="og:title"]', currentSeo.title);
-    setMeta('meta[property="og:description"]', currentSeo.desc);
-    setMeta('meta[name="twitter:title"]', currentSeo.title);
-    setMeta('meta[name="twitter:description"]', currentSeo.desc);
-  }, [currentView]);
+  const goTo = (next: Route) => {
+    const path = viewPath(next.view, next.blogSlug);
+    if (window.location.pathname !== path) {
+      window.history.pushState(null, '', path);
+    }
+    setRoute(next);
+  };
 
   const handleNavigate = (view: string, sectionId?: string) => {
-    setCurrentView(view as any);
+    goTo({ view: view as View });
     window.scrollTo({ top: 0, behavior: 'instant' });
 
     if (view === 'home' && sectionId) {
@@ -109,7 +70,7 @@ export default function App() {
 
   const handleScrollToAtelier = () => {
     if (currentView !== 'home') {
-      setCurrentView('home');
+      goTo({ view: 'home' });
       setTimeout(() => {
         const el = document.getElementById('atelier');
         if (el) el.scrollIntoView({ behavior: 'smooth' });
@@ -161,14 +122,20 @@ export default function App() {
             />
           )}
 
-          {currentView === 'motos' && (
-            <BikesView
-              isAdmin={isAdmin}
-              onAdminLogout={handleAdminLogout}
-              onOpenBookingForBike={(bike) => handleOpenBooking(`Visite moto : ${bike}`)}
-              onNavigateHome={() => handleNavigate('home')}
-            />
-          )}
+          {currentView === 'motos' &&
+            (SITE.showBikeListings ? (
+              <BikesView
+                isAdmin={false}
+                onAdminLogout={() => undefined}
+                onOpenBookingForBike={(bike) => handleOpenBooking(`Visite moto : ${bike}`)}
+                onNavigateHome={() => handleNavigate('home')}
+              />
+            ) : (
+              <UsedBikeCheckView
+                onOpenBooking={(srv) => handleOpenBooking(srv)}
+                onNavigateHome={() => handleNavigate('home')}
+              />
+            ))}
 
           {currentView === 'contact' && (
             <ContactView
@@ -178,6 +145,9 @@ export default function App() {
 
           {currentView === 'blog' && (
             <BlogView
+              key={route.blogSlug || 'list'}
+              initialArticleSlug={route.blogSlug}
+              onArticleChange={(slug) => goTo({ view: 'blog', blogSlug: slug || undefined })}
               onOpenBooking={(srv) => handleOpenBooking(srv)}
               onNavigateHome={() => handleNavigate('home')}
             />
@@ -186,13 +156,11 @@ export default function App() {
       </main>
 
       <Footer
-        isAdmin={isAdmin}
-        onAdminLoginSuccess={handleAdminLoginSuccess}
         onNavigate={handleNavigate}
         onOpenBooking={() => handleOpenBooking()}
       />
 
-      <WhatsAppButton phoneNumber="32470556696" displayPhone="0470/55.66.96" />
+      <WhatsAppButton phoneNumber={SITE.whatsapp} displayPhone={SITE.phoneDisplay} />
 
       {bookingModalOpen && (
         <Suspense fallback={null}>

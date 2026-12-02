@@ -62,7 +62,7 @@ export function AboutSection({ onOpenBooking, onNavigateMotos }: AboutSectionPro
                     onClick={onNavigateMotos}
                     className="text-sm font-medium text-[#141413] hover:text-[#FF5A00] transition-colors cursor-pointer py-2 whitespace-nowrap shrink-0"
                   >
-                    Voir les motos à vendre →
+                    Contrôle avant achat d’une occasion →
                   </button>
                 )}
               </div>

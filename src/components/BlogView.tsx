@@ -6,9 +6,10 @@ interface BlogViewProps {
   onOpenBooking: (serviceName?: string) => void;
   onNavigateHome: () => void;
   initialArticleSlug?: string;
+  onArticleChange?: (slug: string | null) => void;
 }
 
-export function BlogView({ onOpenBooking, onNavigateHome, initialArticleSlug }: BlogViewProps) {
+export function BlogView({ onOpenBooking, onNavigateHome, initialArticleSlug, onArticleChange }: BlogViewProps) {
   const [selectedArticleSlug, setSelectedArticleSlug] = useState<string | null>(
     initialArticleSlug || null
   );
@@ -37,11 +38,13 @@ export function BlogView({ onOpenBooking, onNavigateHome, initialArticleSlug }: 
 
   const handleSelectArticle = (slug: string) => {
     setSelectedArticleSlug(slug);
+    onArticleChange?.(slug);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const handleBackToList = () => {
     setSelectedArticleSlug(null);
+    onArticleChange?.(null);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -212,9 +215,13 @@ export function BlogView({ onOpenBooking, onNavigateHome, initialArticleSlug }: 
                 {BLOG_ARTICLES.filter((a) => a.id !== currentArticle.id)
                   .slice(0, 2)
                   .map((other) => (
-                    <button
+                    <a
                       key={other.id}
-                      onClick={() => handleSelectArticle(other.slug)}
+                      href={`/blog/${other.slug}`}
+                      onClick={(e) => {
+                        e.preventDefault();
+                        handleSelectArticle(other.slug);
+                      }}
                       className="bg-white border border-[#E6E4DE] hover:border-[#C9C6BE] rounded-2xl p-6 text-left transition-colors flex flex-col justify-between group cursor-pointer"
                     >
                       <div>
@@ -229,7 +236,7 @@ export function BlogView({ onOpenBooking, onNavigateHome, initialArticleSlug }: 
                         <span>Lire le guide</span>
                         <ArrowRight className="w-3.5 h-3.5" />
                       </div>
-                    </button>
+                    </a>
                   ))}
               </div>
             </div>
@@ -309,11 +316,16 @@ export function BlogView({ onOpenBooking, onNavigateHome, initialArticleSlug }: 
                       <span>{art.readTime}</span>
                     </div>
 
-                    <h2
-                      onClick={() => handleSelectArticle(art.slug)}
-                      className="font-heading font-bold text-xl sm:text-2xl text-[#141413] group-hover:text-[#FF5A00] transition-colors cursor-pointer mb-2.5"
-                    >
-                      {art.title}
+                    <h2 className="font-heading font-bold text-xl sm:text-2xl text-[#141413] group-hover:text-[#FF5A00] transition-colors cursor-pointer mb-2.5">
+                      <a
+                        href={`/blog/${art.slug}`}
+                        onClick={(e) => {
+                          e.preventDefault();
+                          handleSelectArticle(art.slug);
+                        }}
+                      >
+                        {art.title}
+                      </a>
                     </h2>
 
                     <p className="text-sm text-[#6E6D6A] leading-relaxed max-w-3xl mb-4">
