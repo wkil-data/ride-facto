@@ -1,0 +1,162 @@
+[
+  {
+    "id": "T01",
+    "kicker": "FACTORY TIPS",
+    "titre": "Le couple ne se devine pas.",
+    "sousTitre": "Chaque vis a sa valeur de serrage, indiquée par le constructeur.",
+    "legende": "Trop serré, un filetage s'abîme. Pas assez, une pièce se desserre. Utilise une clé dynamométrique et les valeurs du manuel constructeur.",
+    "lien": "https://ride-factory.be/services/entretien"
+  },
+  {
+    "id": "T02",
+    "kicker": "FACTORY TIPS",
+    "titre": "La bougie raconte la combustion.",
+    "sousTitre": "Sa couleur et son état donnent des indices sur le réglage.",
+    "legende": "Une bougie déposée se lit : dépôts, couleur, état de l'électrode. Elle ne remplace pas un diagnostic, mais elle oriente. Type de bougie et écartement : manuel constructeur.",
+    "lien": "https://ride-factory.be/services/reparation-diagnostic"
+  },
+  {
+    "id": "T03",
+    "kicker": "FACTORY TIPS",
+    "titre": "Huile moteur : la bonne norme.",
+    "sousTitre": "Viscosité et norme se lisent dans le manuel, pas sur l'étiquette voisine.",
+    "legende": "Toutes les huiles ne conviennent pas à tous les moteurs, notamment avec un embrayage à bain d'huile. Respecte la norme et la viscosité prescrites par le constructeur.",
+    "lien": "https://ride-factory.be/services/entretien"
+  },
+  {
+    "id": "T04",
+    "kicker": "FACTORY TIPS",
+    "titre": "L'embrayage hydraulique a son liquide.",
+    "sousTitre": "Comme le frein, il vieillit et se contrôle.",
+    "legende": "Sur un embrayage hydraulique, le liquide s'use aussi. Un point de patinage qui change ou un levier mou méritent un contrôle. Le type de liquide est indiqué sur le bocal ou dans le manuel.",
+    "lien": ""
+  },
+  {
+    "id": "T05",
+    "kicker": "FACTORY TIPS",
+    "titre": "Radiateur plein de boue, moteur chaud.",
+    "sousTitre": "Des ailettes bouchées refroidissent moins bien.",
+    "legende": "Après une sortie boueuse, nettoie les ailettes du radiateur avec un jet doux, dans le sens des ailettes. Une ailette pliée se redresse avec précaution. Surveille aussi le niveau de liquide selon le manuel.",
+    "lien": ""
+  },
+  {
+    "id": "T06",
+    "kicker": "FACTORY TIPS",
+    "titre": "Silencieux 2T : la laine s'use.",
+    "sousTitre": "Un silencieux plus bruyant peut signaler une garniture fatiguée.",
+    "legende": "Sur beaucoup de 2T, la laine du silencieux se tasse et se charge avec le temps. Le remplacement se fait selon les indications du constructeur ou du fabricant de l'échappement.",
+    "lien": ""
+  },
+  {
+    "id": "T07",
+    "kicker": "FACTORY TIPS",
+    "titre": "Un câble ne doit pas forcer.",
+    "sousTitre": "Contrôle le cheminement, guidon braqué à gauche et à droite.",
+    "legende": "Un câble pincé ou mal passé peut durcir une commande, voire bloquer la poignée de gaz. Braque le guidon de butée à butée et vérifie que rien ne tire ni ne frotte.",
+    "lien": ""
+  },
+  {
+    "id": "T08",
+    "kicker": "FACTORY TIPS",
+    "titre": "Valve de travers, pneu qui tourne.",
+    "sousTitre": "Une valve inclinée signale un pneu qui glisse sur la jante.",
+    "legende": "En tout-terrain, un pneu peut tourner sur la jante et arracher la valve d'une chambre. Surveille son angle après chaque sortie. Le montage d'un bloque-pneu se décide selon la roue et le manufacturier.",
+    "lien": "https://ride-factory.be/services/pneus-bib-mousse"
+  },
+  {
+    "id": "T09",
+    "kicker": "FACTORY TIPS",
+    "titre": "La bib mousse vieillit aussi.",
+    "sousTitre": "Elle perd de la tenue avec l'usage et la chaleur.",
+    "legende": "Une bib mousse n'est pas éternelle. Avec le temps, elle se tasse et le pneu se comporte différemment. Son montage et son contrôle suivent les recommandations du fabricant.",
+    "lien": "https://ride-factory.be/services/pneus-bib-mousse"
+  },
+  {
+    "id": "T10",
+    "kicker": "FACTORY TIPS",
+    "titre": "Batterie lithium, chargeur adapté.",
+    "sousTitre": "Un chargeur pour plomb ne convient pas forcément au lithium.",
+    "legende": "Vérifie la technologie de ta batterie avant de brancher un chargeur ou un mainteneur. Un appareil inadapté peut l'abîmer. Le fabricant de la batterie précise le matériel compatible.",
+    "lien": "https://ride-factory.be/hivernage"
+  },
+  {
+    "id": "T11",
+    "kicker": "FACTORY TIPS",
+    "titre": "Carburant ancien, prudence au démarrage.",
+    "sousTitre": "Après un long arrêt, l'essence a pu vieillir dans le réservoir.",
+    "legende": "Une essence restée longtemps dans le réservoir ou la cuve peut gêner le démarrage et encrasser l'alimentation. Contrôle-la avant d'insister au démarreur.",
+    "lien": "https://ride-factory.be/remise-en-route-moto"
+  },
+  {
+    "id": "T12",
+    "kicker": "FACTORY TIPS",
+    "titre": "Un voyant, ce n'est pas rien.",
+    "sousTitre": "L'effacer ne règle pas la cause.",
+    "legende": "Un voyant moteur allumé signale un défaut enregistré. L'éteindre sans chercher la cause, c'est repousser le problème. Un diagnostic croise la lecture électronique et le contrôle mécanique.",
+    "lien": "https://ride-factory.be/services/reparation-diagnostic"
+  },
+  {
+    "id": "T13",
+    "kicker": "FACTORY TIPS",
+    "titre": "Plaquettes neuves, freinage à roder.",
+    "sousTitre": "Les premiers kilomètres demandent un peu de douceur.",
+    "legende": "Des plaquettes neuves n'offrent pas toujours tout de suite leur pleine efficacité. Freine progressivement les premiers kilomètres. La procédure de rodage est indiquée par le fabricant.",
+    "lien": ""
+  },
+  {
+    "id": "T14",
+    "kicker": "FACTORY TIPS",
+    "titre": "Note tes réglages de suspension.",
+    "sousTitre": "Compte les clics avant de toucher aux molettes.",
+    "legende": "Avant de modifier la compression ou la détente, note la position de départ. Tu pourras toujours revenir en arrière. Les réglages de base figurent dans le manuel constructeur.",
+    "lien": ""
+  },
+  {
+    "id": "T15",
+    "kicker": "FACTORY TIPS",
+    "titre": "Regarde les dents de la couronne.",
+    "sousTitre": "Des dents en crochet annoncent un kit fatigué.",
+    "legende": "Une couronne usée prend une forme de vague ou de crochet. Avec une chaîne allongée, l'usure s'accélère. On remplace généralement chaîne, pignon et couronne ensemble, selon les limites du constructeur.",
+    "lien": "https://ride-factory.be/services/entretien"
+  },
+  {
+    "id": "T16",
+    "kicker": "FACTORY TIPS",
+    "titre": "Boîte à air étanche, moteur protégé.",
+    "sousTitre": "Un filtre mal posé laisse passer la poussière.",
+    "legende": "Après nettoyage, vérifie que le filtre est bien en place sur sa cage et que le couvercle ferme correctement. Une prise d'air parasite fait entrer poussière et sable directement dans le moteur.",
+    "lien": ""
+  },
+  {
+    "id": "T17",
+    "kicker": "FACTORY TIPS",
+    "titre": "Connecteurs : la boue s'infiltre.",
+    "sousTitre": "Un connecteur oxydé peut causer une panne intermittente.",
+    "legende": "Eau et boue finissent par atteindre les connecteurs. Un contrôle régulier et une protection adaptée limitent les pannes électriques difficiles à trouver. Les produits compatibles sont indiqués par le constructeur.",
+    "lien": "https://ride-factory.be/services/reparation-diagnostic"
+  },
+  {
+    "id": "T18",
+    "kicker": "FACTORY TIPS",
+    "titre": "Occasion : demande l'historique.",
+    "sousTitre": "Factures et carnet d'entretien en disent long sur une moto.",
+    "legende": "Avant d'acheter une moto d'occasion, demande ce qui a été fait et quand. Un historique clair rassure, son absence mérite plus de vigilance. Un contrôle d'atelier complète l'examen.",
+    "lien": "https://ride-factory.be/controle-avant-achat-moto"
+  },
+  {
+    "id": "T19",
+    "kicker": "FACTORY TIPS",
+    "titre": "Voyage : contrôle bien avant.",
+    "sousTitre": "Une pièce à commander demande parfois du délai.",
+    "legende": "Ne fais pas contrôler ta moto la veille du départ. Un peu d'avance laisse le temps de remplacer un pneu, un kit chaîne ou des plaquettes si besoin.",
+    "lien": "https://ride-factory.be/preparation-voyage"
+  },
+  {
+    "id": "T20",
+    "kicker": "FACTORY TIPS",
+    "titre": "Longtemps arrêtée, on contrôle d'abord.",
+    "sousTitre": "Alimentation, batterie, freins et pneus avant le premier démarrage.",
+    "legende": "Une moto qui a dormi longtemps se remet en route étape par étape. Joints, carburant, freins et pneus ont pu vieillir. Le premier démarrage arrive en dernier.",
+    "lien": "https://ride-factory.be/services/remise-en-route"
+  }
+]

@@ -24,7 +24,8 @@ export function Header({ currentView, onNavigate, onOpenBooking }: HeaderProps) 
   const navLinks = [
     { label: 'Services', view: 'services', sectionId: undefined },
     { label: 'Contrôle occasion', view: 'motos', sectionId: undefined },
-    { label: 'Blog', view: 'blog', sectionId: undefined },
+    { label: 'Conseils', view: 'blog', sectionId: undefined },
+    { label: 'FAQ', view: 'faq', sectionId: undefined },
     { label: 'Contact', view: 'contact', sectionId: undefined },
   ];
 
@@ -58,7 +59,7 @@ export function Header({ currentView, onNavigate, onOpenBooking }: HeaderProps) 
         {/* Zone 2: Clean Single-Line Nav Links */}
         <nav className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => {
-            const isActive = currentView === link.view;
+            const isActive = currentView === link.view || (link.view === 'services' && currentView === 'service');
             return (
               <a
                 key={link.label}
@@ -117,7 +118,7 @@ export function Header({ currentView, onNavigate, onOpenBooking }: HeaderProps) 
               Accueil
             </button>
             {navLinks.map((link) => {
-              const isActive = currentView === link.view;
+              const isActive = currentView === link.view || (link.view === 'services' && currentView === 'service');
               return (
                 <a
                   key={link.label}

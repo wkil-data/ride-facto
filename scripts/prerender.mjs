@@ -42,18 +42,13 @@ for (const route of ROUTES) {
     .replace(/<div id="root">[\s\S]*?<\/div>\s*<!--\/root-->/, `<div id="root" data-path="${meta.path}">${body}</div>`);
 
   const art = articleFor(route);
-  const crumbs = [{ name: 'Accueil', item: SITE.url + '/' }];
-  if (route !== '/') {
-    if (route.startsWith('/blog')) crumbs.push({ name: 'Blog', item: SITE.url + '/blog' });
-    if (art) crumbs.push({ name: art.title, item: url });
-    else if (!route.startsWith('/blog')) crumbs.push({ name: meta.title.split(' | ')[0], item: url });
-  }
-  const ld = [];
-  if (crumbs.length > 1) {
+  const ld = [...(meta.jsonLd || [])];
+  if (meta.breadcrumb && meta.breadcrumb.length) {
+    const crumbs = [{ name: 'Accueil', path: '/' }, ...meta.breadcrumb];
     ld.push({
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
-      itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.item })),
+      itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: SITE.url + c.path })),
     });
   }
   if (art) {
@@ -65,7 +60,7 @@ for (const route of ROUTES) {
       description: art.metaDescription,
       inLanguage: 'fr-BE',
       mainEntityOfPage: url,
-      datePublished: isoDate(art.publishedDate),
+      datePublished: art.isoDate,
       author: { '@type': 'Organization', name: 'Ride Factory', url: SITE.url + '/' },
       publisher: { '@id': SITE.url + '/#garage' },
       keywords: art.keywords.join(', '),
@@ -81,7 +76,7 @@ for (const route of ROUTES) {
   const out = route === '/' ? path.join(dist, 'index.html') : path.join(dist, route.slice(1), 'index.html');
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, html);
-  sitemap.push({ loc: url, priority: route === '/' ? '1.0' : art ? '0.6' : '0.8', lastmod: (art && isoDate(art.publishedDate)) || today });
+  if (!meta.noindex) sitemap.push({ loc: url, priority: route === '/' ? '1.0' : art ? '0.6' : '0.8', lastmod: (art && art.isoDate) || today });
 }
 
 fs.writeFileSync(
@@ -94,9 +89,13 @@ fs.rmSync(ssrDir, { recursive: true, force: true });
 console.log(`Pré-rendu : ${ROUTES.length} pages + sitemap.xml`);
 
 // Page 404 (servie par .htaccess avec le bon code HTTP, non indexée).
-fs.writeFileSync(
-  path.join(dist, '404.html'),
-  template
-    .replace(/<title>[\s\S]*?<\/title>/, '<title>Page introuvable | Ride Factory</title>')
-    .replace(/(<meta name="robots" content=")[^"]*(")/, '$1noindex, follow$2')
-);
+{
+  const body404 = await render('/__introuvable__');
+  fs.writeFileSync(
+    path.join(dist, '404.html'),
+    template
+      .replace(/<title>[\s\S]*?<\/title>/, '<title>Page introuvable | Ride Factory</title>')
+      .replace(/(<meta name="robots" content=")[^"]*(")/, '$1noindex, follow$2')
+      .replace(/<div id="root">[\s\S]*?<\/div>\s*<!--\/root-->/, `<div id="root" data-path="/__introuvable__">${body404}</div>`)
+  );
+}

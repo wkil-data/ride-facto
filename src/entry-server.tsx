@@ -1,11 +1,11 @@
 import { prerender } from 'react-dom/static';
 import App from './App';
-import { BLOG_ARTICLES } from './data/blogArticles';
+import { ALL_ARTICLES, findArticle, parseFrDate } from './data/articles';
 import { SITE } from './config/site';
-import { parsePath } from './lib/routes';
+import { parsePath, allPaths } from './lib/routes';
 import { seoFor } from './lib/seo';
 
-export const ROUTES = ['/', '/services', '/motos', '/blog', '/contact', ...BLOG_ARTICLES.map((a) => `/blog/${a.slug}`)];
+export const ROUTES = allPaths(ALL_ARTICLES.map((a) => a.slug));
 
 export async function render(path: string): Promise<string> {
   const { prelude } = await prerender(<App initialPath={path} />);
@@ -26,7 +26,10 @@ export function seo(path: string) {
 
 export function articleFor(path: string) {
   const route = parsePath(path);
-  return route.blogSlug ? BLOG_ARTICLES.find((a) => a.slug === route.blogSlug) ?? null : null;
+  const art = route.view === 'blog' && route.slug ? findArticle(route.slug) : undefined;
+  if (!art) return null;
+  const d = parseFrDate(art.publishedDate);
+  return { ...art, isoDate: d ? d.toISOString().slice(0, 10) : undefined };
 }
 
 export { SITE };

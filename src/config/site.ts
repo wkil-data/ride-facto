@@ -35,4 +35,12 @@ export const SITE = {
    * au lieu d'annonces fictives. Passer à true uniquement avec de vraies motos et de vraies photos.
    */
   showBikeListings: false,
+  /**
+   * Outils de mesure. Vides = rien n'est chargé et aucune bannière cookies n'apparaît (pas de cookie déposé).
+   * Renseigner les identifiants pour activer la bannière de consentement et le chargement après accord.
+   */
+  analytics: {
+    ga4Id: '' as string, // ex. G-XXXXXXXXXX
+    metaPixelId: '' as string, // ex. 123456789012345
+  },
 } as const;

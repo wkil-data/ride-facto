@@ -1,32 +1,72 @@
-import { BLOG_ARTICLES } from '../data/blogArticles';
+import { findArticle } from '../data/articles';
+import { SERVICE_PAGES } from '../data/servicePages';
+import { LANDING_PAGES } from '../data/landingPages';
 
-export type View = 'home' | 'services' | 'motos' | 'contact' | 'blog';
+export type View =
+  | 'home'
+  | 'services'
+  | 'service'
+  | 'motos'
+  | 'contact'
+  | 'blog'
+  | 'landing'
+  | 'zone'
+  | 'faq'
+  | 'glossaire'
+  | 'notfound';
 
 export interface Route {
   view: View;
+  /** Slug d'article, de page service ou de landing selon la vue. */
+  slug?: string;
+  /** @deprecated alias historique de slug pour le blog */
   blogSlug?: string;
 }
 
-const VIEW_PATHS: Record<View, string> = {
+const STATIC: Partial<Record<View, string>> = {
   home: '/',
   services: '/services',
   motos: '/motos',
   blog: '/blog',
   contact: '/contact',
+  zone: '/zone-intervention',
+  faq: '/faq',
+  glossaire: '/glossaire',
 };
 
-export function viewPath(view: string, blogSlug?: string): string {
-  if (view === 'blog' && blogSlug) return `/blog/${blogSlug}`;
-  return VIEW_PATHS[view as View] ?? '/';
+export function viewPath(view: string, slug?: string): string {
+  if (view === 'blog' && slug) return `/blog/${slug}`;
+  if (view === 'service' && slug) return `/services/${slug}`;
+  if (view === 'landing' && slug) return `/${slug}`;
+  return STATIC[view as View] ?? '/';
+}
+
+export function routePath(r: Route): string {
+  return viewPath(r.view, r.slug ?? r.blogSlug);
 }
 
 export function parsePath(pathname: string): Route {
-  const clean = pathname.replace(/\/+$/, '') || '/';
+  const clean = decodeURIComponent(pathname).replace(/\/+$/, '') || '/';
   if (clean.startsWith('/blog/')) {
-    const slug = clean.slice('/blog/'.length);
-    if (BLOG_ARTICLES.some((a) => a.slug === slug)) return { view: 'blog', blogSlug: slug };
-    return { view: 'blog' };
+    const slug = clean.slice(6);
+    return findArticle(slug) ? { view: 'blog', slug, blogSlug: slug } : { view: 'notfound' };
   }
-  const match = (Object.entries(VIEW_PATHS) as [View, string][]).find(([, p]) => p === clean);
-  return { view: match ? match[0] : 'home' };
+  if (clean.startsWith('/services/')) {
+    const slug = clean.slice(10);
+    return SERVICE_PAGES.some((s) => s.slug === slug) ? { view: 'service', slug } : { view: 'notfound' };
+  }
+  const landing = LANDING_PAGES.find((l) => `/${l.slug}` === clean);
+  if (landing) return { view: 'landing', slug: landing.slug };
+  const match = (Object.entries(STATIC) as [View, string][]).find(([, p]) => p === clean);
+  return { view: match ? match[0] : 'notfound' };
+}
+
+/** Toutes les URL à pré-rendre et à mettre dans le sitemap. */
+export function allPaths(articleSlugs: string[]): string[] {
+  return [
+    ...Object.values(STATIC),
+    ...SERVICE_PAGES.map((s) => `/services/${s.slug}`),
+    ...LANDING_PAGES.map((l) => `/${l.slug}`),
+    ...articleSlugs.map((s) => `/blog/${s}`),
+  ] as string[];
 }

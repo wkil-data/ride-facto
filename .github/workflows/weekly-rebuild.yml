@@ -1,0 +1,21 @@
+# Hostinger reconstruit et met en ligne le site à chaque push sur main.
+# Chaque lundi, ce workflow pousse un commit vide pour relancer ce build :
+# les articles programmés (date de publication future) apparaissent ainsi à leur date.
+# Désactivation : Actions > Weekly rebuild > Disable workflow.
+name: Weekly rebuild
+on:
+  schedule:
+    - cron: '0 5 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name "ride-factory-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git commit --allow-empty -m "chore: reconstruction hebdomadaire (publication des articles programmés)"
+          git push

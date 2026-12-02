@@ -1,0 +1,120 @@
+[
+  {
+    "serie": "SORTI DE L'ATELIER",
+    "usage": "Story photo réelle publiée quand une moto termine son passage à l'atelier. Une photo verticale de la moto prête (plaque hors champ, accord du propriétaire), le texte en haut ou en bas sur bandeau noir. Fréquence libre, au fil des sorties réelles. Les exemples ci-dessous sont des formulations à adapter : ne publier que le travail réellement effectué.",
+    "champs_a_remplir": [
+      "photo : moto réelle prête, verticale 9:16, plaque hors champ",
+      "accord_proprietaire : oui / non (non = pas de publication)",
+      "type_moto : enduro, motocross, trail, adventure, ancienne, route (sans marque si le propriétaire ne le souhaite pas)",
+      "intervention : travail réellement effectué, en 3 à 6 mots",
+      "titre : 6 mots maximum",
+      "sousTitre : 12 mots maximum, facultatif",
+      "lien : URL du service correspondant ou vide"
+    ],
+    "exemples": [
+      {
+        "kicker": "SORTI DE L'ATELIER",
+        "titre": "Révision faite. Elle repart.",
+        "sousTitre": "Entretien selon le plan constructeur."
+      },
+      {
+        "kicker": "SORTI DE L'ATELIER",
+        "titre": "Enduro 2T : haut moteur refait.",
+        "sousTitre": "Mesuré, remplacé, remonté au couple."
+      },
+      {
+        "kicker": "SORTI DE L'ATELIER",
+        "titre": "Trail prête pour le voyage.",
+        "sousTitre": "Freins, pneus, transmission, bagagerie contrôlés."
+      },
+      {
+        "kicker": "SORTI DE L'ATELIER",
+        "titre": "Elle avait dormi longtemps.",
+        "sousTitre": "Remise en route étape par étape."
+      },
+      {
+        "kicker": "SORTI DE L'ATELIER",
+        "titre": "Pneus neufs. Saison lancée.",
+        "sousTitre": "Montage selon les recommandations du manufacturier."
+      }
+    ]
+  },
+  {
+    "serie": "PIÈCE DU JOUR",
+    "usage": "Story macro d'une pièce réelle passée par l'établi (usée, neuve ou mesurée), pour expliquer en une phrase ce qu'on regarde. Photo réelle uniquement, fond sombre, aucune donnée client ni prix visible. Idéale le mardi ou le jeudi, en appui d'un post FACTORY DETAILS ou d'un carrousel.",
+    "champs_a_remplir": [
+      "photo : macro réelle de la pièce, verticale 9:16",
+      "piece : nom de la pièce",
+      "constat : ce qu'on observe, sans diagnostic exagéré",
+      "titre : 6 mots maximum",
+      "sousTitre : 12 mots maximum, renvoi au constructeur si c'est un conseil",
+      "interaction : facultatif (sondage oui / non, curseur, question)"
+    ],
+    "exemples": [
+      {
+        "kicker": "PIÈCE DU JOUR",
+        "titre": "Une couronne en fin de vie.",
+        "sousTitre": "Dents en crochet : le kit complet se remplace."
+      },
+      {
+        "kicker": "PIÈCE DU JOUR",
+        "titre": "Plaquette usée, plaquette neuve.",
+        "sousTitre": "L'épaisseur minimale est indiquée par le constructeur."
+      },
+      {
+        "kicker": "PIÈCE DU JOUR",
+        "titre": "Filtre à air après la boue.",
+        "sousTitre": "Nettoyé, huilé, remonté étanche."
+      },
+      {
+        "kicker": "PIÈCE DU JOUR",
+        "titre": "Un piston qui a travaillé.",
+        "sousTitre": "On mesure avant de décider."
+      },
+      {
+        "kicker": "PIÈCE DU JOUR",
+        "titre": "Roulement de roue fatigué.",
+        "sousTitre": "Un jeu ou un point dur, ça se contrôle."
+      }
+    ]
+  },
+  {
+    "serie": "QUESTION TECHNIQUE",
+    "usage": "Story typographique en deux temps : une question reçue (boîte à questions ou message, anonymisée) puis la réponse de l'atelier dans la story suivante. Réponse courte, prudente, toujours renvoyée aux préconisations du constructeur. Jamais de valeur chiffrée universelle (pression, couple, intervalle). Tutoiement.",
+    "champs_a_remplir": [
+      "question : formulée telle que reçue, anonymisée et raccourcie",
+      "titre : la question, 6 mots maximum",
+      "sousTitre : la réponse en 12 mots maximum",
+      "reponse_complete : 2 à 3 phrases pour la story suivante ou la légende",
+      "renvoi : manuel constructeur, manufacturier ou atelier",
+      "lien : URL pertinente du site (faq, service) ou vide"
+    ],
+    "exemples": [
+      {
+        "kicker": "QUESTION TECHNIQUE",
+        "titre": "Quelle huile pour ma moto ?",
+        "sousTitre": "Celle dont la norme et la viscosité figurent dans ton manuel."
+      },
+      {
+        "kicker": "QUESTION TECHNIQUE",
+        "titre": "Quelle pression en enduro ?",
+        "sousTitre": "Pars des valeurs constructeur et manufacturier, puis ajuste selon le terrain."
+      },
+      {
+        "kicker": "QUESTION TECHNIQUE",
+        "titre": "Ma moto cale à chaud, pourquoi ?",
+        "sousTitre": "Plusieurs causes possibles : ça se diagnostique, ça ne se devine pas."
+      },
+      {
+        "kicker": "QUESTION TECHNIQUE",
+        "titre": "Tous les combien la chaîne ?",
+        "sousTitre": "Contrôle régulier, remplacement selon les limites d'usure du constructeur."
+      },
+      {
+        "kicker": "QUESTION TECHNIQUE",
+        "titre": "Bib mousse ou chambre ?",
+        "sousTitre": "Ça dépend de ta pratique. On en parle à l'atelier."
+      }
+    ]
+  }
+]

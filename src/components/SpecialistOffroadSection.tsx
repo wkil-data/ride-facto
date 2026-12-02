@@ -1,4 +1,4 @@
-import dirtOffroadImg from '../assets/images/enduro_forest_action_1795609134567.jpg';
+import dirtOffroadImg from '../assets/images/enduro_forest_action_1795609134567.webp';
 
 interface SpecialistOffroadSectionProps {
   onOpenBooking: () => void;
@@ -10,8 +10,10 @@ export function SpecialistOffroadSection({ onOpenBooking }: SpecialistOffroadSec
       {/* Full width dramatic photo */}
       <div className="absolute inset-0 z-0">
         <img
+                loading="lazy"
+                decoding="async"
           src={dirtOffroadImg}
-          alt="Enduro et tout-terrain - Ride Factory Mons"
+          alt="Illustration : moto enduro en sous-bois"
           referrerPolicy="no-referrer"
           onError={(e) => {
             (e.target as HTMLImageElement).src = '/images/dirt_offroad_action.jpg';

@@ -27,12 +27,23 @@ des tests. Aucune clé ni donnée client dans Git. Pas d'agent qui tourne « pou
 | Entrées | `videos.config.json`, `creative/social-posts/*.json` |
 | Sorties | MP4 H.264 (vertical, carré, paysage), PNG posts, stories, carrousels, pubs, bannières |
 
+### A3 — Intégration continue
+Chaque PR et chaque push sur `main` : TypeScript, build, `scripts/seo-check.mjs` (title, description, H1 unique, canonical, alt, liens internes). Un échec bloque.
+
+### A4 — Surveillance quotidienne du site
+`.github/workflows/monitor.yml` (06:30 UTC) exécute `scripts/monitor.mjs` : pages clés en 200, sitemap, robots, et `api/lead.php` qui doit répondre 405 à un GET (preuve que PHP tourne). Échec -> email de notification GitHub au propriétaire du dépôt. Désactivation : Actions > Site monitor > Disable.
+
+### A5 — Reconstruction hebdomadaire
+`.github/workflows/weekly-rebuild.yml` (lundi 05:00 UTC) : commit vide sur `main` -> Hostinger reconstruit -> les articles programmés paraissent à leur date.
+
+### A6 — Sound design des vidéos
+`creative/motion-design/studio/sound.mjs` : piste audio synthétisée et calée sur chaque vidéo.
+
 ## Prévues
 
 | # | Automatisation | Où | Dépend de |
 |---|---|---|---|
 | A3 | Demande du site -> prospect dans Fleety | Edge Function Supabase | Fleety en production |
-| A4 | Contrôle quotidien du site (pages clés en 200, sitemap, formulaire) + alerte email | GitHub Actions (cron) | Secret d'alerte |
 | A5 | Rappel d'entretien (date, km, heures, type d'usage) avec consentement | Fleety | A3 |
 | A6 | Demande d'avis Google après facture | Fleety | Lien de la fiche GBP |
 | A7 | Relances devis non acceptés (J+3, J+10) | Fleety | Email d'envoi Fleety |

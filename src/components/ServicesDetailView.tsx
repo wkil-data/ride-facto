@@ -116,6 +116,8 @@ export function ServicesDetailView({ onSelectServiceForBooking, onNavigateHome }
 
           <div className="lg:col-span-5 relative min-h-[280px] lg:h-full rounded-xl overflow-hidden bg-[#141413]">
             <img
+                loading="lazy"
+                decoding="async"
               src={currentService.image}
               alt={currentService.title}
               referrerPolicy="no-referrer"

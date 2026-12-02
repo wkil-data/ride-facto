@@ -1,5 +1,6 @@
 import { ArrowRight } from 'lucide-react';
-import heroWorkshopImg from '../assets/images/hero_enduro_workshop_1791293882530.jpg';
+import heroWorkshopImg from '../assets/images/hero_enduro_workshop_1791293882530.webp';
+import heroWorkshopImgSmall from '../assets/images/hero_enduro_workshop_1791293882530-800.webp';
 
 interface HeroProps {
   onOpenBooking: () => void;
@@ -67,7 +68,9 @@ export function Hero({ onOpenBooking, onScrollToAtelier }: HeroProps) {
         <div className="relative aspect-[16/9] w-full overflow-hidden rounded-2xl bg-[#141413] border border-[#E6E4DE]">
           <img
             src={heroWorkshopImg}
-            alt="Atelier moto Ride Factory à Mons - Préparation et mécanique enduro"
+            srcSet={`${heroWorkshopImgSmall} 800w, ${heroWorkshopImg} 1600w`}
+            sizes="(max-width: 768px) 100vw, 1200px"
+            alt="Illustration : moto enduro en préparation dans un atelier"
             width={1200}
             height={630}
             fetchPriority="high"

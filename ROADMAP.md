@@ -4,8 +4,8 @@ Mise à jour : 2026-12-03
 
 | Statut | Élément |
 |---|---|
-| TERMINÉ | Audit site, correction des formulaires, URL réelles + pré-rendu, sécurité admin, documentation stratégique, contenus de lancement, studio vidéo |
-| EN ATTENTE | Mise en ligne (merge de la PR + déploiement Hostinger) et test d'un envoi de formulaire réel |
+| TERMINÉ | Phase 1 en ligne (formulaires réels, URL, pré-rendu, sécurité). Phase 2 : 6 pages services, 5 landings saisonnières, zone, FAQ, glossaire, 22 articles (dont 12 programmés jusqu'au 25/02/2027), barre d'action mobile, bannière cookies prête, images WebP, CI + surveillance quotidienne, 65 nouveaux contenus sociaux, 9 vidéos + 3 pubs 6 s avec son, kits offres et partenaires |
+| EN ATTENTE | Vérifier la réception du message de test RF-261202-E0D50 dans info@ride-factory.be |
 | BLOQUÉ (accès) | Search Console, Google Business Profile, Meta Business Suite / Pixel, comptes Instagram et Facebook, panel Hostinger |
 | DÉCISION REQUISE | Budget Meta Ads mensuel maximum ; validation des horaires et des réseaux sociaux ; offre « contrôle avant achat » |
 
@@ -22,18 +22,18 @@ Mise à jour : 2026-12-03
 
 ## Phase 2 — Semaine 1 (7–13 décembre)
 
-- [ ] Mise en ligne + test formulaire réel (P0)
+- [x] Mise en ligne (test formulaire accepté par le serveur, réception à vérifier)
 - [ ] Search Console + sitemap ; fiche Google Business Profile (P0)
 - [ ] Séance photo / vidéo atelier selon la shot list
-- [ ] Pages services dédiées + page zone d'intervention
-- [ ] Bannière cookies + GA4 + Pixel Meta
+- [x] Pages services dédiées + page zone d'intervention
+- [~] Bannière cookies prête ; GA4 + Pixel en attente des identifiants
 - [ ] Début du calendrier éditorial (P01 le lundi 7 décembre)
-- [ ] Relecture technique des articles existants
+- [x] Relecture technique des articles existants
 
 ## Phase 3 — Mois 1 (décembre–janvier)
 
-- [ ] 4 premiers articles SEO de `SEO_STRATEGY.md`
-- [ ] Packs entretien enduro/trail et remise en route (offre à chiffrer avec l'atelier)
+- [x] 12 nouveaux articles SEO, publiés automatiquement selon leur date
+- [~] Packs, contrats, collecte, parrainage, initiation rédigés (`business/growth/offres/`) ; prix à fixer avec l'atelier
 - [ ] Demandes du site -> Fleety (`business/strategy/FACTORY_OS.md`)
 - [ ] Demande d'avis Google après intervention
 - [ ] Lancement Meta Ads (février) dans le budget validé

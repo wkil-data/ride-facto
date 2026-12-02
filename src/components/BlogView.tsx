@@ -1,6 +1,7 @@
 import { useState, useMemo } from 'react';
 import { ArrowLeft, ArrowRight, BookOpen, Search, Share2, Check } from 'lucide-react';
-import { BLOG_ARTICLES } from '../data/blogArticles';
+import { ALL_ARTICLES as BLOG_ARTICLES } from '../data/articles';
+import { Markdown } from './Markdown';
 
 interface BlogViewProps {
   onOpenBooking: (serviceName?: string) => void;
@@ -113,82 +114,7 @@ export function BlogView({ onOpenBooking, onNavigateHome, initialArticleSlug, on
               </div>
             </header>
 
-            <div className="space-y-6 text-base text-[#141413]/85 leading-[1.7]">
-              {currentArticle.content.split('\n\n').map((block, index) => {
-                const trimmed = block.trim();
-                if (!trimmed) return null;
-
-                if (trimmed.startsWith('## ')) {
-                  return (
-                    <h2
-                      key={index}
-                      className="font-heading font-bold text-2xl text-[#141413] mt-12 mb-4 pt-6 border-t border-[#E6E4DE]"
-                    >
-                      {trimmed.replace('## ', '')}
-                    </h2>
-                  );
-                }
-
-                if (trimmed.startsWith('### ')) {
-                  return (
-                    <h3
-                      key={index}
-                      className="font-heading font-semibold text-xl text-[#FF5A00] mt-8 mb-2"
-                    >
-                      {trimmed.replace('### ', '')}
-                    </h3>
-                  );
-                }
-
-                if (trimmed === '---') {
-                  return <hr key={index} className="border-[#E6E4DE] my-8" />;
-                }
-
-                if (trimmed.startsWith('- ') || trimmed.startsWith('* ')) {
-                  const items = trimmed.split('\n').filter((l) => l.trim().length > 0);
-                  return (
-                    <ul key={index} className="space-y-2.5 my-4">
-                      {items.map((it, i) => (
-                        <li key={i} className="flex items-start gap-2.5">
-                          <span className="text-[#FF5A00] select-none">—</span>
-                          <span>{it.replace(/^[-*]\s+/, '')}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  );
-                }
-
-                if (trimmed.includes('|') && trimmed.includes('\n')) {
-                  const lines = trimmed.split('\n').filter((l) => !l.includes('---'));
-                  return (
-                    <div key={index} className="overflow-x-auto my-6 border border-[#E6E4DE] rounded-xl bg-white">
-                      <table className="w-full text-left text-xs font-mono">
-                        <tbody>
-                          {lines.map((line, rIdx) => {
-                            const cells = line.split('|').filter((c) => c.trim().length > 0);
-                            return (
-                              <tr key={rIdx} className={rIdx === 0 ? 'bg-[#F2F1ED] font-semibold text-[#141413]' : 'border-t border-[#E6E4DE] text-[#6E6D6A]'}>
-                                {cells.map((cell, cIdx) => (
-                                  <td key={cIdx} className="p-3.5">
-                                    {cell.trim()}
-                                  </td>
-                                ))}
-                              </tr>
-                            );
-                          })}
-                        </tbody>
-                      </table>
-                    </div>
-                  );
-                }
-
-                return (
-                  <p key={index}>
-                    {trimmed}
-                  </p>
-                );
-              })}
-            </div>
+            <Markdown source={currentArticle.content} />
 
             <div className="mt-14 bg-white border border-[#E6E4DE] rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
               <div>
@@ -196,7 +122,7 @@ export function BlogView({ onOpenBooking, onNavigateHome, initialArticleSlug, on
                   Besoin d’une intervention sur votre machine ?
                 </h3>
                 <p className="text-sm text-[#6E6D6A] mt-1">
-                  Petite Rue des Prés 1, 7000 Mons · Lun – Sam, 09:00 – 18:00
+                  Petite Rue des Prés 1, 7000 Mons · sur rendez-vous
                 </p>
               </div>
               <button
@@ -212,7 +138,7 @@ export function BlogView({ onOpenBooking, onNavigateHome, initialArticleSlug, on
                 À lire également
               </h3>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                {BLOG_ARTICLES.filter((a) => a.id !== currentArticle.id)
+                {[...BLOG_ARTICLES].filter((a) => a.id !== currentArticle.id).sort((a, b) => Number(b.category === currentArticle.category) - Number(a.category === currentArticle.category))
                   .slice(0, 2)
                   .map((other) => (
                     <a

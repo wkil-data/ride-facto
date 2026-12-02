@@ -38,7 +38,7 @@ Accroches validées : « Tu roules. On s'occupe du reste. » · « Toutes motos.
 | Outil | État |
 |---|---|
 | GitHub `wkil-data/ride-facto` | Accès complet (code du site) |
-| Hébergement Hostinger | Pas d'accès panel. Mode de déploiement depuis GitHub **inconnu** (le site en ligne date du 25/11/2026, identique au dernier commit) |
+| Hébergement Hostinger | Pas d'accès panel. **Confirmé le 2026-12-03 : chaque push sur `main` est reconstruit et mis en ligne automatiquement.** PHP actif (`/api/lead.php`) |
 | Fleety (`wkil-data/fleety`) | Logiciel de gestion garage moto développé en interne (Next.js + Supabase). **C'est la base naturelle de « Factory OS »** — ne pas dupliquer |
 | Odoo | Aucune instance identifiée. Le site contenait seulement un aperçu de payload « Odoo » fictif |
 | Google Search Console / Analytics / Business Profile | Aucun accès, aucun tag GA présent sur le site |

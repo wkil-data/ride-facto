@@ -1,0 +1,12 @@
+# Surveillance quotidienne du site en ligne. Un échec déclenche l'email de notification GitHub Actions.
+name: Site monitor
+on:
+  schedule:
+    - cron: '30 6 * * *'
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/monitor.mjs

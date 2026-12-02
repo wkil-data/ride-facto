@@ -1,8 +1,8 @@
 import { ServiceItem } from './types';
-import engineImg from '../assets/images/engine_entretien_detail_1795609134330.jpg';
-import heroWorkshopImg from '../assets/images/hero_enduro_workshop_1791293882530.jpg';
-import dirtActionImg from '../assets/images/enduro_forest_action_1795609134567.jpg';
-import tiresMousseImg from '../assets/images/workshop_tires_stand_1795609135928.jpg';
+import engineImg from '../assets/images/engine_entretien_detail_1795609134330.webp';
+import heroWorkshopImg from '../assets/images/hero_enduro_workshop_1791293882530.webp';
+import dirtActionImg from '../assets/images/enduro_forest_action_1795609134567.webp';
+import tiresMousseImg from '../assets/images/workshop_tires_stand_1795609135928.webp';
 
 export const SERVICES_DATA: ServiceItem[] = [
   {
@@ -20,7 +20,7 @@ export const SERVICES_DATA: ServiceItem[] = [
       'Contrôle complet des jeux, serrages au couple et roulements'
     ],
     fullDescription: 'Un moteur entretenu avec précision ne vous laisse jamais en carafe au milieu des bois ou au fond d\'une ornière. Chez Ride Factory, chaque entretien suit les préconisations du constructeur, adaptées à votre usage réel, et les pièces remplacées vous sont montrées.',
-    leadTime: '24h à 48h sur rendez-vous',
+    leadTime: 'Sur rendez-vous, délai confirmé au devis',
     recommendedFor: ['Enduro 2T & 4T', 'Trail & Maxi-Trail', 'Motocross', 'Routière'],
     image: engineImg,
   },
@@ -54,7 +54,7 @@ export const SERVICES_DATA: ServiceItem[] = [
       'Adventure : navigation cockpit, réservoirs grande contenance, faisceau auxiliaire étanche'
     ],
     fullDescription: 'Une moto de série est un compromis d\'usine. Notre atelier adapte votre machine à votre gabarit, votre discipline et votre niveau de pilotage. Nous calibrons les suspensions en fonction de votre poids avec équipement complet pour une motricité absolue.',
-    leadTime: '3 à 7 jours ouvrés selon package',
+    leadTime: 'Sur rendez-vous, délai confirmé au devis',
     recommendedFor: ['Enduro Extrême', 'Rallye Raid', 'Bivouac Trail', 'Motocross FMB'],
     image: dirtActionImg,
   },
@@ -72,7 +72,7 @@ export const SERVICES_DATA: ServiceItem[] = [
       'Équilibrage dynamique pour maxi-trails & trails routiers'
     ],
     fullDescription: 'Monter un bib mousse neuf ou un pneu gomme tendre sans abîmer les tringles ni pincer requiert un coup de main précis et une monteuse professionnelle adaptée. Nous stockons les marques de référence pour vous faire repartir avec la pression ou la fermeté idéale pour le terrain.',
-    leadTime: 'Montage express (30-45 min sur rendez-vous)',
+    leadTime: 'Sur rendez-vous, délai confirmé au devis',
     recommendedFor: ['Michelin Bib Mousse', 'Hard Enduro Gummy', 'Adventure Tubeless'],
     image: tiresMousseImg,
   },
