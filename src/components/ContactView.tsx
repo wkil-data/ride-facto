@@ -306,7 +306,8 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         <input
                           type="text"
                           required
-                          placeholder="Nom *"
+                          aria-label="Nom"
+                        placeholder="Nom *"
                           value={bookingData.nom}
                           onChange={(e) => setBookingData({ ...bookingData, nom: e.target.value })}
                           className="bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
@@ -314,7 +315,8 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         <input
                           type="text"
                           required
-                          placeholder="Prénom *"
+                          aria-label="Prénom"
+                        placeholder="Prénom *"
                           value={bookingData.prenom}
                           onChange={(e) => setBookingData({ ...bookingData, prenom: e.target.value })}
                           className="bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
@@ -322,7 +324,8 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         <input
                           type="tel"
                           required
-                          placeholder="Téléphone *"
+                          aria-label="Téléphone"
+                        placeholder="Téléphone *"
                           value={bookingData.telephone}
                           onChange={(e) => setBookingData({ ...bookingData, telephone: e.target.value })}
                           className="bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
@@ -330,7 +333,8 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         <input
                           type="email"
                           required
-                          placeholder="Email *"
+                          aria-label="Email"
+                        placeholder="Email *"
                           value={bookingData.email}
                           onChange={(e) => setBookingData({ ...bookingData, email: e.target.value })}
                           className="bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
@@ -346,35 +350,40 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         <input
                           type="text"
                           required
-                          placeholder="Marque *"
+                          aria-label="Marque"
+                        placeholder="Marque *"
                           value={bookingData.motoMarque}
                           onChange={(e) => setBookingData({ ...bookingData, motoMarque: e.target.value })}
                           className="bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
                         />
                         <input
                           type="text"
-                          placeholder="Modèle (ex: 300 EXC)"
+                          aria-label="Modèle (ex: 300 EXC)"
+                        placeholder="Modèle (ex: 300 EXC)"
                           value={bookingData.motoModele}
                           onChange={(e) => setBookingData({ ...bookingData, motoModele: e.target.value })}
                           className="bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
                         />
                         <input
                           type="number"
-                          placeholder="Année"
+                          aria-label="Année"
+                        placeholder="Année"
                           value={bookingData.motoAnnee}
                           onChange={(e) => setBookingData({ ...bookingData, motoAnnee: e.target.value })}
                           className="bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
                         />
                         <input
                           type="text"
-                          placeholder="Kilométrage"
+                          aria-label="Kilométrage"
+                        placeholder="Kilométrage"
                           value={bookingData.kilometrage}
                           onChange={(e) => setBookingData({ ...bookingData, kilometrage: e.target.value })}
                           className="bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
                         />
                         <input
                           type="text"
-                          placeholder="Heures moteur (optionnel)"
+                          aria-label="Heures moteur (optionnel)"
+                        placeholder="Heures moteur (optionnel)"
                           value={bookingData.heuresMoteur}
                           onChange={(e) => setBookingData({ ...bookingData, heuresMoteur: e.target.value })}
                           className="sm:col-span-2 bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
@@ -407,6 +416,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                     <div className="pt-4 border-t border-[#E6E4DE] space-y-4">
                       <textarea
                         rows={3}
+                        aria-label="Précisez votre besoin ou les travaux souhaités"
                         placeholder="Précisez votre besoin ou les travaux souhaités..."
                         value={bookingData.description}
                         onChange={(e) => setBookingData({ ...bookingData, description: e.target.value })}
@@ -415,8 +425,9 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
 
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 items-end">
                         <div>
-                          <label className="block text-xs text-[#6E6D6A] mb-1.5">Date souhaitée</label>
+                          <label htmlFor="cv-date" className="block text-xs text-[#6E6D6A] mb-1.5">Date souhaitée</label>
                           <input
+                            id="cv-date"
                             type="date"
                             value={bookingData.dateSouhaitee}
                             onChange={(e) => setBookingData({ ...bookingData, dateSouhaitee: e.target.value })}
@@ -470,6 +481,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                       <input
                         type="text"
                         required
+                        aria-label="Votre nom"
                         placeholder="Votre nom *"
                         value={messageForm.name}
                         onChange={(e) => setMessageForm({ ...messageForm, name: e.target.value })}
@@ -477,6 +489,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                       />
                       <input
                         type="tel"
+                        aria-label="Téléphone"
                         placeholder="Téléphone"
                         value={messageForm.phone}
                         onChange={(e) => setMessageForm({ ...messageForm, phone: e.target.value })}
@@ -487,7 +500,8 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                     <input
                       type="email"
                       required
-                      placeholder="Email *"
+                      aria-label="Email"
+                        placeholder="Email *"
                       value={messageForm.email}
                       onChange={(e) => setMessageForm({ ...messageForm, email: e.target.value })}
                       className="w-full bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
@@ -496,7 +510,8 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                     <textarea
                       rows={4}
                       required
-                      placeholder="Votre question..."
+                      aria-label="Votre question"
+                        placeholder="Votre question..."
                       value={messageForm.message}
                       onChange={(e) => setMessageForm({ ...messageForm, message: e.target.value })}
                       className="w-full bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] p-3.5 text-sm focus:outline-none"

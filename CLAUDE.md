@@ -30,9 +30,11 @@ Studio : `cd creative/motion-design/studio && npm install && node render.mjs all
 
 ## Déploiement
 
-Hébergement Hostinger. Le mode de mise en ligne depuis GitHub n'est pas confirmé : le contenu de `dist/` doit se retrouver
-à la racine `public_html`. Vérifier après chaque mise en ligne : `/`, `/services`, `/blog/<slug>`, `/contact`, l'envoi
-d'un formulaire de test, `/sitemap.xml`. Rollback : redéployer le commit précédent.
+Hostinger reconstruit et met en ligne **automatiquement chaque push sur `main`** (constaté le 2026-12-03).
+Donc : tout passe par une branche + PR ; `main` = production. CI (`.github/workflows/ci.yml`) : lint, build, `npm run seo-check`.
+Après mise en ligne : `node scripts/monitor.mjs` (aussi lancé chaque jour par GitHub Actions).
+Rollback : `git revert` du commit fautif sur `main`.
+Articles programmés : un article daté dans le futur n'est publié qu'à sa date ; `weekly-rebuild.yml` relance le build chaque lundi.
 
 ## Règles
 

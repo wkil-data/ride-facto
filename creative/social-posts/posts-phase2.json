@@ -1,0 +1,665 @@
+[
+  {
+    "id": "P40",
+    "serie": "RIDE READY",
+    "pilier": "service",
+    "format": "portrait",
+    "date": "2027-03-08",
+    "objectif": "Ouvrir la phase printemps : faire le point sur la moto avant la saison.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "RIDE READY",
+      "titre": "Nouvelle saison. Moto prête ?",
+      "sousTitre": "Entretien, pneus, freins, transmission : le point avant de rouler.",
+      "brief_photo": ""
+    },
+    "legende": "Après l'arrêt de l'hiver, une moto mérite un vrai contrôle avant de reprendre la route ou les chemins. Niveaux, freinage, pneus, transmission, batterie : on passe tout en revue selon les préconisations de votre constructeur.",
+    "cta": "ride-factory.be/preparation-printemps"
+  },
+  {
+    "id": "P41",
+    "serie": "INSIDE THE FACTORY",
+    "pilier": "atelier",
+    "format": "portrait",
+    "date": "2027-03-10",
+    "objectif": "Montrer l'atelier en période de préparation de saison.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "L'ATELIER",
+      "titre": "Retour sur le pied d'atelier.",
+      "sousTitre": "",
+      "brief_photo": "Moto tout-terrain réelle sur pied d'atelier, roue avant déposée ou carénage ouvert, outils en cours d'utilisation sur l'établi. Vertical, lumière atelier, plaque hors champ, aucune personne identifiable sans accord."
+    },
+    "legende": "Les motos sortent de l'hiver et passent par l'établi avant leur première sortie. Chacune a sa propre liste de contrôles, établie à partir du manuel constructeur et de son état réel.",
+    "cta": ""
+  },
+  {
+    "id": "P42",
+    "serie": "FACTORY TIPS",
+    "pilier": "conseil",
+    "format": "portrait",
+    "date": "2027-03-12",
+    "objectif": "Conseil pneus : l'âge du pneu, pas seulement son usure.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "FACTORY TIPS",
+      "titre": "Pneus : l'âge compte aussi.",
+      "sousTitre": "La date de fabrication se lit sur le flanc.",
+      "brief_photo": ""
+    },
+    "legende": "Un pneu peu roulé peut avoir durci avec le temps. Sa date de fabrication est indiquée sur le flanc, en quatre chiffres : la semaine puis l'année. Pour juger de son état, les recommandations du manufacturier font foi.",
+    "cta": ""
+  },
+  {
+    "id": "P43",
+    "serie": "FACTORY DETAILS",
+    "pilier": "mecanique",
+    "format": "carre",
+    "date": "2027-03-15",
+    "objectif": "Montrer la rigueur du contrôle du freinage.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "FACTORY DETAILS",
+      "titre": "Le disque se mesure.",
+      "sousTitre": "",
+      "brief_photo": "Macro d'un instrument de mesure (palmer ou pied à coulisse) posé sur un disque de frein réel. Fond sombre, lumière rasante, mains gantées si visibles."
+    },
+    "legende": "Un disque de frein s'use, comme les plaquettes. Son épaisseur minimale est souvent gravée dessus ou indiquée dans le manuel constructeur. On la mesure, on ne la devine pas.",
+    "cta": ""
+  },
+  {
+    "id": "P44",
+    "serie": "COMMUNAUTE",
+    "pilier": "interaction",
+    "format": "carre",
+    "date": "2027-03-17",
+    "objectif": "Faire parler la communauté de ses projets de saison.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "COMMUNAUTÉ",
+      "titre": "Enduro, trail ou route cette saison ?",
+      "sousTitre": "Dites-le-nous en commentaire.",
+      "brief_photo": ""
+    },
+    "legende": "Nouvelle saison, nouveaux projets. Dites-nous ce que vous comptez rouler cette année, et où. Les réponses nous aideront à choisir les prochains sujets.",
+    "cta": ""
+  },
+  {
+    "id": "P45",
+    "serie": "BACK TO LIFE",
+    "pilier": "realisation",
+    "format": "portrait",
+    "date": "2027-03-19",
+    "objectif": "Valoriser la remise en route d'une moto restée longtemps à l'arrêt.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "BACK TO LIFE",
+      "titre": "Remise en route. Étape par étape.",
+      "sousTitre": "",
+      "brief_photo": "Moto réelle en remise en route à l'atelier (accord du propriétaire) : réservoir déposé ou carburateur sur l'établi, batterie déposée. 3/4 avant, lumière douce, plaque hors champ. Adapter la légende au chantier réel."
+    },
+    "legende": "Une moto restée longtemps à l'arrêt ne se démarre pas à l'aveugle. Carburant, alimentation, batterie, freins, pneus : on contrôle d'abord, on démarre ensuite.",
+    "cta": "ride-factory.be/remise-en-route-moto"
+  },
+  {
+    "id": "P46",
+    "serie": "FACTORY TIPS",
+    "pilier": "conseil",
+    "format": "portrait",
+    "date": "2027-03-22",
+    "objectif": "Conseil sécurité freinage avant la reprise.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "FACTORY TIPS",
+      "titre": "Freins : le levier ne ment pas.",
+      "sousTitre": "Course longue ou spongieuse : contrôle avant de rouler.",
+      "brief_photo": ""
+    },
+    "legende": "Un levier qui revient loin ou paraît mou mérite un contrôle : niveau, état du liquide, purge, plaquettes. Ne repars pas avec un doute sur le freinage. La procédure et le liquide à utiliser sont indiqués par le constructeur.",
+    "cta": ""
+  },
+  {
+    "id": "P47",
+    "serie": "INSIDE THE FACTORY",
+    "pilier": "expertise",
+    "format": "portrait",
+    "date": "2027-03-24",
+    "objectif": "Montrer la méthode : observer et repérer avant de démonter.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "L'ATELIER",
+      "titre": "Repérer avant de démonter.",
+      "sousTitre": "",
+      "brief_photo": "Mains qui photographient ou marquent un câblage, une durite ou une entretoise avant démontage, sur une moto réelle. Gros plan, arrière-plan flou, aucune donnée client visible."
+    },
+    "legende": "Avant d'ouvrir, on observe, on repère, on photographie. Câblages, durites, entretoises : chaque pièce retrouve sa place au remontage.",
+    "cta": ""
+  },
+  {
+    "id": "P48",
+    "serie": "SERVICE",
+    "pilier": "service",
+    "format": "carre",
+    "date": "2027-03-26",
+    "objectif": "Présenter le service entretien avant la saison.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "SERVICE",
+      "titre": "Entretien : le manuel comme référence.",
+      "sousTitre": "Vidanges, filtres, réglages selon le plan constructeur.",
+      "brief_photo": ""
+    },
+    "legende": "Enduro, motocross, trail, route ou ancienne : l'entretien suit le plan prévu par le constructeur et l'usage réel de la moto. Vidange, filtres, transmission, freinage, réglages.",
+    "cta": "ride-factory.be/services/entretien"
+  },
+  {
+    "id": "P49",
+    "serie": "BUILT FOR ADVENTURE",
+    "pilier": "aventure",
+    "format": "portrait",
+    "date": "2027-03-29",
+    "objectif": "Lancer le thème des voyages d'été en incitant à anticiper.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "BUILT FOR ADVENTURE",
+      "titre": "Les grands départs se préparent tôt.",
+      "sousTitre": "",
+      "brief_photo": "Trail ou maxi-trail réelle en préparation à l'atelier, bagagerie posée à côté, outils sur l'établi. Vertical 3/4 avant, plaque hors champ."
+    },
+    "legende": "Un voyage d'été se prépare au printemps : pneus, transmission, freins, électricité, bagagerie. Plus on anticipe, plus on a le temps de trouver les bonnes pièces.",
+    "cta": ""
+  },
+  {
+    "id": "P50",
+    "serie": "FACTORY TIPS",
+    "pilier": "conseil",
+    "format": "portrait",
+    "date": "2027-03-31",
+    "objectif": "Conseil commandes : câbles de gaz et d'embrayage.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "FACTORY TIPS",
+      "titre": "Câbles : fluides ou rien.",
+      "sousTitre": "La poignée de gaz doit revenir seule.",
+      "brief_photo": ""
+    },
+    "legende": "Une poignée de gaz qui ne revient pas seule ou un câble d'embrayage dur se contrôlent avant de rouler. Nettoyage, lubrification adaptée ou remplacement, selon le type de câble et le constructeur.",
+    "cta": ""
+  },
+  {
+    "id": "P51",
+    "serie": "FACTORY DETAILS",
+    "pilier": "mecanique",
+    "format": "carre",
+    "date": "2027-04-02",
+    "objectif": "Sensibiliser aux joints spi de fourche en tout-terrain.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "FACTORY DETAILS",
+      "titre": "Une fourche qui pleure prévient.",
+      "sousTitre": "",
+      "brief_photo": "Macro d'un tube de fourche réel avec trace d'huile au niveau du joint spi. Lumière latérale, fond sombre."
+    },
+    "legende": "Une trace d'huile sur le tube de fourche signale souvent un joint spi fatigué ou encrassé. En tout-terrain, la boue accélère cette usure. On contrôle, on nettoie, et on remplace si nécessaire.",
+    "cta": ""
+  },
+  {
+    "id": "P52",
+    "serie": "RIDE READY",
+    "pilier": "conseil",
+    "format": "portrait",
+    "date": "2027-04-05",
+    "objectif": "Checklist courte avant la première sortie de l'année.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "RIDE READY",
+      "titre": "Première sortie : la checklist.",
+      "sousTitre": "Pneus, freins, chaîne, niveaux, serrages.",
+      "brief_photo": ""
+    },
+    "legende": "Avant la première sortie de l'année, prends quelques minutes : pression à froid, freins, tension de chaîne, niveaux, serrages visibles. Valeurs et procédures : manuel constructeur.",
+    "cta": ""
+  },
+  {
+    "id": "P53",
+    "serie": "INSIDE THE FACTORY",
+    "pilier": "atelier",
+    "format": "carre",
+    "date": "2027-04-07",
+    "objectif": "Montrer l'organisation de l'atelier.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "L'ATELIER",
+      "titre": "Chaque outil à sa place.",
+      "sousTitre": "",
+      "brief_photo": "Panneau mural ou servante d'atelier réel, outils rangés. Frontal, lumière neutre, aucun prix ni document visible."
+    },
+    "legende": "Un outil rangé, c'est un outil qu'on retrouve. Un atelier organisé, c'est moins de temps perdu et moins d'erreurs.",
+    "cta": ""
+  },
+  {
+    "id": "P54",
+    "serie": "SERVICE",
+    "pilier": "service",
+    "format": "carre",
+    "date": "2027-04-09",
+    "objectif": "Présenter le service pneus tout-terrain et bib mousse.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "SERVICE",
+      "titre": "Pneus, chambres, bib mousse.",
+      "sousTitre": "Montage et conseil selon ta pratique.",
+      "brief_photo": ""
+    },
+    "legende": "Enduro, trail, motocross : le choix du pneu et de son montage dépend du terrain et de la façon de rouler. On part de votre pratique, puis on suit les recommandations du manufacturier.",
+    "cta": "ride-factory.be/services/pneus-bib-mousse"
+  },
+  {
+    "id": "P55",
+    "serie": "BACK TO LIFE",
+    "pilier": "realisation",
+    "format": "portrait",
+    "date": "2027-04-12",
+    "objectif": "Montrer une réfection moteur réelle.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "BACK TO LIFE",
+      "titre": "Ouvrir. Mesurer. Décider.",
+      "sousTitre": "",
+      "brief_photo": "Haut moteur réel ouvert sur l'établi (2T ou 4T), piston déposé, instrument de mesure à côté. Vue de dessus, lumière neutre. Accord du propriétaire. Adapter la légende au chantier réel."
+    },
+    "legende": "Compression en baisse, bruit suspect : on ouvre, on mesure, on décide. Ce qui est hors tolérance est remplacé, le reste est contrôlé, puis le moteur est remonté selon les couples du constructeur.",
+    "cta": ""
+  },
+  {
+    "id": "P56",
+    "serie": "FACTORY TIPS",
+    "pilier": "conseil",
+    "format": "portrait",
+    "date": "2027-04-14",
+    "objectif": "Conseil : contrôler la visserie après les sorties tout-terrain.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "FACTORY TIPS",
+      "titre": "Après la sortie, les serrages.",
+      "sousTitre": "Les vibrations du tout-terrain n'épargnent aucune vis.",
+      "brief_photo": ""
+    },
+    "legende": "Le tout-terrain sollicite fort la visserie. Après une sortie, un tour des serrages visibles évite de perdre une pièce sur le chemin. Couples et points sensibles : manuel constructeur.",
+    "cta": ""
+  },
+  {
+    "id": "P57",
+    "serie": "COMMUNAUTE",
+    "pilier": "interaction",
+    "format": "carre",
+    "date": "2027-04-16",
+    "objectif": "Susciter des récits de pilotes.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "COMMUNAUTÉ",
+      "titre": "La panne qui vous a appris.",
+      "sousTitre": "Racontez-la en commentaire.",
+      "brief_photo": ""
+    },
+    "legende": "Tout pilote a une histoire de panne au bord d'un chemin ou d'une route. Racontez-nous la vôtre, et ce qu'elle vous a appris.",
+    "cta": ""
+  },
+  {
+    "id": "P58",
+    "serie": "BUILT FOR ADVENTURE",
+    "pilier": "aventure",
+    "format": "portrait",
+    "date": "2027-04-19",
+    "objectif": "Conseil pneus pour les voyages mixtes route et piste.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "BUILT FOR ADVENTURE",
+      "titre": "Pneus mixtes : le bon compromis.",
+      "sousTitre": "",
+      "brief_photo": "Gros plan d'un pneu mixte monté sur une trail réelle, sculpture lisible. Lumière naturelle, 3/4 bas, plaque hors champ."
+    },
+    "legende": "Route et pistes sur le même voyage : le pneu mixte se choisit selon la part de chacune, la charge et les recommandations du manufacturier. On en parle avant le départ, pas la veille.",
+    "cta": "ride-factory.be/preparation-voyage"
+  },
+  {
+    "id": "P59",
+    "serie": "FACTORY DETAILS",
+    "pilier": "mecanique",
+    "format": "carre",
+    "date": "2027-04-21",
+    "objectif": "Sensibiliser au vieillissement des durites.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "FACTORY DETAILS",
+      "titre": "Une durite vieillit en silence.",
+      "sousTitre": "",
+      "brief_photo": "Macro d'une durite réelle usée (craquelée ou durcie) à côté d'une neuve. Même lumière, fond sombre."
+    },
+    "legende": "Les durites durcissent, se craquellent, gonflent. Un contrôle visuel et au toucher fait partie de toute préparation sérieuse, surtout avant un long trajet.",
+    "cta": ""
+  },
+  {
+    "id": "P60",
+    "serie": "FACTORY TIPS",
+    "pilier": "conseil",
+    "format": "portrait",
+    "date": "2027-04-23",
+    "objectif": "Conseil : adapter les réglages à la charge en voyage.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "FACTORY TIPS",
+      "titre": "Chargée, ta moto change.",
+      "sousTitre": "Pression, précharge, réglages : on adapte à la charge.",
+      "brief_photo": ""
+    },
+    "legende": "Une moto chargée ne se comporte pas comme à vide. Pression des pneus, précharge et réglages s'ajustent selon les indications du constructeur pour la charge prévue. Respecte aussi la charge maximale admissible.",
+    "cta": ""
+  },
+  {
+    "id": "P61",
+    "serie": "INSIDE THE FACTORY",
+    "pilier": "expertise",
+    "format": "portrait",
+    "date": "2027-04-26",
+    "objectif": "Montrer les contrôles de fin d'intervention.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "L'ATELIER",
+      "titre": "Remonter. Contrôler. Recontrôler.",
+      "sousTitre": "",
+      "brief_photo": "Mains qui vérifient un serrage final ou le fonctionnement d'une commande sur une moto réelle remontée. Gros plan, arrière-plan flou. Adapter la légende aux contrôles réellement pratiqués par l'atelier."
+    },
+    "legende": "Une fois remontée, la moto repasse par une série de contrôles : serrages, niveaux, commandes. Le travail est fini quand tout est vérifié.",
+    "cta": ""
+  },
+  {
+    "id": "P62",
+    "serie": "SERVICE",
+    "pilier": "service",
+    "format": "carre",
+    "date": "2027-04-28",
+    "objectif": "Présenter le service réfection moteur.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "SERVICE",
+      "titre": "Réfection moteur 2T et 4T.",
+      "sousTitre": "Mesurer, remplacer ce qui doit l'être, remonter au couple.",
+      "brief_photo": ""
+    },
+    "legende": "Une réfection moteur commence par un démontage soigné et des mesures. Les pièces hors tolérance sont remplacées, le remontage suit les valeurs du constructeur.",
+    "cta": "ride-factory.be/services/refection-moteur"
+  },
+  {
+    "id": "P63",
+    "serie": "RIDE READY",
+    "pilier": "realisation",
+    "format": "portrait",
+    "date": "2027-04-30",
+    "objectif": "Montrer une moto prête qui sort de l'atelier.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "RIDE READY",
+      "titre": "Elle repart. Prête.",
+      "sousTitre": "",
+      "brief_photo": "Moto tout-terrain réelle, propre, devant la porte de l'atelier. 3/4 bas, lumière naturelle, plaque hors champ, accord du propriétaire."
+    },
+    "legende": "Contrôlée, réglée, prête pour la saison. Tu roules. On s'occupe du reste.",
+    "cta": ""
+  },
+  {
+    "id": "P64",
+    "serie": "FACTORY TIPS",
+    "pilier": "conseil",
+    "format": "portrait",
+    "date": "2027-05-03",
+    "objectif": "Conseil transmission après une sortie sous la pluie.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "FACTORY TIPS",
+      "titre": "Après la pluie, la chaîne.",
+      "sousTitre": "Sécher, nettoyer si besoin, lubrifier.",
+      "brief_photo": ""
+    },
+    "legende": "L'eau chasse le lubrifiant et la chaîne s'oxyde vite. Après une sortie mouillée, sèche-la, nettoie-la si elle est chargée de boue, puis lubrifie avec un produit adapté à son type.",
+    "cta": ""
+  },
+  {
+    "id": "P65",
+    "serie": "BACK TO LIFE",
+    "pilier": "realisation",
+    "format": "portrait",
+    "date": "2027-05-05",
+    "objectif": "Valoriser le travail sur les motos anciennes.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "BACK TO LIFE",
+      "titre": "Ancienne, pas dépassée.",
+      "sousTitre": "",
+      "brief_photo": "Moto ancienne réelle remise en route, propre, à l'atelier ou devant la porte. 3/4 avant, lumière douce, accord du propriétaire, plaque hors champ."
+    },
+    "legende": "Une moto ancienne demande du temps, de la patience et le respect de sa conception d'origine. Quand elle repart, c'est tout un travail qui se voit et qui s'entend.",
+    "cta": ""
+  },
+  {
+    "id": "P66",
+    "serie": "COMMUNAUTE",
+    "pilier": "interaction",
+    "format": "carre",
+    "date": "2027-05-07",
+    "objectif": "Faire parler des projets de voyage d'été.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "COMMUNAUTÉ",
+      "titre": "Votre destination de l'été ?",
+      "sousTitre": "Route, pistes, ou les deux.",
+      "brief_photo": ""
+    },
+    "legende": "Pyrénées, Alpes, Balkans ou chemins plus proches : où partez-vous cet été ? Dites-le-nous en commentaire.",
+    "cta": ""
+  },
+  {
+    "id": "P67",
+    "serie": "BUILT FOR ADVENTURE",
+    "pilier": "aventure",
+    "format": "portrait",
+    "date": "2027-05-10",
+    "objectif": "Montrer le contrôle de la bagagerie avant un voyage.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "BUILT FOR ADVENTURE",
+      "titre": "Bagagerie fixée. Esprit tranquille.",
+      "sousTitre": "",
+      "brief_photo": "Mains qui contrôlent la fixation d'un support ou d'une valise sur une trail réelle. Gros plan, lumière naturelle, plaque hors champ."
+    },
+    "legende": "Supports, platines, sangles : sur un long voyage, la bagagerie encaisse vibrations et chocs. On contrôle les fixations avant le départ, et on garde de quoi resserrer en route.",
+    "cta": ""
+  },
+  {
+    "id": "P68",
+    "serie": "FACTORY TIPS",
+    "pilier": "conseil",
+    "format": "portrait",
+    "date": "2027-05-12",
+    "objectif": "Conseil kit de bord pour le voyage.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "FACTORY TIPS",
+      "titre": "Kit de bord : l'utile d'abord.",
+      "sousTitre": "Des outils adaptés à ta moto, pas une caisse entière.",
+      "brief_photo": ""
+    },
+    "legende": "Quelques outils aux bonnes dimensions, de quoi traiter une crevaison selon ton montage, des colliers, du ruban adhésif, un fusible de rechange. Le reste dépend de ta moto et de ton itinéraire.",
+    "cta": ""
+  },
+  {
+    "id": "P69",
+    "serie": "SERVICE",
+    "pilier": "service",
+    "format": "portrait",
+    "date": "2027-05-14",
+    "objectif": "Présenter le service préparation voyage et compétition.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "SERVICE",
+      "titre": "Préparée pour partir loin.",
+      "sousTitre": "",
+      "brief_photo": "Moto réelle en préparation voyage ou compétition à l'atelier, détails techniques visibles (protections, pneus, bagagerie). Plan 3/4, plaque hors champ, sans citer de pilote sans accord."
+    },
+    "legende": "Voyage au long cours ou course : la préparation part de votre projet et de l'état réel de la moto. Consommables, transmission, freinage, pneus, électricité, puis les adaptations utiles.",
+    "cta": "ride-factory.be/services/preparation-voyage-competition"
+  },
+  {
+    "id": "P70",
+    "serie": "FACTORY DETAILS",
+    "pilier": "mecanique",
+    "format": "carre",
+    "date": "2027-05-17",
+    "objectif": "Sensibiliser aux roulements de direction.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "FACTORY DETAILS",
+      "titre": "La direction se sent.",
+      "sousTitre": "",
+      "brief_photo": "Macro de la colonne de direction réelle démontée, roulements visibles. Lumière latérale, fond sombre."
+    },
+    "legende": "Un point dur au centre du guidon, un jeu ressenti au freinage : la direction mérite un contrôle. Réglage, graissage ou remplacement selon l'état et le manuel constructeur.",
+    "cta": ""
+  },
+  {
+    "id": "P71",
+    "serie": "SERVICE",
+    "pilier": "service",
+    "format": "carre",
+    "date": "2027-05-19",
+    "objectif": "Présenter le contrôle avant achat d'une moto d'occasion.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "SERVICE",
+      "titre": "Occasion : un contrôle avant d'acheter.",
+      "sousTitre": "Un regard d'atelier avant de vous décider.",
+      "brief_photo": ""
+    },
+    "legende": "Une moto d'occasion peut cacher une usure qui ne se voit pas en photo. Un contrôle d'atelier avant l'achat aide à savoir ce qui vous attend : état général, transmission, freinage, moteur.",
+    "cta": "ride-factory.be/controle-avant-achat-moto"
+  },
+  {
+    "id": "P72",
+    "serie": "INSIDE THE FACTORY",
+    "pilier": "atelier",
+    "format": "carre",
+    "date": "2027-05-21",
+    "objectif": "Montrer la vérification des pièces avant montage.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "L'ATELIER",
+      "titre": "Les pièces, avant le montage.",
+      "sousTitre": "",
+      "brief_photo": "Pièces réelles alignées sur l'établi avant montage (kit chaîne, plaquettes, filtres, joints). Vue de dessus, aucun prix ni emballage avec tarif visible."
+    },
+    "legende": "Avant de monter, on vérifie : bonne référence, bon état, rien ne manque. Quelques minutes sur l'établi évitent un démontage de trop.",
+    "cta": ""
+  },
+  {
+    "id": "P73",
+    "serie": "BUILT FOR ADVENTURE",
+    "pilier": "aventure",
+    "format": "portrait",
+    "date": "2027-05-24",
+    "objectif": "Inciter à faire préparer la moto avant les départs d'été.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "BUILT FOR ADVENTURE",
+      "titre": "Plus loin. Sans mauvaise surprise.",
+      "sousTitre": "Fais contrôler ta moto bien avant le départ.",
+      "brief_photo": ""
+    },
+    "legende": "Si tu pars cet été, n'attends pas la veille pour faire contrôler ta moto. Un peu d'avance laisse le temps de commander une pièce ou un pneu si besoin.",
+    "cta": "ride-factory.be/preparation-voyage"
+  },
+  {
+    "id": "P74",
+    "serie": "FACTORY DETAILS",
+    "pilier": "mecanique",
+    "format": "carre",
+    "date": "2027-05-26",
+    "objectif": "Montrer ce que révèle une vidange.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "FACTORY DETAILS",
+      "titre": "La vidange donne des indices.",
+      "sousTitre": "",
+      "brief_photo": "Macro d'un filtre à huile ou d'une crépine déposés, posés sur un chiffon propre. Lumière neutre, gants nitrile."
+    },
+    "legende": "Au moment de la vidange, l'huile, le filtre et la crépine donnent des indices sur la santé du moteur. On regarde ce qu'ils contiennent avant de les jeter.",
+    "cta": ""
+  },
+  {
+    "id": "P75",
+    "serie": "FACTORY TIPS",
+    "pilier": "conseil",
+    "format": "portrait",
+    "date": "2027-05-28",
+    "objectif": "Conseil crevaison selon le type de montage.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "FACTORY TIPS",
+      "titre": "Crevaison : connais ton montage.",
+      "sousTitre": "Chambre, tubeless ou bib mousse : la réparation diffère.",
+      "brief_photo": ""
+    },
+    "legende": "Avant de partir, sache ce qui est monté sur tes roues. Une chambre, un pneu tubeless et une bib mousse ne se traitent pas de la même façon. Emporte le matériel adapté, et entraîne-toi au calme.",
+    "cta": ""
+  },
+  {
+    "id": "P76",
+    "serie": "COMMUNAUTE",
+    "pilier": "interaction",
+    "format": "carre",
+    "date": "2027-05-31",
+    "objectif": "Faire partager les souvenirs du printemps.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "COMMUNAUTÉ",
+      "titre": "Votre plus belle sortie du printemps ?",
+      "sousTitre": "Le lieu, la moto, le souvenir.",
+      "brief_photo": ""
+    },
+    "legende": "Le printemps touche à sa fin. Quelle sortie vous a le plus marqué ? Partagez-la en commentaire.",
+    "cta": ""
+  },
+  {
+    "id": "P77",
+    "serie": "RIDE READY",
+    "pilier": "realisation",
+    "format": "portrait",
+    "date": "2027-06-02",
+    "objectif": "Montrer des motos prêtes pour l'été.",
+    "visuel": {
+      "type": "photo-reelle-requise",
+      "kicker": "RIDE READY",
+      "titre": "Prêtes pour l'été.",
+      "sousTitre": "",
+      "brief_photo": "Motos réelles prêtes à être récupérées, devant ou dans l'atelier, en fin de journée. Plaques hors champ, accord des propriétaires, aucun chiffre sur le nombre de motos."
+    },
+    "legende": "Contrôlées, réglées, préparées. Elles repartent pour l'été. Ready for the next adventure.",
+    "cta": ""
+  },
+  {
+    "id": "P78",
+    "serie": "BRAND",
+    "pilier": "expertise",
+    "format": "carre",
+    "date": "2027-06-04",
+    "objectif": "Rappel de marque et coordonnées en clôture de phase.",
+    "visuel": {
+      "type": "typo",
+      "kicker": "RIDE FACTORY",
+      "titre": "Moins de pannes. Plus de kilomètres.",
+      "sousTitre": "Garage moto multimarque à Mons.",
+      "brief_photo": ""
+    },
+    "legende": "Entretien, diagnostic, réfection moteur, pneus, préparation voyage et compétition, remise en route. Toutes motos, avec un ADN tout-terrain.",
+    "cta": "Petite Rue des Prés 1, Mons — WhatsApp 0470/55.66.96"
+  }
+]

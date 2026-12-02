@@ -15,220 +15,1093 @@ export interface BlogArticle {
 
 export const BLOG_ARTICLES: BlogArticle[] = [
   {
-    "id": "art-01",
-    "slug": "guide-entretien-revision-moto-enduro-2t-4t-belgique",
-    "title": "Guide Ultime : Entretien et Révision d'une Moto Enduro 2T et 4T en Belgique",
-    "metaTitle": "Entretien Moto Enduro 2T & 4T à Mons | Guide Atelier Ride Factory Belgique",
-    "metaDescription": "Protocole complet d'entretien pour moto enduro 2-temps et 4-temps en Belgique. Fréquences de vidange, graissage, filtres à air et contrôles d'atelier à Mons.",
-    "category": "Enduro",
-    "readTime": "11 min de lecture",
-    "publishedDate": "15 Février 2026",
-    "author": "Atelier Ride Factory Mons",
-    "keywords": [
-      "garage moto Mons",
-      "atelier moto Mons",
-      "entretien moto enduro Belgique",
-      "garage enduro Belgique",
-      "révision enduro 2T 4T",
-      "vidange moto enduro Mons",
-      "filtre à air moto cross",
-      "atelier mécanique moto Hainaut"
+    id: 'art-01',
+    slug: 'guide-entretien-revision-moto-enduro-2t-4t-belgique',
+    title: "Entretien d'une moto d'enduro 2T et 4T : la méthode, sortie après sortie",
+    metaTitle: 'Entretien moto enduro 2T et 4T : la méthode complète',
+    metaDescription:
+      "Après-sortie, filtre à air, vidanges, piston, soupapes : comment organiser l'entretien d'une moto d'enduro 2T ou 4T au fil des heures, manuel en main.",
+    category: 'Enduro',
+    readTime: '6 min de lecture',
+    publishedDate: '15 Février 2026',
+    author: 'Atelier Ride Factory Mons',
+    keywords: [
+      'entretien moto enduro',
+      'révision enduro 2T 4T',
+      'filtre à air moto enduro',
+      'vidange moto enduro',
+      'heures moteur enduro',
+      'garage moto Mons',
     ],
-    "summary": "Le climat belge et ses sols gorgés d'eau imposent des contraintes extrêmes sur la mécanique d'une moto d'enduro. Découvrez le protocole de maintenance rigoureux appliqué par notre atelier à Mons pour préserver votre moteur et votre partie cycle.",
-    "content": "\n## Introduction : La réalité du tout-terrain en Belgique\n\nRouler en enduro en Belgique, que ce soit sur les plateaux ardennais, les sous-bois du Hainaut ou les terrils de la région montoise, expose votre moto à une trilogie destructrice : l'eau stagnante, l'argile abrasive et la boue acide. Contrairement à une moto de route où les intervalles de maintenance se calculent en milliers de kilomètres, sur une moto d'enduro de compétition, **chaque heure moteur compte**.\n\nChez **Ride Factory**, atelier moto situé Petite Rue des Prés 1 à Mons (Petite Rue des Prés 1, 7000 Mons, atelier spécialisé), nous voyons passer des dizaines de machines chaque saison. Entre une moto entretenue méticuleusement selon un carnet de bord strict et une machine négligée, la durée de vie du moteur peut varier du simple au triple. Ce guide complet vous détaille les opérations incontournables à réaliser après chaque sortie et les révisions d'atelier périodiques à ne jamais repousser.\n\n---\n\n## 1. La routine d'après-sortie : Les 6 étapes indispensables\n\nAvant même de charger votre moto sur la remorque ou de la ranger dans votre garage, le protocole de nettoyage et de lubrification immédiat conditionne la longévité de tous vos roulements.\n\n### Étape 1 : Le lavage haute pression contrôlé\nLaver une moto couverte de 15 kilos de terre grasse est nécessaire, mais la lance haute pression est le pire ennemi des joints toriques. \n- **Conservez toujours 40 cm de distance** entre la buse et les zones sensibles : roulements de roues, joints spy de fourche, biellettes de suspension, chaîne à joints toriques et radiateurs.\n- Utilisez un bouchon d'échappement hermétique et un cache de lavage de boîte à air pour proscrire toute pénétration d'humidité dans le cylindre.\n\n### Étape 2 : Le séchage et la protection anti-corrosion\nL'air comprimé permet d'expulser l'eau stagnante nichée derrière l'allumage, sous le réservoir et au niveau des connecteurs électriques. Appliquez immédiatement un spray protecteur déperlant sur les parties métalliques brutes et l'échappement.\n\n### Étape 3 : Le filtre à air, véritable poumon du moteur\nUne seule particule de silice microscopique aspirée à travers une mousse mal huilée peut détruire le traitement nikasil d'un cylindre en quelques heures.\n- Déposez la mousse sans faire tomber de débris dans le manchon d'admission.\n- Nettoyez au dégraissant biodégradable spécifique, rincez à l'eau tiède sans tordre la mousse excessivement pour éviter de déchirer les alvéoles.\n- Après séchage complet, imprégnez avec une huile de filtre racing haute viscosité (comme la Motorex ou la Twin Air Bio) et graissez le plan de joint avec de la graisse épaisse étanche.\n\n### Étape 4 : Nettoyage et graissage de la chaîne de transmission\nFrottez les maillons à l'aide d'une brosse trois faces et d'un nettoyant chaîne doux. N'utilisez jamais d'essence pure qui durcit et détruit les joints toriques en caoutchouc (X-ring ou O-ring). Graissez ensuite avec un lubrifiant off-road non collant pour éviter que la terre ne forme une pâte abrasive.\n\n### Étape 5 : Purge de l'air des tubes de fourche\nAprès chaque roulage, placez la moto sur un lève-moto afin de délester la roue avant. Ouvrez les vis de purge des bouchons de fourche pour évacuer la surpression d'air accumulée avec l'échauffement. Cela protège vos joints spy contre les fuites précoces.\n\n### Étape 6 : Contrôle visuel des serrages et des niveaux\nVérifiez la tension des rayons en tapotant avec une clé plate (un son clair indique une tension saine, un son sourd signale un rayon desserré), inspectez le niveau de liquide de frein et le serrage des vis de tés de fourche et d'axe de roue.\n\n---\n\n## 2. Entretien spécifique Moteurs 2-Temps (TPI, TBI et Carburateur)\n\nLes moteurs 2-temps modernes (KTM EXC, Husqvarna TE, Beta RR, Sherco SE, GasGas EC) offrent un rapport poids/puissance imbattable mais réclament une attention soutenue sur le haut moteur et la carburation.\n\n### Fréquence des vidanges de boîte de vitesses\nMême si le moteur est lubrifié par le mélange ou l'injection d'huile séparée, la boîte de vitesses et l'embrayage baignent dans une huile soumise à d'énormes contraintes thermiques lors des franchissements lents :\n- **Toutes les 15 à 20 heures** en usage loisir classique.\n- **Toutes les 10 à 12 heures** en conditions extrêmes de boue ou de sable.\n- Privilégiez une huile spécifique pour boîte moto 2T supportant le cisaillement des disques d'embrayage (viscosité 10W40 ou 10W50).\n\n### Remplacement du piston et de la segmentation\nLe piston d'un moteur 2-temps frotte directement contre la lumière d'échappement. Les jeux s'accroissent avec le temps :\n- **125 cc / 150 cc** : Remplacement du piston toutes les 35 à 45 heures.\n- **250 cc / 300 cc** : Remplacement du piston toutes les 70 à 90 heures selon le niveau d'usure et la mesure au micromètre.\nÀ l'atelier Ride Factory Mons, nous mesurons toujours l'ovalisation et l'usure du cylindre au comparateur d'alésage à trois touches avant d'installer la cote de piston adéquate (cote A, B ou C).\n\n### Entretien de la valve d'échappement\nLes résidus d'huile imbrûlée calaminent les clapets et guillotine de valve. Un nettoyage complet au bac à ultrasons toutes les 40 heures garantit une montée en régime franche et supprime les à-coups à mi-régime.\n\n---\n\n## 3. Entretien spécifique Moteurs 4-Temps (250F, 350F, 450F, 500F)\n\nUn moteur 4-temps moderne prend plus de 11 000 tours/minute avec un volume d'huile souvent inférieur à 1 litre. La moindre défaillance de lubrification est fatale.\n\n### La vidange moteur et remplacement du filtre à huile\n- **Intervalle d'atelier** : Toutes les **15 heures** maximum.\n- Utilisez une huile 100% synthèse 10W50 ou 10W60 répondant à la norme JASO MA2 pour éviter tout patinage d'embrayage.\n- Nettoyez systématiquement les deux crépines d'aspiration magnétiques (qui piègent la limaille métallique) et remplacez la cartouche filtrante en papier à chaque vidange.\n\n### Contrôle du jeu aux soupapes\nLes soupapes en titane martèlent les sièges de soupape à chaque cycle :\n- **Contrôle au jeu de cales toutes les 30 à 40 heures**.\n- *Symptôme d'alerte* : Si votre moto commence à démarrer difficilement à froid au démarreur électrique ou au kick, c'est le signe précurseur que vos soupapes d'admission n'ont plus de jeu et restent entrouvertes.\n- Un pastillage d'admission ou d'échappement doit être effectué d'urgence à l'atelier avant que la soupape ne brûle.\n\n---\n\n## 4. Tableau Récapitulatif des Intervalles de Maintenance\n\n| Organe Mécanique | Opération à Réaliser | Fréquence Recommandée |\n| :--- | :--- | :--- |\n| **Filtre à air** | Nettoyage, séchage, huilage | Après chaque sortie poussiéreuse ou boueuse |\n| **Purge d'air de fourche** | Dégazage par les vis supérieures | Après chaque session |\n| **Chaîne de transmission** | Nettoyage et lubrification ciblée | Après chaque lavage |\n| **Huile de boîte (2T)** | Vidange complète | Toutes les 15 heures |\n| **Huile moteur + filtre (4T)** | Vidange et changement filtre | Toutes les 15 heures |\n| **Piston 125 cc 2T** | Remplacement et rodage | Toutes les 35 à 45 heures |\n| **Piston 250 / 300 cc 2T** | Contrôle ou remplacement | Toutes les 70 à 90 heures |\n| **Jeu aux soupapes (4T)** | Contrôle et pastillage | Toutes les 30 à 40 heures |\n| **Liquide de frein (AV/AR)** | Purge complète haute température | 2 fois par saison |\n| **Huile de fourche & joints** | Vidange hydraulique & reconditionnement | Toutes les 40 à 50 heures |\n| **Biellettes & bras oscillant** | Démontage, nettoyage, regraissage | Toutes les 40 heures |\n\n---\n\n## Confiez votre machine aux spécialistes de l'atelier Ride Factory à Mons\n\nQue vous rouliez en loisir le week-end ou que vous disputiez le championnat de Belgique d'enduro, l'atelier **Ride Factory** (Petite Rue des Prés 1, Petite Rue des Prés 1, 7000 Mons) met son expertise de pointe au service de votre moto. Nous disposons des outils constructeurs, des comparateurs de métrologie, des pièces détachées d'origine et des consommables racing pour assurer à votre monture une fiabilité sans compromis. Prenez rendez-vous directement en ligne ou passez nous rencontrer à l'atelier !\n"
+    summary:
+      "Une moto d'enduro s'entretient en heures moteur, pas en kilomètres. Routine d'après-sortie, filtre à air, vidanges, haut moteur 2T et soupapes 4T : voici comment structurer l'entretien sans rien laisser au hasard.",
+    content: `
+## Pourquoi l'enduro demande une autre logique d'entretien
+
+Une moto de route s'entretient au kilométrage. Une moto d'enduro, elle, se juge aux heures moteur et aux conditions de roulage. Une heure dans une ornière d'argile, embrayage sollicité et moteur chaud, use bien plus qu'une heure sur un chemin sec. Le sol belge, souvent gras et humide une bonne partie de l'année, accentue encore cette usure.
+
+La règle de base est simple : **le manuel d'utilisation et d'atelier de votre moto fait foi**. Les constructeurs publient des intervalles précis par modèle, et ils diffèrent d'une marque, d'une cylindrée et parfois d'un millésime à l'autre. Ce guide vous aide à organiser cet entretien, pas à remplacer le manuel.
+
+## La routine d'après-sortie
+
+C'est la partie la plus rentable de l'entretien : elle ne coûte presque rien et conditionne la durée de vie des roulements, joints et filtres.
+
+### Un lavage qui ne fait pas de dégâts
+
+- Bouchez la sortie d'échappement et protégez l'entrée de la boîte à air avant de laver.
+- Gardez la lance haute pression à distance des roulements de roue, des joints spi de fourche, de la biellette, du pivot de bras oscillant, de la chaîne et des connecteurs électriques.
+- Préférez un jet doux et une brosse sur ces zones : la haute pression pousse l'eau et la boue derrière les joints.
+
+### Séchage et protection
+
+Soufflez l'eau des zones où elle stagne (sous le réservoir, autour des connecteurs, derrière les caches), puis protégez les parties métalliques brutes avec un produit adapté. Évitez d'en mettre sur les disques et les plaquettes de frein.
+
+### Le filtre à air
+
+Le filtre est la seule barrière entre la poussière et l'intérieur du moteur. Une mousse sale, mal huilée ou mal positionnée laisse passer des particules qui usent rapidement piston, segments et cylindre.
+
+- Déposez le filtre sans laisser tomber de saleté dans le conduit d'admission (un cache de protection est utile).
+- Nettoyez avec un produit prévu pour les filtres mousse, rincez sans tordre la mousse.
+- Laissez sécher complètement, huilez uniformément avec une huile pour filtre, puis contrôlez le bon placement et l'étanchéité du plan de joint au remontage.
+- Jetez un œil à l'intérieur du conduit côté moteur : des traces de poussière indiquent un problème d'étanchéité.
+
+### La chaîne
+
+Nettoyez avec un produit compatible avec les joints toriques (pas de solvant agressif), séchez, puis lubrifiez. Profitez-en pour contrôler la tension et l'état des pignons. Le sujet est détaillé dans notre article sur [la transmission, le freinage et les biellettes après la boue](/blog/transmission-freinage-biellettes-points-critiques-usure-sortie-boueuse).
+
+### Le tour de contrôle
+
+- Rayons : un rayon qui sonne différemment des autres mérite une vérification.
+- Serrages visibles : axes de roue, tés de fourche, guidon, étriers, repose-pieds.
+- Niveau et aspect du liquide de frein, état des plaquettes.
+- Fuites éventuelles : joints spi de fourche, amortisseur, durites, carter.
+- Sur les fourches qui le prévoient, purgez l'air des tubes à froid, roue avant délestée, selon la procédure du constructeur.
+
+## Le moteur 2 temps
+
+Les 2 temps d'enduro actuels, à carburateur ou à injection, sont légers et simples, mais leur haut moteur s'use plus vite que celui d'un 4 temps.
+
+### L'huile de boîte
+
+Sur un 2 temps, le moteur est lubrifié par le mélange ou l'injection d'huile, mais la boîte et l'embrayage disposent de leur propre huile. Elle travaille dur dans les passages lents et techniques. Respectez l'intervalle du constructeur et raccourcissez-le si vous roulez souvent dans la boue, le sable ou en franchissement, avec l'huile de la spécification indiquée dans le manuel.
+
+### Piston, segments et cylindre
+
+Le piston d'un 2 temps a une durée de vie qui dépend énormément de la cylindrée, du pilotage, de la qualité de filtration et du réglage de carburation. Les constructeurs indiquent des intervalles de contrôle et de remplacement : suivez-les. Un contrôle au bon moment (mesure du jeu piston-cylindre, état des segments et de la jupe) permet souvent d'éviter une casse qui endommage aussi le cylindre et le bas moteur.
+
+### La valve d'échappement
+
+La calamine finit par freiner la valve d'échappement, ce qui se traduit par un moteur creux ou paresseux à certains régimes. Un démontage et un nettoyage réguliers, selon les préconisations du constructeur, entretiennent le caractère du moteur.
+
+## Le moteur 4 temps
+
+Un 4 temps d'enduro tourne haut avec une quantité d'huile limitée. La qualité de lubrification est donc déterminante.
+
+### Vidange et filtre à huile
+
+- Respectez l'intervalle constructeur, et raccourcissez-le en usage intensif ou en compétition.
+- Utilisez une huile qui correspond à la viscosité et à la norme indiquées dans le manuel (pour les embrayages à bain d'huile, la norme JASO MA ou MA2 est généralement exigée).
+- Nettoyez les crépines et changez le filtre à chaque vidange si le manuel le prévoit. Observez ce que vous récupérez : de la limaille ou des fragments sont un signal d'alerte.
+
+### Le jeu aux soupapes
+
+Avec les heures, le jeu aux soupapes diminue généralement, surtout à l'admission. Un démarrage à chaud de plus en plus difficile ou un ralenti instable peuvent en être le signe. Le contrôle se fait moteur froid, au jeu de cales, à l'intervalle prévu par le constructeur. Un jeu hors tolérance doit être corrigé rapidement : une soupape qui ne se ferme plus correctement peut s'abîmer.
+
+## Les organes à ne pas oublier
+
+- Liquide de frein : il absorbe l'humidité avec le temps. Remplacez-le selon le manuel, plus souvent en usage intensif.
+- Liquide de refroidissement : contrôlez le niveau et l'état, remplacez selon l'intervalle prévu.
+- Fourche et amortisseur : les vidanges et changements de joints ont leurs propres intervalles en heures.
+- Biellette et pivot de bras oscillant : un démontage et un regraissage réguliers évitent le grippage des roulements.
+
+## Tenir un carnet d'heures
+
+Le meilleur outil d'entretien reste un simple carnet : date, heures moteur, opérations réalisées, pièces remplacées, observations. Il permet d'anticiper les échéances et valorise la moto à la revente.
+
+## En résumé
+
+Une moto d'enduro fiable est une moto suivie : routine d'après-sortie systématique, filtre à air soigné, vidanges et contrôles moteur aux intervalles du constructeur, et un carnet à jour. Si vous préférez confier les révisions ou faire contrôler un point précis, l'atelier peut prendre le relais pour [l'entretien courant](/services/entretien) comme pour [une réfection moteur](/services/refection-moteur). Pour en parler, [contactez-nous](/contact).
+`,
   },
   {
-    "id": "art-02",
-    "slug": "guide-complet-bib-mousse-enduro-avantages-montage-pression-duree-vie",
-    "title": "Bib Mousse vs Chambre à Air : Le Guide Définitif pour l'Enduro et le Hard Enduro",
-    "metaTitle": "Bib Mousse Moto Enduro à Mons | Avantages, Montage & Prix Belgique",
-    "metaDescription": "Tout savoir sur le Bib Mousse moto tout-terrain : fini les crevaisons en enduro. Équivalences de pression, durée de vie, lubrification et montage à l'atelier Ride Factory Mons.",
-    "category": "Pneumatiques",
-    "readTime": "12 min de lecture",
-    "publishedDate": "08 Février 2026",
-    "author": "Atelier Ride Factory Mons",
-    "keywords": [
-      "bib mousse enduro Mons",
-      "montage bib mousse Belgique",
-      "pression bib mousse Michelin",
-      "chambre renforcée vs bib mousse",
-      "atelier pneu moto Mons",
-      "gel bib mousse silicone",
-      "crevaison moto enduro Hainaut",
-      "garage moto Mons"
+    id: 'art-02',
+    slug: 'guide-complet-bib-mousse-enduro-avantages-montage-pression-duree-vie',
+    title: 'Bib mousse ou chambre à air en enduro : avantages, limites et entretien',
+    metaTitle: 'Bib mousse enduro : avantages, montage et entretien',
+    metaDescription:
+      "Bib mousse ou chambre à air en enduro ? Fonctionnement, avantages, limites, montage, signes d'usure et précautions pour faire le bon choix selon votre pratique.",
+    category: 'Pneumatiques',
+    readTime: '6 min de lecture',
+    publishedDate: '08 Février 2026',
+    author: 'Atelier Ride Factory Mons',
+    keywords: [
+      'bib mousse enduro',
+      'mousse anti crevaison moto',
+      'bib mousse ou chambre à air',
+      'montage bib mousse',
+      'pneu enduro',
+      'hard enduro pneu',
     ],
-    "summary": "La crevaison en pleine forêt ou au fond d'un pierrier est le cauchemar de tout enduriste. Le Bib Mousse élimine définitivement ce risque, mais exige une méthode de montage et un entretien rigoureux. Guide technique complet rédigé par nos monteurs spécialisés à Mons.",
-    "content": "\n## Introduction : Zéro crevaison, zéro compromis\n\nIl n'y a rien de plus frustrant que de devoir écourter une journée d'enduro après seulement 45 minutes de roulage à cause d'une crevaison par pincement au fond d'un pierrier humide. Changer une chambre à air dans la boue avec des démontes-pneus de poche relève du calvaire.\n\nMis au point à l'origine par Michelin pour les rallyes raids africains comme le Paris-Dakar, le **Bib Mousse** est un anneau en mousse cellulaire expansée à base de polymères butyle qui remplace intégralement la chambre à air. À l'intérieur, des millions de micro-alvéoles fermées sont gorgées d'un gaz inerte sous pression.\n\nChez **Ride Factory**, atelier moto à Mons (Petite Rue des Prés 1, 7000 Mons, atelier de révision moto), le montage de bib mousse fait partie de notre quotidien. C'est l'investissement le plus rentable pour rouler l'esprit libre.\n\n---\n\n## 1. Pourquoi passer au Bib Mousse ? Les 4 avantages majeurs\n\n### 1. L'élimination totale du risque de crevaison\nAvec un Bib Mousse, les notions de crevaison par perforation (clous, épines, silex acérés) ou par pincement (talonnage violent contre une racine ou une roche) cessent purement et simplement d'exister. Même si votre pneu est entaillé sur deux centimètres par une arête de schiste dans les Ardennes, vous continuez à rouler à plein régime sans perte de maintien.\n\n### 2. Une motricité et une déformation inégalées\nUn pneu monté avec une mousse épouse les irrégularités du relief de manière beaucoup plus progressive qu'un pneu sous pression pneumatique classique. L'absence d'effet ressort sec procure un grip phénoménal dans les montées de terre grasse et sur les dalles glissantes.\n\n### 3. La protection de vos cercles de jantes\nLa densité de la mousse absorbe une grande partie de l'énergie cinétique lors des chocs frontaux violents. Vos cercles de jantes Excel ou DID sont préservés des méplats et des déformations coûteuses.\n\n### 4. La tranquillité mentale en liaison et en spéciale\nPlus besoin d'embarquer une sacoche banane de 5 kilos remplie de chambres à air de secours renforcées, de pompes manuelles, de cartouches de CO2 et de rustines. Vous partez rouler l'esprit à 100% concentré sur votre pilotage.\n\n---\n\n## 2. Les équivalences de pression et le choix de la dureté\n\nContrairement à une chambre à air dont la pression s'ajuste au manomètre en 10 secondes, le Bib Mousse offre une fermeté prédéterminée qui évolue tout au long de sa vie.\n\n### Pression apparente neuve vs rodée\n- **Mousse standard neuve** (ex : Michelin M14 arrière ou M15 avant) : procure une fermeté équivalente à **0.9 bar à 1.0 bar**. C'est le réglage idéal pour le cross-country rapide et l'enduro classique.\n- **Après 15 à 20 heures de roulage** : la mousse se rode, les micro-alvéoles s'assouplissent et la sensation équivaut à environ **0.7 bar à 0.8 bar**. C'est la plage de rendement optimal pour la majorité des pilotes belges.\n- **Mousse Hard Enduro / Soft** (ex : Michelin M14S, mousse Mitas Gummy, ou Waycom Soft) : conçue pour délivrer dès le départ une sensation de **0.4 à 0.6 bar**. Idéale pour envelopper les pierres et offrir une surface de contact gigantesque.\n\n---\n\n## 3. Le secret absolu de longévité : Le Gel Silicone Spécifique\n\nPourquoi certains pilotes détruisent-ils un bib mousse en trois mois alors que d'autres le conservent plus de deux saisons ? **La réponse tient en un mot : la lubrification**.\n\nLorsqu'un pneu tourne à haute vitesse ou se déforme sur les obstacles, le frottement continu entre la carcasse intérieure en caoutchouc du pneu et la surface de la mousse génère une chaleur frictionnelle considérable. Sans lubrifiant adéquat, la température interne dépasse les 80°C : la mousse cuit, se déstructure, s'effrite en poussière grise et rétrécit.\n\n### Les règles d'or de l'atelier Ride Factory :\n1. **Utiliser exclusivement du gel silicone pour mousse** (tube fourni avec la mousse ou graisse silicone haute température).\n2. **Proscrire absolument les graisses mécaniques à base de pétrole** (graisse universelle, graisse lithium, huile moteur, WD-40). Les solvants pétroliers attaquent chimiquement les polymères de la mousse et la font fondre instantanément.\n3. **Appliquer généreusement le gel** : badigeonnez l'intérieur complet du pneu et la totalité de la surface extérieure de la mousse à l'aide d'un pinceau propre avant l'assemblage.\n4. **Regraisser toutes les 30 à 40 heures de roulage** : démontez le pneu pour réinjecter une dose de gel silicone neuf. Ce geste simple double la durée de vie de votre équipement.\n\n---\n\n## 4. Pourquoi confier le montage à un atelier spécialisé à Mons ?\n\nMonter un Bib Mousse neuf, particulièrement dans un pneu arrière de dimension 140/80-18 doté d'une carcasse renforcée rigide, est une épreuve physique redoutable. Avec de simples démontes-pneus au sol, vous risquez :\n- De plier vos démontes-pneus ou d'abîmer le talon d'étanchéité du pneu.\n- De rayer profondément ou de voiler votre cercle de jante en aluminium.\n- De pincer la mousse ou de coincer le gripster (verrou de pneu).\n\nÀ l'atelier **Ride Factory** à Mons :\n- Nous disposons de démonte-pneus professionnels à crémaillère démultipliée et de leviers ergonomiques spécifiques.\n- Le montage d'un train complet de bib mousse prend **moins de 20 minutes** à nos mécaniciens qualifiés.\n- Nous positionnons parfaitement le gripster au bon couple de serrage pour éviter tout déjantage et équilibrons le montage.\n\nPassez nous rendre visite à l'atelier Petite Rue des Prés 1 (Petite Rue des Prés 1, 7000 Mons) à Mons pour équiper votre moto avec les meilleurs Bib Mousses du marché !\n"
+    summary:
+      "Le bib mousse supprime le risque de crevaison mais change le comportement du pneu et demande un montage soigné. Fonctionnement, avantages, limites et entretien pour décider en connaissance de cause.",
+    content: `
+## Le problème que le bib mousse résout
+
+En enduro, la crevaison ne prévient pas : un pincement sur une racine, un silex, une marche mal négociée, et la journée se termine à pousser ou à démonter une roue dans la boue. Le bib mousse est une réponse à ce problème : un anneau en mousse à cellules fermées qui remplace la chambre à air. Il n'y a plus d'air à perdre, donc plus de crevaison au sens classique.
+
+Ce n'est pas pour autant une solution universelle. Comme toujours en tout-terrain, c'est un compromis à évaluer selon votre pratique.
+
+## Comment fonctionne un bib mousse
+
+La mousse est légèrement surdimensionnée par rapport au volume intérieur du pneu. Une fois montée, elle est comprimée et donne au pneu une « pression » équivalente, qui dépend du modèle de mousse, de sa dimension, de son usure et de la température. Il n'y a ni valve ni réglage : la seule façon de modifier ce comportement est de choisir une mousse adaptée (certains fabricants proposent des densités ou dimensions différentes).
+
+## Les avantages
+
+### Plus de crevaison
+
+C'est l'argument principal. Une entaille ou une perforation de la carcasse n'entraîne pas de perte de maintien immédiate. Pour une course, une randonnée longue ou une sortie loin de tout, c'est une vraie tranquillité.
+
+### Un pneu qui travaille à basse pression équivalente
+
+Une mousse bien choisie permet au pneu de s'écraser et d'épouser les obstacles comme à basse pression, sans risque de pincement. En terrain cassant, racines et pierres, beaucoup de pilotes y trouvent de la motricité.
+
+### Plus de réglage de pression à oublier
+
+Pas de manomètre à sortir avant chaque sortie, pas de pression qui chute en cours de journée.
+
+## Les limites à connaître
+
+### Un comportement qui évolue
+
+La mousse se tasse avec l'usage et la chaleur. Le pneu devient progressivement plus souple, ce qui peut gêner la précision de l'avant ou provoquer un roulis du pneu sur la jante en appui. Une mousse fatiguée se remplace.
+
+### Sensibilité à la chaleur et à la vitesse
+
+La mousse chauffe sous l'effet de la déformation. Les longues portions roulantes à vitesse soutenue, sur route ou piste rapide, la font vieillir plus vite et peuvent la dégrader. Les fabricants indiquent des limites d'usage : consultez la documentation de la mousse que vous utilisez. C'est l'une des raisons pour lesquelles le bib mousse est surtout pensé pour l'enduro et pas pour un trail qui avale beaucoup de bitume.
+
+### Poids et montage
+
+Une roue équipée d'une mousse est généralement plus lourde qu'avec une chambre classique. Le montage demande aussi de l'outillage et de la méthode : il est nettement plus physique qu'un remplacement de chambre.
+
+### Homologation et usage routier
+
+Selon la réglementation et l'usage (route ouverte, compétition), la question de l'homologation peut se poser. Renseignez-vous auprès de votre fédération ou des autorités compétentes si vous roulez sur la voie publique.
+
+## Le montage : les points qui comptent
+
+Monter un bib mousse correctement fait une vraie différence sur sa durée de vie et sur le comportement du pneu.
+
+- Choisir la mousse qui correspond exactement à la dimension du pneu.
+- Utiliser le lubrifiant préconisé par le fabricant de la mousse, en quantité suffisante. Il réduit la friction et la chaleur entre mousse et pneu.
+- Ne pas utiliser de produits gras ou de solvants non prévus, qui peuvent attaquer la mousse.
+- Vérifier l'état de la jante et du fond de jante, et le serrage du bloque-pneu s'il y en a un.
+- Contrôler que le talon du pneu est bien en place de chaque côté et que la roue tourne rond.
+
+Un équipement adapté (outil de mise en place, démonte-pneus, éventuellement un banc) rend l'opération plus propre et limite le risque d'abîmer la mousse ou le talon.
+
+## Vivre avec un bib mousse
+
+### Contrôles réguliers
+
+- Faites tourner la roue et observez : un faux-rond ou une déformation peut signaler une mousse abîmée.
+- Pressez le pneu à la main et comparez avec vos sensations habituelles : un pneu nettement plus mou indique une mousse tassée.
+- À chaque démontage, inspectez la mousse : fissures, zones écrasées, aspect « cuit » ou collant sont des signes de fin de vie.
+- Relubrifiez au démontage-remontage, selon les recommandations du fabricant.
+
+### Durée de vie
+
+Elle varie beaucoup selon la vitesse moyenne, la température, le poids du pilote et la manière de rouler. Il n'existe pas de chiffre valable pour tout le monde : c'est l'observation et le ressenti qui guident le remplacement.
+
+## Bib mousse, chambre renforcée ou système alternatif ?
+
+D'autres solutions existent entre la chambre standard et la mousse : chambres renforcées, inserts ou systèmes spécifiques. Pour choisir, posez-vous quelques questions :
+
+- Roulez-vous surtout en terrain cassant et lent, ou sur des pistes rapides ?
+- Faites-vous des liaisons sur route, et sur quelle distance ?
+- Quelle est la conséquence d'une crevaison pour vous : un arrêt agaçant, ou l'abandon d'une course ?
+- Êtes-vous prêt à accepter le poids et l'entretien supplémentaires ?
+
+Le type de pneu compte autant que ce qu'il y a dedans. Notre guide sur [le choix des pneus tout-terrain selon le terrain](/blog/pneumatiques-moto-tout-terrain-choisir-gommes-dimensions-sol-belge) complète ce sujet.
+
+## En résumé
+
+Le bib mousse est une excellente solution pour l'enduro en terrain difficile, à condition d'en accepter les contraintes : montage soigné, sensibilité à la vitesse et à la chaleur, comportement qui évolue avec l'usure. Si vous hésitez ou souhaitez le faire monter, l'atelier s'occupe du [montage de pneus et de bib mousse](/services/pneus-bib-mousse). Pour un conseil adapté à votre moto, [contactez-nous](/contact).
+`,
   },
   {
-    "id": "art-03",
-    "slug": "preparer-sa-moto-trail-maxi-trail-voyage-aventure-tet-trans-euro-trail",
-    "title": "Préparer sa Moto Trail et Maxi-Trail pour l'Aventure et le TET (Trans Euro Trail)",
-    "metaTitle": "Préparation Moto Trail & TET à Mons | Crashbars, Sabots, Suspensions Belgique",
-    "metaDescription": "Comment préparer sa KTM 890, Tenere 700 ou BMW GS pour le Trans Euro Trail ? Protections, suspensions, pneus mixtes et équipement chez Ride Factory Mons.",
-    "category": "Trail & Adventure",
-    "readTime": "11 min de lecture",
-    "publishedDate": "02 Février 2026",
-    "author": "Atelier Ride Factory Mons",
-    "keywords": [
-      "préparation moto trail Mons",
-      "Trans Euro Trail Belgique TET",
-      "Yamaha Tenere 700 préparation Mons",
-      "KTM 890 Adventure garage Hainaut",
-      "accessoires trail BMW GS Mons",
-      "suspensions maxi trail Belgique",
-      "garage moto Mons"
+    id: 'art-03',
+    slug: 'preparer-sa-moto-trail-maxi-trail-voyage-aventure-tet-trans-euro-trail',
+    title: 'Préparer son trail ou maxi-trail pour le voyage et le TET',
+    metaTitle: 'Préparer son trail pour le voyage et le TET',
+    metaDescription:
+      "Protections, pneus, révision, bagagerie, outillage : les étapes pour préparer un trail ou maxi-trail avant un voyage aventure ou un tronçon du Trans Euro Trail.",
+    category: 'Trail & Adventure',
+    readTime: '6 min de lecture',
+    publishedDate: '02 Février 2026',
+    author: 'Atelier Ride Factory Mons',
+    keywords: [
+      'préparation moto trail voyage',
+      'Trans Euro Trail préparation',
+      'maxi trail tout-terrain',
+      'protection moto trail',
+      'pneus trail aventure',
+      'voyage moto adventure',
     ],
-    "summary": "Le Trans Euro Trail et les voyages off-road au long cours exigent une monture parée à toute éventualité. Protections vitales, ergonomie debout, bagagerie tout-terrain et calibrage de suspensions : voici le guide de préparation ultime.",
-    "content": "\n## Introduction : L'essor phénoménal du voyage tout-terrain\n\nLe monde de la moto vit une révolution passionnante. Lassés de la circulation dense et des radars sur le bitume, de plus en plus de motards se tournent vers le trail et le maxi-trail pour redécouvrir la liberté originelle du deux-roues. Des pistes forestières du **Trans Euro Trail (TET)** en Belgique et en France jusqu'aux pistes d'altitude des Alpes et aux déserts de poussière de la péninsule ibérique, le champ d'exploration est infini.\n\nCependant, emmener une machine pesant entre 185 et 240 kilos sur des pistes caillouteuses et des ornières profondes ne s'improvise pas. Une chute anodine à 15 km/h sur un rocher peut percer un carter d'huile en aluminium ou casser un levier de commande, transformant un périple de rêve en rapatriement d'urgence.\n\nÀ l'atelier **Ride Factory** à Mons (Petite Rue des Prés 1, 7000 Mons, atelier mécanique tout-terrain), nous accompagnons les aventuriers dans la préparation complète de leurs trails : **Yamaha Ténéré 700, KTM 790/890/1290 Adventure, Husqvarna Norden 901, Honda Africa Twin 1100, Aprilia Tuareg 660 et BMW R1250/1300 GS**.\n\n---\n\n## 1. La trilogie des protections indispensables\n\nAvant d'investir dans le confort ou l'esthétique, votre priorité absolue doit être de rendre votre machine **invulnérable aux chocs verticaux et latéraux**.\n\n### 1. Le sabot moteur renforcé haute résistance\nLe sabot d'origine en plastique fin ou en tôle d'aluminium de 1.5 mm équipant la plupart des motos neuves ne résiste pas à l'impact direct contre un rocher ou une souche cachée dans les hautes herbes.\n- **Recommandation atelier** : Installez un sabot en aluminium soudé de 4 à 5 mm d'épaisseur avec fixations sur silentblocs, ou un sabot en PEHD (polyéthylène haute densité) de 8 mm. Le PEHD présente l'avantage unique de glisser sur les obstacles sans déformation permanente et d'étouffer les résonances métalliques du moteur.\n- Le sabot doit protéger non seulement le carter inférieur, mais également les coudes d'échappement et la pompe à eau.\n\n### 2. Les barres de protection (Crashbars) et protections de carters\nEn cas de perte d'équilibre dans un dévers, le flanc de la moto heurte le sol.\n- Des crashbars tubulaires en acier haute résistance protègent le radiateur d'eau et les réservoirs latéraux (particulièrement exposés sur les KTM 890).\n- Complétez par des protections de carter d'allumage et d'embrayage collées en carbone-kevlar ou en aluminium usiné CNC pour parer le coup de sélecteur en cas de choc.\n\n### 3. Les protège-mains à armature fermée en aluminium\nLes protège-mains d'origine en simple plastique souple ne protègent que du vent. À la moindre chute, le plastique plie et le levier d'embrayage ou de frein avant se brise net.\n- Optez pour des modèles à arceau plein en aluminium rigide (type Barkbusters ou Acerbis Rally Pro) ancrés au guidon et à l'embout de poignée. Ils sauvent vos leviers et préservent vos doigts des projections de branches.\n\n---\n\n## 2. Ergonomie : Passer 8 heures debout sans épuisement\n\nSur une piste tout-terrain, **90% du pilotage s'effectue debout sur les repose-pieds** pour abaisser le centre de gravité et laisser la moto osciller sous soi.\n\n- **Repose-pieds larges et crantés** : Les repose-pieds d'origine étroits et garnis de caoutchouc glissent dès qu'ils sont mouillés. Installez des repose-pieds tout-terrain en inox ou titane élargis à 55 mm pour offrir un appui franc et reposer la voûte plantaire.\n- **Pontets de rehausse de guidon** : Rehausser le guidon de 20 à 30 mm permet de conserver un dos droit et des bras légèrement fléchis en position debout, sans s'avachir sur la moto.\n- **Réglage des leviers vers le bas** : Inclinez vos leviers de frein et d'embrayage d'environ 20 à 30 degrés vers le bas pour que vos poignets restent dans le prolongement de vos avant-bras lorsque vous êtes debout.\n\n---\n\n## 3. L'optimisation des suspensions : Supporter le poids sans talonner\n\nUne moto de trail est tarée en usine pour un pilote moyen sans bagages. Ajoutez 25 kilos de bagagerie, une trousse à outils, 5 litres d'eau et du matériel de bivouac, et l'amortisseur arrière s'affaisse immédiatement dans sa course.\n\n- **Ressorts adaptés** : À l'atelier Ride Factory, nous mesurons le SAG statique et dynamique de votre moto chargée et remplaçons le ressort d'amortisseur par un tarage supérieur (gain de 5 à 15 N/mm) pour conserver l'assiette géométrique d'origine.\n- **Vidange et clapeterie** : Nous remplaçons l'huile d'origine par des fluides de synthèse racing à haute résistance thermique pour éviter que l'amortisseur ne devienne une pompe à vélo après 40 minutes de piste ondulée.\n\n---\n\n## 4. Bagagerie : Le choix stratégique du semi-rigide (Soft Luggage)\n\nSur la route, les valises rigides en aluminium sont pratiques et sécurisées par serrure. **En tout-terrain, elles sont un danger potentiel** :\n- En cas de perte de contrôle à basse vitesse avec le pied au sol, le coin inférieur d'une valise alu peut coincer et briser le tibia ou la cheville du pilote.\n- Lors des chutes répétées, les valises alu se tordent, perdent leur étanchéité à la poussière et arrachent leurs supports tubulaires.\n- **Privilégiez les sacoches semi-rigides étanches (soft luggage)** type Mosko Moto, Enduristan ou Kriega : légères, flexibles, incassables et parfaitement étanches à la boue et aux gués d'eau.\n\n---\n\n## 5. Le choix des pneumatiques pour le TET belge et européen\n\nQuel train de pneus choisir pour 50% de route asphaltée et 50% de pistes variées ?\n- **Option Polyvalence 50/50** : *Pirelli Scorpion Rally STR* ou *Continental TKC80*. Excellent comportement sur le bitume sec et mouillé, très correct sur pistes roulantes et graviers.\n- **Option Off-Road Majoritaire 80/20** : *Motoz Tractionator RallZ* ou *Dunlop D908RR*. Crampons très profonds, carcasse ultra-rigide anti-crevaison, motricité phénoménale dans les ornières boueuses belges.\n\nPassez à l'atelier **Ride Factory** à Mons (Petite Rue des Prés 1, 7000 Mons, atelier de révision moto) pour étudier ensemble la préparation sur-mesure de votre moto d'aventure avant votre prochaine expédition !\n"
+    summary:
+      "Un voyage en trail ou un tronçon du TET se prépare bien avant le départ : protections, pneus, révision, charge et outillage. Une méthode pour partir avec une moto fiable et réparable.",
+    content: `
+## Un trail chargé n'est plus la même moto
+
+Sur une piste, un trail ou un maxi-trail chargé de bagages encaisse des contraintes que l'on ne rencontre pas sur route : chocs sous le moteur, chutes à basse vitesse, vibrations répétées, poussière, eau. Le Trans Euro Trail (TET), avec ses tronçons de pistes et de chemins à travers l'Europe, en est un bon exemple : il alterne liaisons routières et passages franchement tout-terrain.
+
+La préparation repose sur une idée simple : **partir avec une moto en bon état, protégée là où elle est vulnérable, et réparable sur place**.
+
+## Étape 1 : une révision complète avant de partir
+
+Avant d'investir dans les accessoires, faites le point sur l'état réel de la moto. Une pièce usée à 80 % à la maison finira souvent son usure au pire moment.
+
+- Entretien à jour selon le carnet constructeur, en tenant compte de l'échéance qui tombera pendant le voyage.
+- Kit chaîne : état des pignons, allongement de la chaîne, tension.
+- Freins : épaisseur des plaquettes, état des disques, âge du liquide.
+- Roulements de roue et de direction, jeu au bras oscillant.
+- Suspensions : fuites aux joints spi, état de l'amortisseur.
+- Faisceau électrique : connecteurs, état de la batterie et de la charge.
+- Filtre à air : propre et en bon état, avec un filtre de rechange si la route est poussiéreuse.
+
+Si une révision importante approche, faites-la avant le départ plutôt que de la chercher sur la route.
+
+## Étape 2 : protéger les zones vulnérables
+
+### Sous le moteur
+
+Le carter et les éléments situés sous la moto sont exposés aux pierres et aux marches. Un sabot plus robuste que l'origine est souvent la première modification utile. Vérifiez qu'il laisse l'accès au bouchon de vidange et qu'il ne gêne pas le refroidissement.
+
+### Sur les côtés
+
+Les chutes à l'arrêt ou à très basse vitesse sont fréquentes en tout-terrain avec une moto lourde. Des protections latérales (pare-carters, crash-bars) limitent les dégâts sur le moteur, le radiateur et les carénages.
+
+### Les commandes
+
+- Protège-mains avec armature : ils protègent les leviers lors d'une chute.
+- Leviers pliables ou un levier de rechange dans la trousse.
+- Protection de radiateur et de feu avant selon le modèle.
+
+Chaque protection ajoute du poids. L'objectif est de protéger ce qui immobiliserait la moto, pas d'en faire un char d'assaut.
+
+## Étape 3 : les pneus
+
+Le choix dépend de la proportion route/piste de votre itinéraire. Un pneu très typé tout-terrain sera à l'aise dans la boue mais s'usera plus vite sur l'asphalte ; un pneu mixte durera plus longtemps mais montrera ses limites en terrain gras. Estimez la distance totale et l'usure prévisible : partir avec des pneus à mi-vie sur un long voyage oblige souvent à trouver un remplacement en route.
+
+Sur la pression, la règle est la même partout : **respectez les préconisations du constructeur de la moto et du manufacturier**, en tenant compte de la charge. Certains pilotes abaissent la pression sur les portions tout-terrain pour gagner en motricité ; si vous le faites, faites-le avec prudence, avec un manomètre et un moyen de regonfler, et revenez à la pression adaptée avant de reprendre la route. Notre article sur le choix des pneus tout-terrain, dans la rubrique Pneumatiques, détaille ces compromis.
+
+## Étape 4 : la charge et les suspensions
+
+Un maxi-trail chargé avec un pilote équipé peut approcher ou dépasser la charge maximale indiquée par le constructeur. Vérifiez cette valeur dans le manuel et pesez votre bagagerie.
+
+- Placez le poids le plus bas et le plus près du centre de la moto.
+- Préférez des fixations robustes : une sacoche qui se détache sur la piste peut abîmer la roue ou la chaîne.
+- Ajustez la précharge de l'amortisseur à la charge, selon la procédure du manuel. Une moto trop affaissée de l'arrière perd en direction et en garde au sol.
+
+Les suspensions d'origine de certains trails atteignent leurs limites en tout-terrain chargé. Une révision ou une adaptation peut se justifier : voyez [notre article sur les suspensions tout-terrain](/blog/suspensions-tout-terrain-reglage-vidange-revalving-fourche-amortisseur).
+
+## Étape 5 : l'autonomie et la réparabilité
+
+### L'outillage
+
+Constituez une trousse adaptée aux vis et écrous de votre moto plutôt qu'un kit générique. Testez-la à la maison : démontez une roue, retirez le sabot, accédez au filtre à air avec les seuls outils emportés.
+
+### Les pièces et consommables
+
+- De quoi réparer une crevaison selon votre type de pneus (mèches pour tubeless, chambre et démonte-pneus pour pneus à chambre).
+- Un moyen de regonfler.
+- Fusibles, attaches, ruban adhésif, un peu de fil électrique.
+- Un levier, éventuellement un maillon de chaîne.
+- De l'huile moteur pour un complément.
+
+### La navigation et l'énergie
+
+Si vous dépendez d'un GPS ou d'un téléphone, vérifiez la capacité de la batterie et de l'alternateur de la moto à alimenter les accessoires, et prévoyez une solution de secours pour la navigation.
+
+## Étape 6 : un essai avant le départ
+
+Faites au moins une sortie avec la moto chargée comme pour le voyage. C'est le moment de découvrir une sacoche qui frotte, un réglage de précharge à revoir ou une trousse incomplète.
+
+## Le point sécurité
+
+- Ne dépassez pas la charge maximale autorisée.
+- Contrôlez les serrages après les premiers jours de piste : les vibrations desserrent ce qui a été mal fixé.
+- Roulez à plusieurs sur les tronçons isolés, ou informez quelqu'un de votre itinéraire.
+
+## En résumé
+
+Une bonne préparation de voyage, c'est une moto révisée, protégée aux bons endroits, chaussée pour l'itinéraire, réglée pour sa charge, et que vous savez dépanner. L'atelier peut vous accompagner sur [la préparation voyage et compétition](/services/preparation-voyage-competition) et sur [l'entretien avant le départ](/services/entretien). Pour parler de votre projet, [contactez-nous](/contact).
+`,
   },
   {
-    "id": "art-04",
-    "slug": "suspensions-tout-terrain-reglage-vidange-revalving-fourche-amortisseur",
-    "title": "Suspensions Tout-Terrain : Réglage, Vidange et Revalving Fourche / Amortisseur",
-    "metaTitle": "Préparation Suspension Moto Mons | Vidange WP KYB Showa Belgique",
-    "metaDescription": "Comprendre et régler les suspensions de sa moto tout-terrain à Mons. Vidange d'huile de fourche, revalving clapets, pression d'azote et réglage du SAG.",
-    "category": "Mécanique & Atelier",
-    "readTime": "11 min de lecture",
-    "publishedDate": "26 Janvier 2026",
-    "author": "Atelier Ride Factory Mons",
-    "keywords": [
-      "préparation suspension moto Mons",
-      "vidange fourche moto Belgique",
-      "revalving amortisseur enduro",
-      "réglage SAG suspension moto",
-      "fourche WP XACT KYB Showa",
-      "atelier amortisseur Hainaut",
-      "garage moto Mons"
+    id: 'art-04',
+    slug: 'suspensions-tout-terrain-reglage-vidange-revalving-fourche-amortisseur',
+    title: 'Suspensions tout-terrain : SAG, réglages, entretien et revalving',
+    metaTitle: 'Suspensions tout-terrain : SAG, réglages et entretien',
+    metaDescription:
+      "Mesurer le SAG, régler compression et détente, entretenir fourche et amortisseur, comprendre le revalving : les bases des suspensions en enduro et motocross.",
+    category: 'Mécanique & Atelier',
+    readTime: '6 min de lecture',
+    publishedDate: '26 Janvier 2026',
+    author: 'Atelier Ride Factory Mons',
+    keywords: [
+      'réglage suspension moto enduro',
+      'mesurer SAG moto cross',
+      'vidange fourche moto',
+      'revalving suspension',
+      'entretien amortisseur moto',
+      'réglage compression détente',
     ],
-    "summary": "Le moteur donne la vitesse, mais ce sont les suspensions qui vous permettent de la conserver. Guide exhaustif des réglages de SAG, de la dégradation de l'huile et du travail de revalving sur-mesure en atelier.",
-    "content": "\n## Introduction : La science de la suspension tout-terrain\n\nCombien de pilotes investissent des milliers d'euros dans une ligne d'échappement en titane ou des pièces anodisées tout en roulant avec une fourche dont l'huile n'a pas été vidangée depuis trois ans et un amortisseur dont le tarage ne correspond pas à leur morphologie ?\n\nEn motocross comme en enduro, **90% de la performance et de la sécurité provient du comportement dynamique des suspensions**. Une suspension bien calibrée permet à vos pneus de rester collés au sol, garantit un freinage stable sans plongée excessive et filtre les chocs pour préserver votre énergie physique tout au long de la manche.\n\nÀ l'atelier **Ride Factory** à Mons (atelier moto tout-terrain situé Petite Rue des Prés 1 à Mons, Petite Rue des Prés 1), nous disposons des bancs de reconditionnement, des outils de métrologie et des compétences techniques pour entretenir, préparer et revalver les plus grandes marques de suspensions du marché : **WP (AER, XPLOR, XACT), KYB (Kayaba), Showa, Sachs et Öhlins**.\n\n---\n\n## 1. La base universelle : Le réglage du SAG (Enfoncement statique et dynamique)\n\nAvant de toucher au moindre clic de compression ou de détente, il est impératif de régler l'enfoncement de votre amortisseur arrière. Le SAG conditionne l'assiette complète de la machine.\n\n### Comment mesurer le SAG en 3 étapes :\n1. **Mesure 1 (Course morte maximale)** : Moto placée sur le lève-moto, roue arrière pendante dans le vide. Mesurez la distance au millimètre entre l'axe de roue arrière et un repère fixe sur le garde-boue arrière (par exemple 650 mm). Notez cette valeur $L_1$.\n2. **Mesure 2 (SAG Statique / Course morte moto seule)** : Descendez la moto du lève-moto. Maintenez-la verticale sans personne dessus, comprimez légèrement l'arrière puis laissez-la se stabiliser. Mesurez la même distance $L_2$.\n   - **SAG Statique** = $L_1 - L_2$. La valeur idéale en enduro se situe entre **35 mm et 40 mm** (environ 30 à 35 mm en motocross).\n3. **Mesure 3 (SAG Dynamique / Race SAG avec pilote)** : Le pilote monte sur la moto en tenue complète (bottes, casque, gilet de protection), debout sur les repose-pieds en position d'attaque, pendant qu'un tiers maintient l'équilibre par le guidon. Mesurez la distance $L_3$.\n   - **SAG Dynamique** = $L_1 - L_3$. La valeur idéale en enduro est comprise entre **105 mm et 115 mm** (environ 100 à 105 mm en cross).\n\n### Diagnostic du tarage de votre ressort :\n- Si votre SAG dynamique est bon (110 mm) mais que votre SAG statique est inférieur à 30 mm : **votre ressort est trop souple** (vous avez dû trop le précontraindre pour compenser votre poids).\n- Si votre SAG statique est supérieur à 45 mm : **votre ressort est trop dur**.\nDans les deux cas, le comportement de l'arrière sera instable et un changement de ressort s'impose impérativement.\n\n---\n\n## 2. Pourquoi et quand vidanger l'huile de suspension ?\n\nL'huile contenue dans une fourche ou un amortisseur est soumise à des contraintes thermiques et mécaniques herculéennes. Elle passe à travers des clapets de quelques centièmes de millimètre à des vitesses de plusieurs mètres par seconde.\n\n### La dégradation invisible\n- **Cisaillement des molécules d'huile** : Sous l'effet des frictions, la viscosité diminue, l'huile devient fluide comme de l'eau et perd sa capacité de freinage hydraulique.\n- **Contamination par l'abrasion des bagues** : L'usure des bagues de friction en téflon et de l'aluminium anodisé des tubes charge l'huile en particules métalliques grises très abrasives.\n- **Émulsion et cavitation** : L'huile perd ses propriétés anti-mousse, entraînant un phénomène de \"fade\" (perte totale d'amortissement en cours de manche).\n\n### Intervalles de vidange préconisés par l'atelier :\n- **Fourche avant** : Vidange complète et changement des joints spy / cache-poussières toutes les **40 à 50 heures** (ou une fois par an minimum).\n- **Amortisseur arrière** : Vidange sous vide et recharge en azote à 10 bars toutes les **60 à 80 heures**.\n\n---\n\n## 3. Le Revalving sur-mesure chez Ride Factory à Mons\n\nUne suspension d'origine est paramétrée pour un pilote générique de 75 kg roulant à un rythme intermédiaire sur un circuit moyen. Si vous pratiquez le hard enduro rocheux, vous avez besoin d'une suspension souple au début pour avaler les racines glissantes sans renvoyer de coup violent dans les avant-bras. Si vous roulez sur un circuit de motocross sablonneux avec de gros sauts, vous avez besoin d'une résistance au talonnage phénoménale.\n\n### Qu'est-ce que l'empilement de clapets (Shims stack) ?\nL'huile de suspension traverse des pistons munis de rondelles en acier ressort calibrées au centième de millimètre (les clapets). C'est la résistance à la flexion de ces rondelles qui dicte la courbe d'amortissement.\n\nÀ l'atelier Ride Factory à Mons :\n1. Nous démontons intégralement vos cartouches de fourche et votre corps d'amortisseur.\n2. Nous mesurons chaque clapet d'origine au palmer numérique de précision.\n3. Nous recalculons une pyramide de clapets personnalisée en fonction de votre discipline, de votre poids équipé et de votre vitesse de pilotage.\n4. Nous réassemblons les éléments avec une huile de synthèse racing à très haut indice de viscosité (VI > 300) et purgeons l'amortisseur sous vide pour garantir une absence totale de micro-bulles d'air.\n\n---\n\n## 4. Le réglage des clics hydrauliques : Compression lente, rapide et détente\n\nUne fois le SAG ajusté et l'huile fraîche installée, l'affinage dynamique se fait au tournevis sur les molettes de réglage :\n\n### La détente (Rebound) : Le retour en position\nLa détente contrôle la vitesse à laquelle la suspension revient à sa longueur initiale après avoir été comprimée :\n- **Détente trop rapide** : La moto rebondit comme un ressort libre, l'arrière saute dans les successions de trous (whoops) et désarçonne le pilote.\n- **Détente trop freinée (trop lente)** : La suspension n'a pas le temps de remonter entre deux bosses consécutives. Elle reste tassée au fond de sa course (phénomène de *packing*), devenant dure comme du bois sur les chocs suivants.\n\n### La compression basse vitesse (Low-Speed Compression)\nElle ne concerne pas la vitesse de la moto, mais la **vitesse d'enfoncement de la tige**. Elle gère l'assiette de la moto au freinage, dans les virages relevés et sur les compressions progressives.\n\n### La compression haute vitesse (High-Speed Compression)\nSituée sur le corps d'amortisseur (gros écrou hexagonal de 14 ou 17 mm), elle gère les impacts brutaux : pierres saillantes heurtées à vive allure, réceptions de sauts à plat ou passages d'ornières cassantes. Un quart de tour de vis change radicalement la capacité d'absorption sur les réceptions difficiles.\n\n---\n\n## 5. L'azote dans l'amortisseur : Pourquoi 10 bars sous membrane ?\n\nUn amortisseur moto fonctionne sous une pression d'azote gazeux sec comprise entre **10 et 12 bars**, séparé de l'huile par une vessie en caoutchouc (bladder) ou un piston flottant.\n- **Anti-émulsion** : Sans cette contre-pression puissante, l'huile entrerait en ébullition instantanée sous l'effet de la dépression créée derrière le piston lors des mouvements rapides (cavitation).\n- **Stabilité thermique** : L'azote est un gaz inerte dépourvu de toute humidité, ce qui évite les variations de pression avec la montée en température de l'amortisseur (qui peut dépasser 75°C en fin de manche).\n- À l'atelier Ride Factory Mons, nous vérifions et rechargeons la pression d'azote lors de chaque révision d'amortisseur à l'aide d'une station de gonflage étalonnée.\n\n---\n\n## 6. L'engagement Ride Factory : Un banc de test et un suivi dédié\n\nReprenez le contrôle absolu de votre moto. Que vous rouliez sur les circuits de cross du Hainaut (comme Comines ou Gouy) ou dans les chemins d'enduro belges, nos préparateurs règlent votre moto au millimètre. Déposez vos éléments de fourche et votre amortisseur à l'atelier **Ride Factory** (Petite Rue des Prés 1, atelier Petite Rue des Prés 1 à Mons, 7000 Mons) pour une révision complète et un setting sur-mesure !\n"
+    summary:
+      "Des suspensions bien réglées et entretenues rendent la moto plus sûre et moins fatigante. Mesure du SAG, réglages de compression et de détente, entretien et revalving : les bases à maîtriser.",
+    content: `
+## Pourquoi les suspensions méritent votre attention
+
+En tout-terrain, les suspensions déterminent en grande partie la tenue de route, la motricité, la stabilité au freinage et la fatigue du pilote. Pourtant, beaucoup de motos roulent avec des réglages d'usine jamais adaptés au poids du pilote, et avec une huile de fourche ou d'amortisseur qui a largement dépassé son intervalle de vidange.
+
+Bonne nouvelle : une partie importante du travail peut être faite avec un mètre ruban, un tournevis et de la méthode.
+
+## Étape 1 : le SAG, point de départ de tout réglage
+
+Le SAG (ou enfoncement) mesure de combien l'arrière s'enfonce sous le poids de la moto seule, puis sous le poids du pilote équipé. Il détermine l'assiette de la moto et conditionne tous les autres réglages.
+
+### La mesure
+
+Il faut être deux, et prendre un point de référence fixe sur l'axe de roue arrière et un autre sur la partie arrière du cadre ou de la boucle.
+
+- Moto sur béquille, roue arrière suspendue : mesurez la distance entre les deux repères (cote à vide).
+- Moto posée sur ses roues, sans pilote : mesurez à nouveau. La différence est le SAG statique.
+- Pilote en tenue complète, en position de pilotage, pieds sur les repose-pieds : mesurez. La différence avec la cote à vide est le SAG dynamique (ou SAG pilote).
+
+### Interpréter le résultat
+
+Le constructeur indique une plage cible pour le SAG pilote dans le manuel. Elle dépend du modèle, du type de suspension arrière et de l'usage. Si votre mesure est en dehors de cette plage, on agit sur la précharge du ressort. Si le SAG dynamique est correct mais que le SAG statique tombe en dehors de la plage cohérente, c'est souvent le signe que le ressort n'est pas adapté à votre poids : un ressort de raideur différente sera nécessaire.
+
+À l'avant, la fourche peut aussi demander une raideur de ressort ou une pression adaptée (sur les fourches à air), toujours selon les indications du constructeur.
+
+## Étape 2 : comprendre les réglages
+
+### La compression
+
+Elle freine l'enfoncement de la suspension. Trop fermée, la moto est dure et rebondit sur les petits chocs. Trop ouverte, elle s'enfonce trop et talonne sur les gros impacts. Sur beaucoup d'amortisseurs, il existe un réglage basse vitesse et un réglage haute vitesse : le premier agit sur les mouvements lents (appuis, freinages), le second sur les chocs rapides (racines, réceptions).
+
+### La détente
+
+Elle freine le retour de la suspension. Trop ouverte, la moto rebondit et devient imprécise. Trop fermée, la suspension n'a pas le temps de revenir entre deux chocs et s'enfonce progressivement dans sa course, ce qui la durcit.
+
+### La méthode
+
+- Notez les réglages d'origine en comptant les clics depuis la position fermée, avant de toucher à quoi que ce soit.
+- Modifiez un seul réglage à la fois, par petites étapes.
+- Testez toujours sur le même passage, et notez vos sensations.
+- En cas de doute, revenez aux réglages standard du manuel.
+
+Le réglage de la fourche et celui de l'amortisseur doivent rester cohérents : une moto très dure de l'arrière et souple de l'avant aura un comportement déséquilibré.
+
+## Étape 3 : l'entretien
+
+### Les signaux d'alerte
+
+- Huile sur les tubes de fourche ou sur le corps de l'amortisseur.
+- Sensation de suspension qui « rebondit » ou réagit moins bien qu'avant.
+- Bruits de cognement, jeu perceptible.
+- Moto qui talonne alors que les réglages n'ont pas changé.
+
+### Les opérations courantes
+
+L'huile de suspension se dégrade avec l'usage et la chaleur, et se charge de particules d'usure. Les constructeurs indiquent des intervalles de vidange en heures pour la fourche et l'amortisseur, qui varient selon les modèles et l'usage. La révision comprend en général :
+
+- Le remplacement de l'huile et le contrôle du niveau (ou du volume d'air sur certaines fourches).
+- Le remplacement des joints spi et des racleurs si nécessaire.
+- Le contrôle des bagues de friction, des tubes et de la tige d'amortisseur.
+- Sur l'amortisseur, la remise sous pression d'azote, qui demande un équipement spécifique.
+
+### Le point sécurité
+
+Un amortisseur contient du gaz sous pression. Son démontage nécessite l'outillage et la procédure adaptés : ne tentez pas de l'ouvrir sans les connaître.
+
+Pensez aussi aux pièces qui entourent la suspension : roulements de biellette et de bras oscillant, roulements de direction. Un roulement grippé fausse complètement le comportement. Notre article sur [les biellettes et points d'usure après la boue](/blog/transmission-freinage-biellettes-points-critiques-usure-sortie-boueuse) y revient en détail.
+
+## Le revalving : quand les réglages ne suffisent plus
+
+Le revalving consiste à modifier l'hydraulique interne (les clapets qui contrôlent le passage de l'huile) pour adapter le comportement à un poids, un niveau ou un type de terrain. Il se justifie quand, avec un ressort adapté et des réglages explorés dans toute leur plage, la suspension reste inadaptée : trop dure en terrain cassant, trop souple en motocross, par exemple.
+
+Ce travail demande des connaissances précises et du matériel spécifique. Avant de l'envisager, vérifiez que la base est saine : bon ressort, SAG correct, suspension entretenue, roulements en bon état. Beaucoup de problèmes attribués à l'hydraulique viennent en réalité d'une huile usée ou d'un ressort inadapté.
+
+## En résumé
+
+Commencez par le SAG, explorez les réglages avec méthode, entretenez fourche et amortisseur aux intervalles du constructeur, et n'envisagez un revalving qu'une fois la base validée. L'atelier peut prendre en charge [l'entretien de votre moto](/services/entretien) ou une [préparation pour la compétition ou le voyage](/services/preparation-voyage-competition). Pour en discuter, [contactez-nous](/contact).
+`,
   },
   {
-    "id": "art-05",
-    "slug": "entretien-refection-moteur-motocross-piston-soupapes-tolerances",
-    "title": "Entretien et Réfection Moteur Motocross : Piston, Bielle, Soupapes et Tolérances",
-    "metaTitle": "Réfection Moteur Motocross à Mons | Piston & Distribution Hainaut",
-    "metaDescription": "Quand changer le piston de sa moto cross 250 ou 450 ? Tolérances d'usure, jeux de bielle, soupapes en titane et réfection moteur complète chez Ride Factory Mons.",
-    "category": "Motocross",
-    "readTime": "11 min de lecture",
-    "publishedDate": "19 Janvier 2026",
-    "author": "Atelier Ride Factory Mons",
-    "keywords": [
-      "entretien motocross Mons",
-      "réfection moteur moto cross Belgique",
-      "changement piston 250 450 F",
-      "garage cross Hainaut",
-      "soupapes titane Honda Yamaha Kawasaki",
-      "atelier mécanique compétition Mons"
+    id: 'art-05',
+    slug: 'entretien-refection-moteur-motocross-piston-soupapes-tolerances',
+    title: 'Moteur de motocross : piston, soupapes, bielle et réfection, comment anticiper',
+    metaTitle: 'Moteur motocross : piston, soupapes et réfection',
+    metaDescription:
+      "Piston, segments, soupapes, bielle : comment suivre l'usure d'un moteur de motocross 2T ou 4T, reconnaître les signes d'alerte et anticiper une réfection.",
+    category: 'Motocross',
+    readTime: '6 min de lecture',
+    publishedDate: '19 Janvier 2026',
+    author: 'Atelier Ride Factory Mons',
+    keywords: [
+      'réfection moteur motocross',
+      'changement piston moto cross',
+      'jeu aux soupapes moto cross',
+      'usure bielle moto 2T',
+      'entretien moteur 4T cross',
+      'haut moteur 2 temps',
     ],
-    "summary": "Les moteurs de motocross modernes tournent à des régimes stratosphériques avec des tolérances de fabrication micrométriques. Découvrez comment anticiper la casse moteur et réaliser une réfection dans les règles de l'art mécanique.",
-    "content": "\n## Introduction : Les contraintes extrêmes du motocross moderne\n\nUn moteur de motocross 250 4-temps contemporain développe plus de 42 chevaux pour une cylindrée équivalente à une canette de soda, avec un régime maximal qui dépasse souvent les **14 000 tours par minute**. À ces cadences, le piston monte et descend plus de 230 fois par seconde dans le cylindre, subissant des accélérations de plusieurs milliers de G.\n\nDans ces conditions d'exploitation extrêmes, repousser le remplacement d'un piston ou négliger le jeu d'une tête de bielle pour économiser quelques dizaines d'euros conduit invariablement à la catastrophe : jupe de piston qui casse, bielle qui traverse les carters et culasse broyée par les soupapes. Une facture de réfection préventive de 400 € se transforme alors en moteur complet à remplacer à plus de 3 500 €.\n\nÀ l'atelier **Ride Factory** à Mons (Petite Rue des Prés 1, 7000 Mons, atelier mécanique tout-terrain), nous ouvrons et reconditionnons des moteurs de cross chaque semaine. Voici la méthodologie d'atelier pour maintenir votre moteur au sommet de ses performances.\n\n---\n\n## 1. Le piston : Quand le remplacer selon votre cylindrée ?\n\nLe piston d'un moteur de motocross moderne ne possède quasiment plus de jupe pour réduire les frictions et le poids oscillant. Il est donc très instable et a tendance à \"battre\" dans le cylindre en s'usant.\n\n### Intervalles de remplacement recommandés en atelier :\n- **125 cc 2-Temps** : Remplacement toutes les **25 à 35 heures** selon le niveau de pilotage.\n- **250 cc 4-Temps (250F)** : Remplacement toutes les **40 à 50 heures**.\n- **450 cc 4-Temps (450F)** : Remplacement toutes les **60 à 80 heures** (le couple généreux sollicite moins les très hauts régimes).\n\n### La métrologie au micromètre d'intérieur\nNe vous contentez jamais de commander un piston \"au hasard\". À l'atelier Ride Factory :\n1. Nous déglacons le cylindre sur notre honnoir d'atelier pour recréer les micro-rayures à 45° nécessaires à la rétention d'huile.\n2. Nous mesurons le diamètre intérieur du cylindre en 6 points (haut, milieu, bas, sur deux axes perpendiculaires) à l'aide d'un comparateur d'alésage à trois touches au micron près.\n3. Nous calculons le jeu de fonctionnement exact préconisé par le constructeur (généralement **0.04 à 0.05 mm** sur un 250F) pour sélectionner la cote de piston parfaite (A, B ou C).\n\n---\n\n## 2. La distribution et les soupapes en titane\n\nLes moteurs 4-temps actuels utilisent des soupapes usinées en titane massif recouvertes d'un traitement de surface durcissant (généralement nitrure de chrome ou DLC).\n\n### Pourquoi les soupapes se brident-elles ?\nLe martèlement continu contre les sièges de soupape finit par éroder la fine couche de traitement du titane. Dès que cette couche protectrice est percée, le titane doux s'écrase rapidement dans le siège : la soupape remonte dans la culasse et le jeu aux soupapes diminue jusqu'à devenir nul.\n- **Symptôme critique** : La moto devient très pénible à démarrer à froid, mais démarre à chaud.\n- **Attention au piège du pastillage répété** : Si vous devez re-pastiller une soupape deux fois de suite en moins de 15 heures, cela signifie que la soupape est en train de s'étirer. Si vous continuez à rouler, la tête de soupape finira par se casser net et tomber dans le cylindre en détruisant instantanément tout le moteur.\n\n### Chaîne de distribution et tendeur hydraulique\nUne chaîne de distribution étirée décale les diagrammes d'ouverture des arbres à cames et peut sauter d'une dent sur un saut :\n- Remplacez la chaîne de distribution toutes les **60 à 80 heures**.\n- Contrôlez la course résiduelle du tendeur mécanique ou hydraulique lors de chaque révision.\n\n---\n\n## 3. L'embiellage et le vilebrequin : Le cœur névralgique\n\nLe pied de bielle (côté piston) et la tête de bielle (côté vilebrequin avec son roulement à aiguilles) encaissent la totalité de la poussée de combustion.\n\n- **Contrôle du jeu radial** : Aucun jeu vertical ne doit être perceptible au comparateur. Le moindre jeu sensible à la main signifie la destruction imminente du maneton de vilebrequin.\n- **Contrôle du jeu latéral** : Le jeu latéral au jeu de cales doit respecter les cotes constructeur (généralement entre 0.40 et 0.60 mm).\n- **Équilibrage dynamique du vilebrequin** : Lors du remplacement d'une bielle sur notre presse hydraulique d'atelier, le vilebrequin est réaligné entre pointes avec deux comparateurs micrométriques pour ramener le faux-rond (voile) à moins de **0.015 mm**.\n\n---\n\n## 4. La culasse et l'étanchéité des conduits\n\nUne culasse de motocross moderne ne tolère aucun compromis :\n- **Contrôle d'étanchéité à la dépression (Vacuum test)** : Avant remontage, nous branchons une pompe à vide sur les conduits d'admission et d'échappement. Si le vide d'air ne tient pas 100%, un rodage doux des sièges ou une rectification au tour à commande numérique des angles de portée s'impose.\n- **Changement des joints de queue de soupape** : Des joints de queue durcis laissent passer l'huile moteur dans la chambre de combustion, encrassant la bougie et favorisant le cliquetis détonant destructeur.\n\n---\n\n## 5. Le protocole de rodage post-réfection : Les 3 cycles thermiques obligatoires\n\nAprès le remontage complet d'un haut moteur ou d'un bas moteur dans notre atelier à Mons, le rodage détermine la durée de vie future de l'ensemble :\n1. **Cycle 1 (Statique)** : Démarrage sur le lève-moto. Faire chauffer le moteur jusqu'au déclenchement du ventilateur ou température de 60°C sans jamais accélérer brutalement. Couper et laisser refroidir totalement jusqu'à température ambiante.\n2. **Cycle 2 (Roulage doux)** : 20 minutes de roulage sur terrain plat à mi-régime en alternant les rapports sans forcer sur le couple. Laisser refroidir totalement.\n3. **Cycle 3 (Accélérations progressives)** : 30 minutes de roulage en augmentant progressivement la charge jusqu'à 80% du régime maximal.\n4. **Vidange de rodage à 3 heures** : Remplacement de l'huile moteur et du filtre pour éliminer toute trace de micro-copeaux d'usinage.\n\nConfiez votre moteur à l'atelier **Ride Factory** à Mons (Petite Rue des Prés 1, 7000 Mons, atelier de révision moto) pour une réfection chirurgicale, un respect absolu des tolérances et des pièces d'origine certifiées !\n"
+    summary:
+      "Un moteur de motocross travaille à des régimes élevés avec des pièces légères. Suivre les heures, mesurer plutôt que deviner et reconnaître les signaux d'alerte évite bien des casses.",
+    content: `
+## Un moteur conçu pour la performance, pas pour l'oubli
+
+Un moteur de motocross moderne, 2 temps ou 4 temps, est conçu pour délivrer beaucoup de puissance avec un minimum de poids. Les pièces en mouvement sont légères, les régimes élevés, et les marges sont réduites. Le revers de la médaille, c'est qu'il supporte mal l'entretien approximatif.
+
+La bonne approche tient en trois principes : **compter les heures, mesurer plutôt que deviner, et suivre les intervalles du constructeur**.
+
+## Compter les heures
+
+Un compteur d'heures (d'origine ou ajouté) est l'outil de base. Les intervalles de contrôle et de remplacement des pièces moteur sont exprimés en heures dans les manuels, et ils diffèrent selon la marque, le modèle, la cylindrée et l'usage (loisir ou compétition). Un roulage intensif, sablonneux ou à haut régime justifie généralement de raccourcir ces intervalles.
+
+Tenez un carnet : heures, opérations, pièces, observations. C'est votre meilleure défense contre la casse.
+
+## Le haut moteur 2 temps
+
+### Ce qui s'use
+
+Sur un 2 temps, le piston, les segments, l'axe de piston et sa cage à aiguilles travaillent très dur. Le cylindre, généralement revêtu d'un traitement de surface, s'use aussi, mais plus lentement.
+
+### Le contrôle
+
+- Démontage du cylindre, inspection visuelle du piston : traces de serrage, rayures, dépôts anormaux, état de la jupe.
+- Mesure du jeu à la coupe des segments dans le cylindre, selon la méthode du manuel.
+- Mesure du diamètre du cylindre à plusieurs hauteurs pour détecter usure et ovalisation, comparée aux tolérances constructeur.
+- Contrôle de l'axe et de la cage à aiguilles.
+
+Ces mesures disent si l'on remplace uniquement piston et segments, si le cylindre doit être refait, ou si tout est encore dans les tolérances.
+
+### Les signaux d'alerte
+
+- Perte de compression perceptible au kick.
+- Bruit de claquement à froid qui s'accentue.
+- Baisse de puissance, démarrage plus difficile.
+- Consommation de mélange ou fumée anormale.
+
+## Le haut moteur 4 temps
+
+### Le jeu aux soupapes
+
+Sur un 4 temps de cross, les soupapes et leurs sièges s'usent progressivement, et le jeu se réduit en général avec les heures. Un jeu trop faible empêche la soupape de bien se fermer : perte de compression, démarrage difficile à chaud, et à terme une soupape qui chauffe et s'abîme.
+
+Le contrôle se fait moteur froid, au jeu de cales, aux intervalles et aux valeurs indiqués par le constructeur. Si le jeu est hors tolérance, on le corrige (par remplacement des pastilles ou selon la conception du moteur). Un jeu qui diminue rapidement entre deux contrôles indique souvent une usure des soupapes ou des sièges, voire un problème de filtration : il faut alors chercher la cause, pas seulement corriger le jeu.
+
+### Piston et segments
+
+Comme sur un 2 temps, ils ont une durée de vie limitée, que le constructeur précise. Le contrôle passe par l'inspection et la mesure. Une consommation d'huile qui augmente est un indice d'usure de la segmentation ou des guides de soupape.
+
+### La distribution
+
+Chaîne de distribution, tendeur et patins s'usent eux aussi. Un bruit métallique en haut moteur doit être pris au sérieux.
+
+## Le bas moteur
+
+### La bielle et le vilebrequin
+
+La tête de bielle et les roulements de vilebrequin ont leur propre durée de vie, plus longue que celle du haut moteur mais pas infinie. Un jeu radial ou axial anormal de la bielle, des vibrations nouvelles ou un bruit sourd sont des signaux à ne pas ignorer. Les constructeurs indiquent souvent une échéance de remplacement en heures, notamment en usage compétition.
+
+### L'embrayage et la boîte
+
+Un embrayage qui patine, qui broute ou qui colle peut venir de disques usés, de ressorts fatigués, d'une huile inadaptée ou d'une cloche marquée. La boîte, elle, signale ses problèmes par des rapports qui sautent ou des passages difficiles.
+
+## Mesurer plutôt que deviner
+
+Une réfection moteur sérieuse s'appuie sur des mesures comparées aux tolérances du manuel d'atelier : diamètres, jeux, planéité, voile du vilebrequin. Ces valeurs sont propres à chaque moteur ; il n'existe pas de chiffre universel. C'est la mesure qui permet de décider ce qui se remplace et ce qui peut être conservé.
+
+Au remontage, les couples de serrage et l'ordre de serrage indiqués par le constructeur doivent être respectés à la clé dynamométrique, avec des joints neufs. Le rodage d'un moteur refait suit lui aussi les recommandations du constructeur ou du fabricant des pièces.
+
+## Ce qui use un moteur plus vite
+
+- Un filtre à air mal entretenu ou mal monté : c'est l'une des premières causes d'usure prématurée.
+- Une huile inadaptée ou vidangée trop tard.
+- Une surchauffe (radiateur encrassé, liquide insuffisant).
+- Une carburation ou une cartographie inadaptée.
+- Des montées en régime à froid.
+
+Notre [guide d'entretien d'une moto d'enduro](/blog/guide-entretien-revision-moto-enduro-2t-4t-belgique) détaille la routine quotidienne qui protège le moteur.
+
+## Le point sécurité
+
+Une casse moteur en roulage peut bloquer la roue arrière. Un bruit nouveau, une perte de puissance soudaine ou une odeur de chaud justifient un arrêt et une vérification avant de repartir.
+
+## En résumé
+
+Comptez les heures, respectez les intervalles du constructeur, mesurez plutôt que d'estimer, et prenez au sérieux les signaux d'alerte. Si votre moteur montre des signes de fatigue, l'atelier peut réaliser un [diagnostic](/services/reparation-diagnostic) puis, si nécessaire, une [réfection moteur 2T ou 4T](/services/refection-moteur). Pour en parler, [contactez-nous](/contact).
+`,
   },
   {
-    "id": "art-06",
-    "slug": "pneumatiques-moto-tout-terrain-choisir-gommes-dimensions-sol-belge",
-    "title": "Pneumatiques Moto Tout-Terrain : Quelles Gommes et Dimensions Choisir Selon le Terrain Belge ?",
-    "metaTitle": "Pneus Moto Enduro & Cross à Mons | Guide Terrains Belgique Ride Factory",
-    "metaDescription": "Quel pneu moto tout-terrain choisir pour la boue, le sable ou les cailloux de Belgique ? Michelin Enduro Medium, Metzeler 6 Days, Mitas et conseils montage Mons.",
-    "category": "Pneumatiques",
-    "readTime": "11 min de lecture",
-    "publishedDate": "12 Janvier 2026",
-    "author": "Atelier Ride Factory Mons",
-    "keywords": [
-      "pneus enduro FIM Mons",
-      "montage pneu moto Mons",
-      "Michelin Enduro Medium Belgique",
-      "Metzeler 6 Days Extreme Mons",
-      "pneu boue motocross Hainaut",
-      "atelier pneu moto Belgique",
-      "garage moto Mons"
+    id: 'art-06',
+    slug: 'pneumatiques-moto-tout-terrain-choisir-gommes-dimensions-sol-belge',
+    title: 'Pneus tout-terrain : choisir selon le terrain, la pratique et la dimension',
+    metaTitle: 'Pneus moto tout-terrain : bien choisir selon le terrain',
+    metaDescription:
+      "Gomme, carcasse, crampons, dimension, pression : comment choisir des pneus d'enduro, de motocross ou de trail selon le terrain, de la boue aux pierres.",
+    category: 'Pneumatiques',
+    readTime: '6 min de lecture',
+    publishedDate: '12 Janvier 2026',
+    author: 'Atelier Ride Factory Mons',
+    keywords: [
+      'pneu moto enduro',
+      'pneu motocross terrain boueux',
+      'choisir pneu tout-terrain',
+      'pneu trail mixte',
+      'pression pneu enduro',
+      'pneu FIM enduro',
     ],
-    "summary": "Le choix de la gomme et de la disposition des crampons est votre seul point de contact avec la terre. Analyse comparative des profils de pneus les plus performants pour dompter les sols belges.",
-    "content": "\n## Introduction : La liaison au sol en tout-terrain\n\nEn moto tout-terrain, la surface de contact de vos pneus avec le sol ne dépasse pas la surface d'une carte de crédit. Que vous disposiez d'un moteur de 60 chevaux ou d'une partie cycle d'usine, si votre train de pneus n'est pas en adéquation avec la consistance du sol, vous ne ferez que patiner sur place ou glisser de l'avant dans chaque ornière boueuse.\n\nLa Belgique présente une diversité géologique fascinante pour le motard tout-terrain : le sable meuble du nord, les terres argileuses très grasses du Hainaut et du Brabant, et les pierriers de schiste coupants des Ardennes. \n\nÀ l'atelier **Ride Factory** à Mons (atelier moto tout-terrain situé Petite Rue des Prés 1 à Mons, Petite Rue des Prés 1), nous disposons d'un stock permanent des meilleures références de pneumatiques tout-terrain. Voici notre guide technique pour choisir la monte gagnante.\n\n---\n\n## 1. Homologation FIM vs Non-FIM : Quelle différence ?\n\n### Les pneus Enduro homologués FIM\nPour participer aux épreuves officielles du Championnat de Belgique d'Enduro ou aux classiques européennes, la Fédération Internationale de Motocyclisme (FIM) impose des normes strictes :\n- **Hauteur maximale des crampons arrière : 13 millimètres**.\n- Bande de roulement conçue pour ne pas arracher excessivement les sols naturels et limiter l'érosion.\n- Homologation routière (marquage ECE et DOT) obligatoire pour emprunter les liaisons sur bitume ouvert.\n- Carcasses flexibles favorisant l'adhérence par déformation sur les racines et les pierres mouillées.\n\n### Les pneus Motocross / Cross-Country (Non-FIM)\nLes pneus de motocross ne sont soumis à aucune limite de hauteur de crampons :\n- Crampons arrière agressifs culminant souvent à **16 ou 18 mm**.\n- Carcasses beaucoup plus rigides conçues pour encaisser les réceptions de sauts à haute vitesse sans déjanter.\n- **Strictement interdits sur route ouverte** (marquage *NHS - Not for Highway Service*).\n\n---\n\n## 2. Les 3 Références Reines testées sur nos terrains belges\n\n### 1. Michelin Enduro Medium (La référence absolue)\nC'est le pneu le plus titré en championnat du monde et le plus monté dans notre atelier à Mons :\n- **Comportement** : Une polyvalence hors du commun. Sur le mouillé, ses crampons en forme de V évacuent la boue avec une efficacité redoutable. Sur la roche sèche, sa gomme conserve un grip mécanique bluffant.\n- **Dimensions phares** : Avant 90/90-21 et Arrière 140/80-18.\n- **Association idéale** : Avec un Bib Mousse Michelin M14 à l'arrière et M15 à l'avant.\n\n### 2. Metzeler MCE 6 Days Extreme\nLe concurrent direct de Michelin, réputé pour la précision chirurgicale de son pneu avant :\n- **Comportement** : Le pneu avant guide avec une rigueur absolue dans les dévers humides et refuse d'élargir la trajectoire dans les ornières creusées.\n- **Gomme Hard disponible** pour les terrains rocailleux abrasifs.\n\n### 3. Mitas Terra Force-EF (Bande verte / double verte)\nMitas s'est taillé une réputation colossale dans l'univers de l'enduro extrême (Hard Enduro) :\n- **Bande jaune** : Gomme enduro standard polyvalente et durable.\n- **Bande verte (Super)** : Gomme tendre pour franchissement intermédiaire.\n- **Bande double verte (Super Light)** : Gomme \"Gummy\" ultra-tendre avec carcasse légère déformable. Le pneu se moule littéralement sur les obstacles comme un pneu de trial, indispensable pour les franchissements verticaux impossibles.\n\n---\n\n## 3. Quelles dimensions pour votre moto ?\n\n- **Enduro 250 / 300 2T et 350 / 450 4T** : Avant **90/90-21** (ou 90/100-21 pour plus de ballon sur les chocs) et Arrière **140/80-18**.\n- **Enduro 125 2T** : Arrière **120/90-18** ou 140/80-18 selon le type de carcasse pour ne pas étouffer le moteur.\n- **Motocross 250 4T / 125 2T** : Avant **80/100-21** et Arrière **100/90-19** ou **110/90-19**.\n- **Motocross 450 4T** : Arrière **120/80-19**.\n\n---\n\n## 4. Pressions des pneus vs Systèmes anti-crevaison : Le verdict\n\nSi vous roulez avec des chambres à air traditionnelles ou renforcées :\n- **Sur sol sec et caillouteux** : Pression avant **0.9 à 1.0 bar** / arrière **0.9 à 1.0 bar**.\n- **Dans la boue profonde ou le sable belge** : Pression avant **0.8 bar** / arrière **0.7 bar** pour augmenter l'empreinte au sol.\n- **Attention au pincement** : Descendre sous 0.8 bar avec une chambre standard garantit une crevaison au premier choc sur une racine carrée.\n- **La solution suprême** : Le Bib Mousse ou le système Tubliss, tous deux installés et entretenus régulièrement à l'atelier Ride Factory Mons.\n\n---\n\n## 5. Comment reconnaître un pneu rincé et le sens de rotation ?\n\n- **L'arrondi des crampons** : Dès que l'arête d'attaque d'un crampon perd son angle droit de 90° et devient arrondie comme une colline, la capacité de freinage et de motricité chute de plus de 40%.\n- **Le retournement du pneu arrière** : Sur les profils symétriques, démonter le pneu pour le retourner à mi-vie permet d'offrir une nouvelle arête d'attaque tranchante et de prolonger l'utilisation de 10 à 15 heures supplémentaires.\n\n---\n\n## 6. L'atelier de montage pneumatiques Ride Factory à Mons\n\nChanger un pneu tout-terrain ou monter un bib mousse sans les bons outils est souvent synonyme de doigts écrasés et de jantes rayées. À notre atelier (Petite Rue des Prés 1, atelier Petite Rue des Prés 1 à Mons, 7000 Mons) :\n- Nous assurons le montage express sur machine professionnelle en moins de 15 minutes.\n- Nous graissons généreusement vos mousses avec du gel silicone haute performance.\n- Nous contrôlons vos roulements de roue et vos joints spis à chaque dépose de roue sans supplément de temps.\n\nVenez chercher vos pneus directement au comptoir Ride Factory à Mons !\n"
+    summary:
+      "Le bon pneu dépend du sol, de la pratique et de la moto. Gomme, carcasse, crampons, dimensions et pression : les critères pour faire un choix cohérent, de la boue aux pierres.",
+    content: `
+## Le pneu, premier réglage de la moto
+
+En tout-terrain, le pneu est l'interface entre toute la mécanique et le sol. Une moto parfaitement réglée sera décevante avec un pneu inadapté au terrain ou trop usé. À l'inverse, un bon choix de pneu transforme souvent davantage le comportement qu'une modification coûteuse.
+
+Le choix dépend de trois choses : le terrain, la pratique et la moto.
+
+## Comprendre un pneu tout-terrain
+
+### La gomme
+
+Une gomme tendre accroche mieux sur les surfaces dures et glissantes (pierres, racines, roche) mais s'use plus vite et peut voir ses crampons se déchirer. Une gomme plus dure résiste mieux à l'usure et convient à des sols meubles où ce sont surtout les crampons qui travaillent.
+
+### La carcasse
+
+Une carcasse souple épouse les obstacles et favorise la motricité à basse vitesse. Une carcasse rigide apporte de la stabilité et de la précision à vitesse élevée, et résiste mieux aux pincements.
+
+### Les crampons
+
+- Crampons espacés : ils s'autonettoient dans la boue et mordent dans les sols meubles.
+- Crampons serrés : ils offrent plus de surface de contact sur sol dur et une usure plus régulière.
+- Hauteur et forme des crampons : elles influencent l'accroche, la stabilité et l'usure.
+
+## Choisir selon le terrain
+
+### Boue et terre grasse
+
+On cherche un pneu qui se vide de la boue, avec des crampons espacés et assez hauts. Un pneu chargé de terre devient un slick. C'est un cas fréquent en Belgique, où les sols restent humides une grande partie de l'année.
+
+### Sable
+
+Les pneus spécifiques sable ont des crampons arrière hauts, en forme de pelle, qui poussent la moto. À l'avant, la stabilité prime. Un pneu polyvalent fonctionne, mais avec moins d'efficacité.
+
+### Pierres, racines et roche
+
+L'accroche mécanique compte moins que l'adhérence de la gomme. Une gomme tendre et une carcasse souple, avec une pression adaptée ou un bib mousse, donnent les meilleurs résultats en enduro technique. Le revers : usure plus rapide et crampons qui peuvent s'arracher.
+
+### Terrain mixte
+
+Pour la randonnée et l'enduro polyvalent, un pneu intermédiaire est souvent le meilleur compromis. Il n'excelle nulle part mais ne laisse pas tomber.
+
+## Choisir selon la pratique
+
+### Motocross
+
+Les pneus de cross ne sont généralement pas homologués pour la route. Ils sont pensés pour une piste préparée et une consistance de sol précise : il existe des gammes pour sol dur, intermédiaire et meuble.
+
+### Enduro
+
+En enduro, la moto emprunte des routes et chemins ouverts à la circulation : le pneu doit alors être homologué pour la route. En compétition, les règlements fédéraux imposent en plus des contraintes spécifiques (homologation, profil des crampons). Consultez le règlement de votre fédération avant d'acheter.
+
+### Trail et adventure
+
+Pour un trail, le choix se fait surtout selon la proportion route/tout-terrain. Un pneu très typé tout-terrain sera plus à l'aise en piste mais s'usera vite sur l'asphalte et pourra être moins rassurant sous la pluie sur route. Vérifiez aussi l'indice de charge et l'indice de vitesse, qui doivent correspondre au minimum aux valeurs prévues pour la moto.
+
+## La dimension
+
+Respectez les dimensions homologuées pour votre moto (certificat de conformité, manuel). Une variante de largeur peut parfois se justifier, mais elle modifie le comportement, peut créer des problèmes de dégagement et pose des questions de conformité sur la route. En cas de doute, renseignez-vous avant de changer.
+
+## La pression
+
+C'est le réglage le plus simple et le plus négligé. La pression influence l'accroche, la stabilité, le risque de pincement et l'usure.
+
+- Partez des pressions indiquées par le constructeur de la moto ou le manufacturier du pneu.
+- Mesurez à froid, avec un manomètre fiable.
+- En tout-terrain, on adapte souvent la pression au terrain et à l'équipement (chambre, chambre renforcée, bib mousse, bloque-pneu). Ajustez par petites étapes et observez.
+- Une pression trop basse sur un pneu avec chambre augmente fortement le risque de pincement et de déjantage.
+- Sur route, revenez systématiquement à une pression adaptée à l'usage routier.
+
+Si le pincement vous pose problème, notre article sur [le bib mousse et ses alternatives](/blog/guide-complet-bib-mousse-enduro-avantages-montage-pression-duree-vie) peut vous aider.
+
+## Savoir quand remplacer
+
+- Crampons arrondis sur l'arête : l'accroche baisse nettement, surtout en boue.
+- Crampons arrachés ou fendus à la base.
+- Coupures profondes dans la carcasse ou les flancs.
+- Usure atteignant les témoins sur un pneu routier ou mixte.
+- Pneu ancien, gomme durcie ou craquelée, même si les crampons semblent bons.
+
+Profitez de chaque changement de pneu pour contrôler l'état du fond de jante, des rayons, des roulements de roue et du bloque-pneu.
+
+## Le point sécurité
+
+Un pneu en mauvais état, mal monté ou à une pression inadaptée peut déjanter ou perdre brusquement son adhérence. Contrôlez la pression avant chaque sortie et l'état du pneu après chaque roulage.
+
+## En résumé
+
+Choisissez en fonction du sol que vous rencontrez le plus souvent, de votre pratique et des homologations nécessaires, puis affinez avec la pression. Pour le montage ou un conseil sur votre configuration, l'atelier s'occupe des [pneus et bib mousse](/services/pneus-bib-mousse). Pour en parler, [contactez-nous](/contact).
+`,
   },
   {
-    "id": "art-07",
-    "slug": "diagnostic-electronique-pannes-injection-motos-modernes-tpi-tbi-efi",
-    "title": "Diagnostic Électronique et Pannes d'Injection sur Motos Modernes (TPI, TBI, EFI)",
-    "metaTitle": "Diagnostic Électronique Moto à Mons | Pannes Injection TPI TBI EFI",
-    "metaDescription": "Votre moto broute, cale ou ne démarre plus ? Diagnostic électronique spécialisé pour KTM TPI, TBI, Husqvarna, Yamaha et Honda chez Ride Factory Mons.",
-    "category": "Mécanique & Atelier",
-    "readTime": "12 min de lecture",
-    "publishedDate": "05 Janvier 2026",
-    "author": "Atelier Ride Factory Mons",
-    "keywords": [
-      "diagnostic moto Mons",
-      "panne injection moto Mons",
-      "KTM TPI TBI problème allumage",
-      "valise diagnostic moto Hainaut",
-      "réparation électronique moto Belgique",
-      "garage moto Mons"
+    id: 'art-07',
+    slug: 'diagnostic-electronique-pannes-injection-motos-modernes-tpi-tbi-efi',
+    title: "Pannes d'injection sur motos modernes : comprendre et diagnostiquer avec méthode",
+    metaTitle: "Pannes d'injection moto : diagnostic avec méthode",
+    metaDescription:
+      "Calage, ralenti instable, voyant moteur : comment fonctionne l'injection d'une moto moderne 2T ou 4T, quoi vérifier et quand passer au diagnostic.",
+    category: 'Mécanique & Atelier',
+    readTime: '6 min de lecture',
+    publishedDate: '05 Janvier 2026',
+    author: 'Atelier Ride Factory Mons',
+    keywords: [
+      'panne injection moto',
+      'diagnostic moto électronique',
+      'moto cale au ralenti',
+      'injection 2 temps',
+      'voyant moteur moto',
+      'capteur moto panne',
     ],
-    "summary": "Les carburateurs ont laissé place aux calculateurs, corps de papillon et capteurs de pression atmosphérique. Décryptage des pannes électroniques courantes et des méthodes de diagnostic en atelier.",
-    "content": "\n## Introduction : L'électronique s'est invitée dans la boue\n\nL'époque où une panne mécanique en forêt se résolvait d'un coup de soufflette dans le gicleur principal du carburateur est définitivement révolue. Depuis l'avènement des normes d'émissions Euro 4 et Euro 5 et l'introduction de l'injection électronique directe sur les moteurs 2-temps (KTM/Husqvarna/GasGas TPI en 2018 puis TBI à clapets en 2024), une moto tout-terrain moderne embarque désormais :\n- Un calculateur d'injection numérique (ECU).\n- Une pompe à carburant immergée haute pression débitant à 3.5 bars.\n- Une armada de capteurs : capteur de pression absolue au collecteur (MAP), potentiomètre de position de papillon (TPS), sonde de température de liquide de refroidissement, capteur de pression d'air ambiant et capteur d'angle de retournement (Roll sensor).\n\nSi l'un seul de ces capteurs transmet une valeur incohérente à l'ECU, la moto peut caler à la remise des gaz, présenter un ralenti instable, surchauffer anormalement ou refuser catégoriquement de démarrer.\n\nÀ l'atelier **Ride Factory** à Mons (garage situé Petite Rue des Prés 1, Petite Rue des Prés 1, 7000 Mons), nous disposons des bancs de test et des interfaces de diagnostic électronique de pointe pour dialoguer avec les calculateurs de toutes les grandes marques du marché.\n\n---\n\n## 1. Les 3 pannes d'injection récurrentes décryptées par l'atelier\n\n### 1. Le micro-filtre à essence de raccord rapide\nC'est la cause numéro 1 de panne sur les systèmes KTM/Husqvarna TPI et 4-temps. Situé dans le connecteur rapide de la durite d'essence entre le réservoir et le corps d'injection, ce micro-tamis conique retient les impuretés du bidon.\n- Lorsqu'il se colmate avec la poussière de fond de bidon, le débit de carburant chute brutalement.\n- **Symptôme** : La moto démarre au ralenti mais coupe violemment dès que vous accélérez à pleine charge.\n- **Remède d'atelier** : Remplacement systématique du micro-filtre toutes les 20 heures et installation d'une chaussette de filtration dans le goulot du réservoir.\n\n### 2. Le capteur de position de papillon (TPS - Throttle Position Sensor)\nLe TPS indique au calculateur l'angle d'ouverture exact de la poignée de gaz.\n- Avec les vibrations répétées et le lavage haute pression, le potentiomètre interne peut perdre sa calibration ou développer une piste résistive usée.\n- **Symptôme** : Trou à l'accélération à un régime précis ou ralenti qui reste anormalement bloqué haut.\n- **Remède d'atelier** : Mesure de la tension au millivolt près au multimètre de précision sous tension de référence (5.0V) et recalage de l'angle à la valise de diagnostic.\n\n### 3. Les capteurs de pression différentielle (Moteurs TPI)\nSur les moteurs 2T TPI, deux capteurs mesurent la pression dans le carter de précompression et la pression atmosphérique ambiante.\n- Si le tuyau de liaison en silicone se bouche avec de la calamine ou de l'huile imbrûlée, l'ECU calcule un ratio air/essence catastrophique, entraînant un gavage excessif ou un appauvrissement dangereux pour le piston.\n\n---\n\n## 2. La pompe à essence immergée et les défaillances de stator\n\nLa pompe à essence électrique située dans le réservoir doit fournir un débit stable à une pression rigoureusement maintenue à **3.5 bars**.\n- **Contrôle au manomètre d'atelier** : Une pompe fatiguée peut donner l'illusion de fonctionner au ralenti, mais sa pression chute à 2.2 bars dès que les injecteurs s'ouvrent en grand, provoquant un étouffement immédiat.\n- **Le stator d'allumage** : Sur les motos à injection dépourvues de batterie puissante, le stator produit le courant nécessaire pour alimenter à la fois la pompe, l'allumage et l'ECU. Un bobinage verni qui surchauffe coupe l'alimentation électrique par intermittence lorsque le moteur atteint sa température de fonctionnement.\n\n---\n\n## 3. Les pannes vicieuses : Capteur de retournement et béquille\n\nSur les motos enduro et maxi-trails homologuées, la sécurité électronique ajoute des capteurs supplémentaires qui peuvent se transformer en véritables casse-têtes en tout-terrain :\n- **Le capteur de chute (Roll Sensor / Bank Angle Sensor)** : Ce capteur à bille ou pendulaire coupe automatiquement l'allumage et la pompe si la moto se couche plus de 60 degrés pendant plus de 5 secondes. En cas de choc ou d'infiltration d'humidité, la bille interne peut se bloquer en position inclinée, empêchant tout redémarrage alors même que la moto est bien droite.\n- **Le contacteur de sécurité de béquille latérale** : Dans la boue épaisse du Hainaut, les résidus de terre bloquent le plongeur du micro-contacteur. L'ECU croit que la béquille est déployée et coupe le moteur dès que vous enclenchez la première vitesse. À l'atelier Ride Factory Mons, nous installons des shunts étanches sécurisés pour fiabiliser les machines destinées aux franchissements engagés.\n\n---\n\n## 4. Prévention de l'humidité : Le traitement des faisceaux électriques\n\nL'enduro en Belgique soumet les connecteurs électriques à l'immersion dans l'eau et à la boue :\n- **Graisse diélectrique silicone** : À l'atelier Ride Factory, nous déconnectons chaque prise du faisceau principal pour y injecter de la graisse diélectrique étanche. Cela empêche toute oxydation verte (vert-de-gris) et élimine les micro-courts-circuits fantômes.\n- **Masse du châssis** : Le point de mise à la masse sur le cadre doit être nettoyé et brossé pour garantir un contact parfait sans résistance parasite.\n- **Passage des câbles et protection anti-friction** : Les vibrations tout-terrain cisaillent les gaines plastiques contre les arêtes du cadre alu. Nous entourons les torons sensibles de gaines thermo-rétractables tressées en polyamide.\n\n---\n\n## 5. Le protocole de diagnostic chez Ride Factory à Mons\n\nLorsque vous déposez une moto avec un dysfonctionnement d'allumage ou d'injection à notre atelier (Petite Rue des Prés 1 à Mons, atelier Petite Rue des Prés 1 à Mons) :\n1. **Lecture des codes défauts (DTC)** : Connexion à la prise diagnostic OBD pour interroger la mémoire de l'ECU et identifier les pannes actives et historiques.\n2. **Analyse des paramètres en temps réel** : Contrôle de la pression de pompe à essence au manomètre étalonné, de la tension de charge du régulateur/stator et de la cohérence des sondes de température.\n3. **Contrôle de l'allumage haute tension** : Test de l'étincelle sous pression, résistance de la bobine crayon et état de l'antiparasite étanche.\n4. **Mise à jour cartographique constructeur** : Injection des dernières versions de cartographie officielles pour corriger les bugs d'injection, lisser la réponse à l'accélérateur et réduire la tendance à caler sur le filet de gaz.\n\nNe restez pas en panne : confiez le diagnostic électronique de votre machine aux techniciens experts de **Ride Factory** à Mons !\n"
+    summary:
+      "L'injection a rendu les motos tout-terrain plus faciles à utiliser, mais les pannes se diagnostiquent autrement. Fonctionnement, symptômes, vérifications de base et méthode de diagnostic.",
+    content: `
+## L'électronique est arrivée dans le tout-terrain
+
+Il y a quelques années, la majorité des motos tout-terrain étaient à carburateur. Aujourd'hui, l'injection électronique équipe la plupart des 4 temps, une partie croissante des 2 temps, et l'ensemble des trails récents. Les avantages sont réels : démarrage plus facile, adaptation automatique à l'altitude et à la température, consommation mieux maîtrisée.
+
+En contrepartie, une panne ne se règle plus en démontant un gicleur. Elle se diagnostique, avec méthode.
+
+## Comment fonctionne une injection
+
+Le calculateur (ECU) décide de la quantité de carburant à injecter et du moment de l'allumage à partir des informations transmises par plusieurs capteurs. Selon les modèles, on retrouve notamment :
+
+- Un capteur de position de papillon (TPS), qui indique l'ouverture des gaz.
+- Un capteur de pression ou de débit d'air d'admission.
+- Une sonde de température moteur ou de liquide de refroidissement.
+- Un capteur de température d'air.
+- Un capteur de position de vilebrequin, indispensable à l'allumage et à l'injection.
+- Parfois une sonde lambda, un capteur de chute, et sur les 2 temps à injection, la gestion de la pompe à huile.
+
+Côté carburant : une pompe, un filtre, un régulateur de pression et un ou plusieurs injecteurs. Côté alimentation électrique : la batterie, le régulateur et l'alternateur.
+
+Si un capteur transmet une valeur incohérente, si la pression de carburant est insuffisante ou si la tension de la batterie est trop faible, le calculateur ne peut plus faire correctement son travail.
+
+## Les symptômes typiques
+
+- Moto qui cale au ralenti ou à la remise des gaz.
+- Ralenti instable ou trop haut.
+- Démarrage difficile à froid ou à chaud.
+- Trou ou à-coups à l'accélération.
+- Perte de puissance, moto qui passe en mode dégradé.
+- Voyant moteur allumé ou clignotant.
+
+Un même symptôme peut avoir plusieurs causes, électriques, mécaniques ou liées au carburant. C'est pour cela que l'ordre des vérifications compte.
+
+## Les vérifications de base, avant tout diagnostic
+
+Beaucoup de pannes attribuées à l'injection ont une cause simple.
+
+### La batterie et les connexions
+
+Une injection a besoin d'une tension stable. Une batterie faible peut entraîner un démarrage difficile, des comportements erratiques ou des défauts enregistrés. Vérifiez la charge, l'état et le serrage des cosses, ainsi que la masse.
+
+### Les connecteurs
+
+Le lavage, la boue et les vibrations sont les ennemis des connecteurs. Une oxydation, une broche déformée ou un connecteur mal enclenché suffisent à fausser un signal. Vérifiez visuellement les connecteurs accessibles, moteur coupé et contact coupé.
+
+### Le carburant
+
+- Carburant ancien ou de mauvaise qualité, surtout après une longue immobilisation.
+- Filtre ou crépine de pompe encrassé.
+- Mise à l'air du réservoir bouchée, qui crée une dépression.
+- Durites pincées ou abîmées.
+
+### L'admission d'air
+
+Un filtre à air très encrassé, un manchon fissuré ou une prise d'air entre le boîtier papillon et le moteur perturbent le mélange. La prise d'air est une cause classique de ralenti instable.
+
+### Le point sécurité
+
+Le circuit de carburant d'une injection est sous pression. Ne débranchez pas de durite moteur chaud ou contact mis, et travaillez à l'écart de toute source d'ignition.
+
+## Le diagnostic électronique
+
+Quand les vérifications de base ne suffisent pas, il faut interroger le calculateur et mesurer.
+
+### Lire les codes défaut
+
+La plupart des calculateurs enregistrent des codes défaut, lisibles avec une interface de diagnostic adaptée à la marque ou, sur certains modèles, par une procédure de clignotement du voyant décrite dans le manuel. Un code oriente le diagnostic, mais ne désigne pas toujours la pièce défectueuse : un code « capteur » peut venir d'un faisceau endommagé ou d'un connecteur oxydé plutôt que du capteur lui-même.
+
+### Lire les valeurs en direct
+
+Observer les valeurs des capteurs en temps réel (température, ouverture du papillon, tension) permet de repérer une donnée incohérente.
+
+### Mesurer
+
+Multimètre, contrôle de la pression de carburant, test de continuité du faisceau : ce sont ces mesures, comparées aux valeurs du manuel d'atelier, qui confirment le diagnostic avant de remplacer une pièce. Remplacer des capteurs au hasard coûte cher et ne résout pas toujours le problème.
+
+### Les réinitialisations
+
+Certaines opérations (remplacement de capteur, nettoyage du boîtier papillon, changement de batterie) demandent une procédure de réinitialisation ou d'apprentissage spécifique. Elle est décrite dans le manuel d'atelier.
+
+## Le cas des motos immobilisées
+
+Après un hivernage ou une longue période sans rouler, le carburant vieilli et la batterie déchargée sont les premiers suspects. Notre article sur [l'hivernage et la remise en route](/blog/hivernage-remise-en-route-moto-protocole-anti-pannes-ride-factory-mons) détaille les précautions à prendre.
+
+## Prévenir plutôt que réparer
+
+- Lavez en protégeant les connecteurs et le boîtier électronique.
+- Entretenez la batterie, surtout en période d'inactivité.
+- Utilisez un carburant frais et propre.
+- Entretenez le filtre à air et vérifiez l'étanchéité de l'admission.
+- Ne modifiez pas la cartographie ou l'échappement sans savoir ce que cela implique pour le moteur et la conformité.
+
+## En résumé
+
+Commencez par la batterie, les connecteurs, le carburant et l'admission. Si la panne persiste, un diagnostic électronique suivi de mesures précises permet d'identifier la cause sans remplacer de pièces inutilement. L'atelier réalise ce type de [réparation et diagnostic](/services/reparation-diagnostic). Pour décrire votre panne, [contactez-nous](/contact).
+`,
   },
   {
-    "id": "art-08",
-    "slug": "transmission-freinage-biellettes-points-critiques-usure-sortie-boueuse",
-    "title": "Transmission, Freinage et Biellettes : Les Points Critiques d'Usure après la Boue",
-    "metaTitle": "Entretien Transmission & Freins Moto Mons | Biellettes Tout-Terrain",
-    "metaDescription": "La boue belge détruit vos plaquettes de frein, votre kit chaîne et vos roulements de biellettes. Protocole d'inspection et révision à l'atelier Ride Factory Mons.",
-    "category": "Mécanique & Atelier",
-    "readTime": "12 min de lecture",
-    "publishedDate": "29 Décembre 2025",
-    "author": "Atelier Ride Factory Mons",
-    "keywords": [
-      "kit chaîne moto Mons",
-      "plaquettes de frein enduro Belgique",
-      "roulements de biellettes moto Mons",
-      "purge liquide de frein moto",
-      "réparation partie cycle tout-terrain",
-      "atelier moto Mons"
+    id: 'art-08',
+    slug: 'transmission-freinage-biellettes-points-critiques-usure-sortie-boueuse',
+    title: 'Transmission, freins et biellettes : les points à contrôler après la boue',
+    metaTitle: 'Chaîne, freins, biellettes : contrôles après la boue',
+    metaDescription:
+      "La boue use chaîne, pignons, plaquettes et roulements de biellette. Les contrôles à faire après une sortie humide et les signes qui imposent d'intervenir.",
+    category: 'Mécanique & Atelier',
+    readTime: '6 min de lecture',
+    publishedDate: '29 Décembre 2025',
+    author: 'Atelier Ride Factory Mons',
+    keywords: [
+      'entretien chaîne moto enduro',
+      'usure kit chaîne moto',
+      'plaquettes frein moto boue',
+      'roulement biellette moto',
+      'entretien moto après boue',
+      'tension chaîne moto cross',
     ],
-    "summary": "La terre abrasive se comporte comme une pâte à roder impitoyable pour les métaux en mouvement. Découvrez comment inspecter et remplacer à temps vos organes de transmission et de sécurité.",
-    "content": "\n## Introduction : La boue, redoutable abrasif mécanique\n\nUne seule journée d'enduro passée dans les bourbiers profonds du Hainaut équivaut à 2 000 kilomètres d'usure sur route sèche. La terre argileuse mélangée à l'eau forme une pâte à roder abrasive qui s'infiltre dans chaque interstice mécanique : entre les maillons de la chaîne et les dents de pignon, entre les plaquettes et les disques de frein, et au cœur des cages à aiguilles des suspensions.\n\nÀ l'atelier **Ride Factory** à Mons (Petite Rue des Prés 1, 7000 Mons, atelier mécanique tout-terrain), nous voyons trop souvent des motos arriver avec des plaquettes de frein usées jusqu'au support en acier (ayant massacré un disque de frein à 140 €), ou des chaînes détendues ayant sauté et fendu le carter moteur d'allumage.\n\nCe guide technique vous explique comment vérifier et entretenir ces trois organes critiques de votre moto.\n\n---\n\n## 1. La transmission secondaire : Pignon, Couronne et Chaîne\n\nUne chaîne de moto tout-terrain doit être capable d'encaisser les à-coups violents des réceptions de saut et de la motricité saccadée sur les pierres.\n\n### Chaîne standard vs Chaîne à joints toriques (X-Ring / O-Ring)\nEn tout-terrain, **les chaînes sans joints toriques sont à proscrire**, sauf pour les compétiteurs purs de motocross cherchant à gratter le moindre demi-cheval de friction sur un 125 cc.\n- Une chaîne de qualité (comme la **D.I.D 520 VT2 Enduro Racing**) intègre des joints en X étanches qui conservent la graisse d'usine à l'intérieur des axes et bloquent l'intrusion de la terre.\n- **Comment mesurer l'allongement ?** Tirez la chaîne vers l'arrière au niveau du centre de la couronne arrière. Si vous parvenez à décoller le maillon et à voir plus de la moitié d'une dent de couronne, la chaîne est étirée au-delà des tolérances et doit être changée.\n\n### L'usure des dents : Profil en dent de requin\nObservez la forme des dents de votre pignon de sortie de boîte et de votre couronne :\n- Dès que les dents perdent leur symétrie et s'incurvent vers l'avant (aspect \"aileron de requin\"), le métal s'est déformé.\n- **Règle absolue d'atelier** : On remplace toujours l'ensemble **Kit Chaîne complet** (Pignon + Couronne + Chaîne). Monter une chaîne neuve sur une vieille couronne détruit la chaîne neuve en moins de 10 heures de roulage.\n\n### Le choix de la démultiplication finale (Braquet)\nAdapter le braquet à sa pratique métamorphose le comportement moteur :\n- **Enduro technique et franchissement en sous-bois montois** : Réduire le pignon d'une dent (ex: 13x50 ou 13x52) permet de rouler au pas sur le ralenti sans caler et d'offrir une reprise explosive en sortie de virage serré.\n- **Trail roulant et liaisons rapides** : Un braquet plus long (ex: 14x48 ou 15x45) abaisse le régime moteur à 110 km/h, diminue les vibrations et préserve la consommation de carburant.\n\n---\n\n## 2. Le système de freinage : Résister à l'échauffement et à l'abrasion\n\nEn enduro extrême, la pédale de frein arrière est sollicitée en continu lors des descentes techniques et du contrôle de l'équilibre à basse vitesse.\n\n### Plaquettes organiques vs Métal fritté (Sinter)\n- En usage tout-terrain boueux, **les plaquettes organiques fondent littéralement en deux heures**.\n- Seules les plaquettes en **métal fritté racing (Brembo Sinter TT ou DP Brakes)** garantissent une tenue dans la boue liquide et un coefficient de friction stable à haute température.\n\n### Le point d'ébullition du liquide de frein\nL'humidité de l'air traverse naturellement les durites de frein au fil des mois. Une huile DOT 4 chargée en eau voit son point d'ébullition chuter de 260°C à moins de 155°C.\n- En descente raide, la chaleur des plaquettes se transmet au piston d'étrier, l'eau bout, des bulles de gaz se forment et la pédale de frein s'enfonce brutalement jusqu'à la butée sans freiner (phénomène de *Vapor Lock*).\n- À l'atelier Ride Factory Mons, nous purgeons les circuits avec du liquide haute performance **Motul RBF 660** (point d'ébullition à sec : 325°C) au moins deux fois par saison.\n\n---\n\n## 3. Les roulements de biellettes et de bras oscillant\n\nL'arrière de votre moto est articulé par un ensemble de biellettes et de basculeurs montés sur des douilles à aiguilles protégées par de petits joints à lèvre en caoutchouc.\n\n### Comment détecter des roulements grippés ?\nPlacez la moto sur un lève-moto de sorte que la roue arrière flotte dans les airs. Attrapez la roue arrière à deux mains et soulevez-la verticalement de haut en bas :\n- Si vous ressentez un \"clac\" ou un jeu libre de quelques millimètres avant que l'amortisseur ne commence à bouger, les cages à aiguilles des biellettes ou la rotule inférieure d'amortisseur (PDS sur KTM) sont détruites.\n- Si le bras oscillant offre une résistance anormale ou grince, la rouille a soudé les aiguilles sur leurs axes.\n- **Entretien préventif** : Démontage, dégraissage au solvant et regraissage à la graisse marine résistante à l'eau toutes les 40 heures.\n\n---\n\n## 4. Les roulements de roues et de colonne de direction\n\n- **Roulements de roues** : Le jet haute pression chasse la graisse des roulements de roues avant et arrière. Si la roue présente un jeu latéral sensible en secouant le pneu, les billes ont pris du jeu. Remplacer les roulements et les entretoises en alu évite de détruire le moyeu de roue.\n- **Colonne de direction** : Des roulements coniques de colonne grippés créent un point dur central désagréable qui perturbe l'équilibre et rend la moto imprécise en ligne droite.\n- **Guides-chaîne renforcés à mémoire de forme** : Les guides-chaîne en aluminium d'origine plient au premier contact avec une souche. Installez un guide en polyéthylène ultra-dense (type AXP ou TM Designworks) qui absorbe l'impact et reprend sa forme sans coincer la chaîne.\n\n---\n\n## 5. Forfaits révision partie cycle chez Ride Factory à Mons\n\nNe laissez pas l'usure invisible compromettre votre sécurité ou entraîner des réparations coûteuses. Passez à l'atelier **Ride Factory** (Petite Rue des Prés 1, atelier Petite Rue des Prés 1 à Mons, 7000 Mons) pour un diagnostic complet de vos roulements, disques et transmissions !\n"
+    summary:
+      "La boue agit comme un abrasif sur la transmission, les freins et les articulations de suspension. Ce qu'il faut contrôler après une sortie humide, et les signes qui imposent d'intervenir.",
+    content: `
+## La boue, un abrasif qui travaille en silence
+
+Une sortie dans la boue ne laisse pas seulement une moto sale. Le mélange d'eau, d'argile et de sable s'infiltre dans la chaîne, entre les plaquettes et les disques, et jusque dans les roulements. Il accélère fortement l'usure de pièces qui, sur sol sec, dureraient beaucoup plus longtemps.
+
+Trois zones méritent une attention particulière après chaque sortie humide : la transmission, le freinage et les articulations de la suspension arrière.
+
+## La transmission secondaire
+
+### La chaîne
+
+En tout-terrain, une chaîne à joints (O-ring, X-ring ou équivalent) garde son lubrifiant à l'intérieur des rouleaux et résiste mieux à la boue. Encore faut-il l'entretenir correctement.
+
+- Nettoyez avec un produit compatible avec les joints, et une brosse adaptée. Évitez les solvants agressifs et la haute pression directe.
+- Séchez, puis lubrifiez avec un lubrifiant chaîne adapté au tout-terrain.
+- Faites tourner la roue pour repérer les maillons grippés ou raides.
+
+### La tension
+
+Une chaîne trop tendue fatigue les roulements de sortie de boîte et de roue, et peut casser lorsque la suspension se comprime. Trop détendue, elle peut sauter, endommager le carter, le bras oscillant ou bloquer la roue. La valeur et la méthode de mesure (moto sur béquille ou sur ses roues, point de mesure) sont indiquées dans le manuel ou sur un autocollant du bras oscillant : suivez-les. Gardez à l'esprit que la boue collée sur la chaîne peut fausser la mesure.
+
+### Les signes d'usure
+
+- La chaîne doit être retendue de plus en plus souvent.
+- Vous pouvez décoller nettement la chaîne de l'arrière de la couronne.
+- Les dents de la couronne ou du pignon sont pointues, crochues ou asymétriques.
+- Des maillons restent raides malgré le nettoyage.
+
+Chaîne, pignon et couronne s'usent ensemble. Remplacer une chaîne seule sur des pignons usés réduit fortement la durée de vie de la neuve.
+
+### Les guides et patins
+
+Le patin de bras oscillant et le guide-chaîne s'usent aussi, plus vite dans la boue. Un patin usé laisse la chaîne attaquer le bras oscillant ; un guide abîmé augmente le risque de déraillement.
+
+## Le freinage
+
+### Les plaquettes
+
+La boue chargée de sable use les plaquettes très rapidement, parfois en une seule journée dans les conditions les plus abrasives. Contrôlez l'épaisseur des garnitures après chaque sortie humide. Une plaquette usée jusqu'au support métallique abîme le disque et dégrade fortement le freinage.
+
+### Les disques
+
+Mesurez l'épaisseur au palmer et comparez-la à la cote minimale gravée sur le disque ou indiquée dans le manuel. Vérifiez aussi le voile et l'absence de fissure.
+
+### Les étriers et le liquide
+
+- Les pistons d'étrier peuvent s'encrasser et se gripper : un frein qui frotte ou une plaquette qui s'use beaucoup plus que l'autre en sont des indices.
+- Le liquide de frein absorbe l'humidité avec le temps et perd de son efficacité à chaud. Remplacez-le selon l'intervalle du manuel, avec le type de liquide prescrit (souvent indiqué sur le bouchon du réservoir).
+- Un levier spongieux ou dont la course s'allonge impose un contrôle avant de reprendre la route.
+
+### Le point sécurité
+
+Le freinage est un organe de sécurité. Après une intervention, vérifiez le serrage des étriers et des disques selon les couples du manuel, pompez le levier jusqu'à retrouver une course normale avant de rouler, et testez à basse vitesse. Des plaquettes neuves demandent une courte période de rodage.
+
+## Les biellettes et le bras oscillant
+
+### Pourquoi ces pièces souffrent
+
+La biellette de suspension et le pivot de bras oscillant sont situés bas, en pleine projection de boue et d'eau. Leurs roulements à aiguilles sont protégés par des joints, mais l'eau finit par passer, surtout avec un lavage haute pression mal dirigé. La graisse se dégrade, la corrosion s'installe, et les roulements grippent.
+
+### Les symptômes
+
+- Suspension arrière qui devient sèche ou moins progressive.
+- Bruits de grincement ou de claquement.
+- Jeu perceptible en soulevant la roue arrière, moto sur béquille.
+
+### L'entretien
+
+Un démontage, un nettoyage et un regraissage périodiques des roulements de biellette et du bras oscillant prolongent fortement leur durée de vie. L'intervalle dépend des conditions : en usage boueux régulier, il vaut mieux le raccourcir par rapport à celui indiqué dans le manuel. Si une bague est marquée ou un roulement grippé, il faut remplacer les pièces concernées. Au remontage, les couples de serrage du constructeur doivent être respectés.
+
+Ces articulations influencent directement le comportement de l'amortisseur. Pour aller plus loin, consultez [notre article sur les suspensions tout-terrain](/blog/suspensions-tout-terrain-reglage-vidange-revalving-fourche-amortisseur).
+
+## Une routine simple après chaque sortie humide
+
+- Lavage à jet doux sur la chaîne, les étriers et les articulations.
+- Séchage, puis lubrification de la chaîne.
+- Contrôle visuel des plaquettes et de la course des leviers.
+- Contrôle de la tension de chaîne, une fois la moto propre.
+- Un tour de roue arrière pour écouter les bruits anormaux.
+
+## En résumé
+
+La boue impose des contrôles plus fréquents sur la chaîne, les freins et les roulements de suspension. Une routine courte après chaque sortie évite la plupart des mauvaises surprises. L'atelier peut prendre en charge [l'entretien régulier](/services/entretien) ou [le diagnostic d'un bruit ou d'un jeu suspect](/services/reparation-diagnostic). Pour en parler, [contactez-nous](/contact).
+`,
   },
   {
-    "id": "art-09",
-    "slug": "guide-achat-moto-occasion-tout-terrain-32-points-controle-atelier",
-    "title": "Guide d'Achat Moto d'Occasion Tout-Terrain : Les 32 Points de Contrôle de l'Atelier",
-    "metaTitle": "Acheter une Moto d'Occasion Enduro & Trail | Contrôle 32 Pts Mons",
-    "metaDescription": "Comment éviter les vices cachés lors de l'achat d'une moto enduro, trail ou cross d'occasion en Belgique ? La checklist des 32 points de contrôle Ride Factory Mons.",
-    "category": "Enduro",
-    "readTime": "12 min de lecture",
-    "publishedDate": "18 Décembre 2025",
-    "author": "Atelier Ride Factory Mons",
-    "keywords": [
-      "moto enduro occasion Belgique",
-      "achat moto cross occasion Mons",
-      "contrôle moto occasion atelier Mons",
-      "expertise moto d'occasion Hainaut",
-      "vices cachés moto tout terrain",
-      "garage moto Mons"
+    id: 'art-09',
+    slug: 'guide-achat-moto-occasion-tout-terrain-32-points-controle-atelier',
+    title: "Acheter une moto tout-terrain d'occasion : le contrôle avant achat",
+    metaTitle: 'Moto tout-terrain d’occasion : le contrôle avant achat',
+    metaDescription:
+      "Cadre, moteur, suspensions, transmission, papiers : ce qu'il faut vérifier avant d'acheter une moto d'enduro, de cross ou un trail d'occasion.",
+    category: 'Enduro',
+    readTime: '6 min de lecture',
+    publishedDate: '18 Décembre 2025',
+    author: 'Atelier Ride Factory Mons',
+    keywords: [
+      'acheter moto enduro occasion',
+      'contrôle moto occasion',
+      'moto cross occasion vérifier',
+      'trail occasion conseils',
+      'inspection moto avant achat',
+      'moto tout-terrain occasion',
     ],
-    "summary": "Acheter une moto tout-terrain d'occasion ressemble souvent à un jeu de hasard. Découvrez la checklist rigoureuse en 32 points utilisée par notre atelier pour débusquer les compteurs d'heures trafiqués et les frais dissimulés.",
-    "content": "\n## Introduction : Les pièges du marché de l'occasion tout-terrain\n\nLe marché de l'occasion regorge de motos présentées sous leur meilleur jour : un kit plastique neuf à 120 € et un coup de spray rénovateur silicone suffisent souvent à faire briller une machine dont le moteur est en fin de vie et dont le châssis a souffert de saisons entières de compétition acharnée.\n\nContrairement aux voitures ou aux motos routières dotées de carnets d'entretien officiels et de contrôles techniques réguliers, l'historique d'une moto d'enduro ou de cross repose presque exclusivement sur la bonne foi du vendeur. Or, les compteurs d'heures sans fil se débranchent ou se remplacent en 30 secondes.\n\nÀ l'atelier **Ride Factory** (Petite Rue des Prés 1 à Mons, atelier moto tout-terrain situé Petite Rue des Prés 1 à Mons), nous proposons un service d'**expertise et de révision pré-achat** pour vous éviter de transformer une \"bonne affaire\" en gouffre financier. Voici la grille des 32 points de contrôle que nos mécaniciens passent systématiquement en revue.\n\n---\n\n## 1. Le châssis et la structure : La sécurité avant tout\n\nUn moteur se répare toujours, mais un cadre vrillé ou fissuré rend la moto dangereuse et économiquement irréparable.\n\n1. **Les soudures sous le berceau moteur** : Inspectez sous le sabot moteur. Les écrasements de tubes ou les fissures au niveau des soudures inférieures trahissent des impacts violents contre des rochers.\n2. **La colonne de direction et les butées de fourche** : Des butées de té de fourche matées ou arrachées signalent une chute violente avec guidonnage.\n3. **Le bras oscillant et les passages de chaîne** : Si le patin de chaîne d'origine était usé et n'a pas été changé à temps, la chaîne a pu entailler directement l'aluminium du bras oscillant.\n4. **Le voile des cercles de jantes et les fissures de moyeux** : Contrôlez l'absence de fissures autour des têtes de rayons et de plat sur le cercle de jante.\n\n---\n\n## 2. Le cœur mécanique : Déceler l'usure interne sans ouvrir\n\n5. **Le démarrage à froid impératif** : Exigez que la moto soit totalement froide lors de votre arrivée. Posez la main sur le cylindre avant le premier coup de démarreur. Une moto 4-temps qui démarre mal à froid souffre souvent de soupapes bridées.\n6. **Le bruit mécanique au ralenti** : Écoutez attentivement le côté gauche (bruit de cloche d'embrayage qui doit s'atténuer en débrayant) et le côté droit (bruit de chaîne de distribution ou de roulement de pompe à eau).\n7. **La couleur de l'huile moteur et du liquide de refroidissement** : Une huile blanche ou mayonnaise signale un joint de culasse ou un joint spy de pompe à eau défaillant.\n8. **Le jeu au sélecteur et le verrouillage des vitesses** : Enclenchez tous les rapports moteur éteint puis moteur allumé pour vérifier l'absence de faux point mort ou de fourchette de boîte faussée.\n\n---\n\n## 3. Les suspensions et la partie cycle\n\n9. **L'état des tubes plongeurs de fourche** : Passez l'ongle le long des tubes chromés. Le moindre éclat de pierre créera une arête vive qui découpera le joint spy neuf au premier enfoncement.\n10. **L'étanchéité de la tige d'amortisseur** : Une tige grasse ou piquée de rouille impose un reconditionnement d'amortisseur immédiat.\n11. **Le jeu dans la biellette et le bras oscillant** : Relevez l'arrière de la moto pour tester les jeux mécaniques.\n\n---\n\n## 4. Checklist des 32 points Ride Factory Mons\n\n| Pôle inspecté | Éléments passés au crible |\n| :--- | :--- |\n| **Moteur (10 pts)** | Démarrage à froid, compression au kick, bruits de bielle/distribution, fumées d'échappement, étanchéité joints carters, pompe à eau, état de la boîte à air, niveau et couleur fluides, embrayage, commande de gaz |\n| **Partie Cycle (12 pts)** | Cadre et soudures, boucle arrière alu, roulements de colonne, roulements de bras oscillant, roulements de biellettes, butées de direction, jantes et rayons, roulements de roues, axes de roues, repose-pieds, béquille, guidon |\n| **Suspensions (4 pts)** | Fuite spy de fourche, état chrome plongeurs, rotule d'amortisseur, étanchéité tige amortisseur |\n| **Freinage & Transmission (6 pts)** | Épaisseur disques, usure plaquettes, étanchéité maîtres-cylindres, usure kit chaîne, patins et guide-chaîne, durites de frein |\n\n---\n\n## 5. L'essai dynamique sur piste ou route fermée\n\nNe concluez jamais une transaction sans avoir fait rouler la machine sur tous ses rapports :\n- **L'embrayage sous forte charge** : Enclenchez le troisième rapport à mi-régime et ouvrez les gaz en grand. Si le régime moteur s'envole sans accélération proportionnelle de la moto, les disques garnis sont cuits et patinent.\n- **La ligne droite sans les mains (à basse vitesse)** : Vérifiez que la moto file parfaitement droit. Si elle tire d'un côté, les tés de fourche sont vrillés ou le cadre a subi un choc asymétrique.\n- **Le passage des vitesses sous charge** : Aucun rapport ne doit sauter ou accrocher sous forte accélération.\n\n---\n\n## 6. Documents administratifs et immatriculation en Belgique\n\nSi vous achetez une moto d'enduro destinée à être immatriculée :\n- **Certificat de Conformité Européen (COC)** : Document obligatoire pour immatriculer la moto en Belgique auprès de la DIV sans passer par une procédure d'homologation à titre isolé longue et coûteuse.\n- **Numéro de châssis (VIN)** : Vérifiez que les 17 caractères gravés sur la colonne de direction correspondent exactement à ceux inscrits sur la carte grise (certificat d'immatriculation volet 1 et 2).\n- **Contrôle technique moto d'occasion en Belgique** : Si la cylindrée dépasse 125 cc et que la moto est vendue immatriculée, un contrôle technique d'occasion est désormais obligatoire avant ré-immatriculation.\n\nVous avez repéré une moto d'occasion en Belgique et souhaitez un avis professionnel objectif avant de signer ? Prenez rendez-vous chez **Ride Factory** à Mons (Petite Rue des Prés 1, 7000 Mons, atelier de révision moto) : nous inspectons la machine sur notre pont élévateur d'atelier et établissons un devis précis des frais à prévoir.\n"
+    summary:
+      "Une moto tout-terrain d'occasion peut cacher beaucoup d'heures et d'usure sous des plastiques neufs. Les points à vérifier avant d'acheter, du cadre au moteur en passant par les papiers.",
+    content: `
+## Un marché où l'apparence trompe facilement
+
+Des plastiques neufs, des autocollants frais et un coup de produit lustrant suffisent à rendre une moto tout-terrain très séduisante. Mais ce qui compte se trouve ailleurs : l'état du moteur, du cadre, des suspensions et l'historique d'entretien.
+
+Contrairement à une voiture, une moto de cross ou d'enduro a rarement un historique officiel. Le compteur d'heures, quand il existe, ne dit pas tout. Le contrôle avant achat vise donc à se faire une idée objective de l'état réel de la moto.
+
+## Avant de vous déplacer
+
+- Demandez des photos détaillées, y compris des zones peu flatteuses : sous le moteur, la chaîne, les tubes de fourche.
+- Demandez le nombre d'heures et l'historique : factures, carnet, opérations moteur réalisées.
+- Demandez l'usage : loisir, randonnée, compétition, location.
+- Demandez à voir la moto **moteur froid**. C'est essentiel pour juger le démarrage.
+
+## Les papiers
+
+Vérifiez que l'identité du vendeur correspond aux documents, que le numéro de cadre frappé correspond aux papiers, et que la moto peut être immatriculée pour l'usage que vous prévoyez. Une moto de cross non homologuée ne pourra pas rouler sur la route. Renseignez-vous sur les démarches d'immatriculation applicables avant de vous engager.
+
+## Le cadre et la partie cycle
+
+Un moteur se répare ; un cadre fissuré ou déformé pose un vrai problème de sécurité.
+
+- Inspectez les soudures, en particulier autour de la colonne de direction, sous le moteur et aux fixations de la boucle arrière.
+- Recherchez les déformations, les traces de choc ou les réparations sur les tubes.
+- Repérez les traces de peinture récente localisée, qui peuvent masquer une réparation.
+- Vérifiez l'alignement : roues dans l'axe, guidon droit quand la roue est droite.
+- Contrôlez les roulements de direction en tournant le guidon (point dur, crans) et en cherchant un jeu, roue avant délestée.
+- Contrôlez le bras oscillant et la biellette : jeu latéral et vertical, roue arrière délestée.
+
+## Les roues
+
+- Jantes : bosses, fissures, faux-rond.
+- Rayons : desserrés, cassés ou très inégaux.
+- Roulements de roue : jeu ou bruit en faisant tourner la roue.
+- Pneus : état et âge. Un pneu à remplacer est une dépense à intégrer.
+
+## Les suspensions
+
+- Tubes de fourche : rayures, piqûres, traces d'huile au niveau des joints.
+- Amortisseur : fuite, tige marquée.
+- Comportement : appuyez fortement sur la moto. La suspension doit revenir de façon contrôlée, sans rebond ni bruit.
+
+## La transmission et les freins
+
+- Chaîne, pignon et couronne : état des dents, allongement de la chaîne.
+- Patin et guide-chaîne.
+- Freins : épaisseur des plaquettes, état des disques, course et fermeté des leviers.
+- Embrayage : course du levier, absence de point dur. Un embrayage qui patine se ressent à l'essai.
+
+## Le moteur
+
+### Moteur froid
+
+- Le démarrage doit être franc. Une moto qui ne démarre bien qu'à chaud ou qui a été « préchauffée » avant votre arrivée mérite des questions.
+- Écoutez les bruits pendant la montée en température : claquement, bruit métallique en haut moteur, sifflement.
+- Fumée : sur un 4 temps, une fumée bleue persistante peut indiquer une consommation d'huile.
+
+### Les fuites et l'état extérieur
+
+- Traces d'huile autour du cylindre, de la culasse, des carters et de la pompe à eau.
+- Liquide de refroidissement : niveau et aspect. Un liquide brunâtre ou huileux est un mauvais signe.
+- Vis de carter abîmées ou dépareillées : signe d'ouvertures répétées, pas forcément réalisées dans les règles.
+
+### Ce que l'on peut vérifier de plus
+
+- Un test de compression ou de fuite donne une indication objective sur l'état du haut moteur.
+- Sur un 4 temps, le jeu aux soupapes et la date du dernier contrôle.
+- L'état du filtre à air et de la boîte à air : de la poussière côté moteur indique une filtration défaillante, et une usure moteur probable.
+
+Pour comprendre ce que représente l'usure d'un moteur et le coût d'une réfection, lisez [notre article sur le moteur de motocross](/blog/entretien-refection-moteur-motocross-piston-soupapes-tolerances).
+
+## L'essai
+
+Si l'essai est possible, il apporte beaucoup d'informations :
+
+- Passage de tous les rapports, sans craquement ni rapport qui saute.
+- Reprise franche, sans trou ni à-coup.
+- Embrayage qui ne patine pas à l'accélération.
+- Freinage droit et progressif.
+- Moto qui tient sa ligne, sans guidonnage.
+- Après l'essai : nouvelles fuites, température, ralenti stable.
+
+Équipez-vous et ne vous mettez pas en danger : l'essai se fait sur un terrain adapté et autorisé.
+
+## Les signaux qui doivent vous faire réfléchir
+
+- Le vendeur refuse que la moto soit vue moteur froid.
+- Aucun historique, mais un discours très assuré sur l'état du moteur.
+- Un prix nettement inférieur au marché sans explication.
+- Des numéros de cadre ou de moteur difficiles à lire ou altérés.
+
+## Se faire accompagner
+
+Si vous n'êtes pas sûr de vous, faire examiner la moto par un mécanicien avant l'achat permet de chiffrer les travaux à prévoir et de négocier en connaissance de cause. Une moto en bon état aujourd'hui devra de toute façon être entretenue : prévoyez un budget pour une révision après l'achat.
+
+## En résumé
+
+Prenez le temps de contrôler le cadre, les roues, les suspensions, la transmission, le moteur à froid et les papiers, et méfiez-vous des motos trop brillantes sans historique. L'atelier peut réaliser un contrôle de la moto dans le cadre d'un [diagnostic](/services/reparation-diagnostic). Pour organiser cela avant votre achat, [contactez-nous](/contact).
+`,
   },
   {
-    "id": "art-10",
-    "slug": "hivernage-remise-en-route-moto-protocole-anti-pannes-ride-factory-mons",
-    "title": "Hivernage et Remise en Route d'une Moto : Le Protocole Anti-Pannes de Ride Factory Mons",
-    "metaTitle": "Hivernage & Remise en Route Moto à Mons | Conseils Atelier Belgique",
-    "metaDescription": "Comment hiverner sa moto tout-terrain ou routière en Belgique pour éviter les pannes au printemps ? Batterie, carburant E10, pneus et révision chez Ride Factory Mons.",
-    "category": "Mécanique & Atelier",
-    "readTime": "12 min de lecture",
-    "publishedDate": "01 Décembre 2025",
-    "author": "Atelier Ride Factory Mons",
-    "keywords": [
-      "hivernage moto Mons",
-      "remise en route moto printemps Belgique",
-      "batterie moto hivernage garage Mons",
-      "essence E10 problème carburateur moto",
-      "entretien moto hiver Mons",
-      "atelier moto Mons"
+    id: 'art-10',
+    slug: 'hivernage-remise-en-route-moto-protocole-anti-pannes-ride-factory-mons',
+    title: "Hivernage et remise en route d'une moto : les bonnes pratiques",
+    metaTitle: 'Hivernage et remise en route moto : les bonnes pratiques',
+    metaDescription:
+      "Carburant, batterie, refroidissement, pneus, stockage : comment hiverner une moto tout-terrain ou routière et la remettre en route au printemps sans panne.",
+    category: 'Mécanique & Atelier',
+    readTime: '6 min de lecture',
+    publishedDate: '01 Décembre 2025',
+    author: 'Atelier Ride Factory Mons',
+    keywords: [
+      'hivernage moto',
+      'remise en route moto printemps',
+      'batterie moto hiver',
+      'essence E10 moto stockage',
+      'stockage moto hiver',
+      'remise en route moto ancienne',
     ],
-    "summary": "L'humidité de l'hiver belge et l'inactivité prolongée sont fatales pour les batteries, les carburants modernes à l'éthanol et les fluides hydrauliques. Le protocole d'atelier pour retrouver une moto prête à démarrer au premier quart de tour.",
-    "content": "\n## Introduction : Pourquoi l'inactivité abîme-t-elle votre moto ?\n\nUne croyance répandue chez les motards consiste à penser qu'une moto qui ne roule pas ne s'use pas. En réalité, une moto remisée pendant 4 à 5 mois dans un garage non chauffé ou une remise humide subit une dégradation chimique et physique continue :\n- L'essence sans plomb moderne se décompose et corrode les réservoirs et injecteurs.\n- La batterie subit une autodécharge profonde irréversible.\n- Les joints en élastomère sèchent et durcissent.\n- L'humidité ambiante s'attaque aux métaux non protégés et aux faisceaux électriques.\n\nÀ l'atelier **Ride Factory** à Mons (Petite Rue des Prés 1, 7000 Mons, atelier d'entretien mécanique spécialisé), le début du printemps correspond invariablement à une vague de dépannages évitables : motos qui refusent de démarrer, carburateurs bouchés par le vernis d'essence et batteries hors d'usage.\n\nVoici les règles d'or de notre atelier pour protéger votre moto pendant l'hiver et réussir sa remise en route.\n\n---\n\n## 1. Le carburant moderne : Le piège de l'éthanol SP95-E10\n\nLes essences sans plomb vendues en Belgique (SP95-E10 et même SP98 contenant jusqu'à 5% d'éthanol) sont **hydrophiles** : elles absorbent l'humidité de l'air ambiant.\n- Au bout de 6 à 8 semaines d'inactivité, l'éthanol saturé en eau se sépare de l'essence (phénomène de déphasage).\n- Le fond du réservoir se remplit d'une couche d'eau acide qui corrode les pompes à essence immergées et oxyde les cuves de carburateur.\n- Les composés volatils s'évaporent, laissant un vernis collant vert/jaune qui obstrue les gicleurs microscopiques et colle les aiguilles d'injecteur.\n\n### Les bonnes pratiques pour l'hivernage :\n- **Sur une moto à injection moderne** : Faites le plein complet à 100% avec de l'essence SP98 additivée d'un **stabilisateur de carburant (Fuel Stabilizer)**. Un réservoir plein ne contient plus d'air, ce qui stoppe l'oxydation des parois métalliques. Faites tourner le moteur 5 minutes pour que l'essence stabilisée pénètre dans la pompe et les injecteurs.\n- **Sur une moto à carburateur** : Fermez le robinet d'essence et videz totalement la cuve du carburateur en ouvrant la vis de purge inférieure. Laisser un carburateur vide empêche tout gommage des gicleurs pendant l'hiver.\n\n---\n\n## 2. La batterie : La préserver de la mort subite par le froid\n\nUne batterie conventionnelle au plomb ou au gel perd naturellement 1% de sa charge par jour par temps froid. Dès que la tension passe en dessous de 12.0 V, le phénomène de **sulfatation** s'enclenche : des cristaux de sulfate de plomb insolubles se déposent sur les plaques et détruisent la capacité de stockage.\n\n- **Ne laissez pas la batterie branchée sur la moto** sans maintien de charge.\n- Déposez la batterie et placez-la dans une pièce tempérée (15-20°C).\n- Branchez-la sur un **chargeur intelligent à maintien de charge (type Optimate ou Ctek)** qui alterne cycles de charge douce et phases de veille.\n- *Attention aux batteries Lithium (LiFePO4)* : Elles ne supportent pas les chargeurs au plomb dotés de programmes de désulfatation à haute tension. Utilisez impérativement un chargeur avec profil dédié Lithium.\n\n---\n\n## 3. Le stockage physique : Soulager les pneus et les suspensions\n\n- **Évitez le contact prolongé des pneus avec une dalle de béton froide** : La pression statique sur un pneu froid engendre un plat (flat-spot) sur la bande de roulement. Placez impérativement la moto sur un **lève-moto central** ou deux béquilles d'atelier avant et arrière afin de délester les pneus et de soulager les ressorts de suspension.\n- **Protégez les chromes et l'échappement** : Vaporisez une fine couche d'huile protectrice hydrofuge (type spray silicone ou lubrifiant protecteur) sur le cadre, les têtes de rayons et la ligne d'échappement.\n\n---\n\n## 4. Le circuit de refroidissement : Antigel et corrosion interne\n\nPendant l'hiver belge, les températures nocturnes descendent fréquemment en dessous de 0°C. Si votre moto contient de l'eau pure (souvent utilisée sur piste de motocross en été) ou un liquide de refroidissement usé :\n- L'eau gèle, se dilate et fissure les carters moteur ou fait éclater les faisceaux du radiateur en aluminium.\n- Remplacez le liquide par un liquide de refroidissement organique spécifique moto contenant des inhibiteurs de corrosion et résistant jusqu'à **-25°C ou -35°C**.\n\n---\n\n## 5. La vidange pré-hivernage : Pourquoi l'huile usagée est-elle acide ?\n\nL'huile moteur usagée contient des résidus de combustion acides (acide sulfurique et nitrique issus du carburant) et de l'humidité condensée. Si vous laissez cette huile reposer tout l'hiver dans les carters, ces acides attaquent lentement les coussinets et les roulements de vilebrequin.\n- Effectuer une vidange avec filtre neuf **avant** l'hivernage garantit que le moteur baigne dans une huile propre protectrice pendant toute la période de stockage.\n\n---\n\n## 6. L'équipement du pilote : Casque, bottes et protections\n\nL'hivernage concerne aussi votre équipement :\n- Lavez les mousses intérieures de votre casque pour retirer la sueur acide et rangez-le dans sa housse aérée.\n- Graissez vos bottes en cuir de cross/enduro avec de la graisse spéciale pour éviter que le cuir ne durcisse et ne craquelle au niveau des chevilles.\n- Stockez les gilets de protection et dorsales D3O à température ambiante pour préserver la flexibilité des polymères non-newtoniens.\n\n---\n\n## 7. La Checklist de Remise en Route au Printemps\n\nLorsque les beaux jours reviennent sur Mons, suivez ce protocole avant de rouler :\n1. **Rebranchez la batterie pleinement chargée** et resserrez fermement les cosses au tournevis.\n2. **Contrôlez les pressions des pneus** (la perte naturelle est souvent de 0.5 à 1 bar pendant l'hiver).\n3. **Inspectez le niveau et la limpidité de l'huile moteur et du liquide de frein**.\n4. **Vérifiez la garde des leviers de frein et d'embrayage**.\n5. **Actionnez le coupe-circuit et faites tourner le démarreur quelques secondes sans démarrer** pour faire monter la pression d'huile dans le haut moteur avant la première explosion.\n\nVous préférez déléguer votre révision de printemps à un atelier professionnel ? Déposez votre machine chez **Ride Factory** à Mons (Petite Rue des Prés 1, 7000 Mons, atelier mécanique tout-terrain) pour un check-up complet avant vos premières sorties !\n"
-  }
+    summary:
+      "Une moto immobilisée plusieurs mois souffre du carburant qui vieillit, de la batterie qui se décharge et de l'humidité. Comment préparer l'hivernage, puis remettre la moto en route sans casse.",
+    content: `
+## Une moto qui ne roule pas continue de vieillir
+
+On pense souvent qu'une moto qui reste au garage ne s'use pas. En réalité, plusieurs mois d'immobilisation, dans un local froid et humide, créent leurs propres problèmes :
+
+- Le carburant vieillit et peut former des dépôts dans le circuit d'alimentation.
+- La batterie se décharge, parfois au point de ne plus récupérer.
+- L'humidité favorise la corrosion des parties métalliques et des connecteurs.
+- Les joints et les pneus restent sous contrainte au même endroit.
+
+Une préparation simple avant l'hiver évite la plupart des pannes du printemps.
+
+## Avant l'hivernage
+
+### Le lavage et la protection
+
+Lavez la moto, laissez-la sécher complètement, puis protégez les parties métalliques brutes avec un produit adapté. Lubrifiez la chaîne. Évitez tout produit sur les disques et plaquettes de frein.
+
+### Le carburant
+
+Les essences actuelles contiennent une part d'éthanol, plus importante dans le SP95-E10. L'éthanol a tendance à absorber l'humidité, et un carburant qui stagne longtemps peut se dégrader et laisser des dépôts. Les bonnes pratiques dépendent de l'alimentation :
+
+- Moto à injection : beaucoup de propriétaires stockent avec le réservoir bien rempli de carburant frais, éventuellement avec un stabilisateur, pour limiter l'air et la condensation. Faites tourner le moteur quelques minutes après l'ajout pour que le carburant traité circule dans le circuit.
+- Moto à carburateur : vider la cuve du carburateur, par sa vis de vidange quand elle existe, évite que le carburant n'y sèche et ne colmate les gicleurs.
+- Consultez le manuel : certains constructeurs donnent des recommandations précises pour le stockage, et pour l'usage de l'E10 sur les motos plus anciennes.
+
+### La vidange
+
+L'huile usagée contient des résidus de combustion et peut contenir de l'humidité. Vidanger avant l'hiver plutôt qu'au printemps permet au moteur de passer la période d'immobilisation dans une huile propre. Si la vidange tombe de toute façon bientôt, c'est le bon moment.
+
+### Le liquide de refroidissement
+
+Vérifiez que le liquide protège contre le gel à la température que peut atteindre votre local. C'est particulièrement important sur les motos de cross ou d'enduro où l'on a parfois mis de l'eau ou un liquide de piste : de l'eau qui gèle dans le moteur peut fissurer un carter ou un radiateur. Utilisez le liquide prescrit par le constructeur.
+
+### La batterie
+
+Une batterie qui se décharge profondément peut perdre définitivement une partie de sa capacité.
+
+- Sur une batterie au plomb ou AGM, un chargeur de maintien adapté garde la batterie en état. Vous pouvez aussi la déposer et la stocker dans un local tempéré, hors gel.
+- Sur une batterie lithium, utilisez exclusivement un chargeur compatible lithium, et suivez les recommandations du fabricant de la batterie : certains programmes de chargeurs classiques ne leur conviennent pas.
+- Si la batterie reste sur la moto, débranchez-la ou utilisez un maintien de charge : certains équipements consomment même contact coupé.
+
+### Le stockage
+
+- Un local sec et ventilé est préférable à une housse étanche sur une moto humide, qui favorise la condensation.
+- Si possible, mettez la moto sur béquille pour délester les pneus et éviter qu'ils ne se déforment.
+- Gonflez les pneus à la pression habituelle avant le stockage.
+- Bouchez la sortie d'échappement et l'entrée d'air pour éviter les intrusions (humidité, rongeurs), et notez-le pour ne pas l'oublier au printemps.
+
+## La remise en route
+
+### Avant de démarrer
+
+- Retirez les bouchons d'échappement et d'admission.
+- Contrôlez la batterie : charge et serrage des cosses.
+- Contrôlez les niveaux : huile moteur, liquide de refroidissement, liquide de frein.
+- Vérifiez l'aspect du liquide de frein : s'il est foncé ou ancien, il est à remplacer.
+- Contrôlez la pression des pneus, qui baisse naturellement pendant l'immobilisation, et l'état des flancs.
+- Contrôlez la chaîne : tension, points durs, lubrification.
+- Faites jouer les commandes : gaz (retour franc), embrayage, freins.
+- Cherchez des traces de fuite ou de rongeurs sous la moto et autour du faisceau.
+
+### Le premier démarrage
+
+Laissez le moteur monter doucement en température, sans prendre de régime à froid. Sur une moto à carburateur qui démarre mal après un long arrêt, le carburant ancien est le premier suspect. Sur une moto à injection, une batterie faible peut provoquer des comportements erratiques : notre article sur [les pannes d'injection](/blog/diagnostic-electronique-pannes-injection-motos-modernes-tpi-tbi-efi) détaille la méthode de diagnostic.
+
+### Les premiers kilomètres
+
+Roulez tranquillement, testez les freins à basse vitesse, et vérifiez qu'aucune fuite n'apparaît après le premier roulage. Des disques légèrement oxydés retrouvent normalement un freinage correct après quelques freinages appuyés en sécurité.
+
+## Le cas des motos immobilisées depuis longtemps
+
+Une moto restée à l'arrêt plusieurs années, ou une moto ancienne qui ressort de grange, demande plus qu'une simple remise en route. Carburant dégradé, réservoir corrodé, joints durcis, liquide de frein figé, pneus fendillés : tenter de la démarrer telle quelle peut endommager le moteur. Il faut d'abord contrôler, nettoyer et remplacer ce qui doit l'être.
+
+## Le point sécurité
+
+Ne faites jamais tourner un moteur dans un local fermé : les gaz d'échappement sont dangereux. Travaillez sur le carburant à l'écart de toute flamme ou source d'étincelle.
+
+## En résumé
+
+Carburant traité ou circuit vidé, batterie entretenue, antigel adapté, moto propre et stockée au sec : l'hivernage tient en quelques gestes. Au printemps, un contrôle méthodique avant de démarrer évite la plupart des pannes. Si vous préférez confier cette étape, l'atelier assure la [remise en route](/services/remise-en-route), y compris pour les motos anciennes, ainsi que [l'entretien de saison](/services/entretien). Pour en parler, [contactez-nous](/contact).
+`,
+  },
 ];

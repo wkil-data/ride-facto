@@ -17,3 +17,20 @@
 
 ### Studio créatif
 - Studio Remotion (`creative/motion-design/studio`) : 5 vidéos de marque générées depuis `videos.config.json` en plusieurs formats, et rendu automatique des visuels de posts, stories, carrousels, pubs, bannières, couverture Facebook et modèle avant/après.
+
+## 2026-12-03 — Phase 2 (croissance)
+
+### Site
+- 6 pages services (`/services/<slug>`), 5 landing pages (`/hivernage`, `/preparation-printemps`, `/preparation-voyage`, `/remise-en-route-moto`, `/controle-avant-achat-moto`), `/zone-intervention`, `/faq`, `/glossaire`, page 404 utile.
+- Blog : 10 articles réécrits (affirmations inventées et valeurs « universelles » retirées), 12 nouveaux articles publiés progressivement selon leur date, rendu Markdown avec liens et gras.
+- Section « Comment ça se passe » en accueil, barre d'actions mobile (appeler, WhatsApp, rendez-vous), suggestions marque/modèle dans le formulaire, libellés accessibles, lien d'évitement.
+- Bannière de consentement prête (inactive tant qu'aucun outil de mesure n'est configuré dans `src/config/site.ts`).
+- Images en WebP avec `srcset` (environ 3 fois plus légères), textes alternatifs honnêtes (illustrations).
+- Données structurées : Service, FAQPage (FAQ visibles), BreadcrumbList, BlogPosting.
+- Délais non validés retirés des services.
+
+### Automatisations
+- CI GitHub (lint, build, contrôle SEO bloquant), surveillance quotidienne du site en ligne, reconstruction hebdomadaire.
+
+### Studio
+- Sound design synthétisé (sans droits tiers) sur toutes les vidéos ; 4 nouveaux concepts (checklist, hivernage, back to life, préparation voyage) ; 3 versions publicitaires de 6 s ; format pub 4:5.

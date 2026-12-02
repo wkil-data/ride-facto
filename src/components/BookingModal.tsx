@@ -3,6 +3,7 @@ import { X, CheckCircle2, AlertCircle, Upload, MessageCircle } from 'lucide-reac
 import { AppointmentFormData } from '../data/types';
 import { submitLead, filterPhotos, whatsappFallbackUrl, LeadPayload } from '../lib/leads';
 import { SITE } from '../config/site';
+import { BIKE_BRANDS, BIKE_CATALOG } from '../data/bikeCatalog';
 
 interface BookingModalProps {
   isOpen: boolean;
@@ -211,6 +212,15 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                 className="absolute -left-[9999px] w-px h-px opacity-0"
               />
 
+              <datalist id="rf-brands">
+                {BIKE_BRANDS.map((b) => <option key={b} value={b} />)}
+              </datalist>
+              <datalist id="rf-models">
+                {(BIKE_CATALOG[Object.keys(BIKE_CATALOG).find((k) => k.toLowerCase() === formData.motoMarque.trim().toLowerCase()) ?? ''] ?? []).map((m) => (
+                  <option key={m} value={m} />
+                ))}
+              </datalist>
+
               {/* Coordonnées */}
               <div>
                 <h3 className="text-xs font-semibold text-[#141413] mb-3">
@@ -218,8 +228,9 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                   <div>
-                    <label className="block text-xs text-[#6E6D6A] mb-1">Nom *</label>
+                    <label htmlFor="bm-1" className="block text-xs text-[#6E6D6A] mb-1">Nom *</label>
                     <input
+                      id="bm-1"
                       type="text"
                       required
                       placeholder="Dupont"
@@ -229,8 +240,9 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                     />
                   </div>
                   <div>
-                    <label className="block text-xs text-[#6E6D6A] mb-1">Prénom *</label>
+                    <label htmlFor="bm-2" className="block text-xs text-[#6E6D6A] mb-1">Prénom *</label>
                     <input
+                      id="bm-2"
                       type="text"
                       required
                       placeholder="Thomas"
@@ -240,8 +252,9 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                     />
                   </div>
                   <div>
-                    <label className="block text-xs text-[#6E6D6A] mb-1">Téléphone *</label>
+                    <label htmlFor="bm-3" className="block text-xs text-[#6E6D6A] mb-1">Téléphone *</label>
                     <input
+                      id="bm-3"
                       type="tel"
                       required
                       placeholder="+32 470 00 00 00"
@@ -251,8 +264,9 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                     />
                   </div>
                   <div>
-                    <label className="block text-xs text-[#6E6D6A] mb-1">Email *</label>
+                    <label htmlFor="bm-4" className="block text-xs text-[#6E6D6A] mb-1">Email *</label>
                     <input
+                      id="bm-4"
                       type="email"
                       required
                       placeholder="contact@exemple.be"
@@ -271,8 +285,11 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
                   <div>
-                    <label className="block text-xs text-[#6E6D6A] mb-1">Marque *</label>
+                    <label htmlFor="bm-5" className="block text-xs text-[#6E6D6A] mb-1">Marque *</label>
                     <input
+                      id="bm-5"
+                      list="rf-brands"
+                      autoComplete="off"
                       type="text"
                       required
                       placeholder="KTM, Husqvarna..."
@@ -282,8 +299,11 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                     />
                   </div>
                   <div>
-                    <label className="block text-xs text-[#6E6D6A] mb-1">Modèle</label>
+                    <label htmlFor="bm-6" className="block text-xs text-[#6E6D6A] mb-1">Modèle</label>
                     <input
+                      id="bm-6"
+                      list="rf-models"
+                      autoComplete="off"
                       type="text"
                       placeholder="300 EXC, Ténéré..."
                       value={formData.motoModele}
@@ -292,8 +312,9 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                     />
                   </div>
                   <div>
-                    <label className="block text-xs text-[#6E6D6A] mb-1">Année</label>
+                    <label htmlFor="bm-7" className="block text-xs text-[#6E6D6A] mb-1">Année</label>
                     <input
+                      id="bm-7"
                       type="number"
                       placeholder="2023"
                       min="1970"
@@ -304,8 +325,9 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                     />
                   </div>
                   <div>
-                    <label className="block text-xs text-[#6E6D6A] mb-1">Kilométrage</label>
+                    <label htmlFor="bm-8" className="block text-xs text-[#6E6D6A] mb-1">Kilométrage</label>
                     <input
+                      id="bm-8"
                       type="text"
                       placeholder="4 500 km"
                       value={formData.kilometrage}
@@ -314,8 +336,9 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                     />
                   </div>
                   <div className="sm:col-span-2">
-                    <label className="block text-xs text-[#6E6D6A] mb-1">Heures moteur (optionnel)</label>
+                    <label htmlFor="bm-9" className="block text-xs text-[#6E6D6A] mb-1">Heures moteur (optionnel)</label>
                     <input
+                      id="bm-9"
                       type="text"
                       placeholder="35 h"
                       value={formData.heuresMoteur}
@@ -355,8 +378,9 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
               {/* Description & Date & Photos */}
               <div className="pt-5 border-t border-[#E6E4DE] space-y-4">
                 <div>
-                  <label className="block text-xs text-[#6E6D6A] mb-1">Détails ou symptômes</label>
+                  <label htmlFor="bm-10" className="block text-xs text-[#6E6D6A] mb-1">Détails ou symptômes</label>
                   <textarea
+                    id="bm-10"
                     rows={3}
                     placeholder="Précisez les travaux souhaités, accessoires ou pneus..."
                     value={formData.description}
@@ -367,8 +391,9 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs text-[#6E6D6A] mb-1">Date souhaitée</label>
+                    <label htmlFor="bm-11" className="block text-xs text-[#6E6D6A] mb-1">Date souhaitée</label>
                     <input
+                      id="bm-11"
                       type="date"
                       value={formData.dateSouhaitee}
                       onChange={(e) => setFormData({ ...formData, dateSouhaitee: e.target.value })}
@@ -377,7 +402,7 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                   </div>
 
                   <div>
-                    <label className="block text-xs text-[#6E6D6A] mb-1">Photos (optionnel)</label>
+                    <span className="block text-xs text-[#6E6D6A] mb-1">Photos (optionnel, 5 max)</span>
                     <label className="flex items-center gap-2 px-3.5 py-2.5 bg-[#FAFAF8] border border-dashed border-[#D4D1C9] hover:border-[#FF5A00] rounded-lg cursor-pointer text-xs text-[#6E6D6A] transition-colors">
                       <Upload className="w-4 h-4 text-[#FF5A00]" />
                       <span>{formData.photos.length > 0 ? `${formData.photos.length} photo(s)` : 'Ajouter des photos'}</span>

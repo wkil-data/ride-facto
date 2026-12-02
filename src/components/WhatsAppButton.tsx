@@ -52,7 +52,7 @@ export function WhatsAppButton({
   };
 
   return (
-    <div className="fixed bottom-5 right-5 z-40 flex flex-col items-end select-none font-sans" ref={cardRef}>
+    <div className="hidden md:flex fixed bottom-5 right-5 z-40 flex-col items-end select-none font-sans" ref={cardRef}>
       {isOpen && (
         <div className="mb-3 w-[calc(100vw-2.5rem)] sm:w-80 bg-white border border-[#E6E4DE] rounded-2xl shadow-xl overflow-hidden">
           <div className="bg-[#141413] px-4 py-3 text-white flex items-center justify-between">

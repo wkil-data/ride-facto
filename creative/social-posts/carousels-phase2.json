@@ -1,0 +1,228 @@
+[
+  {
+    "id": "C11",
+    "date": "2027-03-11",
+    "titre": "Préparation printemps : les points clés",
+    "objectif": "Guider la reprise après l'hiver, sans règle universelle.",
+    "slides": [
+      {
+        "titre": "La saison reprend",
+        "texte": "Avant les premiers kilomètres, quelques contrôles évitent une sortie gâchée. Voici les points à passer en revue."
+      },
+      {
+        "titre": "La batterie",
+        "texte": "Charge et état à contrôler avec un chargeur adapté à sa technologie. Une batterie faible complique tout le reste."
+      },
+      {
+        "titre": "Les niveaux",
+        "texte": "Huile moteur, liquide de refroidissement, liquide de frein et d'embrayage hydraulique. Types et niveaux : manuel constructeur."
+      },
+      {
+        "titre": "Les pneus",
+        "texte": "Pression à froid, usure, craquelures, date de fabrication. Les valeurs viennent du constructeur et du manufacturier."
+      },
+      {
+        "titre": "Le freinage",
+        "texte": "Épaisseur des plaquettes, état des disques, ressenti au levier et à la pédale. Au moindre doute, contrôle avant de rouler."
+      },
+      {
+        "titre": "La transmission",
+        "texte": "Chaîne propre, lubrifiée, tendue selon les valeurs du constructeur. Regarde aussi les dents du pignon et de la couronne."
+      },
+      {
+        "titre": "Un doute ?",
+        "texte": "Chaque moto a son historique. Le manuel constructeur reste la référence, et l'atelier peut faire le point avec toi."
+      }
+    ],
+    "legende": "Après l'hiver, une moto mérite un vrai tour d'horizon avant la première sortie. Batterie, niveaux, pneus, freins, transmission : les points clés, à adapter aux préconisations de votre constructeur."
+  },
+  {
+    "id": "C12",
+    "date": "2027-03-25",
+    "titre": "Avant la première sortie enduro",
+    "objectif": "Checklist de reprise spécifique au tout-terrain.",
+    "slides": [
+      {
+        "titre": "Première sortie de l'année",
+        "texte": "Le tout-terrain ne pardonne pas l'approximation. Une check simple avant de charger la moto sur la remorque."
+      },
+      {
+        "titre": "Filtre à air",
+        "texte": "Propre, huilé selon le type de filtre, bien posé sur sa cage. La boîte à air doit fermer correctement."
+      },
+      {
+        "titre": "Pneus et montage",
+        "texte": "Pression à froid, état des crampons, position de la valve. Chambre, tubeless ou bib mousse : vérifie ce qui est monté."
+      },
+      {
+        "titre": "Roues et rayons",
+        "texte": "Pas de jeu dans les roulements, rayons sans jeu ni bruit. Serrage des axes selon les couples du constructeur."
+      },
+      {
+        "titre": "Freins et commandes",
+        "texte": "Leviers, pédale, câbles : tout doit fonctionner librement. La poignée de gaz revient seule, guidon braqué des deux côtés."
+      },
+      {
+        "titre": "Suspensions",
+        "texte": "Pas de fuite aux joints spi, réglages notés. Les réglages de base figurent dans le manuel constructeur."
+      },
+      {
+        "titre": "Dans le sac",
+        "texte": "Outils adaptés à ta moto, de quoi traiter une crevaison, eau, téléphone chargé. Et préviens quelqu'un de ton itinéraire."
+      }
+    ],
+    "legende": "Une sortie enduro se prépare avant de quitter le garage. Filtre, pneus, roues, commandes, suspensions : la routine de base, à caler sur les valeurs de votre constructeur."
+  },
+  {
+    "id": "C13",
+    "date": "2027-04-15",
+    "titre": "Préparer un road-trip en trail",
+    "objectif": "Accompagner la préparation des voyages d'été en trail.",
+    "slides": [
+      {
+        "titre": "Le voyage commence à l'atelier",
+        "texte": "Un road-trip réussi se prépare des semaines avant le départ. Voici les étapes, dans l'ordre."
+      },
+      {
+        "titre": "Faire le point tôt",
+        "texte": "Entretien à jour selon le plan constructeur. Si une échéance tombe pendant le voyage, mieux vaut l'anticiper."
+      },
+      {
+        "titre": "Les consommables",
+        "texte": "Pneus, plaquettes, kit chaîne : estime ce qu'il leur reste par rapport à la distance prévue."
+      },
+      {
+        "titre": "Les pneus",
+        "texte": "Route, pistes ou les deux : le choix dépend de l'itinéraire, de la charge et des recommandations du manufacturier."
+      },
+      {
+        "titre": "La charge",
+        "texte": "Bagagerie bien fixée, poids réparti, charge maximale respectée. Pression et précharge s'adaptent selon le manuel."
+      },
+      {
+        "titre": "L'électricité",
+        "texte": "Batterie en bon état, connecteurs propres, accessoires branchés proprement. Une panne électrique loin de chez soi coûte cher en temps."
+      },
+      {
+        "titre": "Le kit de bord",
+        "texte": "Outils adaptés, matériel de crevaison selon ton montage, colliers, fusibles. Teste-le avant de partir."
+      },
+      {
+        "titre": "Ready for the next adventure",
+        "texte": "Moto contrôlée, bagages prêts, itinéraire en poche. Il ne reste plus qu'à rouler."
+      }
+    ],
+    "legende": "Partir loin en trail, c'est surtout bien partir. Entretien, consommables, pneus, charge, électricité, kit de bord : la préparation étape par étape, en suivant les préconisations de votre constructeur."
+  },
+  {
+    "id": "C14",
+    "date": "2027-04-29",
+    "titre": "Bib mousse ou chambre à air ?",
+    "objectif": "Aider à choisir un montage tout-terrain sans trancher à la place du pilote.",
+    "slides": [
+      {
+        "titre": "Deux montages, deux logiques",
+        "texte": "En tout-terrain, la question revient souvent. Il n'y a pas de bonne réponse unique : tout dépend de ta pratique."
+      },
+      {
+        "titre": "La chambre à air",
+        "texte": "Pression réglable selon le terrain, montage classique. Elle reste exposée à la crevaison et au pincement."
+      },
+      {
+        "titre": "La bib mousse",
+        "texte": "Elle remplace la chambre et limite le risque de crevaison. Pas de pression à régler : le comportement dépend de la mousse."
+      },
+      {
+        "titre": "Ce qui oriente le choix",
+        "texte": "Type de terrain, rythme, compétition ou balade, possibilité de réparer en route. Chaque critère pèse différemment."
+      },
+      {
+        "titre": "Le montage compte",
+        "texte": "Une bib mousse se monte avec méthode et un lubrifiant adapté. Le fabricant précise compatibilités et dimensions."
+      },
+      {
+        "titre": "L'entretien",
+        "texte": "Chambre : surveiller pression et valve. Bib mousse : elle vieillit et se tasse, son état se contrôle."
+      },
+      {
+        "titre": "On en parle ?",
+        "texte": "Décris ta pratique et ton terrain. On t'aide à choisir selon les recommandations des fabricants."
+      }
+    ],
+    "legende": "Bib mousse ou chambre à air : le débat est vieux comme l'enduro. Les deux ont leur logique. Le bon choix dépend de votre terrain, de votre pratique et des recommandations des fabricants."
+  },
+  {
+    "id": "C15",
+    "date": "2027-05-13",
+    "titre": "Filtre à air après une sortie boueuse",
+    "objectif": "Rappeler l'entretien du filtre à air après la boue.",
+    "slides": [
+      {
+        "titre": "La boue est passée par là",
+        "texte": "Après une sortie boueuse, le filtre à air a beaucoup travaillé. C'est la dernière barrière avant le moteur."
+      },
+      {
+        "titre": "Protéger avant de laver",
+        "texte": "Avant de laver la moto, obture l'entrée de la boîte à air avec une protection adaptée. L'eau ne doit pas y entrer."
+      },
+      {
+        "titre": "Déposer proprement",
+        "texte": "Nettoie les abords de la boîte à air avant d'ouvrir, puis retire le filtre sans faire tomber de saletés à l'intérieur."
+      },
+      {
+        "titre": "Nettoyer",
+        "texte": "Produit adapté au type de filtre, sans tordre ni déchirer la mousse. Évite les solvants non prévus par le fabricant."
+      },
+      {
+        "titre": "Sécher puis huiler",
+        "texte": "Séchage complet à l'air, puis huile filtre répartie uniformément, selon la méthode du fabricant."
+      },
+      {
+        "titre": "Remonter étanche",
+        "texte": "Filtre bien en place sur sa cage, boîte à air propre, couvercle fermé. Une fuite d'air laisse passer la poussière."
+      },
+      {
+        "titre": "La fréquence",
+        "texte": "Elle dépend du terrain et des préconisations du constructeur. En conditions boueuses ou poussiéreuses, elle se rapproche."
+      }
+    ],
+    "legende": "Après la boue, le filtre à air passe en premier. Protéger, déposer, nettoyer, sécher, huiler, remonter : la méthode de base. Fréquence et produits selon les préconisations de votre constructeur."
+  },
+  {
+    "id": "C16",
+    "date": "2027-05-27",
+    "titre": "Comprendre un devis atelier",
+    "objectif": "Rendre un devis lisible et installer la confiance, sans citer de prix.",
+    "slides": [
+      {
+        "titre": "Un devis, ça se lit",
+        "texte": "Un devis n'est pas qu'un total. Voici comment il se compose, pour savoir ce que tu paies et pourquoi."
+      },
+      {
+        "titre": "Le diagnostic",
+        "texte": "Avant de chiffrer une réparation, il faut identifier la cause. C'est ce qui évite de remplacer des pièces au hasard."
+      },
+      {
+        "titre": "Les pièces",
+        "texte": "Chaque pièce est listée avec sa désignation et sa quantité. Tu peux demander d'où elle vient et pourquoi elle est nécessaire."
+      },
+      {
+        "titre": "La main-d'œuvre",
+        "texte": "Le temps passé à démonter, réparer, remonter et contrôler. Il dépend de la moto et de l'accessibilité des pièces."
+      },
+      {
+        "titre": "Les consommables",
+        "texte": "Huiles, liquides, joints, produits de nettoyage : ce qui est utilisé pendant l'intervention apparaît aussi."
+      },
+      {
+        "titre": "Les imprévus",
+        "texte": "Une fois ouvert, un moteur peut révéler autre chose. Un travail supplémentaire se discute avant d'être engagé."
+      },
+      {
+        "titre": "Une question ?",
+        "texte": "Un poste n'est pas clair ? Demande. Un devis bien expliqué, c'est une intervention sans surprise."
+      }
+    ],
+    "legende": "Diagnostic, pièces, main-d'œuvre, consommables, imprévus : un devis d'atelier se décompose en plusieurs postes. Mieux le comprendre, c'est savoir ce qui est fait sur votre moto, et pourquoi."
+  }
+]

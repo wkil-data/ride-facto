@@ -1,32 +1,66 @@
 {
   "fps": 30,
   "formats": {
-    "vertical": { "width": 1080, "height": 1920 },
-    "portrait": { "width": 1080, "height": 1350 },
-    "carre": { "width": 1080, "height": 1080 },
-    "paysage": { "width": 1920, "height": 1080 }
+    "vertical": {
+      "width": 1080,
+      "height": 1920
+    },
+    "portrait": {
+      "width": 1080,
+      "height": 1350
+    },
+    "carre": {
+      "width": 1080,
+      "height": 1080
+    },
+    "paysage": {
+      "width": 1920,
+      "height": 1080
+    }
   },
   "videos": [
     {
       "id": "01-brand-reveal",
       "composition": "BrandReveal",
       "seconds": 8,
-      "formats": ["vertical", "carre", "paysage"],
-      "props": { "tagline": "Toutes motos. ADN tout-terrain." }
+      "formats": [
+        "vertical",
+        "carre",
+        "paysage"
+      ],
+      "props": {
+        "tagline": "Toutes motos. ADN tout-terrain."
+      }
     },
     {
       "id": "02-the-factory",
       "composition": "WordSequence",
       "seconds": 15,
-      "formats": ["vertical", "carre"],
+      "formats": [
+        "vertical",
+        "carre"
+      ],
       "props": {
         "beatFrames": 90,
         "tagline": "Tu roules. On s'occupe du reste.",
         "beats": [
-          { "kicker": "Atelier", "text": "Entretien." },
-          { "kicker": "Atelier", "text": "Réparation." },
-          { "kicker": "Atelier", "text": "Préparation.", "accent": true },
-          { "kicker": "Ride Factory", "text": "Mons." }
+          {
+            "kicker": "Atelier",
+            "text": "Entretien."
+          },
+          {
+            "kicker": "Atelier",
+            "text": "Réparation."
+          },
+          {
+            "kicker": "Atelier",
+            "text": "Préparation.",
+            "accent": true
+          },
+          {
+            "kicker": "Ride Factory",
+            "text": "Mons."
+          }
         ],
         "clips": []
       },
@@ -36,13 +70,23 @@
       "id": "03-ready-to-ride",
       "composition": "WordSequence",
       "seconds": 12,
-      "formats": ["vertical", "carre"],
+      "formats": [
+        "vertical",
+        "carre"
+      ],
       "props": {
         "beatFrames": 105,
         "tagline": "Ready for the next adventure.",
         "beats": [
-          { "kicker": "Entretien", "text": "Moins de pannes." },
-          { "kicker": "Entretien", "text": "Plus de kilomètres.", "accent": true }
+          {
+            "kicker": "Entretien",
+            "text": "Moins de pannes."
+          },
+          {
+            "kicker": "Entretien",
+            "text": "Plus de kilomètres.",
+            "accent": true
+          }
         ],
         "clips": []
       }
@@ -51,15 +95,28 @@
       "id": "04-built-for-adventure",
       "composition": "WordSequence",
       "seconds": 15,
-      "formats": ["vertical", "carre"],
+      "formats": [
+        "vertical",
+        "carre"
+      ],
       "props": {
         "beatFrames": 84,
         "tagline": "Built to ride.",
         "contours": true,
         "beats": [
-          { "kicker": "Trail · Adventure", "text": "Préparée." },
-          { "kicker": "Trail · Adventure", "text": "Contrôlée." },
-          { "kicker": "Trail · Adventure", "text": "Prête pour l'inconnu.", "accent": true }
+          {
+            "kicker": "Trail · Adventure",
+            "text": "Préparée."
+          },
+          {
+            "kicker": "Trail · Adventure",
+            "text": "Contrôlée."
+          },
+          {
+            "kicker": "Trail · Adventure",
+            "text": "Prête pour l'inconnu.",
+            "accent": true
+          }
         ],
         "clips": []
       }
@@ -68,8 +125,226 @@
       "id": "05-precision",
       "composition": "Precision",
       "seconds": 10,
-      "formats": ["vertical", "carre"],
-      "props": { "tagline": "La mécanique n'est pas une approximation." }
+      "formats": [
+        "vertical",
+        "carre"
+      ],
+      "props": {
+        "tagline": "La mécanique n'est pas une approximation."
+      }
+    },
+    {
+      "id": "06-ride-ready-checklist",
+      "composition": "WordSequence",
+      "seconds": 14,
+      "formats": [
+        "vertical",
+        "portrait"
+      ],
+      "props": {
+        "beatFrames": 66,
+        "tagline": "Ride ready.",
+        "contours": false,
+        "beats": [
+          {
+            "kicker": "Avant de rouler",
+            "text": "Pneus."
+          },
+          {
+            "kicker": "Avant de rouler",
+            "text": "Chaîne."
+          },
+          {
+            "kicker": "Avant de rouler",
+            "text": "Freins."
+          },
+          {
+            "kicker": "Avant de rouler",
+            "text": "Filtre à air."
+          },
+          {
+            "kicker": "Ride Factory",
+            "text": "Prête.",
+            "accent": true
+          }
+        ],
+        "clips": []
+      }
+    },
+    {
+      "id": "07-hivernage",
+      "composition": "WordSequence",
+      "seconds": 12,
+      "formats": [
+        "vertical",
+        "portrait"
+      ],
+      "props": {
+        "beatFrames": 75,
+        "tagline": "Prête au printemps.",
+        "contours": false,
+        "beats": [
+          {
+            "kicker": "Hivernage",
+            "text": "Nettoyer."
+          },
+          {
+            "kicker": "Hivernage",
+            "text": "Protéger."
+          },
+          {
+            "kicker": "Hivernage",
+            "text": "Charger."
+          },
+          {
+            "kicker": "Hivernage",
+            "text": "Ranger.",
+            "accent": true
+          }
+        ],
+        "clips": []
+      }
+    },
+    {
+      "id": "08-back-to-life",
+      "composition": "WordSequence",
+      "seconds": 12,
+      "formats": [
+        "vertical",
+        "portrait"
+      ],
+      "props": {
+        "beatFrames": 90,
+        "tagline": "Remise en route — Ride Factory, Mons.",
+        "contours": false,
+        "beats": [
+          {
+            "kicker": "Back to life",
+            "text": "Elle dormait."
+          },
+          {
+            "kicker": "Back to life",
+            "text": "On la réveille.",
+            "accent": true
+          },
+          {
+            "kicker": "Back to life",
+            "text": "Proprement."
+          }
+        ],
+        "clips": []
+      }
+    },
+    {
+      "id": "09-preparation-voyage",
+      "composition": "WordSequence",
+      "seconds": 13,
+      "formats": [
+        "vertical",
+        "portrait"
+      ],
+      "props": {
+        "beatFrames": 96,
+        "tagline": "Ready for the next adventure.",
+        "contours": true,
+        "beats": [
+          {
+            "kicker": "Préparation voyage",
+            "text": "Le voyage commence"
+          },
+          {
+            "kicker": "Préparation voyage",
+            "text": "à l'atelier.",
+            "accent": true
+          },
+          {
+            "kicker": "Trail · Adventure",
+            "text": "Prête pour l'inconnu."
+          }
+        ],
+        "clips": []
+      }
+    },
+    {
+      "id": "ad-6s-entretien",
+      "composition": "WordSequence",
+      "seconds": 6,
+      "formats": [
+        "vertical",
+        "portrait",
+        "carre"
+      ],
+      "props": {
+        "beatFrames": 60,
+        "tagline": "Moins de pannes. Plus de kilomètres.",
+        "contours": false,
+        "beats": [
+          {
+            "kicker": "Entretien",
+            "text": "Toutes motos."
+          },
+          {
+            "kicker": "Mons",
+            "text": "ADN tout-terrain.",
+            "accent": true
+          }
+        ],
+        "clips": []
+      }
+    },
+    {
+      "id": "ad-6s-pneus",
+      "composition": "WordSequence",
+      "seconds": 6,
+      "formats": [
+        "vertical",
+        "portrait",
+        "carre"
+      ],
+      "props": {
+        "beatFrames": 60,
+        "tagline": "Pneus et bib mousse — Mons.",
+        "contours": false,
+        "beats": [
+          {
+            "kicker": "Pneus",
+            "text": "Enduro. Trail."
+          },
+          {
+            "kicker": "Pneus",
+            "text": "Bib mousse.",
+            "accent": true
+          }
+        ],
+        "clips": []
+      }
+    },
+    {
+      "id": "ad-6s-hiver",
+      "composition": "WordSequence",
+      "seconds": 6,
+      "formats": [
+        "vertical",
+        "portrait",
+        "carre"
+      ],
+      "props": {
+        "beatFrames": 60,
+        "tagline": "Hivernage — Ride Factory, Mons.",
+        "contours": false,
+        "beats": [
+          {
+            "kicker": "Hiver",
+            "text": "Ta moto dort ?"
+          },
+          {
+            "kicker": "Hiver",
+            "text": "Prépare-la.",
+            "accent": true
+          }
+        ],
+        "clips": []
+      }
     }
   ]
 }

@@ -41,7 +41,7 @@ export function ServicesSection({ onSelectServiceForBooking }: ServicesSectionPr
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#141413]">
                   <img
                     src={service.image}
-                    alt={`Service ${service.title} - Ride Factory Mons`}
+                    alt={`Illustration : ${service.title.toLowerCase()} moto`}
                     loading="lazy"
                     decoding="async"
                     referrerPolicy="no-referrer"

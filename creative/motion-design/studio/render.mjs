@@ -30,7 +30,7 @@ async function still(id, props, file) {
 
 if (mode === 'videos' || mode === 'all') {
   for (const v of cfg.videos) {
-    if (only && v.id !== only) continue;
+    if (only && !only.split(',').some((o) => v.id.startsWith(o))) continue;
     for (const fmt of v.formats) {
       const { width, height } = cfg.formats[fmt];
       const base = await selectComposition({ serveUrl, id: v.composition, inputProps: v.props });
@@ -64,6 +64,20 @@ if (mode === 'stills' || mode === 'all') {
     const props = { kicker: a.visuel.kicker, titre: a.visuel.titre, sousTitre: a.visuel.sousTitre };
     await still('PostCarre', props, path.join(outRoot, 'ads', `${a.id}_carre.png`));
     await still('Story', props, path.join(outRoot, 'ads', `${a.id}_story.png`));
+    await still('PostPortrait', props, path.join(outRoot, 'ads', `${a.id}_feed-4x5.png`));
+  }
+  const optional = (f) => (fs.existsSync(path.join(creative, f)) ? readJson(f) : []);
+  for (const t of optional('social-posts/factory-tips.json')) {
+    await still('PostPortrait', { kicker: t.kicker, titre: t.titre, sousTitre: t.sousTitre }, path.join(outRoot, 'factory-tips', `${t.id}.png`));
+  }
+  for (const p2 of optional('social-posts/posts-phase2.json').filter((x) => x.visuel.type === 'typo')) {
+    const id = p2.format === 'portrait' ? 'PostPortrait' : 'PostCarre';
+    await still(id, { kicker: p2.visuel.kicker, titre: p2.visuel.titre, sousTitre: p2.visuel.sousTitre }, path.join(outRoot, 'posts', `${p2.id}_${p2.date}.png`));
+  }
+  for (const c of optional('social-posts/carousels-phase2.json')) {
+    for (const [i, sl] of c.slides.entries()) {
+      await still('PostPortrait', { kicker: c.titre, titre: sl.titre, sousTitre: sl.texte, index: i + 1, total: c.slides.length, theme: i === 0 ? 'dark' : 'light' }, path.join(outRoot, 'carousels', c.id, `${String(i + 1).padStart(2, '0')}.png`));
+    }
   }
   const banners = [
     { kicker: 'Garage moto · Mons', titre: 'Toutes motos. ADN tout-terrain.', sousTitre: 'Entretien, réparation, préparation.' },
