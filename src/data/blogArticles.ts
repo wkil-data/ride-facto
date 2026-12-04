@@ -997,7 +997,7 @@ Si vous n'êtes pas sûr de vous, faire examiner la moto par un mécanicien avan
 
 ## En résumé
 
-Prenez le temps de contrôler le cadre, les roues, les suspensions, la transmission, le moteur à froid et les papiers, et méfiez-vous des motos trop brillantes sans historique. L'atelier peut réaliser un contrôle de la moto dans le cadre d'un [diagnostic](/services/reparation-diagnostic). Pour organiser cela avant votre achat, [contactez-nous](/contact).
+Prenez le temps de contrôler le cadre, les roues, les suspensions, la transmission, le moteur à froid et les papiers, et méfiez-vous des motos trop brillantes sans historique. Une fois la moto achetée, une [révision complète](/services/entretien) à l'atelier vous permet de repartir sur une base saine.
 `,
   },
   {

@@ -30,22 +30,31 @@ export function Hero({ onOpenBooking, onScrollToAtelier }: HeroProps) {
             style={{ fontSize: 'clamp(3rem, 8vw, 6.75rem)', textWrap: 'balance' }}
           >
             <span className="sr-only">Ride Factory, garage moto à Mons — </span>
-            <span className="block text-[#141413]">TOUTES MOTOS.</span>{' '}
-            <span className="block text-[#C2410C]">ADN</span>{' '}
-            <span className="block text-[#141413]">TOUT-TERRAIN.</span>
+            {/* Entrée en cascade : chaque ligne monte depuis un masque, puis une barre orange (motif du logo) souligne « ADN ». */}
+            <span className="hero-line">
+              <span className="hero-line-inner text-[#141413]">TOUTES MOTOS.</span>
+            </span>{' '}
+            <span className="hero-line">
+              <span className="hero-line-inner hero-delay-1 text-[#C2410C]">
+                <span className="hero-adn">ADN</span>
+              </span>
+            </span>{' '}
+            <span className="hero-line">
+              <span className="hero-line-inner hero-delay-2 text-[#141413]">TOUT-TERRAIN.</span>
+            </span>
           </h1>
 
           {/* Adapted Atelier Punchline */}
-          <p className="font-heading font-bold text-lg sm:text-2xl text-[#141413] tracking-tight max-w-2xl mx-auto mb-3 leading-snug">
+          <p className="hero-fade hero-delay-3 font-heading font-bold text-lg sm:text-2xl text-[#141413] tracking-tight max-w-2xl mx-auto mb-3 leading-snug">
             Notre terrain de jeu commence là où la route s’arrête.
           </p>
 
-          <p className="text-sm sm:text-base text-[#6E6D6A] max-w-xl mx-auto mb-9 leading-relaxed">
+          <p className="hero-fade hero-delay-4 text-sm sm:text-base text-[#6E6D6A] max-w-xl mx-auto mb-9 leading-relaxed">
             Garage moto à Mons — entretien, réparation, diagnostic, réfection moteur, pneus et préparation. Vous roulez, nous nous occupons du reste.
           </p>
 
           {/* Primary & Secondary Actions */}
-          <div className="flex flex-wrap items-center justify-center gap-5 sm:gap-7">
+          <div className="hero-fade hero-delay-5 flex flex-wrap items-center justify-center gap-5 sm:gap-7">
             <button
               onClick={onOpenBooking}
               className="inline-flex items-center gap-2.5 px-7 py-3.5 min-h-[44px] bg-[#FF5A00] hover:bg-[#E04E00] text-[#141413] font-medium text-sm rounded-lg transition-colors duration-150 cursor-pointer whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5A00] focus-visible:ring-offset-2"

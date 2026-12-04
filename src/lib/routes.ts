@@ -39,7 +39,8 @@ const STATIC: Partial<Record<View, string>> = {
  * par le pré-rendu (qui écrit les règles dans dist/.htaccess) et par le contrôle SEO.
  */
 export const REDIRECTS: Record<string, string> = {
-  '/motos': '/controle-avant-achat-moto',
+  '/motos': '/services',
+  '/controle-avant-achat-moto': '/services',
   '/remise-en-route-moto': '/services/remise-en-route',
   '/preparation-voyage': '/services/preparation-voyage-competition',
 };

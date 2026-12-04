@@ -24,7 +24,7 @@ export interface ServicePage {
 }
 
 export interface LandingPage {
-  slug: 'hivernage' | 'preparation-printemps' | 'controle-avant-achat-moto';
+  slug: 'hivernage' | 'preparation-printemps';
   metaTitle: string;
   metaDescription: string;
   kicker: string;

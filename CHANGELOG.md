@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-04 — Retrait du contrôle avant achat, animation du titre (fix/retrait-controle-avant-achat)
+
+- Service « contrôle avant achat » retiré : page, menu, pied de page et bouton de l'accueil. `/controle-avant-achat-moto` et `/motos` -> 301 vers `/services`.
+- Anciens fichiers d'annonces de motos (inutilisés) supprimés.
+- Accueil : les lignes du gros titre montent une à une, puis une barre orange (motif du logo) souligne « ADN ». Rien ne bouge si l'utilisateur a désactivé les animations.
+
 ## 2026-12-04 — Logo officiel (feat/logo-officiel)
 
 - Le vrai logo (trois barres orange + « RIDE FACTORY ») remplace le monogramme provisoire dans l'en-tête et le pied de page.

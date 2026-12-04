@@ -7,7 +7,6 @@ const checks = [
   { path: '/blog', expect: 'Ride Factory' },
   { path: '/sitemap.xml', expect: '<urlset' },
   { path: '/robots.txt', expect: 'Sitemap' },
-  { path: '/controle-avant-achat-moto', expect: 'Ride Factory' },
   { path: '/mentions-legales', expect: 'BE0803.247.694' },
 ];
 let failed = 0;
@@ -26,7 +25,8 @@ for (const c of checks) {
 }
 // Anciennes URL fusionnées : redirection 301 vers la page de référence.
 for (const [from, to] of [
-  ['/motos', '/controle-avant-achat-moto'],
+  ['/motos', '/services'],
+  ['/controle-avant-achat-moto', '/services'],
   ['/remise-en-route-moto', '/services/remise-en-route'],
   ['/preparation-voyage', '/services/preparation-voyage-competition'],
 ]) {
