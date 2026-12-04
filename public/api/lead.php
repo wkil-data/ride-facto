@@ -40,6 +40,85 @@ function logline(string $msg): void {
     @file_put_contents(tmpdir() . '/lead.log', gmdate('c') . ' ' . $msg . "\n", FILE_APPEND | LOCK_EX);
 }
 
+/**
+ * Délivrabilité : la fonction mail() part du serveur web, sans signature DKIM, et finit en spam.
+ * Si un fichier de configuration SMTP existe HORS du dossier publié (jamais dans le dépôt), on envoie
+ * par le serveur d'e-mail Hostinger authentifié (SPF + DKIM du domaine). Sinon, repli sur mail().
+ * Fichier : ../../ride-factory-smtp.php par rapport à ce script (dossier parent de public_html), contenu :
+ *   <?php return ['user' => 'site@ride-factory.be', 'pass' => '...'];
+ * Variables d'environnement acceptées aussi : RF_SMTP_USER, RF_SMTP_PASS, RF_SMTP_HOST.
+ */
+function smtp_config(): ?array {
+    $pass = getenv('RF_SMTP_PASS');
+    if ($pass) {
+        return ['host' => getenv('RF_SMTP_HOST') ?: 'smtp.hostinger.com', 'port' => 465,
+            'user' => getenv('RF_SMTP_USER') ?: LEAD_FROM, 'pass' => $pass];
+    }
+    $file = dirname(__DIR__, 2) . '/ride-factory-smtp.php';
+    if (is_file($file) && is_readable($file)) {
+        $c = include $file;
+        if (is_array($c) && !empty($c['user']) && !empty($c['pass'])) {
+            return $c + ['host' => 'smtp.hostinger.com', 'port' => 465];
+        }
+    }
+    return null;
+}
+
+function smtp_send(array $cfg, string $from, string $to, string $message): bool {
+    $scheme = $cfg['scheme'] ?? 'ssl';
+    $fp = @stream_socket_client("$scheme://{$cfg['host']}:{$cfg['port']}", $errno, $errstr, 15);
+    if (!$fp) { return false; }
+    stream_set_timeout($fp, 20);
+    $cmd = function (string $line, array $ok) use ($fp): bool {
+        if ($line !== '') { fwrite($fp, $line . "\r\n"); }
+        $resp = '';
+        while (($l = fgets($fp, 1024)) !== false) {
+            $resp .= $l;
+            if (strlen($l) < 4 || $l[3] === ' ') { break; }
+        }
+        return in_array((int) substr($resp, 0, 3), $ok, true);
+    };
+    $ok = $cmd('', [220])
+        && $cmd('EHLO ride-factory.be', [250])
+        && $cmd('AUTH LOGIN', [334])
+        && $cmd(base64_encode($cfg['user']), [334])
+        && $cmd(base64_encode($cfg['pass']), [235])
+        && $cmd("MAIL FROM:<$from>", [250])
+        && $cmd("RCPT TO:<$to>", [250, 251])
+        && $cmd('DATA', [354]);
+    if ($ok) {
+        $message = preg_replace('/^\./m', '..', $message);
+        $ok = $cmd($message . "\r\n.", [250]);
+    }
+    @fwrite($fp, "QUIT\r\n");
+    fclose($fp);
+    return $ok;
+}
+
+/** Envoie un e-mail : SMTP authentifié si configuré, sinon mail(). $subject est déjà encodé. */
+function send_mail(string $to, string $subject, string $body, array $headers): bool {
+    $cfg = smtp_config();
+    if ($cfg) {
+        $from = $cfg['user'];
+        $headers = array_map(
+            fn ($h) => str_starts_with($h, 'From:') ? preg_replace('/<[^>]+>/', "<$from>", $h) : $h,
+            $headers
+        );
+        $head = array_merge([
+            'Date: ' . date('r'),
+            'Message-ID: <' . bin2hex(random_bytes(12)) . '@ride-factory.be>',
+            "To: $to",
+            "Subject: $subject",
+        ], $headers);
+        if (smtp_send($cfg, $from, $to, implode("\r\n", $head) . "\r\n\r\n" . $body)) {
+            logline('smtp-ok');
+            return true;
+        }
+        logline('smtp-failed');
+    }
+    return @mail($to, $subject, $body, implode("\r\n", $headers), '-f' . LEAD_FROM);
+}
+
 function clean(string $key, int $max = 500): string {
     $v = isset($_POST[$key]) ? (string) $_POST[$key] : '';
     $v = str_replace(["\r", "\0"], '', $v);
@@ -171,7 +250,7 @@ foreach ($attachments as $a) {
 }
 $body .= "--$boundary--";
 
-$sent = @mail(LEAD_TO, $subject, $body, implode("\r\n", $headers), '-f' . LEAD_FROM);
+$sent = send_mail(LEAD_TO, $subject, $body, $headers);
 
 if (!$sent) {
     logline("mail-failed $reference");
@@ -202,7 +281,7 @@ $ackHeaders = [
     'Content-Transfer-Encoding: base64',
 ];
 $ackSubject = '=?UTF-8?B?' . base64_encode("Ride Factory : demande bien reçue ($reference)") . '?=';
-$ackSent = @mail($email, $ackSubject, chunk_split(base64_encode($ackText)), implode("\r\n", $ackHeaders), '-f' . LEAD_FROM);
+$ackSent = send_mail($email, $ackSubject, chunk_split(base64_encode($ackText)), $ackHeaders);
 logline(($ackSent ? 'ack-sent ' : 'ack-failed ') . $reference);
 
 $hits[] = $now;
