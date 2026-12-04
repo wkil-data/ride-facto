@@ -15,7 +15,7 @@ Mise à jour : 2026-12-04.
 | Téléphone / WhatsApp | 0470 55 66 96 (+32 470 55 66 96) |
 | E-mail | info@ride-factory.be |
 | Horaires | Lundi au samedi, 9 h – 18 h. Fermé le dimanche |
-| Services | Entretien (vidange, filtres, bougies, révision), réparation et diagnostic électronique, réfection moteur, préparation enduro/cross/trail/rallye raid et voyage, pneumatiques (montage, bib mousse, tubeless), remise en route, hivernage, reprise de saison, contrôle avant achat d'occasion (32 points), prise en charge de moto immobilisée |
+| Services | Entretien (vidange, filtres, bougies, révision), réparation et diagnostic électronique, réfection moteur, préparation enduro/cross/trail/rallye raid et voyage, pneumatiques (montage, bib mousse, tubeless), remise en route, hivernage, reprise de saison, prise en charge de moto immobilisée |
 | Marques | KTM, Husqvarna, GasGas, Sherco, Beta, Honda, Yamaha, Kawasaki, Suzuki et autres |
 | Réseaux | Instagram @ridefactory.mons, Facebook /ridefactorymons, Google Business Profile (URL à compléter) |
 | Zone | Mons + 35 km : Borinage, Centre, La Louvière, Charleroi ouest, Tournai, Nord de la France (Maubeuge, Valenciennes) |
@@ -108,5 +108,8 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
   Les CGV complètes attendent la validation du gérant (`content/a-valider/conditions-generales.md`).
 - 2026-12-04 : `/tarifs` n'est créée qu'avec de vrais prix (phase 2) ; d'ici là, le lien « Services & Tarifs » devient « Services ».
 - 2026-12-04 : pas de bandeau cookies tant qu'aucun outil de mesure n'est actif (aucun cookie non essentiel déposé).
+- 2026-12-04 : contrôle avant achat retiré (le gérant : « ça ne sert à rien ») : `/controle-avant-achat-moto` et `/motos` -> 301 vers `/services`.
+  L'article guide d'achat d'occasion reste (conseils), sans proposer le service.
+- 2026-12-04 : animation d'entrée du H1 de l'accueil (CSS seul, transform/opacity, désactivée si `prefers-reduced-motion`).
 - 2026-12-04 : logo officiel vectorisé (`public/logo.svg` fonds sombres, `public/logo-sombre.svg` fonds clairs, favicon = les trois barres).
   Version nette sans texture pour le site ; la texture reste pour les grands formats (réseaux, impression).

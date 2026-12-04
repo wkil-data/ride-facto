@@ -60,7 +60,6 @@ export function Footer({ onOpenBooking }: FooterProps) {
               {[
                 { href: '/#atelier', label: 'L’atelier' },
                 { href: '/services', label: 'Services' },
-                { href: '/controle-avant-achat-moto', label: 'Contrôle avant achat' },
                 { href: '/blog', label: 'Conseils d’atelier' },
                 { href: '/zone-intervention', label: 'Zone d’intervention' },
                 { href: '/faq', label: 'Questions fréquentes' },

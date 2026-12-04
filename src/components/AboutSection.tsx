@@ -2,10 +2,9 @@ import { ArrowRight } from 'lucide-react';
 
 interface AboutSectionProps {
   onOpenBooking?: () => void;
-  onNavigateMotos?: () => void;
 }
 
-export function AboutSection({ onOpenBooking, onNavigateMotos }: AboutSectionProps) {
+export function AboutSection({ onOpenBooking }: AboutSectionProps) {
   const pillars = [
     {
       title: 'Prise en charge rapide à Mons',
@@ -46,7 +45,7 @@ export function AboutSection({ onOpenBooking, onNavigateMotos }: AboutSectionPro
               </p>
             </div>
 
-            {(onOpenBooking || onNavigateMotos) && (
+            {onOpenBooking && (
               <div className="flex flex-wrap items-center gap-5">
                 {onOpenBooking && (
                   <button
@@ -56,14 +55,6 @@ export function AboutSection({ onOpenBooking, onNavigateMotos }: AboutSectionPro
                     <span>Réserver un créneau atelier</span>
                     <ArrowRight className="w-4 h-4" />
                   </button>
-                )}
-                {onNavigateMotos && (
-                  <a
-                    href="/controle-avant-achat-moto"
-                    className="text-sm font-medium text-[#141413] hover:text-[#C2410C] transition-colors cursor-pointer py-2 whitespace-nowrap shrink-0"
-                  >
-                    Contrôle avant achat d’une occasion →
-                  </a>
                 )}
               </div>
             )}

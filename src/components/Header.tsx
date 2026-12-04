@@ -23,7 +23,6 @@ export function Header({ currentView, onNavigate, onOpenBooking }: HeaderProps) 
   // Un libellé = une URL, identiques dans l'en-tête et le pied de page.
   const navLinks = [
     { label: 'Services', href: '/services', active: ['services', 'service'] },
-    { label: 'Contrôle avant achat', href: '/controle-avant-achat-moto', active: ['landing:controle-avant-achat-moto'] },
     { label: 'Conseils', href: '/blog', active: ['blog'] },
     { label: 'FAQ', href: '/faq', active: ['faq'] },
     { label: 'Contact', href: '/contact', active: ['contact'] },

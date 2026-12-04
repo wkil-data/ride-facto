@@ -113,7 +113,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
             <Hero onOpenBooking={() => handleOpenBooking()} onScrollToAtelier={handleScrollToAtelier} />
             <ServicesSection onSelectServiceForBooking={(srv) => handleOpenBooking(srv)} />
             <ProcessSection onOpenBooking={() => handleOpenBooking()} />
-            <AboutSection onOpenBooking={() => handleOpenBooking()} onNavigateMotos={() => undefined} />
+            <AboutSection onOpenBooking={() => handleOpenBooking()} />
             <BrandsSection />
             <LocationSection onOpenBooking={() => handleOpenBooking()} />
           </>
