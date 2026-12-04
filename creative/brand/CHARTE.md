@@ -7,7 +7,10 @@
 | Texte secondaire / surfaces | Anthracite `#2A2A2A`, gris `#8A8782` |
 | Accent (une seule touche par visuel) | Orange `#FF5A00` |
 
-- **Logo** : `public/assets/aistudio/logo_ride_6b371de4.png`. Sur fond sombre uniquement (le fichier a un fond noir).
+- **Logo** : original texturé `public/assets/aistudio/logo_ride_6b371de4.png` (fond noir). Versions vectorielles nettes
+  (2026-12-04, reconstruites à partir de ce fichier) : `public/logo.svg` (lettres claires, fonds sombres),
+  `public/logo-sombre.svg` (lettres foncées, fonds clairs), icône `public/favicon.svg` (les trois barres sur noir).
+  Sur le site : composant `src/components/Logo.tsx`.
   Motif dérivé : les trois barres obliques orange, utilisées seules comme signature.
 - **Typographies** (libres, usage commercial autorisé, Google Fonts / OFL) : Barlow Condensed ExtraBold pour les titres
   en capitales, Inter pour les textes. Le site utilise Plus Jakarta Sans / DM Sans : harmonisation à décider.
