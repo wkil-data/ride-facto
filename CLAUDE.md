@@ -111,6 +111,11 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
 - 2026-12-04 : contrôle avant achat retiré (le gérant : « ça ne sert à rien ») : `/controle-avant-achat-moto` et `/motos` -> 301 vers `/services`.
   L'article guide d'achat d'occasion reste (conseils), sans proposer le service.
 - 2026-12-04 : animation d'entrée du H1 de l'accueil (CSS seul, transform/opacity, désactivée si `prefers-reduced-motion`).
+- 2026-12-04 : visuels : le gérant veut des visuels d'ambiance (IA possible) **sans** mention « illustration ». Restent interdits :
+  logo de marque visible, image présentée comme l'atelier, l'équipe ou une réalisation (légendes comprises). Les images IA
+  actuelles du site montrent des logos (KTM, etc.) : à remplacer avant de retirer le badge « Visuel d'illustration ».
+- 2026-12-04 : réseaux : série graphique « Plan technique » (pièces au trait orange, cotes, JetBrains Mono), studio Remotion
+  `TechStill` / `TechReel`, lots hebdomadaires décrits dans `creative/social-posts/lots/*.json` -> `content/a-valider/<lot>/`.
 - 2026-12-04 : Search Console validée (préfixe d'URL, balise `google-site-verification` dans `index.html` : ne pas la retirer), sitemap envoyé.
 - 2026-12-04 : logo officiel vectorisé (`public/logo.svg` fonds sombres, `public/logo-sombre.svg` fonds clairs, favicon = les trois barres).
   Version nette sans texture pour le site ; la texture reste pour les grands formats (réseaux, impression).

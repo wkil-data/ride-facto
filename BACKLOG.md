@@ -8,6 +8,8 @@ Priorités : P0 = cette semaine, bloque le chiffre d'affaires · P1 = ce mois ·
 - [ ] Vérifier la réception du message de test RF-261202-E0D50 (envoyé le 2026-12-03, accepté par le serveur) dans info@ride-factory.be, spams compris dans info@ride-factory.be (vérifier aussi les spams). Si `mail()` est bloqué : passer en SMTP authentifié (secret hors Git)
 - [ ] Changer le mot de passe « admin » s'il était réutilisé ailleurs (il était public dans le dépôt)
 - [ ] [gérant] E-mails du formulaire en spam : créer la boîte `site@ride-factory.be` + fichier `ride-factory-smtp.php` hors de `public_html` (voir `docs/emails-formulaire.md`)
+- [ ] [gérant] Valider le lot réseaux du 7 au 13 décembre (`content/a-valider/2026-S50/`)
+- [ ] Remplacer les images IA du site qui montrent des logos de marques, puis retirer le badge « Visuel d'illustration »
 - [x] Search Console validée (propriété « Préfixe de l'URL », balise HTML) + sitemap envoyé — 2026-12-04
 - [ ] [accès] Google Business Profile : compléter selon `business/seo/GOOGLE_BUSINESS_PROFILE.md`
 - [ ] [accès] Confirmer horaires, URL Instagram / Facebook, accès E19/E42
