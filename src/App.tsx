@@ -13,6 +13,7 @@ import { CookieBanner } from './components/CookieBanner';
 import { parsePath, viewPath, routePath, Route, View } from './lib/routes';
 import { seoFor, applySeo } from './lib/seo';
 import { SITE } from './config/site';
+import { useApparition, Halos, Relief } from './components/Ambiance';
 
 const BookingModal = lazy(() => import('./components/BookingModal').then((m) => ({ default: m.BookingModal })));
 const ServicesDetailView = lazy(() => import('./components/ServicesDetailView').then((m) => ({ default: m.ServicesDetailView })));
@@ -38,6 +39,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
   useEffect(() => {
     applySeo(seoFor(route));
   }, [route]);
+  useApparition(currentView);
 
   const goTo = (next: Route, hash?: string) => {
     const path = routePath(next);
@@ -101,13 +103,21 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
   const home = () => handleNavigate('home');
 
   return (
-    <div className="min-h-screen bg-[#FAFAF8] text-[#141413] flex flex-col font-sans selection:bg-[#FF5A00] selection:text-white">
+    <div className="min-h-screen bg-[#F5F5F7] text-[#1D1D1F] flex flex-col font-sans selection:bg-[#FF5A00] selection:text-white">
       <a href="#contenu" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[200] focus:bg-white focus:px-4 focus:py-2 focus:rounded-lg">
         Aller au contenu
       </a>
       <Header currentView={currentView === 'landing' ? `landing:${route.slug}` : currentView} onNavigate={handleNavigate} onOpenBooking={() => handleOpenBooking()} />
 
-      <main id="contenu" className="flex-1 pb-16 md:pb-0">
+      <main id="contenu" className="relative isolate flex-1 pb-16 md:pb-0">
+        {currentView !== 'home' && (
+          // Ambiance discrète en haut des pages intérieures (halos + relief), derrière le contenu.
+          <div className="absolute inset-x-0 top-0 h-[560px] -z-10 overflow-hidden pointer-events-none" aria-hidden="true">
+            <Halos intensite={0.14} />
+            <Relief force={0.8} />
+            <div className="absolute inset-x-0 bottom-0 h-64 bg-gradient-to-b from-transparent to-[#F5F5F7]" />
+          </div>
+        )}
         {currentView === 'home' && (
           <>
             <Hero onOpenBooking={() => handleOpenBooking()} onScrollToAtelier={handleScrollToAtelier} />
@@ -119,7 +129,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
           </>
         )}
 
-        <Suspense fallback={<div className="min-h-screen bg-[#FAFAF8]" />}>
+        <Suspense fallback={<div className="min-h-screen bg-[#F5F5F7]" />}>
           {currentView === 'services' && (
             <>
               <ServicesDetailView onSelectServiceForBooking={(srv) => handleOpenBooking(srv)} onNavigateHome={home} />

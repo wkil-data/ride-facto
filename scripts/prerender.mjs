@@ -15,10 +15,10 @@ const entry = fs.readdirSync(ssrDir).find((f) => f.startsWith('entry-server') &&
 const mod = await import(pathToFileURL(path.join(ssrDir, entry)).href);
 const { ROUTES, render, seo, articleFor, SITE, REDIRECTS } = mod;
 
-// Préchargement des polices latines du texte et des titres : évite le décalage de mise en page au chargement.
+// Préchargement d'Inter (latin), police des appareils non Apple : évite le décalage de mise en page au chargement.
 const fontPreloads = fs
   .readdirSync(path.join(dist, 'assets'))
-  .filter((f) => /^(dm-sans|plus-jakarta-sans)-latin-wght-normal-.*\.woff2$/.test(f))
+  .filter((f) => /^inter-latin-wght-normal-.*\.woff2$/.test(f))
   .map((f) => `    <link rel="preload" href="/assets/${f}" as="font" type="font/woff2" crossorigin />\n`)
   .join('');
 const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf8').replace('</head>', fontPreloads + '  </head>');

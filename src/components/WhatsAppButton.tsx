@@ -54,8 +54,8 @@ export function WhatsAppButton({
   return (
     <div className="hidden md:flex fixed bottom-5 right-5 z-40 flex-col items-end select-none font-sans" ref={cardRef}>
       {isOpen && (
-        <div className="mb-3 w-[calc(100vw-2.5rem)] sm:w-80 bg-white border border-[#E6E4DE] rounded-2xl shadow-xl overflow-hidden">
-          <div className="bg-[#141413] px-4 py-3 text-white flex items-center justify-between">
+        <div className="mb-3 w-[calc(100vw-2.5rem)] sm:w-80 bg-white border border-[#E0E0E5] rounded-2xl shadow-xl overflow-hidden">
+          <div className="bg-[#1D1D1F] px-4 py-3 text-white flex items-center justify-between">
             <div>
               <div className="font-heading font-bold text-sm">Ride Factory · WhatsApp</div>
               <div className="text-[11px] text-[#A3A3A3] tabular-nums">{displayPhone}</div>
@@ -70,7 +70,7 @@ export function WhatsAppButton({
           </div>
 
           <div className="p-4 space-y-3">
-            <p className="text-xs text-[#6E6D6A] leading-relaxed">
+            <p className="text-xs text-[#636366] leading-relaxed">
               Écrivez directement à l’atelier pour vos pneus, entretiens ou réparations.
             </p>
 
@@ -79,7 +79,7 @@ export function WhatsAppButton({
                 <button
                   key={idx}
                   onClick={() => handleSend(q.text)}
-                  className="w-full text-left px-3 py-2 bg-[#FAFAF8] hover:bg-[#F2F1ED] border border-[#E6E4DE] rounded-lg text-xs text-[#141413] transition-colors flex items-center justify-between cursor-pointer"
+                  className="w-full text-left px-3 py-2 bg-[#F5F5F7] hover:bg-[#E8E8ED] border border-[#E0E0E5] rounded-lg text-xs text-[#1D1D1F] transition-colors flex items-center justify-between cursor-pointer"
                 >
                   <span className="truncate pr-2">{q.label}</span>
                   <Send className="w-3 h-3 text-[#25D366] shrink-0" />
@@ -96,7 +96,7 @@ export function WhatsAppButton({
                   if (e.key === 'Enter') handleSend();
                 }}
                 placeholder="Votre message..."
-                className="flex-1 bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#25D366] rounded-lg text-xs text-[#141413] px-3 py-2 focus:outline-none"
+                className="flex-1 bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#25D366] rounded-lg text-xs text-[#1D1D1F] px-3 py-2 focus:outline-none"
               />
               <button
                 onClick={() => handleSend()}

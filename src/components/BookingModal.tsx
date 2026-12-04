@@ -124,12 +124,12 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
         }
       }}
     >
-      <div className="relative bg-white border border-[#E6E4DE] rounded-2xl w-full max-w-2xl max-h-[90vh] flex flex-col shadow-2xl overflow-hidden my-auto">
+      <div className="relative bg-white border border-[#E0E0E5] rounded-2xl w-full max-w-2xl max-h-[90vh] flex flex-col shadow-2xl overflow-hidden my-auto">
         {/* Clean Sticky Header */}
-        <div className="shrink-0 border-b border-[#E6E4DE] px-6 py-4 flex items-center justify-between">
+        <div className="shrink-0 border-b border-[#E0E0E5] px-6 py-4 flex items-center justify-between">
           <div>
             <p className="text-xs font-medium text-[#C2410C]">Ride Factory · Mons</p>
-            <h2 className="font-heading font-bold text-lg text-[#141413]">
+            <h2 className="font-heading font-bold text-lg text-[#1D1D1F]">
               Prendre rendez-vous
             </h2>
           </div>
@@ -137,7 +137,7 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
           <button
             type="button"
             onClick={onClose}
-            className="p-2 text-[#6E6D6A] hover:text-[#141413] hover:bg-[#F2F1ED] rounded-lg transition-colors cursor-pointer"
+            className="p-2 text-[#636366] hover:text-[#1D1D1F] hover:bg-[#E8E8ED] rounded-lg transition-colors cursor-pointer"
             aria-label="Fermer"
           >
             <X className="w-5 h-5" />
@@ -151,33 +151,33 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
               <CheckCircle2 className="w-10 h-10 text-[#C2410C] mx-auto" />
 
               <div>
-                <h3 className="font-heading font-bold text-2xl text-[#141413]">
+                <h3 className="font-heading font-bold text-2xl text-[#1D1D1F]">
                   Votre demande est envoyée
                 </h3>
-                <p className="text-sm text-[#6E6D6A] max-w-md mx-auto mt-2 leading-relaxed">
-                  Merci <strong className="text-[#141413]">{formData.prenom} {formData.nom}</strong>. Nous examinons votre demande pour votre <strong className="text-[#141413]">{formData.motoMarque} {formData.motoModele}</strong> et vous recontactons rapidement au <strong className="text-[#141413]">{formData.telephone}</strong>.
+                <p className="text-sm text-[#636366] max-w-md mx-auto mt-2 leading-relaxed">
+                  Merci <strong className="text-[#1D1D1F]">{formData.prenom} {formData.nom}</strong>. Nous examinons votre demande pour votre <strong className="text-[#1D1D1F]">{formData.motoMarque} {formData.motoModele}</strong> et vous recontactons rapidement au <strong className="text-[#1D1D1F]">{formData.telephone}</strong>.
                 </p>
               </div>
 
-              <div className="bg-[#FAFAF8] border border-[#E6E4DE] rounded-xl p-4 max-w-md mx-auto text-left text-xs space-y-2">
+              <div className="bg-[#F5F5F7] border border-[#E0E0E5] rounded-xl p-4 max-w-md mx-auto text-left text-xs space-y-2">
                 <div className="flex justify-between">
-                  <span className="text-[#6E6D6A]">Référence</span>
-                  <span className="font-mono font-semibold text-[#141413]">{reference || '—'}</span>
+                  <span className="text-[#636366]">Référence</span>
+                  <span className="font-mono font-semibold text-[#1D1D1F]">{reference || '—'}</span>
                 </div>
                 <div className="flex justify-between">
-                  <span className="text-[#6E6D6A]">Intervention</span>
+                  <span className="text-[#636366]">Intervention</span>
                   <span className="font-medium text-[#C2410C]">{formData.typeIntervention}</span>
                 </div>
                 <div className="flex justify-between">
-                  <span className="text-[#6E6D6A]">Date souhaitée</span>
-                  <span className="text-[#141413]">{formData.dateSouhaitee || 'Dès que possible'}</span>
+                  <span className="text-[#636366]">Date souhaitée</span>
+                  <span className="text-[#1D1D1F]">{formData.dateSouhaitee || 'Dès que possible'}</span>
                 </div>
               </div>
 
               <button
                 type="button"
                 onClick={onClose}
-                className="px-6 py-2.5 bg-[#141413] hover:bg-[#C2410C] text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
+                className="px-6 py-2.5 bg-[#1D1D1F] hover:bg-[#C2410C] text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
               >
                 Fermer
               </button>
@@ -195,7 +195,7 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                   href={fallbackUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#141413] hover:bg-[#C2410C] text-white text-sm font-medium rounded-lg transition-colors"
+                  className="flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#1D1D1F] hover:bg-[#C2410C] text-white text-sm font-medium rounded-lg transition-colors"
                 >
                   <MessageCircle className="w-4 h-4" />
                   Envoyer ma demande par WhatsApp
@@ -223,12 +223,12 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
 
               {/* Coordonnées */}
               <div>
-                <h3 className="text-xs font-semibold text-[#141413] mb-3">
+                <h3 className="text-xs font-semibold text-[#1D1D1F] mb-3">
                   01. Coordonnées
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                   <div>
-                    <label htmlFor="bm-1" className="block text-xs text-[#6E6D6A] mb-1">Nom *</label>
+                    <label htmlFor="bm-1" className="block text-xs text-[#636366] mb-1">Nom *</label>
                     <input
                       id="bm-1"
                       type="text"
@@ -236,11 +236,11 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                       placeholder="Dupont"
                       value={formData.nom}
                       onChange={(e) => setFormData({ ...formData, nom: e.target.value })}
-                      className="w-full bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                      className="w-full bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                     />
                   </div>
                   <div>
-                    <label htmlFor="bm-2" className="block text-xs text-[#6E6D6A] mb-1">Prénom *</label>
+                    <label htmlFor="bm-2" className="block text-xs text-[#636366] mb-1">Prénom *</label>
                     <input
                       id="bm-2"
                       type="text"
@@ -248,11 +248,11 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                       placeholder="Thomas"
                       value={formData.prenom}
                       onChange={(e) => setFormData({ ...formData, prenom: e.target.value })}
-                      className="w-full bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                      className="w-full bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                     />
                   </div>
                   <div>
-                    <label htmlFor="bm-3" className="block text-xs text-[#6E6D6A] mb-1">Téléphone *</label>
+                    <label htmlFor="bm-3" className="block text-xs text-[#636366] mb-1">Téléphone *</label>
                     <input
                       id="bm-3"
                       type="tel"
@@ -260,11 +260,11 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                       placeholder="+32 470 00 00 00"
                       value={formData.telephone}
                       onChange={(e) => setFormData({ ...formData, telephone: e.target.value })}
-                      className="w-full bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                      className="w-full bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                     />
                   </div>
                   <div>
-                    <label htmlFor="bm-4" className="block text-xs text-[#6E6D6A] mb-1">Email *</label>
+                    <label htmlFor="bm-4" className="block text-xs text-[#636366] mb-1">Email *</label>
                     <input
                       id="bm-4"
                       type="email"
@@ -272,20 +272,20 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                       placeholder="contact@exemple.be"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="w-full bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                      className="w-full bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                     />
                   </div>
                 </div>
               </div>
 
               {/* Moto */}
-              <div className="pt-5 border-t border-[#E6E4DE]">
-                <h3 className="text-xs font-semibold text-[#141413] mb-3">
+              <div className="pt-5 border-t border-[#E0E0E5]">
+                <h3 className="text-xs font-semibold text-[#1D1D1F] mb-3">
                   02. Votre moto
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
                   <div>
-                    <label htmlFor="bm-5" className="block text-xs text-[#6E6D6A] mb-1">Marque *</label>
+                    <label htmlFor="bm-5" className="block text-xs text-[#636366] mb-1">Marque *</label>
                     <input
                       id="bm-5"
                       list="rf-brands"
@@ -295,11 +295,11 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                       placeholder="KTM, Husqvarna..."
                       value={formData.motoMarque}
                       onChange={(e) => setFormData({ ...formData, motoMarque: e.target.value })}
-                      className="w-full bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                      className="w-full bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                     />
                   </div>
                   <div>
-                    <label htmlFor="bm-6" className="block text-xs text-[#6E6D6A] mb-1">Modèle</label>
+                    <label htmlFor="bm-6" className="block text-xs text-[#636366] mb-1">Modèle</label>
                     <input
                       id="bm-6"
                       list="rf-models"
@@ -308,11 +308,11 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                       placeholder="300 EXC, Ténéré..."
                       value={formData.motoModele}
                       onChange={(e) => setFormData({ ...formData, motoModele: e.target.value })}
-                      className="w-full bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                      className="w-full bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                     />
                   </div>
                   <div>
-                    <label htmlFor="bm-7" className="block text-xs text-[#6E6D6A] mb-1">Année</label>
+                    <label htmlFor="bm-7" className="block text-xs text-[#636366] mb-1">Année</label>
                     <input
                       id="bm-7"
                       type="number"
@@ -321,37 +321,37 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                       max="2027"
                       value={formData.motoAnnee}
                       onChange={(e) => setFormData({ ...formData, motoAnnee: e.target.value })}
-                      className="w-full bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                      className="w-full bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                     />
                   </div>
                   <div>
-                    <label htmlFor="bm-8" className="block text-xs text-[#6E6D6A] mb-1">Kilométrage</label>
+                    <label htmlFor="bm-8" className="block text-xs text-[#636366] mb-1">Kilométrage</label>
                     <input
                       id="bm-8"
                       type="text"
                       placeholder="4 500 km"
                       value={formData.kilometrage}
                       onChange={(e) => setFormData({ ...formData, kilometrage: e.target.value })}
-                      className="w-full bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                      className="w-full bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                     />
                   </div>
                   <div className="sm:col-span-2">
-                    <label htmlFor="bm-9" className="block text-xs text-[#6E6D6A] mb-1">Heures moteur (optionnel)</label>
+                    <label htmlFor="bm-9" className="block text-xs text-[#636366] mb-1">Heures moteur (optionnel)</label>
                     <input
                       id="bm-9"
                       type="text"
                       placeholder="35 h"
                       value={formData.heuresMoteur}
                       onChange={(e) => setFormData({ ...formData, heuresMoteur: e.target.value })}
-                      className="w-full bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                      className="w-full bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                     />
                   </div>
                 </div>
               </div>
 
               {/* Type intervention */}
-              <div className="pt-5 border-t border-[#E6E4DE]">
-                <h3 className="text-xs font-semibold text-[#141413] mb-3">
+              <div className="pt-5 border-t border-[#E0E0E5]">
+                <h3 className="text-xs font-semibold text-[#1D1D1F] mb-3">
                   03. Intervention souhaitée
                 </h3>
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
@@ -364,8 +364,8 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                         onClick={() => setFormData({ ...formData, typeIntervention: type })}
                         className={`px-3 py-2 text-xs font-medium rounded-lg border cursor-pointer transition-colors ${
                           isSelected
-                            ? 'bg-[#141413] text-white border-[#141413]'
-                            : 'bg-[#FAFAF8] text-[#6E6D6A] border-[#E6E4DE] hover:text-[#141413]'
+                            ? 'bg-[#1D1D1F] text-white border-[#1D1D1F]'
+                            : 'bg-[#F5F5F7] text-[#636366] border-[#E0E0E5] hover:text-[#1D1D1F]'
                         }`}
                       >
                         {type}
@@ -376,34 +376,34 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
               </div>
 
               {/* Description & Date & Photos */}
-              <div className="pt-5 border-t border-[#E6E4DE] space-y-4">
+              <div className="pt-5 border-t border-[#E0E0E5] space-y-4">
                 <div>
-                  <label htmlFor="bm-10" className="block text-xs text-[#6E6D6A] mb-1">Détails ou symptômes</label>
+                  <label htmlFor="bm-10" className="block text-xs text-[#636366] mb-1">Détails ou symptômes</label>
                   <textarea
                     id="bm-10"
                     rows={3}
                     placeholder="Précisez les travaux souhaités, accessoires ou pneus..."
                     value={formData.description}
                     onChange={(e) => setFormData({ ...formData, description: e.target.value })}
-                    className="w-full bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] p-3 text-sm focus:outline-none"
+                    className="w-full bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] p-3 text-sm focus:outline-none"
                   />
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label htmlFor="bm-11" className="block text-xs text-[#6E6D6A] mb-1">Date souhaitée</label>
+                    <label htmlFor="bm-11" className="block text-xs text-[#636366] mb-1">Date souhaitée</label>
                     <input
                       id="bm-11"
                       type="date"
                       value={formData.dateSouhaitee}
                       onChange={(e) => setFormData({ ...formData, dateSouhaitee: e.target.value })}
-                      className="w-full bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                      className="w-full bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                     />
                   </div>
 
                   <div>
-                    <span className="block text-xs text-[#6E6D6A] mb-1">Photos (optionnel, 5 max)</span>
-                    <label className="flex items-center gap-2 px-3.5 py-2.5 bg-[#FAFAF8] border border-dashed border-[#D4D1C9] hover:border-[#FF5A00] rounded-lg cursor-pointer text-xs text-[#6E6D6A] transition-colors">
+                    <span className="block text-xs text-[#636366] mb-1">Photos (optionnel, 5 max)</span>
+                    <label className="flex items-center gap-2 px-3.5 py-2.5 bg-[#F5F5F7] border border-dashed border-[#D2D2D7] hover:border-[#FF5A00] rounded-lg cursor-pointer text-xs text-[#636366] transition-colors">
                       <Upload className="w-4 h-4 text-[#C2410C]" />
                       <span>{formData.photos.length > 0 ? `${formData.photos.length} photo(s)` : 'Ajouter des photos'}</span>
                       <input
@@ -418,9 +418,9 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                 </div>
 
                 {formData.photos.length > 0 && (
-                  <div className="flex flex-wrap gap-2 text-xs text-[#6E6D6A]">
+                  <div className="flex flex-wrap gap-2 text-xs text-[#636366]">
                     {formData.photos.map((name, i) => (
-                      <span key={i} className="bg-[#F2F1ED] px-2.5 py-1 rounded text-[11px] text-[#141413]">
+                      <span key={i} className="bg-[#E8E8ED] px-2.5 py-1 rounded text-[11px] text-[#1D1D1F]">
                         {name}
                       </span>
                     ))}
@@ -433,23 +433,23 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
 
         {/* Footer CTA */}
         {!submitted && (
-          <div className="shrink-0 bg-[#FAFAF8] border-t border-[#E6E4DE] px-6 py-4 flex items-center justify-between gap-4">
+          <div className="shrink-0 bg-[#F5F5F7] border-t border-[#E0E0E5] px-6 py-4 flex items-center justify-between gap-4">
             <button
               type="button"
               onClick={onClose}
-              className="text-sm font-medium text-[#6E6D6A] hover:text-[#141413] cursor-pointer"
+              className="text-sm font-medium text-[#636366] hover:text-[#1D1D1F] cursor-pointer"
             >
               Annuler
             </button>
 
-            <p className="hidden sm:block text-[11px] text-[#6E6D6A] max-w-[14rem] leading-snug">
+            <p className="hidden sm:block text-[11px] text-[#636366] max-w-[14rem] leading-snug">
               Vos données servent uniquement à traiter cette demande.
             </p>
             <button
               type="submit"
               form="booking-modal-form"
               disabled={sending}
-              className="px-6 py-2.5 bg-[#FF5A00] hover:bg-[#E04E00] disabled:opacity-60 text-[#141413] text-sm font-medium rounded-lg transition-colors cursor-pointer"
+              className="px-6 py-2.5 bg-[#FF5A00] hover:bg-[#E04E00] disabled:opacity-60 text-[#1D1D1F] text-sm font-medium rounded-lg transition-colors cursor-pointer"
             >
               {sending ? 'Envoi…' : 'Envoyer la demande'}
             </button>
