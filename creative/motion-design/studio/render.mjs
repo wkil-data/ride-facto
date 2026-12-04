@@ -3,6 +3,7 @@
  *   node render.mjs videos   -> MP4 H.264 de chaque vidéo de videos.config.json, dans chaque format
  *   node render.mjs stills   -> PNG des posts/stories/carrousels "typo", bannières, couverture Facebook, pubs
  *   node render.mjs all
+ *   node render.mjs lot 2026-S50 -> visuels « plan technique » d'un lot (creative/social-posts/lots/<lot>.json), en JPG dans le dossier de sortie du lot
  * Filtre optionnel : node render.mjs videos 01-brand-reveal
  */
 import path from 'node:path';
@@ -89,5 +90,19 @@ if (mode === 'stills' || mode === 'all') {
   for (const [i, b] of banners.entries()) await still('Banniere', b, path.join(outRoot, 'banners', `banniere-${i + 1}.png`));
   await still('CouvertureFacebook', { kicker: 'Garage moto multimarque', titre: 'Built to ride.', sousTitre: 'Enduro · Motocross · Trail · Adventure · Route' }, path.join(outRoot, 'facebook', 'couverture.png'));
   await still('AvantApres', { titre: 'Back to life.' }, path.join(outRoot, 'templates', 'avant-apres.png'));
+}
+if (mode === 'lot') {
+  const lot = readJson(`social-posts/lots/${only}.json`);
+  const { execFileSync } = await import('node:child_process');
+  for (const v of lot.visuels) {
+    const out = path.resolve(creative, '..', lot.sortie, v.fichier);
+    const png = path.join(outRoot, 'lots', lot.lot, v.fichier.replace(/\.jpg$/, '.png'));
+    const composition = await selectComposition({ serveUrl, id: v.composition, inputProps: v.props });
+    fs.mkdirSync(path.dirname(png), { recursive: true });
+    fs.mkdirSync(path.dirname(out), { recursive: true });
+    await renderStill({ serveUrl, composition, inputProps: v.props, output: png, imageFormat: 'png' });
+    execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', png, '-q:v', '2', out]);
+    console.log('  ', path.relative(path.resolve(creative, '..'), out));
+  }
 }
 console.log('Terminé.');

@@ -23,6 +23,24 @@ node render.mjs stills            # tous les visuels
 
 Sortie brute : `studio/out/` (non versionné). Les exports livrés sont copiés en JPG / MP4 dans `creative/`.
 
+## Série « Plan technique » (depuis le 2026-12-04)
+
+Pièces dessinées au trait (pignon, chaîne, pneu, batterie, goutte de carburant, bougie), lignes de cote, annotations
+JetBrains Mono (« N°01 — HIVERNAGE », « 50.45°N 3.95°E »). Aucune photo, aucune image générée, aucun logo de marque.
+
+| Composition | Usage |
+|---|---|
+| `TechPortrait` (1080×1350), `TechCarre`, `TechStory` | posts et stories : `numero`, `rubrique`, `titre`, `sousTitre`, `piece`, `cote`, `cta` |
+| `TechReel` (1080×1920) | Reel : une pièce se dessine par étape, puis logo et appel à l'action |
+
+```bash
+node render.mjs lot 2026-S50          # visuels du lot (creative/social-posts/lots/2026-S50.json) -> content/a-valider/2026-S50/
+node render.mjs videos 10-hivernage   # Reel
+node sound.mjs 10-hivernage           # ajoute le son (synthétisé, sans droits tiers)
+```
+
+Les annotations ne donnent jamais de valeur chiffrée inventée (« VALEUR CONSTRUCTEUR », « SELON LE MANUEL »).
+
 ## Créer une nouvelle version d'une vidéo
 
 Ajouter une entrée dans `videos.config.json` (même composition, autres textes ou formats). Pour `WordSequence`,

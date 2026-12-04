@@ -1,0 +1,11 @@
+{
+  "lot": "2026-S50",
+  "sortie": "content/a-valider/2026-S50",
+  "visuels": [
+    { "fichier": "1-lun-07-post-ride-factory.jpg", "composition": "TechPortrait", "props": { "numero": "01", "rubrique": "Ride Factory", "titre": "Toutes motos. ADN tout-terrain.", "sousTitre": "Garage moto multimarque à Mons.", "piece": "pignon", "cote": "ENDURO · CROSS · TRAIL · ROUTE" } },
+    { "fichier": "3-mer-09-post-hivernage-atelier.jpg", "composition": "TechPortrait", "props": { "numero": "02", "rubrique": "Hivernage", "titre": "L’hiver, on s’en occupe.", "sousTitre": "Nettoyage, protection, batterie, remise en route au printemps.", "piece": "batterie", "cote": "SUR RENDEZ-VOUS", "cta": "ride-factory.be/hivernage" } },
+    { "fichier": "5-ven-11-post-reservoir.jpg", "composition": "TechPortrait", "props": { "numero": "03", "rubrique": "Hivernage", "titre": "Le réservoir ne s’oublie pas.", "sousTitre": "Plein, vidange ou stabilisant : tout dépend de ta moto.", "piece": "goutte", "cote": "SELON LE MANUEL" } },
+    { "fichier": "stories/S03-mer-09.jpg", "composition": "TechStory", "props": { "numero": "02", "rubrique": "Hivernage", "titre": "Hivernage à l’atelier.", "sousTitre": "Réserve ton créneau : 0470 55 66 96.", "piece": "batterie", "cote": "SUR RENDEZ-VOUS", "cta": "ride-factory.be/hivernage" } },
+    { "fichier": "stories/S05-ven-11.jpg", "composition": "TechStory", "props": { "numero": "03", "rubrique": "Conseil d’atelier", "titre": "Avant de ranger : pense au réservoir.", "sousTitre": "Nouveau conseil sur le fil.", "piece": "goutte", "cote": "SELON LE MANUEL" } }
+  ]
+}

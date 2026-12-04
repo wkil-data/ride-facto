@@ -345,6 +345,42 @@
         ],
         "clips": []
       }
+    },
+    {
+      "id": "10-hivernage-4-gestes",
+      "composition": "TechReel",
+      "seconds": 14.7,
+      "formats": [
+        "vertical"
+      ],
+      "props": {
+        "rubrique": "Hivernage",
+        "sceneFrames": 84,
+        "scenes": [
+          {
+            "titre": "Nettoyer.",
+            "texte": "Boue et sel gardent l’humidité.",
+            "piece": "pneu"
+          },
+          {
+            "titre": "Protéger.",
+            "texte": "Chaîne graissée, métal protégé.",
+            "piece": "chaine"
+          },
+          {
+            "titre": "Charger.",
+            "texte": "Mainteneur adapté à ta batterie.",
+            "piece": "batterie"
+          },
+          {
+            "titre": "Décider.",
+            "texte": "Le carburant, selon ta moto.",
+            "piece": "goutte"
+          }
+        ],
+        "tagline": "Hivernage à l’atelier, à Mons.",
+        "cta": "Réserve ton créneau"
+      }
     }
   ]
 }

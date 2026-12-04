@@ -34,6 +34,13 @@ function events(v) {
     const beat = v.props.beatFrames / cfg.fps;
     v.props.beats.forEach((_, i) => ev.push(['whoosh', Math.max(0, i * beat - 0.35)], ['tick', i * beat + 0.25]));
     ev.push(['thump', v.props.beats.length * beat]);
+  } else if (v.composition === 'TechReel') {
+    const beat = v.props.sceneFrames / cfg.fps;
+    v.props.scenes.forEach((_, i) => {
+      ev.push(['whoosh', Math.max(0, i * beat - 0.3)]);
+      for (let t = 0.15; t < 1.4; t += 0.28) ev.push(['tick', i * beat + t]);
+    });
+    ev.push(['whoosh', v.props.scenes.length * beat - 0.3], ['thump', v.props.scenes.length * beat + 0.15]);
   } else if (v.composition === 'Precision') {
     for (let t = 0.2; t < 5; t += 0.4) ev.push(['tick', t]);
     ev.push(['whoosh', 4.6], ['thump', 7]);
@@ -41,7 +48,9 @@ function events(v) {
   return ev;
 }
 
+const only = process.argv[2];
 for (const v of cfg.videos) {
+  if (only && !v.id.startsWith(only)) continue;
   const wav = path.join(sfx, `${v.id}.wav`);
   const bed = path.join(sfx, `${v.id}-drone.wav`);
   drone(v.seconds, bed);

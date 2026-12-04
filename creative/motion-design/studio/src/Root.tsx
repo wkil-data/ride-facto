@@ -2,6 +2,21 @@ import React from 'react';
 import { Composition, Still } from 'remotion';
 import { BrandReveal, Precision, WordSequence } from './Videos';
 import { TypoStill, BeforeAfter } from './Stills';
+import { TechReel, TechStill } from './Technical';
+
+const tech = { numero: '01', rubrique: 'Entretien', titre: 'Chaque détail compte.', sousTitre: 'Garage moto multimarque à Mons.', piece: 'pignon' as const };
+const reel = {
+  rubrique: 'Hivernage',
+  sceneFrames: 84,
+  scenes: [
+    { titre: 'Nettoyer.', texte: 'Boue et sel gardent l’humidité.', piece: 'pneu' as const },
+    { titre: 'Protéger.', texte: 'Chaîne graissée, métal protégé.', piece: 'chaine' as const },
+    { titre: 'Charger.', texte: 'Mainteneur adapté à ta batterie.', piece: 'batterie' as const },
+    { titre: 'Décider.', texte: 'Le carburant, selon ta moto.', piece: 'goutte' as const },
+  ],
+  tagline: 'Hivernage à l’atelier, à Mons.',
+  cta: 'Réserve ton créneau',
+};
 
 const still = { kicker: 'RIDE FACTORY', titre: 'Toutes motos. ADN tout-terrain.', sousTitre: 'Garage moto multimarque à Mons.' };
 
@@ -18,6 +33,10 @@ export const Root: React.FC = () => (
       defaultProps={{ beatFrames: 90, tagline: 'Built to ride.', beats: [{ text: 'Entretien.' }], clips: [] as string[], contours: false }}
     />
     <Composition id="Precision" component={Precision} durationInFrames={300} fps={30} width={1080} height={1920} defaultProps={{ tagline: "La mécanique n'est pas une approximation." }} />
+    <Composition id="TechReel" component={TechReel} durationInFrames={reel.scenes.length * reel.sceneFrames + 105} fps={30} width={1080} height={1920} defaultProps={reel} />
+    <Still id="TechCarre" component={TechStill} width={1080} height={1080} defaultProps={tech} />
+    <Still id="TechPortrait" component={TechStill} width={1080} height={1350} defaultProps={tech} />
+    <Still id="TechStory" component={TechStill} width={1080} height={1920} defaultProps={tech} />
     <Still id="PostCarre" component={TypoStill} width={1080} height={1080} defaultProps={still} />
     <Still id="PostPortrait" component={TypoStill} width={1080} height={1350} defaultProps={still} />
     <Still id="Story" component={TypoStill} width={1080} height={1920} defaultProps={still} />
