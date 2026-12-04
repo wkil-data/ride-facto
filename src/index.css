@@ -1,41 +1,41 @@
 @import "tailwindcss";
-/* Polices auto-hébergées (aucun appel à Google Fonts : performance et RGPD). */
-@import "@fontsource-variable/dm-sans/index.css";
-@import "@fontsource-variable/plus-jakarta-sans/index.css";
+/* Polices auto-hébergées (aucun appel à Google Fonts : performance et RGPD).
+   Charte « off-road » (décembre 2026) : police Apple (SF Pro sur Mac et iPhone), Inter partout ailleurs. */
+@import "@fontsource-variable/inter/index.css";
 @import "@fontsource-variable/jetbrains-mono/index.css";
 
 @theme {
-  --font-heading: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", system-ui, sans-serif;
-  --font-sans: "DM Sans Variable", "DM Sans", system-ui, sans-serif;
+  --font-heading: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter Variable", "Helvetica Neue", Arial, sans-serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter Variable", "Helvetica Neue", Arial, sans-serif;
   --font-mono: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, monospace;
 
-  --color-rf-canvas: #fafaf8;
+  --color-rf-canvas: #F5F5F7;
   --color-rf-surface: #ffffff;
-  --color-rf-subtle: #f2f1ed;
-  --color-rf-ink: #141413;
-  --color-rf-muted: #6e6d6a;
-  --color-rf-border: #e6e4de;
+  --color-rf-subtle: #E8E8ED;
+  --color-rf-ink: #1D1D1F;
+  --color-rf-muted: #636366;
+  --color-rf-border: #E0E0E5;
   --color-rf-orange: #ff5a00;
   --color-rf-orange-hover: #e04e00;
 }
 
 @layer base {
   html {
-    background-color: #fafaf8;
-    color: #141413;
+    background-color: #F5F5F7;
+    color: #1D1D1F;
   }
 
   body {
     font-family: var(--font-sans);
-    background-color: #fafaf8;
-    color: #141413;
+    background-color: #F5F5F7;
+    color: #1D1D1F;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
   h1, h2, h3, h4, h5, h6, .font-heading {
     font-family: var(--font-heading);
-    letter-spacing: -0.025em;
+    letter-spacing: -0.03em;
   }
 }
 
@@ -45,67 +45,90 @@
   height: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #fafaf8;
+  background: #F5F5F7;
 }
 ::-webkit-scrollbar-thumb {
-  background: #d4d1c9;
+  background: #D2D2D7;
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
   background: #ff5a00;
 }
 
-/* Accueil : entrée du gros titre. Uniquement transform/opacity (pas de décalage de mise en page) ;
-   le titre est peint dès la première image (masque), donc le LCP n'est pas retardé. */
-.hero-line {
-  display: block;
-  overflow: hidden;
-  padding: 0.04em 0.1em 0.1em;
-  margin: -0.04em -0.1em -0.1em;
-}
-.hero-line-inner {
-  display: block;
-  animation: hero-rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
-}
-.hero-adn {
-  position: relative;
-  display: inline-block;
-}
-.hero-adn::after {
-  content: '';
-  position: absolute;
-  left: -0.06em;
-  right: -0.06em;
-  bottom: 0.02em;
-  height: 0.1em;
-  background: #ff5a00;
-  transform: skewX(-30deg) scaleX(0);
-  transform-origin: left center;
-  animation: hero-bar 0.55s cubic-bezier(0.65, 0, 0.35, 1) 0.85s forwards;
-}
-.hero-fade {
-  animation: hero-fade 0.7s ease-out both;
-}
-.hero-delay-1 { animation-delay: 0.12s; }
-.hero-delay-2 { animation-delay: 0.24s; }
-.hero-delay-3 { animation-delay: 0.45s; }
-.hero-delay-4 { animation-delay: 0.55s; }
-.hero-delay-5 { animation-delay: 0.65s; }
+/* ───── Effets (repris du site off-road.be, adaptés à Ride Factory) ───── */
 
-@keyframes hero-rise {
-  from { transform: translateY(110%) skewY(5deg); }
-  to { transform: none; }
+/* Titres de section : grande typo serrée, façon apple.com */
+.titre-section {
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
 }
-@keyframes hero-bar {
-  to { transform: skewX(-30deg) scaleX(1); }
+
+/* Mot fort en dégradé chaud (orange -> rouge -> rose). Version claire : contraste ≥ 3:1 sur fond clair. */
+.degrade, .degrade-anime {
+  background: linear-gradient(100deg, #EA580C 0%, #DC2626 45%, #E11D48 75%, #EA580C 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #C2410C;
 }
-@keyframes hero-fade {
-  from { opacity: 0; transform: translateY(12px); }
-  to { opacity: 1; transform: none; }
+.degrade-anime { animation: glisse 8s linear infinite; }
+/* Version sombre, plus lumineuse */
+.sur-sombre .degrade, .sur-sombre .degrade-anime {
+  background-image: linear-gradient(100deg, #FFB020 0%, #FF5A00 40%, #F43F5E 75%, #FFB020 100%);
+  color: #FF5A00;
 }
+@keyframes glisse { to { background-position: 200% center; } }
+
+/* Intro de l'accueil : les mots montent un par un, avec un léger flou.
+   Opacité de départ 0.01 (et non 0) : le texte est peint dès la première image, donc le LCP n'est pas retardé. */
+@keyframes monter {
+  from { opacity: 0.01; transform: translateY(0.55em) scale(0.98); filter: blur(8px); }
+  to { opacity: 1; transform: none; filter: blur(0); }
+}
+.mot { display: inline-block; opacity: 0.01; animation: monter 1s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+@keyframes fondu { from { opacity: 0.01; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.fondu { opacity: 0.01; animation: fondu 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+
+/* Visuel de l’accueil : monte et se pose (transform seul, l’image reste peinte dès la première image pour le LCP). */
+@keyframes monte { from { transform: translateY(48px) scale(0.97); } to { transform: none; } }
+.monte { animation: monte 1.4s cubic-bezier(0.16, 1, 0.3, 1) 0.3s both; }
+
+/* Halos de couleur qui dérivent lentement derrière le titre */
+@keyframes deriveA { 0%, 100% { transform: translate(-10%, -6%) scale(1); } 50% { transform: translate(12%, 8%) scale(1.15); } }
+@keyframes deriveB { 0%, 100% { transform: translate(10%, 6%) scale(1.1); } 50% { transform: translate(-12%, -10%) scale(0.95); } }
+@keyframes deriveC { 0%, 100% { transform: translate(0, 10%) scale(0.9); } 50% { transform: translate(6%, -8%) scale(1.1); } }
+/* Dégradé radial plutôt qu'un filtre flou : même rendu, beaucoup moins coûteux sur téléphone. */
+.halo { position: absolute; border-radius: 9999px; background: radial-gradient(closest-side, var(--halo), transparent); will-change: transform; }
+.halo-a { animation: deriveA 16s ease-in-out infinite; }
+.halo-b { animation: deriveB 19s ease-in-out infinite; }
+.halo-c { animation: deriveC 23s ease-in-out infinite; }
+
+/* Courbes de niveau (relief tout-terrain) qui défilent lentement */
+@keyframes relief { to { stroke-dashoffset: -1200; } }
+.relief path { stroke-dasharray: 600 600; animation: relief 40s linear infinite; }
+
+/* Apparition au défilement : seuls les éléments encore sous l'écran au chargement sont masqués
+   (classe « a-venir » posée par JavaScript), donc le contenu reste visible sans JavaScript. */
+.a-venir { opacity: 0; transform: translateY(28px); transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1), transform 0.9s cubic-bezier(0.16, 1, 0.3, 1); }
+.a-venir.visible { opacity: 1; transform: none; }
+
+/* Cartes qui se soulèvent au survol */
+.carte-vivante { transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.5s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease; }
+.carte-vivante:hover { transform: translateY(-4px); box-shadow: 0 24px 48px -28px rgba(29, 29, 31, 0.35); }
+
+/* Verre dépoli (en-tête, boutons sur fond sombre) */
+.verre { background: rgba(250, 250, 252, 0.84); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); }
+.btn-verre { background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.22); color: #fff; backdrop-filter: blur(10px); }
+.btn-verre:hover { background: rgba(255, 255, 255, 0.18); }
+
 @media (prefers-reduced-motion: reduce) {
-  .hero-line-inner, .hero-fade { animation: none; }
-  .hero-adn::after { animation: none; transform: skewX(-30deg); }
+  .mot, .fondu, .a-venir, .monte { opacity: 1 !important; transform: none !important; animation: none !important; filter: none !important; transition: none !important; }
+  .halo, .relief path, .degrade-anime { animation: none !important; }
+  .carte-vivante:hover { transform: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {

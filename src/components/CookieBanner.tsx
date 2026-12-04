@@ -78,14 +78,14 @@ export function CookieBanner() {
   };
 
   return (
-    <div role="dialog" aria-label="Cookies" className="fixed bottom-20 md:bottom-6 left-4 right-4 md:left-6 md:right-auto md:max-w-md z-[90] bg-white border border-[#E6E4DE] rounded-2xl shadow-2xl p-5 text-sm">
-      <p className="text-[#141413] font-medium mb-1">Mesure d’audience</p>
-      <p className="text-[#6E6D6A] leading-relaxed mb-4">
+    <div role="dialog" aria-label="Cookies" className="fixed bottom-20 md:bottom-6 left-4 right-4 md:left-6 md:right-auto md:max-w-md z-[90] bg-white border border-[#E0E0E5] rounded-2xl shadow-2xl p-5 text-sm">
+      <p className="text-[#1D1D1F] font-medium mb-1">Mesure d’audience</p>
+      <p className="text-[#636366] leading-relaxed mb-4">
         Avec votre accord, nous mesurons la fréquentation du site{SITE.analytics.metaPixelId ? ' et l’efficacité de nos publicités' : ''}. Aucun cookie de ce type n’est déposé si vous refusez.
       </p>
       <div className="flex flex-wrap gap-2">
-        <button onClick={() => save(false, false)} className="px-4 py-2 rounded-lg border border-[#E6E4DE] hover:border-[#141413] cursor-pointer">Refuser</button>
-        <button onClick={() => save(true, true)} className="px-4 py-2 rounded-lg bg-[#141413] hover:bg-[#C2410C] text-white cursor-pointer">Accepter</button>
+        <button onClick={() => save(false, false)} className="px-4 py-2 rounded-lg border border-[#E0E0E5] hover:border-[#1D1D1F] cursor-pointer">Refuser</button>
+        <button onClick={() => save(true, true)} className="px-4 py-2 rounded-lg bg-[#1D1D1F] hover:bg-[#C2410C] text-white cursor-pointer">Accepter</button>
       </div>
     </div>
   );

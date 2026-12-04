@@ -13,7 +13,7 @@ import { Crumbs, CtaBand, Faq, LinkCard, PageHead } from './pageParts';
 type Book = (label?: string) => void;
 
 const Shell = ({ children }: { children: React.ReactNode }) => (
-  <div className="pt-28 pb-24 bg-[#FAFAF8] min-h-screen text-[#141413]">
+  <div className="pt-28 pb-24 min-h-screen text-[#1D1D1F]">
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">{children}</div>
   </div>
 );
@@ -43,7 +43,7 @@ export function ServicePageView({ slug, onBook }: { slug: string; onBook: Book }
       <PageHead kicker={s.kicker} title={s.h1} intro={s.intro}>
         <button
           onClick={() => onBook(s.bookingLabel)}
-          className="mt-8 inline-flex px-6 py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-[#141413] text-sm font-medium rounded-lg transition-colors cursor-pointer"
+          className="mt-8 inline-flex px-6 py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-[#1D1D1F] text-sm font-medium rounded-lg transition-colors cursor-pointer"
         >
           Prendre rendez-vous
         </button>
@@ -55,9 +55,9 @@ export function ServicePageView({ slug, onBook }: { slug: string; onBook: Book }
             <h2 className="font-heading font-bold text-2xl mb-6">Ce que nous faisons</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {s.included.map((it) => (
-                <div key={it.title} className="bg-white border border-[#E6E4DE] rounded-xl p-5">
+                <div key={it.title} className="bg-white border border-[#E0E0E5] rounded-xl p-5">
                   <h3 className="font-heading font-semibold text-base mb-1.5">{it.title}</h3>
-                  <p className="text-sm text-[#6E6D6A] leading-relaxed">{it.text}</p>
+                  <p className="text-sm text-[#636366] leading-relaxed">{it.text}</p>
                 </div>
               ))}
             </div>
@@ -71,7 +71,7 @@ export function ServicePageView({ slug, onBook }: { slug: string; onBook: Book }
                   <span className="font-mono text-sm text-[#C2410C] pt-0.5">{String(i + 1).padStart(2, '0')}</span>
                   <div>
                     <h3 className="font-heading font-semibold">{p.title}</h3>
-                    <p className="text-sm text-[#6E6D6A] leading-relaxed mt-1">{p.text}</p>
+                    <p className="text-sm text-[#636366] leading-relaxed mt-1">{p.text}</p>
                   </div>
                 </li>
               ))}
@@ -79,7 +79,7 @@ export function ServicePageView({ slug, onBook }: { slug: string; onBook: Book }
           </section>
         </div>
         <aside className="lg:col-span-4 space-y-6">
-          <div className="bg-white border border-[#E6E4DE] rounded-2xl p-6">
+          <div className="bg-white border border-[#E0E0E5] rounded-2xl p-6">
             <h2 className="font-heading font-bold text-lg mb-4">Pour qui</h2>
             <ul className="space-y-2.5">
               {s.forWho.map((w) => (
@@ -87,7 +87,7 @@ export function ServicePageView({ slug, onBook }: { slug: string; onBook: Book }
               ))}
             </ul>
           </div>
-          <div className="bg-white border border-[#E6E4DE] rounded-2xl p-6">
+          <div className="bg-white border border-[#E0E0E5] rounded-2xl p-6">
             <h2 className="font-heading font-bold text-lg mb-4">Quand venir</h2>
             <ul className="space-y-2.5">
               {s.signs.map((w) => (
@@ -95,7 +95,7 @@ export function ServicePageView({ slug, onBook }: { slug: string; onBook: Book }
               ))}
             </ul>
           </div>
-          <nav aria-label="Autres services" className="bg-[#F2F1ED] rounded-2xl p-6">
+          <nav aria-label="Autres services" className="bg-[#E8E8ED] rounded-2xl p-6">
             <h2 className="font-heading font-bold text-lg mb-3">Autres services</h2>
             <ul className="space-y-2 text-sm">
               {others.map((o) => (
@@ -123,14 +123,14 @@ export function LandingView({ slug, onBook }: { slug: string; onBook: Book }) {
       <PageHead kicker={l.kicker} title={l.h1} intro={l.intro}>
         <button
           onClick={() => onBook(l.bookingLabel)}
-          className="mt-8 inline-flex px-6 py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-[#141413] text-sm font-medium rounded-lg transition-colors cursor-pointer"
+          className="mt-8 inline-flex px-6 py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-[#1D1D1F] text-sm font-medium rounded-lg transition-colors cursor-pointer"
         >
           {l.cta}
         </button>
       </PageHead>
       <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-14">
         {l.bullets.map((b) => (
-          <li key={b} className="flex gap-3 bg-white border border-[#E6E4DE] rounded-xl p-5 text-sm">
+          <li key={b} className="flex gap-3 bg-white border border-[#E0E0E5] rounded-xl p-5 text-sm">
             <Check className="w-4 h-4 mt-0.5 text-[#C2410C] shrink-0" />
             {b}
           </li>
@@ -141,11 +141,11 @@ export function LandingView({ slug, onBook }: { slug: string; onBook: Book }) {
           <h2 className="font-heading font-bold text-2xl mb-6">Les points contrôlés</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
             {l.checks.map((group) => (
-              <div key={group.title} className="bg-white border border-[#E6E4DE] rounded-2xl p-6">
+              <div key={group.title} className="bg-white border border-[#E0E0E5] rounded-2xl p-6">
                 <h3 className="font-heading font-bold text-lg mb-4">{group.title}</h3>
                 <ul className="space-y-2.5">
                   {group.items.map((item) => (
-                    <li key={item} className="flex items-start gap-2.5 text-sm text-[#141413]/85">
+                    <li key={item} className="flex items-start gap-2.5 text-sm text-[#1D1D1F]/85">
                       <Check className="w-4 h-4 mt-0.5 text-[#C2410C] shrink-0" />
                       <span>{item}</span>
                     </li>
@@ -179,7 +179,7 @@ export function LandingView({ slug, onBook }: { slug: string; onBook: Book }) {
 export function ServiceLinks() {
   return (
     <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
-      <h2 className="font-heading font-bold text-2xl text-[#141413] mb-6">Chaque service en détail</h2>
+      <h2 className="font-heading font-bold text-2xl text-[#1D1D1F] mb-6">Chaque service en détail</h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
         {SERVICE_PAGES.map((s) => (
           <LinkCard key={s.slug} href={`/services/${s.slug}`} kicker={s.kicker} title={s.navTitle} text={s.intro} />
@@ -198,11 +198,11 @@ export function ZoneView({ onBook }: { onBook: Book }) {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
         <div className="lg:col-span-7"><Markdown source={ZONE_INTRO} /></div>
         <div className="lg:col-span-5">
-          <ul className="divide-y divide-[#E6E4DE] border-y border-[#E6E4DE]">
+          <ul className="divide-y divide-[#E0E0E5] border-y border-[#E0E0E5]">
             {ZONE_AREAS.map((z) => (
               <li key={z.name} className="py-4">
                 <h2 className="font-heading font-semibold text-base">{z.name}</h2>
-                <p className="text-sm text-[#6E6D6A] mt-1 leading-relaxed">{z.note}</p>
+                <p className="text-sm text-[#636366] mt-1 leading-relaxed">{z.note}</p>
               </li>
             ))}
           </ul>
@@ -240,18 +240,18 @@ export function GlossaryView() {
       <PageHead kicker="Glossaire" title="La mécanique moto, mot à mot." intro="Les termes de l’atelier tout-terrain expliqués simplement." />
       <nav aria-label="Lettres" className="flex flex-wrap gap-2 mb-10">
         {letters.map((l) => (
-          <a key={l} href={`#lettre-${l}`} className="w-9 h-9 inline-flex items-center justify-center rounded-lg bg-[#F2F1ED] text-sm font-medium hover:bg-[#C2410C] hover:text-white">{l}</a>
+          <a key={l} href={`#lettre-${l}`} className="w-9 h-9 inline-flex items-center justify-center rounded-lg bg-[#E8E8ED] text-sm font-medium hover:bg-[#C2410C] hover:text-white">{l}</a>
         ))}
       </nav>
-      <dl className="max-w-3xl divide-y divide-[#E6E4DE]">
+      <dl className="max-w-3xl divide-y divide-[#E0E0E5]">
         {sorted.map((g, i) => {
           const first = i === 0 || sorted[i - 1].term[0].toUpperCase() !== g.term[0].toUpperCase();
           return (
             <div key={g.term} id={first ? `lettre-${g.term[0].toUpperCase()}` : undefined} className="py-5 scroll-mt-28">
               <dt className="font-heading font-bold text-lg">{g.term}</dt>
-              <dd className="mt-1.5 text-sm text-[#6E6D6A] leading-relaxed">
+              <dd className="mt-1.5 text-sm text-[#636366] leading-relaxed">
                 {g.definition}{' '}
-                {g.related && isLiveLink(g.related) && <a href={g.related} className="text-[#141413] underline decoration-[#FF5A00] underline-offset-4">En savoir plus</a>}
+                {g.related && isLiveLink(g.related) && <a href={g.related} className="text-[#1D1D1F] underline decoration-[#FF5A00] underline-offset-4">En savoir plus</a>}
               </dd>
             </div>
           );

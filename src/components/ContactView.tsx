@@ -111,7 +111,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
       href={fallbackUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className="flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#141413] hover:bg-[#C2410C] text-white text-sm font-medium rounded-lg transition-colors"
+      className="flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#1D1D1F] hover:bg-[#C2410C] text-white text-sm font-medium rounded-lg transition-colors"
     >
       <MessageCircle className="w-4 h-4" />
       Envoyer par WhatsApp
@@ -135,12 +135,12 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
   const openWazeUrl = 'https://waze.com/ul?q=Petite%20Rue%20des%20Pr%C3%A9s%201%207000%20Mons';
 
   return (
-    <div className="pt-28 pb-24 bg-[#FAFAF8] min-h-screen">
+    <div className="pt-28 pb-24 min-h-screen">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-8">
           <button
             onClick={onNavigateHome}
-            className="inline-flex items-center gap-2 text-sm font-medium text-[#6E6D6A] hover:text-[#141413] transition-colors cursor-pointer"
+            className="inline-flex items-center gap-2 text-sm font-medium text-[#636366] hover:text-[#1D1D1F] transition-colors cursor-pointer"
           >
             <ArrowLeft className="w-4 h-4" />
             <span>Retour à l’accueil</span>
@@ -148,16 +148,16 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
         </div>
 
         <div className="max-w-2xl mb-12">
-          <p className="text-sm font-medium text-[#C2410C] mb-3">
+          <p className="text-[13px] font-semibold uppercase tracking-[0.18em] text-[#C2410C] mb-4">
             Contact & Atelier
           </p>
           <h1
-            className="font-heading font-extrabold text-[#141413] tracking-tight leading-[1.08] mb-4"
-            style={{ fontSize: 'clamp(2.25rem, 4vw, 3.5rem)', textWrap: 'balance' }}
+            className="fondu font-heading font-bold text-[#1D1D1F] tracking-[-0.04em] leading-[1.02] mb-6"
+            style={{ fontSize: 'clamp(2.4rem, 5.4vw, 4.25rem)', textWrap: 'balance' }}
           >
             Prendre rendez-vous à Mons.
           </h1>
-          <p className="text-base text-[#6E6D6A] leading-relaxed">
+          <p className="text-base text-[#636366] leading-relaxed">
             Planifiez l’entretien de votre moto ou posez-nous directement vos questions techniques.
           </p>
         </div>
@@ -165,30 +165,30 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           {/* Left Column: Clean Atelier Coordinates */}
           <div className="lg:col-span-5 space-y-8">
-            <div className="divide-y divide-[#E6E4DE] border-y border-[#E6E4DE] text-sm">
+            <div className="divide-y divide-[#E0E0E5] border-y border-[#E0E0E5] text-sm">
               <div className="py-4 flex justify-between gap-4">
-                <span className="text-[#6E6D6A]">Adresse</span>
+                <span className="text-[#636366]">Adresse</span>
                 <div className="text-right">
-                  <div className="font-medium text-[#141413]">Petite Rue des Prés 1</div>
-                  <div className="text-xs text-[#6E6D6A] mt-0.5">7000 Mons, Belgique</div>
+                  <div className="font-medium text-[#1D1D1F]">Petite Rue des Prés 1</div>
+                  <div className="text-xs text-[#636366] mt-0.5">7000 Mons, Belgique</div>
                 </div>
               </div>
               <div className="py-4 flex justify-between gap-4">
-                <span className="text-[#6E6D6A]">Horaires</span>
+                <span className="text-[#636366]">Horaires</span>
                 <div className="text-right">
-                  <div className="font-medium text-[#141413] tabular-nums">Lun – Sam · 09:00 – 18:00</div>
-                  <div className="text-xs text-[#6E6D6A] mt-0.5">Dimanche fermé</div>
+                  <div className="font-medium text-[#1D1D1F] tabular-nums">Lun – Sam · 09:00 – 18:00</div>
+                  <div className="text-xs text-[#636366] mt-0.5">Dimanche fermé</div>
                 </div>
               </div>
               <div className="py-4 flex justify-between gap-4">
-                <span className="text-[#6E6D6A]">Téléphone</span>
-                <a href="tel:+32470556696" className="font-mono font-medium text-[#141413] hover:text-[#FF5A00] tabular-nums">
+                <span className="text-[#636366]">Téléphone</span>
+                <a href="tel:+32470556696" className="font-mono font-medium text-[#1D1D1F] hover:text-[#FF5A00] tabular-nums">
                   0470/55.66.96
                 </a>
               </div>
               <div className="py-4 flex justify-between gap-4">
-                <span className="text-[#6E6D6A]">Email</span>
-                <a href="mailto:info@ride-factory.be" className="font-medium text-[#141413] hover:text-[#FF5A00] transition-colors">
+                <span className="text-[#636366]">Email</span>
+                <a href="mailto:info@ride-factory.be" className="font-medium text-[#1D1D1F] hover:text-[#FF5A00] transition-colors">
                   info@ride-factory.be
                 </a>
               </div>
@@ -199,7 +199,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                 href={addressUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2.5 bg-white border border-[#E6E4DE] hover:border-[#141413] text-[#141413] text-sm font-medium rounded-lg transition-colors"
+                className="inline-flex items-center gap-2 px-4 py-2.5 bg-white border border-[#E0E0E5] hover:border-[#1D1D1F] text-[#1D1D1F] text-sm font-medium rounded-lg transition-colors"
               >
                 <Navigation className="w-3.5 h-3.5 text-[#C2410C]" />
                 <span>Google Maps</span>
@@ -209,7 +209,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                 href={openWazeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2.5 bg-white border border-[#E6E4DE] hover:border-[#141413] text-[#141413] text-sm font-medium rounded-lg transition-colors"
+                className="inline-flex items-center gap-2 px-4 py-2.5 bg-white border border-[#E0E0E5] hover:border-[#1D1D1F] text-[#1D1D1F] text-sm font-medium rounded-lg transition-colors"
               >
                 <span>Waze</span>
               </a>
@@ -217,16 +217,16 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
           </div>
 
           {/* Right Column: Clean Form Card */}
-          <div className="lg:col-span-7 bg-white border border-[#E6E4DE] rounded-2xl p-6 sm:p-10">
+          <div className="lg:col-span-7 bg-white border border-[#E0E0E5] rounded-2xl p-6 sm:p-10">
             {/* Segmented Mode Tabs */}
-            <div className="inline-flex p-1 bg-[#F2F1ED] rounded-xl mb-8 w-full sm:w-auto">
+            <div className="inline-flex p-1 bg-[#E8E8ED] rounded-xl mb-8 w-full sm:w-auto">
               <button
                 type="button"
                 onClick={() => setActiveTab('rdv')}
                 className={`flex-1 sm:flex-none px-5 py-2 text-sm font-medium rounded-lg transition-colors cursor-pointer ${
                   activeTab === 'rdv'
-                    ? 'bg-white text-[#141413] shadow-xs'
-                    : 'text-[#6E6D6A] hover:text-[#141413]'
+                    ? 'bg-white text-[#1D1D1F] shadow-xs'
+                    : 'text-[#636366] hover:text-[#1D1D1F]'
                 }`}
               >
                 Demande de rendez-vous
@@ -236,8 +236,8 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                 onClick={() => setActiveTab('message')}
                 className={`flex-1 sm:flex-none px-5 py-2 text-sm font-medium rounded-lg transition-colors cursor-pointer ${
                   activeTab === 'message'
-                    ? 'bg-white text-[#141413] shadow-xs'
-                    : 'text-[#6E6D6A] hover:text-[#141413]'
+                    ? 'bg-white text-[#1D1D1F] shadow-xs'
+                    : 'text-[#636366] hover:text-[#1D1D1F]'
                 }`}
               >
                 Simple message
@@ -249,11 +249,11 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                 {bookingSubmitted ? (
                   <div className="py-10 text-center space-y-4">
                     <CheckCircle2 className="w-10 h-10 text-[#C2410C] mx-auto" />
-                    <h2 className="font-heading font-bold text-2xl text-[#141413]">
+                    <h2 className="font-heading font-bold text-2xl text-[#1D1D1F]">
                       Demande transmise
                     </h2>
-                    <p className="text-sm text-[#6E6D6A] max-w-md mx-auto leading-relaxed">
-                      Merci <strong className="text-[#141413]">{bookingData.prenom} {bookingData.nom}</strong>. Votre demande pour votre <strong className="text-[#141413]">{bookingData.motoMarque} {bookingData.motoModele}</strong> a bien été envoyée à l’atelier. Nous vous recontactons rapidement au {bookingData.telephone}.
+                    <p className="text-sm text-[#636366] max-w-md mx-auto leading-relaxed">
+                      Merci <strong className="text-[#1D1D1F]">{bookingData.prenom} {bookingData.nom}</strong>. Votre demande pour votre <strong className="text-[#1D1D1F]">{bookingData.motoMarque} {bookingData.motoModele}</strong> a bien été envoyée à l’atelier. Nous vous recontactons rapidement au {bookingData.telephone}.
                     </p>
                     <div className="pt-4 flex flex-wrap justify-center gap-3">
                       <button
@@ -275,13 +275,13 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                             photos: [],
                           });
                         }}
-                        className="px-4 py-2 bg-[#F2F1ED] hover:bg-[#E6E4DE] text-[#141413] text-sm font-medium rounded-lg cursor-pointer"
+                        className="px-4 py-2 bg-[#E8E8ED] hover:bg-[#E0E0E5] text-[#1D1D1F] text-sm font-medium rounded-lg cursor-pointer"
                       >
                         Nouvelle demande
                       </button>
                       <button
                         onClick={onNavigateHome}
-                        className="px-5 py-2 bg-[#141413] hover:bg-[#C2410C] text-white text-sm font-medium rounded-lg cursor-pointer transition-colors"
+                        className="px-5 py-2 bg-[#1D1D1F] hover:bg-[#C2410C] text-white text-sm font-medium rounded-lg cursor-pointer transition-colors"
                       >
                         Retour à l’accueil
                       </button>
@@ -299,7 +299,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                     {honeypotField}
 
                     <div>
-                      <h2 className="text-xs font-semibold text-[#141413] mb-3">
+                      <h2 className="text-xs font-semibold text-[#1D1D1F] mb-3">
                         01. Coordonnées
                       </h2>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -310,7 +310,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         placeholder="Nom *"
                           value={bookingData.nom}
                           onChange={(e) => setBookingData({ ...bookingData, nom: e.target.value })}
-                          className="bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                          className="bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                         />
                         <input
                           type="text"
@@ -319,7 +319,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         placeholder="Prénom *"
                           value={bookingData.prenom}
                           onChange={(e) => setBookingData({ ...bookingData, prenom: e.target.value })}
-                          className="bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                          className="bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                         />
                         <input
                           type="tel"
@@ -328,7 +328,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         placeholder="Téléphone *"
                           value={bookingData.telephone}
                           onChange={(e) => setBookingData({ ...bookingData, telephone: e.target.value })}
-                          className="bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                          className="bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                         />
                         <input
                           type="email"
@@ -337,13 +337,13 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         placeholder="Email *"
                           value={bookingData.email}
                           onChange={(e) => setBookingData({ ...bookingData, email: e.target.value })}
-                          className="bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                          className="bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                         />
                       </div>
                     </div>
 
-                    <div className="pt-4 border-t border-[#E6E4DE]">
-                      <h2 className="text-xs font-semibold text-[#141413] mb-3">
+                    <div className="pt-4 border-t border-[#E0E0E5]">
+                      <h2 className="text-xs font-semibold text-[#1D1D1F] mb-3">
                         02. Machine
                       </h2>
                       <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
@@ -354,7 +354,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         placeholder="Marque *"
                           value={bookingData.motoMarque}
                           onChange={(e) => setBookingData({ ...bookingData, motoMarque: e.target.value })}
-                          className="bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                          className="bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                         />
                         <input
                           type="text"
@@ -362,7 +362,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         placeholder="Modèle (ex: 300 EXC)"
                           value={bookingData.motoModele}
                           onChange={(e) => setBookingData({ ...bookingData, motoModele: e.target.value })}
-                          className="bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                          className="bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                         />
                         <input
                           type="number"
@@ -370,7 +370,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         placeholder="Année"
                           value={bookingData.motoAnnee}
                           onChange={(e) => setBookingData({ ...bookingData, motoAnnee: e.target.value })}
-                          className="bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                          className="bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                         />
                         <input
                           type="text"
@@ -378,7 +378,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         placeholder="Kilométrage"
                           value={bookingData.kilometrage}
                           onChange={(e) => setBookingData({ ...bookingData, kilometrage: e.target.value })}
-                          className="bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                          className="bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                         />
                         <input
                           type="text"
@@ -386,13 +386,13 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         placeholder="Heures moteur (optionnel)"
                           value={bookingData.heuresMoteur}
                           onChange={(e) => setBookingData({ ...bookingData, heuresMoteur: e.target.value })}
-                          className="sm:col-span-2 bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                          className="sm:col-span-2 bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                         />
                       </div>
                     </div>
 
-                    <div className="pt-4 border-t border-[#E6E4DE]">
-                      <h2 className="text-xs font-semibold text-[#141413] mb-3">
+                    <div className="pt-4 border-t border-[#E0E0E5]">
+                      <h2 className="text-xs font-semibold text-[#1D1D1F] mb-3">
                         03. Intervention souhaitée
                       </h2>
                       <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
@@ -403,8 +403,8 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                             onClick={() => setBookingData({ ...bookingData, typeIntervention: t })}
                             className={`px-3 py-2 text-xs font-medium rounded-lg border cursor-pointer transition-colors ${
                               bookingData.typeIntervention === t
-                                ? 'bg-[#141413] text-white border-[#141413]'
-                                : 'bg-[#FAFAF8] text-[#6E6D6A] border-[#E6E4DE] hover:text-[#141413]'
+                                ? 'bg-[#1D1D1F] text-white border-[#1D1D1F]'
+                                : 'bg-[#F5F5F7] text-[#636366] border-[#E0E0E5] hover:text-[#1D1D1F]'
                             }`}
                           >
                             {t}
@@ -413,35 +413,35 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                       </div>
                     </div>
 
-                    <div className="pt-4 border-t border-[#E6E4DE] space-y-4">
+                    <div className="pt-4 border-t border-[#E0E0E5] space-y-4">
                       <textarea
                         rows={3}
                         aria-label="Précisez votre besoin ou les travaux souhaités"
                         placeholder="Précisez votre besoin ou les travaux souhaités..."
                         value={bookingData.description}
                         onChange={(e) => setBookingData({ ...bookingData, description: e.target.value })}
-                        className="w-full bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] p-3 text-sm focus:outline-none"
+                        className="w-full bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] p-3 text-sm focus:outline-none"
                       />
 
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 items-end">
                         <div>
-                          <label htmlFor="cv-date" className="block text-xs text-[#6E6D6A] mb-1.5">Date souhaitée</label>
+                          <label htmlFor="cv-date" className="block text-xs text-[#636366] mb-1.5">Date souhaitée</label>
                           <input
                             id="cv-date"
                             type="date"
                             value={bookingData.dateSouhaitee}
                             onChange={(e) => setBookingData({ ...bookingData, dateSouhaitee: e.target.value })}
-                            className="w-full bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                            className="w-full bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                           />
                         </div>
                         <button
                           type="submit"
                           disabled={sending}
-                          className="w-full py-3 bg-[#FF5A00] hover:bg-[#E04E00] disabled:opacity-60 text-[#141413] text-sm font-medium rounded-lg transition-colors cursor-pointer"
+                          className="w-full py-3 bg-[#FF5A00] hover:bg-[#E04E00] disabled:opacity-60 text-[#1D1D1F] text-sm font-medium rounded-lg transition-colors cursor-pointer"
                         >
                           {sending ? 'Envoi…' : 'Envoyer la demande'}
                         </button>
-                        <p className="text-[11px] text-[#6E6D6A]">Vos données servent uniquement à traiter cette demande.</p>
+                        <p className="text-[11px] text-[#636366]">Vos données servent uniquement à traiter cette demande.</p>
                       </div>
                     </div>
                   </form>
@@ -454,15 +454,15 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                 {sentMessage ? (
                   <div className="py-10 text-center space-y-3">
                     <CheckCircle2 className="w-10 h-10 text-[#C2410C] mx-auto" />
-                    <h2 className="font-heading font-bold text-2xl text-[#141413]">
+                    <h2 className="font-heading font-bold text-2xl text-[#1D1D1F]">
                       Message envoyé
                     </h2>
-                    <p className="text-sm text-[#6E6D6A]">
+                    <p className="text-sm text-[#636366]">
                       L’atelier vous répondra dans les plus brefs délais.
                     </p>
                     <button
                       onClick={() => setSentMessage(false)}
-                      className="mt-2 px-4 py-2 bg-[#F2F1ED] hover:bg-[#E6E4DE] text-[#141413] text-sm font-medium rounded-lg cursor-pointer"
+                      className="mt-2 px-4 py-2 bg-[#E8E8ED] hover:bg-[#E0E0E5] text-[#1D1D1F] text-sm font-medium rounded-lg cursor-pointer"
                     >
                       Écrire un autre message
                     </button>
@@ -485,7 +485,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         placeholder="Votre nom *"
                         value={messageForm.name}
                         onChange={(e) => setMessageForm({ ...messageForm, name: e.target.value })}
-                        className="bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                        className="bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                       />
                       <input
                         type="tel"
@@ -493,7 +493,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         placeholder="Téléphone"
                         value={messageForm.phone}
                         onChange={(e) => setMessageForm({ ...messageForm, phone: e.target.value })}
-                        className="bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                        className="bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                       />
                     </div>
 
@@ -504,7 +504,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         placeholder="Email *"
                       value={messageForm.email}
                       onChange={(e) => setMessageForm({ ...messageForm, email: e.target.value })}
-                      className="w-full bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] px-3.5 py-2.5 text-sm focus:outline-none"
+                      className="w-full bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] px-3.5 py-2.5 text-sm focus:outline-none"
                     />
 
                     <textarea
@@ -514,13 +514,13 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         placeholder="Votre question..."
                       value={messageForm.message}
                       onChange={(e) => setMessageForm({ ...messageForm, message: e.target.value })}
-                      className="w-full bg-[#FAFAF8] border border-[#E6E4DE] focus:border-[#FF5A00] rounded-lg text-[#141413] p-3.5 text-sm focus:outline-none"
+                      className="w-full bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] p-3.5 text-sm focus:outline-none"
                     />
 
                     <button
                       type="submit"
                       disabled={sending}
-                      className="w-full py-3 bg-[#FF5A00] hover:bg-[#E04E00] disabled:opacity-60 text-[#141413] text-sm font-medium rounded-lg transition-colors cursor-pointer"
+                      className="w-full py-3 bg-[#FF5A00] hover:bg-[#E04E00] disabled:opacity-60 text-[#1D1D1F] text-sm font-medium rounded-lg transition-colors cursor-pointer"
                     >
                       {sending ? 'Envoi…' : 'Envoyer le message'}
                     </button>

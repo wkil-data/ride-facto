@@ -43,14 +43,19 @@ de l'atelier, de l'équipe ou d'une réalisation (les plans IA sont des plans d'
 
 ## 2. Charte graphique
 
-| | Site actuel (v1, clair) | Cible refonte « Atelier brut premium » (phase 2) |
+Charte en ligne depuis le 2026-12-04 : « off-road » (reprise du site off-road.be, à la demande du gérant), structure et fonds clairs conservés.
+
+| | Site actuel (v2, clair, « off-road ») | Ancienne cible « Atelier brut premium » (en attente) |
 |---|---|---|
-| Fond | `#FAFAF8` | noir carbone `#0B0B0C`, gris acier `#1C1D20` |
-| Texte | `#141413`, secondaire `#6E6D6A` | blanc cassé `#F2EFEA` |
-| Accent unique | orange `#FF5A00` | orange signal `#FF5A1F` |
-| Titres | Plus Jakarta Sans (Google Fonts) | Anton ou Archivo Black, capitales condensées, auto-hébergées |
-| Texte courant | DM Sans | Inter (auto-hébergée) |
-| Détails techniques | JetBrains Mono | JetBrains Mono : « N°01 — ENTRETIEN », « 50.45°N 3.95°E » |
+| Fond | gris Apple `#F5F5F7`, cartes blanches, bandes sombres en noir `#000` | noir carbone `#0B0B0C`, gris acier `#1C1D20` |
+| Texte | `#1D1D1F`, secondaire `#636366` (contraste ≥ 4,5:1 sur tous les fonds clairs) | blanc cassé `#F2EFEA` |
+| Accent | orange `#FF5A00` (texte orange sur fond clair : `#C2410C`) ; mots forts en dégradé chaud orange → rouge → rose (`.degrade`, `.degrade-anime`) | orange signal `#FF5A1F` |
+| Titres et texte | police Apple (SF Pro sur Mac/iPhone), Inter auto-hébergée ailleurs ; titres gras serrés (`.titre-section`) | Anton ou Archivo Black |
+| Détails techniques | JetBrains Mono : « N°01 », « 50.45°N 3.95°E » | idem |
+| Effets | halos qui dérivent, courbes de niveau animées, mots du titre qui montent un par un, apparition au défilement, cartes qui se soulèvent (`src/components/Ambiance.tsx`, `src/index.css`) | |
+
+Règle de performance des effets : jamais d'opacité de départ à 0 sur un texte ou une image visible au chargement
+(0.01 minimum, ou transform seul), sinon le LCP est retardé ; halos en dégradé radial, pas en `filter: blur`.
 
 Motifs cibles : pignon de transmission en trait orange, bande de crampons, éclaboussures de boue, grain photo léger,
 lignes de cote. Accroches validées utilisables sur le site (vouvoiement) : « Toutes motos. ADN tout-terrain. »,
@@ -119,3 +124,5 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
 - 2026-12-04 : Search Console validée (préfixe d'URL, balise `google-site-verification` dans `index.html` : ne pas la retirer), sitemap envoyé.
 - 2026-12-04 : logo officiel vectorisé (`public/logo.svg` fonds sombres, `public/logo-sombre.svg` fonds clairs, favicon = les trois barres).
   Version nette sans texture pour le site ; la texture reste pour les grands formats (réseaux, impression).
+- 2026-12-04 : refonte esthétique « off-road » (le gérant : « base-toi sur off-road.be […] en gardant la structure et les formes/fonds actuels ») :
+  police Apple/Inter, gris neutres, dégradé chaud sur les mots forts, halos + relief animés, apparition au défilement. Plus Jakarta Sans et DM Sans retirées.

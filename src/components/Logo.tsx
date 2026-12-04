@@ -14,8 +14,8 @@ const HEIGHT = { sm: 34, md: 40, lg: 52 } as const;
 export function Logo({ className = '', size = 'md', showSubtitle = false, tone = 'dark' }: LogoProps) {
   const h = HEIGHT[size];
   const w = Math.round((h * LOGO_WIDTH) / LOGO_HEIGHT);
-  const letters = tone === 'light' ? '#F2EFEA' : '#141413';
-  const subtitle = tone === 'light' ? 'text-[#A3A3A3]' : 'text-[#6E6D6A]';
+  const letters = tone === 'light' ? '#F2EFEA' : '#1D1D1F';
+  const subtitle = tone === 'light' ? 'text-[#A3A3A3]' : 'text-[#636366]';
 
   return (
     <span className={`inline-flex flex-col items-start select-none shrink-0 ${className}`}>
