@@ -10,15 +10,13 @@ import { Footer } from './components/Footer';
 import { WhatsAppButton } from './components/WhatsAppButton';
 import { MobileActionBar } from './components/MobileActionBar';
 import { CookieBanner } from './components/CookieBanner';
-import { SITE } from './config/site';
 import { parsePath, viewPath, routePath, Route, View } from './lib/routes';
 import { seoFor, applySeo } from './lib/seo';
+import { SITE } from './config/site';
 
 const BookingModal = lazy(() => import('./components/BookingModal').then((m) => ({ default: m.BookingModal })));
-const BikesView = lazy(() => import('./components/BikesView').then((m) => ({ default: m.BikesView })));
 const ServicesDetailView = lazy(() => import('./components/ServicesDetailView').then((m) => ({ default: m.ServicesDetailView })));
 const ContactView = lazy(() => import('./components/ContactView').then((m) => ({ default: m.ContactView })));
-const UsedBikeCheckView = lazy(() => import('./components/UsedBikeCheckView').then((m) => ({ default: m.UsedBikeCheckView })));
 const BlogView = lazy(() => import('./components/BlogView').then((m) => ({ default: m.BlogView })));
 const ServicePageView = lazy(() => import('./components/ContentViews').then((m) => ({ default: m.ServicePageView })));
 const ServiceLinks = lazy(() => import('./components/ContentViews').then((m) => ({ default: m.ServiceLinks })));
@@ -26,6 +24,7 @@ const LandingView = lazy(() => import('./components/ContentViews').then((m) => (
 const ZoneView = lazy(() => import('./components/ContentViews').then((m) => ({ default: m.ZoneView })));
 const FaqView = lazy(() => import('./components/ContentViews').then((m) => ({ default: m.FaqView })));
 const GlossaryView = lazy(() => import('./components/ContentViews').then((m) => ({ default: m.GlossaryView })));
+const LegalView = lazy(() => import('./components/ContentViews').then((m) => ({ default: m.LegalView })));
 const NotFoundView = lazy(() => import('./components/ContentViews').then((m) => ({ default: m.NotFoundView })));
 
 export default function App({ initialPath }: { initialPath?: string } = {}) {
@@ -106,7 +105,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
       <a href="#contenu" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[200] focus:bg-white focus:px-4 focus:py-2 focus:rounded-lg">
         Aller au contenu
       </a>
-      <Header currentView={currentView} onNavigate={handleNavigate} onOpenBooking={() => handleOpenBooking()} />
+      <Header currentView={currentView === 'landing' ? `landing:${route.slug}` : currentView} onNavigate={handleNavigate} onOpenBooking={() => handleOpenBooking()} />
 
       <main id="contenu" className="flex-1 pb-16 md:pb-0">
         {currentView === 'home' && (
@@ -114,7 +113,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
             <Hero onOpenBooking={() => handleOpenBooking()} onScrollToAtelier={handleScrollToAtelier} />
             <ServicesSection onSelectServiceForBooking={(srv) => handleOpenBooking(srv)} />
             <ProcessSection onOpenBooking={() => handleOpenBooking()} />
-            <AboutSection onOpenBooking={() => handleOpenBooking()} onNavigateMotos={() => handleNavigate('motos')} />
+            <AboutSection onOpenBooking={() => handleOpenBooking()} onNavigateMotos={() => undefined} />
             <BrandsSection />
             <LocationSection onOpenBooking={() => handleOpenBooking()} />
           </>
@@ -136,17 +135,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
           {currentView === 'glossaire' && <GlossaryView />}
           {currentView === 'notfound' && <NotFoundView />}
 
-          {currentView === 'motos' &&
-            (SITE.showBikeListings ? (
-              <BikesView
-                isAdmin={false}
-                onAdminLogout={() => undefined}
-                onOpenBookingForBike={(bike) => handleOpenBooking(`Visite moto : ${bike}`)}
-                onNavigateHome={home}
-              />
-            ) : (
-              <UsedBikeCheckView onOpenBooking={(srv) => handleOpenBooking(srv)} onNavigateHome={home} />
-            ))}
+          {currentView === 'legal' && route.slug && <LegalView key={route.slug} slug={route.slug} />}
 
           {currentView === 'contact' && <ContactView onNavigateHome={home} />}
 

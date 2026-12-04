@@ -12,6 +12,8 @@ Priorités : P0 = cette semaine, bloque le chiffre d'affaires · P1 = ce mois ·
 - [ ] [accès] Confirmer horaires, URL Instagram / Facebook, accès E19/E42
 
 ## P1
+- [ ] [accès] Prix « à partir de » pour la page `/tarifs` (phase 2)
+- [ ] [accès] URL de la fiche Google Business Profile (sameAs + lien d'avis)
 - [ ] Bannière cookies : renseigner `SITE.analytics.ga4Id` / `metaPixelId` (la bannière s'active alors seule)
 - [ ] Faire valider par l'atelier les points « à confirmer » des pages services, FAQ et zone (distances, paiements, gardiennage, suspensions)
 - [ ] Séance photo/vidéo atelier (shot list : `business/social-media/LIGNE_EDITORIALE.md`), puis remplacer toutes les images IA du site
@@ -20,7 +22,8 @@ Priorités : P0 = cette semaine, bloque le chiffre d'affaires · P1 = ce mois ·
 - [x] Relecture technique des 10 articles existants (affirmations non vérifiées)
 - [ ] Bannière cookies conforme + GA4 + Pixel Meta + événements `generate_lead` / `Lead` (déjà appelés par `src/lib/leads.ts` si les outils sont présents)
 - [x] Labels accessibles sur tous les champs de formulaire
-- [ ] Mentions légales : vérifier le numéro d'entreprise et les textes (modale du pied de page)
+- [x] Mentions légales, confidentialité, conditions générales en vraies pages (2026-12-04)
+- [ ] [accès] Valider les CGV complètes : `content/a-valider/conditions-generales.md`
 - [x] Formulaire intelligent : listes marque / modèle / année / cylindrée
 - [x] Studio : sound design discret (sons libres de droits) ; intégrer des plans réels dans `02-the-factory`
 - [ ] [accès] Budget Meta Ads maximum

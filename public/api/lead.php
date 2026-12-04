@@ -4,7 +4,10 @@
  *
  * Objectif   : transmettre chaque demande par email à l'atelier, photos jointes.
  * Déclencheur: POST multipart depuis src/lib/leads.ts.
- * Sécurité   : champ piège anti-spam, limite de débit par IP, validation, pièces jointes images seulement.
+ * Sécurité   : champ piège anti-spam, envoi trop rapide (< 3 s) ignoré, limite de débit par IP, validation,
+ *              pièces jointes images seulement.
+ * Accusé     : le client reçoit un accusé de réception à texte fixe (référence seulement, aucun texte saisi
+ *              n'y est repris : le formulaire ne peut pas servir de relais de spam).
  * Doublons   : une demande identique (même email + même contenu) envoyée dans les 10 minutes est ignorée.
  * Logs       : une ligne technique par demande (sans données personnelles) dans le répertoire temporaire.
  * Désactivation : créer un fichier "lead.disabled" à côté de ce script -> le site bascule sur WhatsApp.
@@ -58,6 +61,13 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
 // Anti-spam : champ piège rempli = robot. On répond "ok" sans rien envoyer.
 if (clean('website') !== '') {
     logline('honeypot');
+    out(200, ['ok' => true, 'reference' => 'RF-0']);
+}
+
+// Anti-spam : formulaire envoyé moins de 3 s après l'ouverture de la page = robot.
+$elapsed = clean('elapsed', 12);
+if ($elapsed !== '' && ctype_digit($elapsed) && (int) $elapsed < 3000) {
+    logline('too-fast');
     out(200, ['ok' => true, 'reference' => 'RF-0']);
 }
 
@@ -167,6 +177,33 @@ if (!$sent) {
     logline("mail-failed $reference");
     out(502, ['ok' => false, 'error' => "L'envoi a échoué"]);
 }
+
+// Accusé de réception au client (texte fixe, en vouvoiement).
+$ackText = implode("\n", [
+    'Bonjour,',
+    '',
+    "Nous avons bien reçu votre demande envoyée depuis ride-factory.be (référence $reference).",
+    "L'atelier vous recontacte rapidement, par téléphone ou par e-mail, pour convenir d'un créneau.",
+    '',
+    'Pour toute précision, répondez simplement à cet e-mail ou contactez-nous :',
+    'Téléphone et WhatsApp : 0470 55 66 96',
+    'Atelier : Petite Rue des Prés 1, 7000 Mons (lundi au samedi, 9 h - 18 h)',
+    '',
+    "À bientôt à l'atelier,",
+    'Ride Factory',
+    '',
+    "Vous recevez cet e-mail parce que cette adresse a été indiquée dans un formulaire de ride-factory.be. Si ce n'est pas vous, ignorez ce message.",
+]);
+$ackHeaders = [
+    'From: Ride Factory <' . LEAD_FROM . '>',
+    'Reply-To: ' . LEAD_TO,
+    'MIME-Version: 1.0',
+    'Content-Type: text/plain; charset=UTF-8',
+    'Content-Transfer-Encoding: base64',
+];
+$ackSubject = '=?UTF-8?B?' . base64_encode("Ride Factory : demande bien reçue ($reference)") . '?=';
+$ackSent = @mail($email, $ackSubject, chunk_split(base64_encode($ackText)), implode("\r\n", $ackHeaders), '-f' . LEAD_FROM);
+logline(($ackSent ? 'ack-sent ' : 'ack-failed ') . $reference);
 
 $hits[] = $now;
 @file_put_contents($rateFile, implode("\n", $hits), LOCK_EX);

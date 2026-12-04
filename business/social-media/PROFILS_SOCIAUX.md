@@ -55,9 +55,9 @@ Lien saisonnier à faire tourner :
 | Période | Lien |
 |---|---|
 | Mars – avril | https://ride-factory.be/preparation-printemps |
-| Mai – juillet | https://ride-factory.be/preparation-voyage |
+| Mai – juillet | https://ride-factory.be/services/preparation-voyage-competition |
 | Octobre – décembre | https://ride-factory.be/hivernage |
-| Janvier – février | https://ride-factory.be/remise-en-route-moto |
+| Janvier – février | https://ride-factory.be/services/remise-en-route |
 
 Pas de service de raccourcisseur de liens tiers : les URL du site restent lisibles et rassurantes.
 

@@ -99,7 +99,7 @@
       "brief_photo": "Moto réelle en remise en route à l'atelier (accord du propriétaire) : réservoir déposé ou carburateur sur l'établi, batterie déposée. 3/4 avant, lumière douce, plaque hors champ. Adapter la légende au chantier réel."
     },
     "legende": "Une moto restée longtemps à l'arrêt ne se démarre pas à l'aveugle. Carburant, alimentation, batterie, freins, pneus : on contrôle d'abord, on démarre ensuite.",
-    "cta": "ride-factory.be/remise-en-route-moto"
+    "cta": "ride-factory.be/services/remise-en-route"
   },
   {
     "id": "P46",
@@ -320,7 +320,7 @@
       "brief_photo": "Gros plan d'un pneu mixte monté sur une trail réelle, sculpture lisible. Lumière naturelle, 3/4 bas, plaque hors champ."
     },
     "legende": "Route et pistes sur le même voyage : le pneu mixte se choisit selon la part de chacune, la charge et les recommandations du manufacturier. On en parle avant le départ, pas la veille.",
-    "cta": "ride-factory.be/preparation-voyage"
+    "cta": "ride-factory.be/services/preparation-voyage-competition"
   },
   {
     "id": "P59",
@@ -575,7 +575,7 @@
       "brief_photo": ""
     },
     "legende": "Si tu pars cet été, n'attends pas la veille pour faire contrôler ta moto. Un peu d'avance laisse le temps de commander une pièce ou un pneu si besoin.",
-    "cta": "ride-factory.be/preparation-voyage"
+    "cta": "ride-factory.be/services/preparation-voyage-competition"
   },
   {
     "id": "P74",

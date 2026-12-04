@@ -27,14 +27,14 @@ export function AboutSection({ onOpenBooking, onNavigateMotos }: AboutSectionPro
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
           {/* Editorial Story */}
           <div className="lg:col-span-7">
-            <p className="text-sm font-medium text-[#FF5A00] mb-3">
+            <p className="text-sm font-medium text-[#C2410C] mb-3">
               Pourquoi choisir Ride Factory
             </p>
             <h2
               className="font-heading font-extrabold text-[#141413] tracking-tight leading-[1.1] mb-6"
               style={{ fontSize: 'clamp(1.875rem, 3.5vw, 2.75rem)', textWrap: 'balance' }}
             >
-              Built to Ride.
+              Construit pour rouler.
             </h2>
 
             <div className="space-y-5 text-base sm:text-lg text-[#6E6D6A] leading-relaxed max-w-2xl mb-9">
@@ -51,19 +51,19 @@ export function AboutSection({ onOpenBooking, onNavigateMotos }: AboutSectionPro
                 {onOpenBooking && (
                   <button
                     onClick={onOpenBooking}
-                    className="inline-flex items-center gap-2 px-6 py-3 bg-[#141413] hover:bg-[#FF5A00] text-white text-sm font-medium rounded-lg transition-colors duration-150 cursor-pointer whitespace-nowrap shrink-0"
+                    className="inline-flex items-center gap-2 px-6 py-3 bg-[#141413] hover:bg-[#C2410C] text-white text-sm font-medium rounded-lg transition-colors duration-150 cursor-pointer whitespace-nowrap shrink-0"
                   >
                     <span>Réserver un créneau atelier</span>
                     <ArrowRight className="w-4 h-4" />
                   </button>
                 )}
                 {onNavigateMotos && (
-                  <button
-                    onClick={onNavigateMotos}
-                    className="text-sm font-medium text-[#141413] hover:text-[#FF5A00] transition-colors cursor-pointer py-2 whitespace-nowrap shrink-0"
+                  <a
+                    href="/controle-avant-achat-moto"
+                    className="text-sm font-medium text-[#141413] hover:text-[#C2410C] transition-colors cursor-pointer py-2 whitespace-nowrap shrink-0"
                   >
                     Contrôle avant achat d’une occasion →
-                  </button>
+                  </a>
                 )}
               </div>
             )}

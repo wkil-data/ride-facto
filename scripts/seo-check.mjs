@@ -1,7 +1,8 @@
 /**
  * Contrôle qualité SEO du site construit (dist/). Échoue (code 1) si une erreur bloquante est trouvée.
- * Vérifie : title et description présents et de longueur raisonnable, un seul H1, canonical,
- * images avec alt, liens internes qui pointent vers une page existante, doublons de titres.
+ * Vérifie : title et description présents et de longueur raisonnable, un seul H1, aucun saut de niveau de titre,
+ * canonical et hreflang propres à la page, JSON-LD valide, images avec alt descriptif et dimensions,
+ * liens internes qui pointent vers une page existante, doublons de titres.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -34,9 +35,23 @@ for (const file of pages) {
   if (!desc) errors.push(`${url} : meta description manquante`);
   else if (desc.length < 70 || desc.length > 170) warnings.push(`${url} : description ${desc.length} caractères`);
   if (h1s !== 1) errors.push(`${url} : ${h1s} H1`);
-  if (!/<link rel="canonical" href="https:\/\/ride-factory\.be/.test(html)) errors.push(`${url} : canonical absent`);
+  const canonical = (html.match(/<link rel="canonical" href="([^"]*)"/) || [])[1];
+  if (!canonical || !canonical.startsWith('https://ride-factory.be')) errors.push(`${url} : canonical absent`);
+  for (const [, lang, href] of html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]*)"/g)) {
+    if (href !== canonical) errors.push(`${url} : hreflang ${lang} -> ${href} (attendu ${canonical})`);
+  }
+  let prev = 0;
+  for (const [, lvl] of html.matchAll(/<h([1-6])[\s>]/g)) {
+    if (prev && +lvl > prev + 1) { errors.push(`${url} : saut de titre h${prev} -> h${lvl}`); break; }
+    prev = +lvl;
+  }
+  for (const [, json] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+    try { JSON.parse(json); } catch { errors.push(`${url} : JSON-LD invalide`); }
+  }
   for (const img of html.match(/<img\b[^>]*>/g) || []) {
     if (!/\balt="[^"]+"/.test(img)) errors.push(`${url} : image sans alt`);
+    if (/\balt="Illustration/i.test(img)) errors.push(`${url} : alt non descriptif (« Illustration… »)`);
+    if (!/\bwidth="\d+"/.test(img) || !/\bheight="\d+"/.test(img)) warnings.push(`${url} : image sans dimensions`);
   }
   for (const [, href] of html.matchAll(/<a\b[^>]*href="(\/[^"#?]*)/g)) {
     const clean = href.replace(/\/+$/, '') || '/';

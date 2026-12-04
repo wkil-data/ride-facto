@@ -1,46 +1,110 @@
-# Ride Factory — instructions de travail
+# RIDE FACTORY — instructions de travail
 
-Lire d'abord `BUSINESS_CONTEXT.md` (faits, charte, outils réellement disponibles).
+Garage moto indépendant au centre de Mons. Objectif : remplir l'atelier, puis le garder plein toute l'année.
+Lire aussi `BUSINESS_CONTEXT.md` (outils réellement disponibles), `BACKLOG.md` et `ROADMAP.md`.
+Mise à jour : 2026-12-04.
 
-## Le repo
+## 0. Faits de l'entreprise (source de vérité : ne rien inventer au-delà)
+
+| Donnée | Valeur |
+|---|---|
+| Nom | Ride Factory. Garage moto multimarque, spécialité tout-terrain (enduro, motocross, trail, rallye raid), toutes motos acceptées |
+| Exploitant | WILDERNESS SRL, BCE BE0803.247.694, siège Rue Bonneels 13, 1210 Saint-Josse-ten-Noode (repris du dossier comptable ; à confirmer si une autre société exploite le garage) |
+| Adresse atelier | Petite Rue des Prés 1, 7000 Mons, Belgique. Accès E19/E42, stationnement remorque |
+| Géo | 50.4542, 3.9523 (≈ 50.45°N 3.95°E) |
+| Téléphone / WhatsApp | 0470 55 66 96 (+32 470 55 66 96) |
+| E-mail | info@ride-factory.be |
+| Horaires | Lundi au samedi, 9 h – 18 h. Fermé le dimanche |
+| Services | Entretien (vidange, filtres, bougies, révision), réparation et diagnostic électronique, réfection moteur, préparation enduro/cross/trail/rallye raid et voyage, pneumatiques (montage, bib mousse, tubeless), remise en route, hivernage, reprise de saison, contrôle avant achat d'occasion (32 points), prise en charge de moto immobilisée |
+| Marques | KTM, Husqvarna, GasGas, Sherco, Beta, Honda, Yamaha, Kawasaki, Suzuki et autres |
+| Réseaux | Instagram @ridefactory.mons, Facebook /ridefactorymons, Google Business Profile (URL à compléter) |
+| Zone | Mons + 35 km : Borinage, Centre, La Louvière, Charleroi ouest, Tournai, Nord de la France (Maubeuge, Valenciennes) |
+
+Tout chiffre, prix, avis, partenaire ou témoignage absent d'ici ou du dépôt : placeholder **[À COMPLÉTER]** et question au gérant.
+Jamais de faux avis, de fausses statistiques, de faux clients. Jamais d'image générée présentée comme une photo réelle
+de l'atelier, de l'équipe ou d'une réalisation (les plans IA sont des plans d'ambiance).
+
+## 1. Règles de travail (permanentes)
+
+1. Ce fichier est tenu à jour à chaque décision importante (section « Décisions » en bas).
+2. Branches `feat/...` ou `fix/...`, commits clairs en français, une PR par phase.
+   `main` = production : Hostinger reconstruit et met en ligne chaque push sur `main`.
+   Le gérant a autorisé le 2026-12-04 la fusion et la mise en ligne sans attendre son OK
+   (« n'attends pas mon OK, publie et contrôle tout ») : CI verte obligatoire, contrôle en ligne après chaque mise en ligne.
+3. Aucun secret dans le dépôt : `.env` (ignoré par git) + `.env.example` documenté.
+4. Réseaux sociaux : rien n'est publié, répondu ni supprimé sans validation explicite du gérant, publication par publication
+   (ou lot hebdomadaire validé en entier). Brouillons dans `content/a-valider/`.
+5. Avant chaque phase : plan court. Après : résumé de ce qui a changé + comment vérifier.
+6. Langue : français de Belgique. **Site : vouvoiement partout.** Réseaux et publicités : tutoiement.
+   Pas d'anglicismes dans les titres (« Built to Ride », « Work. Ride. Repeat. », « Adventure » sont proscrits).
+   Pas d'emoji, pas de hashtag sur le site.
+7. Accessibilité et performance : Lighthouse mobile ≥ 90 sur chaque modèle de page, `prefers-reduced-motion` respecté.
+8. Aucune dépense publicitaire sans budget écrit validé. Le gérant lance lui-même les campagnes.
+
+## 2. Charte graphique
+
+| | Site actuel (v1, clair) | Cible refonte « Atelier brut premium » (phase 2) |
+|---|---|---|
+| Fond | `#FAFAF8` | noir carbone `#0B0B0C`, gris acier `#1C1D20` |
+| Texte | `#141413`, secondaire `#6E6D6A` | blanc cassé `#F2EFEA` |
+| Accent unique | orange `#FF5A00` | orange signal `#FF5A1F` |
+| Titres | Plus Jakarta Sans (Google Fonts) | Anton ou Archivo Black, capitales condensées, auto-hébergées |
+| Texte courant | DM Sans | Inter (auto-hébergée) |
+| Détails techniques | JetBrains Mono | JetBrains Mono : « N°01 — ENTRETIEN », « 50.45°N 3.95°E » |
+
+Motifs cibles : pignon de transmission en trait orange, bande de crampons, éclaboussures de boue, grain photo léger,
+lignes de cote. Accroches validées utilisables sur le site (vouvoiement) : « Toutes motos. ADN tout-terrain. »,
+« La mécanique n'est pas une approximation. », « Moins de pannes. Plus de kilomètres. », « Chaque détail compte. »
+« Tu roules. On s'occupe du reste. » est réservée aux réseaux.
+
+## 3. Le dépôt
 
 | Zone | Contenu |
 |---|---|
-| `src/`, `public/`, `index.html` | Site ride-factory.be — React 19 + Vite 8 + Tailwind 4 |
-| `src/config/site.ts` | Coordonnées, réseaux, endpoint des demandes, options (à modifier ici, pas dans les composants) |
-| `src/lib/routes.ts`, `src/lib/seo.ts` | URL réelles et balises SEO par page |
-| `scripts/prerender.mjs` | Génère un HTML statique par page + `sitemap.xml` + `404.html` |
-| `public/api/lead.php` | Réception des formulaires -> email à info@ride-factory.be (photos jointes) |
-| `public/.htaccess` | Réécritures, redirection www, en-têtes de sécurité, cache |
-| `business/` | Stratégie, SEO, réseaux sociaux, Meta Ads, croissance, rapports |
-| `creative/social-posts/*.json` | Contenus réseaux sociaux (source unique, lue par le studio) |
-| `creative/motion-design/studio/` | Studio Remotion : vidéos et visuels générés depuis la config |
+| `src/`, `public/`, `index.html` | Site ride-factory.be — React 19 + Vite 8 + Tailwind 4, routeur maison |
+| `src/config/site.ts` | Coordonnées, réseaux, endpoint des demandes, identifiants de mesure |
+| `src/lib/routes.ts` | URL réelles, anciennes URL redirigées (`REDIRECTS`), liste des pages à pré-rendre |
+| `src/lib/seo.ts` | Title, description, JSON-LD par page |
+| `src/data/*.ts` | Contenus : pages services, landings, articles, FAQ, zone, glossaire, pages légales |
+| `scripts/prerender.mjs` | Un HTML statique par page (contenu complet sans JavaScript), `sitemap.xml` avec lastmod réel, `404.html`, redirections 301 |
+| `scripts/seo-check.mjs` | Contrôle bloquant en CI : title, description, 1 seul H1, hiérarchie des titres, canonical, hreflang, alt, liens internes, JSON-LD valide |
+| `scripts/monitor.mjs` | Surveillance quotidienne du site en ligne (GitHub Actions) |
+| `scripts/optimize-images.mjs` | Génère AVIF + WebP (1600 et 800 px) à partir des JPG de `src/assets/images` |
+| `src/data/lastmod.json` | Empreinte et date de dernière modification du contenu de chaque page (mis à jour par le build, à committer) |
+| `public/api/lead.php` | Formulaires -> e-mail à info@ride-factory.be (photos jointes) + accusé de réception au client |
+| `public/.htaccess` | Réécritures, redirections 301, www -> non-www, en-têtes de sécurité, cache |
+| `business/` | Stratégie, SEO, réseaux, Meta Ads, croissance, rapports |
+| `docs/` | Audits datés, documentation technique (réseaux, outils) |
+| `content/a-valider/` | Brouillons à valider par le gérant (posts, textes légaux, CGV) |
+| `creative/` | Contenus sociaux (JSON) et studio Remotion |
 
-## Commandes
+## 4. Commandes
 
 ```bash
 npm install
-npm run dev        # http://localhost:3000
-npm run lint       # TypeScript
-npm run build      # build client + SSR + pré-rendu dans dist/
-npx vite preview   # tester dist/ (les URL sans slash final ne sont résolues que par .htaccess en production)
+npm run dev          # http://localhost:3000
+npm run lint         # TypeScript
+npm run build        # build client + SSR + pré-rendu dans dist/
+npm run seo-check    # contrôle SEO de dist/
+npx vite preview     # tester dist/ (les URL sans slash final ne sont résolues que par .htaccess en production)
+node scripts/monitor.mjs                  # contrôle du site en ligne
+node scripts/optimize-images.mjs          # régénère AVIF/WebP
 ```
 
-Studio : `cd creative/motion-design/studio && npm install && node render.mjs all` (sortie dans `out/`, non versionnée).
+## 5. Déploiement
 
-## Déploiement
+Push sur `main` -> Hostinger reconstruit et met en ligne (quelques minutes). Tout passe par une branche + PR, CI verte.
+Après mise en ligne : `node scripts/monitor.mjs` + `curl` des URL modifiées. Rollback : `git revert` du commit fautif sur `main`.
+Articles programmés : un article daté dans le futur n'apparaît qu'à sa date ; `weekly-rebuild.yml` relance le build chaque lundi.
 
-Hostinger reconstruit et met en ligne **automatiquement chaque push sur `main`** (constaté le 2026-12-03).
-Donc : tout passe par une branche + PR ; `main` = production. CI (`.github/workflows/ci.yml`) : lint, build, `npm run seo-check`.
-Après mise en ligne : `node scripts/monitor.mjs` (aussi lancé chaque jour par GitHub Actions).
-Rollback : `git revert` du commit fautif sur `main`.
-Articles programmés : un article daté dans le futur n'est publié qu'à sa date ; `weekly-rebuild.yml` relance le build chaque lundi.
+## 6. Décisions
 
-## Règles
-
-- Ne jamais inventer : avis, chiffres, stock, prix, années d'expérience, certifications. Sinon marquer **À VALIDER**.
-- Pas d'image générée présentée comme une photo réelle de l'atelier, de l'équipe ou d'une réalisation.
-- Aucun secret ni donnée client dans Git. Variables d'environnement / gestionnaire de secrets uniquement.
-- Aucune dépense publicitaire sans budget écrit validé.
-- Branche + commit clair + `npm run lint && npm run build` avant toute PR.
-- Mettre à jour `CHANGELOG.md`, `BACKLOG.md` et `WEEKLY_REPORT.md` à chaque mission.
+- 2026-12-03 : Factory OS = Fleety (`wkil-data/fleety`), pas d'Odoo.
+- 2026-12-03 : annonces de motos fictives retirées ; `/motos` devient le service de contrôle avant achat.
+- 2026-12-04 : doublons fusionnés par 301 vers l'URL la plus complète :
+  `/remise-en-route-moto` -> `/services/remise-en-route`, `/preparation-voyage` -> `/services/preparation-voyage-competition`,
+  `/motos` -> `/controle-avant-achat-moto` (page de référence du contrôle avant achat).
+- 2026-12-04 : pages légales réelles (`/mentions-legales`, `/confidentialite`, `/conditions-generales`) au lieu de fenêtres modales.
+  Les CGV complètes attendent la validation du gérant (`content/a-valider/conditions-generales.md`).
+- 2026-12-04 : `/tarifs` n'est créée qu'avec de vrais prix (phase 2) ; d'ici là, le lien « Services & Tarifs » devient « Services ».
+- 2026-12-04 : pas de bandeau cookies tant qu'aucun outil de mesure n'est actif (aucun cookie non essentiel déposé).

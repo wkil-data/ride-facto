@@ -1,18 +1,19 @@
 import { findArticle } from '../data/articles';
 import { SERVICE_PAGES } from '../data/servicePages';
 import { LANDING_PAGES } from '../data/landingPages';
+import { LEGAL_PAGES } from '../data/legalPages';
 
 export type View =
   | 'home'
   | 'services'
   | 'service'
-  | 'motos'
   | 'contact'
   | 'blog'
   | 'landing'
   | 'zone'
   | 'faq'
   | 'glossaire'
+  | 'legal'
   | 'notfound';
 
 export interface Route {
@@ -26,7 +27,6 @@ export interface Route {
 const STATIC: Partial<Record<View, string>> = {
   home: '/',
   services: '/services',
-  motos: '/motos',
   blog: '/blog',
   contact: '/contact',
   zone: '/zone-intervention',
@@ -34,10 +34,20 @@ const STATIC: Partial<Record<View, string>> = {
   glossaire: '/glossaire',
 };
 
+/**
+ * Anciennes URL fusionnées (301 permanentes). Source unique : utilisée par le routeur côté navigateur,
+ * par le pré-rendu (qui écrit les règles dans dist/.htaccess) et par le contrôle SEO.
+ */
+export const REDIRECTS: Record<string, string> = {
+  '/motos': '/controle-avant-achat-moto',
+  '/remise-en-route-moto': '/services/remise-en-route',
+  '/preparation-voyage': '/services/preparation-voyage-competition',
+};
+
 export function viewPath(view: string, slug?: string): string {
   if (view === 'blog' && slug) return `/blog/${slug}`;
   if (view === 'service' && slug) return `/services/${slug}`;
-  if (view === 'landing' && slug) return `/${slug}`;
+  if ((view === 'landing' || view === 'legal') && slug) return `/${slug}`;
   return STATIC[view as View] ?? '/';
 }
 
@@ -46,7 +56,8 @@ export function routePath(r: Route): string {
 }
 
 export function parsePath(pathname: string): Route {
-  const clean = decodeURIComponent(pathname).replace(/\/+$/, '') || '/';
+  let clean = decodeURIComponent(pathname).replace(/\/+$/, '') || '/';
+  if (REDIRECTS[clean]) clean = REDIRECTS[clean];
   if (clean.startsWith('/blog/')) {
     const slug = clean.slice(6);
     return findArticle(slug) ? { view: 'blog', slug, blogSlug: slug } : { view: 'notfound' };
@@ -57,6 +68,8 @@ export function parsePath(pathname: string): Route {
   }
   const landing = LANDING_PAGES.find((l) => `/${l.slug}` === clean);
   if (landing) return { view: 'landing', slug: landing.slug };
+  const legal = LEGAL_PAGES.find((l) => `/${l.slug}` === clean);
+  if (legal) return { view: 'legal', slug: legal.slug };
   const match = (Object.entries(STATIC) as [View, string][]).find(([, p]) => p === clean);
   return { view: match ? match[0] : 'notfound' };
 }
@@ -67,6 +80,7 @@ export function allPaths(articleSlugs: string[]): string[] {
     ...Object.values(STATIC),
     ...SERVICE_PAGES.map((s) => `/services/${s.slug}`),
     ...LANDING_PAGES.map((l) => `/${l.slug}`),
+    ...LEGAL_PAGES.map((l) => `/${l.slug}`),
     ...articleSlugs.map((s) => `/blog/${s}`),
   ] as string[];
 }

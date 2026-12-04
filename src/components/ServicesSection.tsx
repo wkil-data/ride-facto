@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { ArrowUpRight, X } from 'lucide-react';
 import { SERVICES_DATA } from '../data/services';
 import { ServiceItem } from '../data/types';
+import { ResponsiveImage } from './ResponsiveImage';
 
 interface ServicesSectionProps {
   onSelectServiceForBooking: (serviceName: string) => void;
@@ -15,7 +16,7 @@ export function ServicesSection({ onSelectServiceForBooking }: ServicesSectionPr
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="max-w-2xl mb-16 lg:mb-20">
-          <p className="text-sm font-medium text-[#FF5A00] mb-3">
+          <p className="text-sm font-medium text-[#C2410C] mb-3">
             L’atelier
           </p>
           <h2
@@ -39,23 +40,20 @@ export function ServicesSection({ onSelectServiceForBooking }: ServicesSectionPr
               <div>
                 {/* Clean 16:10 Image */}
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#141413]">
-                  <img
+                  <ResponsiveImage
                     src={service.image}
-                    alt={`Illustration : ${service.title.toLowerCase()} moto`}
-                    loading="lazy"
-                    decoding="async"
-                    referrerPolicy="no-referrer"
-                    onError={(e) => {
-                      (e.target as HTMLImageElement).src = '/images/hero_enduro_workshop.jpg';
-                    }}
-                    className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
+                    alt={service.imageAlt}
+                    width={1600}
+                    height={893}
+                    sizes="(max-width: 768px) 100vw, 540px"
+                    className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
                   />
                 </div>
 
                 {/* Body */}
                 <div className="p-7 sm:p-8">
                   <div className="flex items-center justify-between gap-4 text-xs text-[#6E6D6A] mb-3">
-                    <span className="font-mono font-medium text-[#FF5A00]">{service.number}</span>
+                    <span className="font-mono font-medium text-[#C2410C]">{service.number}</span>
                     <span>{service.leadTime}</span>
                   </div>
 
@@ -71,7 +69,7 @@ export function ServicesSection({ onSelectServiceForBooking }: ServicesSectionPr
                   <ul className="space-y-2 border-t border-[#E6E4DE] pt-5 text-sm text-[#141413]/85">
                     {service.items.slice(0, 3).map((item, idx) => (
                       <li key={idx} className="flex items-start gap-2.5">
-                        <span className="text-[#FF5A00] select-none">—</span>
+                        <span className="text-[#C2410C] select-none">—</span>
                         <span>{item}</span>
                       </li>
                     ))}
@@ -90,7 +88,7 @@ export function ServicesSection({ onSelectServiceForBooking }: ServicesSectionPr
 
                 <button
                   onClick={() => onSelectServiceForBooking(service.title)}
-                  className="inline-flex items-center gap-1.5 px-4 py-2.5 min-h-[44px] bg-[#F2F1ED] hover:bg-[#FF5A00] text-[#141413] hover:text-white text-sm font-medium rounded-lg transition-colors duration-150 cursor-pointer whitespace-nowrap shrink-0"
+                  className="inline-flex items-center gap-1.5 px-4 py-2.5 min-h-[44px] bg-[#F2F1ED] hover:bg-[#FF5A00] text-[#141413] text-sm font-medium rounded-lg transition-colors duration-150 cursor-pointer whitespace-nowrap shrink-0"
                 >
                   <span>Réserver</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
@@ -113,7 +111,7 @@ export function ServicesSection({ onSelectServiceForBooking }: ServicesSectionPr
           >
             <div className="flex items-start justify-between pb-6 border-b border-[#E6E4DE] mb-6">
               <div>
-                <p className="text-xs font-mono text-[#FF5A00] mb-1">
+                <p className="text-xs font-mono text-[#C2410C] mb-1">
                   {activeModalService.number} · {activeModalService.leadTime}
                 </p>
                 <h3 className="font-heading font-extrabold text-3xl text-[#141413] capitalize">
@@ -141,7 +139,7 @@ export function ServicesSection({ onSelectServiceForBooking }: ServicesSectionPr
                 <ul className="space-y-2.5 text-sm text-[#6E6D6A]">
                   {activeModalService.items.map((item, idx) => (
                     <li key={idx} className="flex items-start gap-2.5">
-                      <span className="text-[#FF5A00] select-none">—</span>
+                      <span className="text-[#C2410C] select-none">—</span>
                       <span className="text-[#141413]/90">{item}</span>
                     </li>
                   ))}
@@ -165,7 +163,7 @@ export function ServicesSection({ onSelectServiceForBooking }: ServicesSectionPr
                     setActiveModalService(null);
                     onSelectServiceForBooking(title);
                   }}
-                  className="w-full sm:w-auto px-6 py-2.5 bg-[#FF5A00] hover:bg-[#E04E00] text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
+                  className="w-full sm:w-auto px-6 py-2.5 bg-[#FF5A00] hover:bg-[#E04E00] text-[#141413] text-sm font-medium rounded-lg transition-colors cursor-pointer"
                 >
                   Prendre rendez-vous
                 </button>

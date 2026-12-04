@@ -106,106 +106,6 @@ export const LANDING_PAGES: LandingPage[] = [
     relatedService: 'entretien',
   },
   {
-    slug: 'preparation-voyage',
-    metaTitle: 'Préparation moto voyage à Mons : trail et pistes',
-    metaDescription:
-      "Préparer votre trail ou maxi-trail avant un voyage : révision, pneus, transmission, protections, kit de secours. Atelier moto à Mons, sur rendez-vous.",
-    kicker: 'Voyage',
-    h1: 'Préparer votre moto avant un voyage',
-    intro:
-      "Un voyage à moto, sur route ou sur pistes, se prépare en amont. Nous faisons le point sur votre moto en fonction de votre itinéraire et nous réalisons les opérations nécessaires avant le départ.",
-    bullets: [
-      'Bilan de la moto selon votre itinéraire et votre chargement',
-      'Révision anticipée si l\'échéance tombe pendant le voyage',
-      'Pneus et transmission évalués pour la distance prévue',
-      'Montage de protections adaptées à votre moto',
-      'Conseils pour un kit d\'outils et de pièces de secours',
-    ],
-    sections: [
-      {
-        title: 'Partir de votre itinéraire',
-        text: "Distance, type de pistes, autonomie, charge : ces éléments déterminent la préparation. Un voyage sur route et un parcours de pistes n'appellent pas les mêmes choix de pneus ni les mêmes protections.",
-      },
-      {
-        title: 'Ce que nous vérifions',
-        text: "Entretien constructeur, transmission, freinage, roulements, suspensions, électricité et serrages. Nous distinguons ce qui est indispensable de ce qui est conseillé.",
-      },
-      {
-        title: 'Anticiper',
-        text: "Certaines pièces doivent être commandées. Prévoir la préparation tôt laisse le temps de rouler un peu avant le départ pour valider le tout.",
-      },
-    ],
-    faq: [
-      {
-        q: 'Combien de temps avant le départ faut-il venir ?',
-        a: "Le plus tôt possible, surtout si des pièces sont à commander. Le délai est à confirmer lors de la prise de rendez-vous.",
-      },
-      {
-        q: 'Préparez-vous les maxi-trails ?',
-        a: "Oui, trails et maxi-trails font partie de nos motos de prédilection. Indiquez le modèle lors de la prise de rendez-vous.",
-      },
-      {
-        q: 'Pouvez-vous monter mes bagages et protections ?',
-        a: "C'est à confirmer selon les pièces et leur compatibilité avec votre moto.",
-      },
-      {
-        q: 'Que mettre dans le kit de secours ?',
-        a: "Cela dépend de la moto et du parcours. Nous vous aidons à le constituer lors de la préparation.",
-      },
-    ],
-    cta: 'Préparer mon voyage',
-    bookingLabel: 'Préparation voyage',
-    relatedService: 'preparation-voyage-competition',
-  },
-  {
-    slug: 'remise-en-route-moto',
-    metaTitle: 'Remise en route moto immobilisée à Mons',
-    metaDescription:
-      "Votre moto dort depuis des mois ou des années ? Remise en route méthodique à Mons : carburant, batterie, freins, pneus, fluides. Dépôt sur remorque possible.",
-    kicker: 'Moto immobilisée',
-    h1: 'Votre moto dort depuis longtemps ? Remettons-la en route correctement',
-    intro:
-      "Démarrer une moto restée longtemps à l'arrêt sans préparation peut causer des dégâts. Nous la remettons en route dans le bon ordre, après une inspection complète.",
-    bullets: [
-      'Inspection complète avant tout démarrage',
-      'Circuit de carburant vidangé et nettoyé si nécessaire',
-      'Fluides remplacés selon leur état',
-      'Freins et pneus contrôlés avant l\'essai',
-      'Dépôt sur remorque possible, sur rendez-vous',
-    ],
-    sections: [
-      {
-        title: 'Pourquoi ne pas la démarrer tout de suite',
-        text: "Un carburant dégradé encrasse le carburateur ou les injecteurs, un moteur longtemps arrêté manque de lubrification au premier démarrage, et des freins grippés rendent l'essai dangereux.",
-      },
-      {
-        title: 'Ce que nous faisons',
-        text: "État des lieux, circuit de carburant, batterie et électricité, huiles et liquides, freinage, pneus et transmission, puis premier démarrage contrôlé et essai.",
-      },
-      {
-        title: 'Motos anciennes',
-        text: "Pour une moto ancienne, nous évaluons avec vous la disponibilité des pièces avant de lancer les travaux.",
-      },
-    ],
-    faq: [
-      {
-        q: 'Ma moto n\'a pas roulé depuis cinq ans, est-ce récupérable ?',
-        a: "Souvent, oui, mais seule une inspection permet de le dire. Évitez de la démarrer avant.",
-      },
-      {
-        q: 'Combien coûte une remise en route ?',
-        a: "Cela dépend de l'état de la moto. Un devis est établi après inspection.",
-      },
-      {
-        q: 'Puis-je amener la moto sur remorque ?',
-        a: "Oui, sur rendez-vous.",
-      },
-    ],
-    cta: 'Faire remettre ma moto en route',
-    bookingLabel: 'Remise en route',
-    relatedService: 'remise-en-route',
-  },
-  {
     slug: 'controle-avant-achat-moto',
     metaTitle: 'Contrôle avant achat moto d\'occasion à Mons',
     metaDescription:
@@ -213,7 +113,7 @@ export const LANDING_PAGES: LandingPage[] = [
     kicker: 'Achat d\'occasion',
     h1: 'Faire contrôler une moto d\'occasion avant de l\'acheter',
     intro:
-      "Une moto d'occasion, surtout tout-terrain, peut cacher une usure importante. Un contrôle à l'atelier avant l'achat vous donne un avis technique pour décider en connaissance de cause.",
+      "Une moto d'occasion, surtout tout-terrain, peut cacher une usure importante. Un contrôle en 32 points à l'atelier, avant l'achat, vous donne un avis technique pour décider en connaissance de cause.",
     bullets: [
       'Avis technique indépendant sur l\'état de la moto',
       'Contrôle du moteur, de la partie cycle et de la transmission',
@@ -232,8 +132,14 @@ export const LANDING_PAGES: LandingPage[] = [
       },
       {
         title: 'Organiser le contrôle',
-        text: "Le contrôle nécessite l'accord du vendeur et la présence de la moto à l'atelier. Les modalités sont à convenir lors de la prise de rendez-vous.",
+        text: "Envoyez-nous la marque, le modèle, l'année et le lien de l'annonce. Le contrôle nécessite l'accord du vendeur et la présence de la moto à l'atelier : nous convenons d'un créneau avec vous et, si possible, avec le vendeur. Demandez toujours les factures d'entretien, le contrôle ne remplace pas l'historique.\n\nPour préparer la visite, lisez notre [guide d'achat d'une moto tout-terrain d'occasion](/blog/guide-achat-moto-occasion-tout-terrain-32-points-controle-atelier).",
       },
+    ],
+    checks: [
+      { title: 'Moteur', items: ['Démarrage à froid et à chaud', 'Bruits, fumées et fuites', 'Compression selon le type de moteur', "Historique d'entretien présenté"] },
+      { title: 'Partie cycle', items: ['Fourche et amortisseur : fuites, jeu, fonctionnement', 'Roulements de roues, de colonne et de biellettes', 'Cadre et bras oscillant : traces de choc ou de réparation'] },
+      { title: 'Transmission et freinage', items: ['Chaîne, pignon et couronne', 'Embrayage', 'Disques, plaquettes et liquide de frein'] },
+      { title: 'Électricité et usage', items: ["Démarreur, charge et éclairage", "Compteur d'heures ou kilométrage cohérent", 'Pneus et état général'] },
     ],
     faq: [
       {

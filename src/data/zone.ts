@@ -8,11 +8,11 @@ export const ZONE_INTRO = `RIDE FACTORY est installé à Mons, Petite Rue des Pr
 
 Mons se trouve au croisement de grands axes : l'E19 vers Bruxelles et Valenciennes, l'E42 vers Tournai et Charleroi, et les nationales N56, N6 ou N90 vers Ath, Soignies, Maubeuge et Binche. Venir à l'atelier depuis le Borinage, le Centre, la Wallonie picarde ou le nord de la France reste donc simple.
 
-### Dépôt sur rendez-vous
+## Dépôt sur rendez-vous
 
 Toutes les interventions se font **sur rendez-vous**. Cela permet de préparer votre arrivée, de prévoir les pièces quand c'est possible et de vous consacrer le temps nécessaire à la réception de la moto.
 
-### Moto sur remorque
+## Moto sur remorque
 
 Beaucoup de motos tout-terrain ne sont pas homologuées, et une moto en panne ne roule plus : le **dépôt sur remorque** est possible. Précisez-le lors de la prise de rendez-vous pour que nous organisions la réception.
 

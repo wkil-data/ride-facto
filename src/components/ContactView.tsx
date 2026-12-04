@@ -111,7 +111,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
       href={fallbackUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className="flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#141413] hover:bg-[#FF5A00] text-white text-sm font-medium rounded-lg transition-colors"
+      className="flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#141413] hover:bg-[#C2410C] text-white text-sm font-medium rounded-lg transition-colors"
     >
       <MessageCircle className="w-4 h-4" />
       Envoyer par WhatsApp
@@ -148,7 +148,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
         </div>
 
         <div className="max-w-2xl mb-12">
-          <p className="text-sm font-medium text-[#FF5A00] mb-3">
+          <p className="text-sm font-medium text-[#C2410C] mb-3">
             Contact & Atelier
           </p>
           <h1
@@ -201,7 +201,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-4 py-2.5 bg-white border border-[#E6E4DE] hover:border-[#141413] text-[#141413] text-sm font-medium rounded-lg transition-colors"
               >
-                <Navigation className="w-3.5 h-3.5 text-[#FF5A00]" />
+                <Navigation className="w-3.5 h-3.5 text-[#C2410C]" />
                 <span>Google Maps</span>
               </a>
 
@@ -248,7 +248,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
               <div>
                 {bookingSubmitted ? (
                   <div className="py-10 text-center space-y-4">
-                    <CheckCircle2 className="w-10 h-10 text-[#FF5A00] mx-auto" />
+                    <CheckCircle2 className="w-10 h-10 text-[#C2410C] mx-auto" />
                     <h2 className="font-heading font-bold text-2xl text-[#141413]">
                       Demande transmise
                     </h2>
@@ -281,7 +281,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                       </button>
                       <button
                         onClick={onNavigateHome}
-                        className="px-5 py-2 bg-[#141413] hover:bg-[#FF5A00] text-white text-sm font-medium rounded-lg cursor-pointer transition-colors"
+                        className="px-5 py-2 bg-[#141413] hover:bg-[#C2410C] text-white text-sm font-medium rounded-lg cursor-pointer transition-colors"
                       >
                         Retour à l’accueil
                       </button>
@@ -437,7 +437,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         <button
                           type="submit"
                           disabled={sending}
-                          className="w-full py-3 bg-[#FF5A00] hover:bg-[#E04E00] disabled:opacity-60 text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
+                          className="w-full py-3 bg-[#FF5A00] hover:bg-[#E04E00] disabled:opacity-60 text-[#141413] text-sm font-medium rounded-lg transition-colors cursor-pointer"
                         >
                           {sending ? 'Envoi…' : 'Envoyer la demande'}
                         </button>
@@ -453,7 +453,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
               <div>
                 {sentMessage ? (
                   <div className="py-10 text-center space-y-3">
-                    <CheckCircle2 className="w-10 h-10 text-[#FF5A00] mx-auto" />
+                    <CheckCircle2 className="w-10 h-10 text-[#C2410C] mx-auto" />
                     <h2 className="font-heading font-bold text-2xl text-[#141413]">
                       Message envoyé
                     </h2>
@@ -520,7 +520,7 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                     <button
                       type="submit"
                       disabled={sending}
-                      className="w-full py-3 bg-[#FF5A00] hover:bg-[#E04E00] disabled:opacity-60 text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
+                      className="w-full py-3 bg-[#FF5A00] hover:bg-[#E04E00] disabled:opacity-60 text-[#141413] text-sm font-medium rounded-lg transition-colors cursor-pointer"
                     >
                       {sending ? 'Envoi…' : 'Envoyer le message'}
                     </button>

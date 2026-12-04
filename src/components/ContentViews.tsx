@@ -4,6 +4,7 @@ import { LANDING_PAGES } from '../data/landingPages';
 import { ZONE_AREAS, ZONE_FAQ, ZONE_INTRO } from '../data/zone';
 import { FAQ_GROUPS } from '../data/faq';
 import { GLOSSARY } from '../data/glossary';
+import { LEGAL_PAGES } from '../data/legalPages';
 import { findArticle } from '../data/articles';
 import { Markdown } from './Markdown';
 import { isLiveLink } from '../lib/links';
@@ -42,7 +43,7 @@ export function ServicePageView({ slug, onBook }: { slug: string; onBook: Book }
       <PageHead kicker={s.kicker} title={s.h1} intro={s.intro}>
         <button
           onClick={() => onBook(s.bookingLabel)}
-          className="mt-8 inline-flex px-6 py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
+          className="mt-8 inline-flex px-6 py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-[#141413] text-sm font-medium rounded-lg transition-colors cursor-pointer"
         >
           Prendre rendez-vous
         </button>
@@ -67,7 +68,7 @@ export function ServicePageView({ slug, onBook }: { slug: string; onBook: Book }
             <ol className="space-y-5">
               {s.process.map((p, i) => (
                 <li key={p.title} className="flex gap-4">
-                  <span className="font-mono text-sm text-[#FF5A00] pt-0.5">{String(i + 1).padStart(2, '0')}</span>
+                  <span className="font-mono text-sm text-[#C2410C] pt-0.5">{String(i + 1).padStart(2, '0')}</span>
                   <div>
                     <h3 className="font-heading font-semibold">{p.title}</h3>
                     <p className="text-sm text-[#6E6D6A] leading-relaxed mt-1">{p.text}</p>
@@ -82,7 +83,7 @@ export function ServicePageView({ slug, onBook }: { slug: string; onBook: Book }
             <h2 className="font-heading font-bold text-lg mb-4">Pour qui</h2>
             <ul className="space-y-2.5">
               {s.forWho.map((w) => (
-                <li key={w} className="flex gap-2.5 text-sm"><Check className="w-4 h-4 mt-0.5 text-[#FF5A00] shrink-0" />{w}</li>
+                <li key={w} className="flex gap-2.5 text-sm"><Check className="w-4 h-4 mt-0.5 text-[#C2410C] shrink-0" />{w}</li>
               ))}
             </ul>
           </div>
@@ -90,7 +91,7 @@ export function ServicePageView({ slug, onBook }: { slug: string; onBook: Book }
             <h2 className="font-heading font-bold text-lg mb-4">Quand venir</h2>
             <ul className="space-y-2.5">
               {s.signs.map((w) => (
-                <li key={w} className="flex gap-2.5 text-sm"><Check className="w-4 h-4 mt-0.5 text-[#FF5A00] shrink-0" />{w}</li>
+                <li key={w} className="flex gap-2.5 text-sm"><Check className="w-4 h-4 mt-0.5 text-[#C2410C] shrink-0" />{w}</li>
               ))}
             </ul>
           </div>
@@ -107,7 +108,7 @@ export function ServicePageView({ slug, onBook }: { slug: string; onBook: Book }
 
       <Faq items={s.faq} />
       <Related slugs={s.relatedArticles} />
-      <CtaBand title="Tu roules. On s’occupe du reste." text="Décrivez votre moto et votre besoin : nous revenons vers vous pour fixer un créneau." label="Demander un rendez-vous" onBook={() => onBook(s.bookingLabel)} />
+      <CtaBand title="Vous roulez. Nous nous occupons du reste." text="Décrivez votre moto et votre besoin : nous revenons vers vous pour fixer un créneau." label="Demander un rendez-vous" onBook={() => onBook(s.bookingLabel)} />
     </Shell>
   );
 }
@@ -122,7 +123,7 @@ export function LandingView({ slug, onBook }: { slug: string; onBook: Book }) {
       <PageHead kicker={l.kicker} title={l.h1} intro={l.intro}>
         <button
           onClick={() => onBook(l.bookingLabel)}
-          className="mt-8 inline-flex px-6 py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
+          className="mt-8 inline-flex px-6 py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-[#141413] text-sm font-medium rounded-lg transition-colors cursor-pointer"
         >
           {l.cta}
         </button>
@@ -130,11 +131,31 @@ export function LandingView({ slug, onBook }: { slug: string; onBook: Book }) {
       <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-14">
         {l.bullets.map((b) => (
           <li key={b} className="flex gap-3 bg-white border border-[#E6E4DE] rounded-xl p-5 text-sm">
-            <Check className="w-4 h-4 mt-0.5 text-[#FF5A00] shrink-0" />
+            <Check className="w-4 h-4 mt-0.5 text-[#C2410C] shrink-0" />
             {b}
           </li>
         ))}
       </ul>
+      {l.checks && (
+        <section className="mb-14">
+          <h2 className="font-heading font-bold text-2xl mb-6">Les points contrôlés</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {l.checks.map((group) => (
+              <div key={group.title} className="bg-white border border-[#E6E4DE] rounded-2xl p-6">
+                <h3 className="font-heading font-bold text-lg mb-4">{group.title}</h3>
+                <ul className="space-y-2.5">
+                  {group.items.map((item) => (
+                    <li key={item} className="flex items-start gap-2.5 text-sm text-[#141413]/85">
+                      <Check className="w-4 h-4 mt-0.5 text-[#C2410C] shrink-0" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
       <div className="max-w-3xl space-y-10">
         {l.sections.map((sec) => (
           <section key={sec.title}>
@@ -219,7 +240,7 @@ export function GlossaryView() {
       <PageHead kicker="Glossaire" title="La mécanique moto, mot à mot." intro="Les termes de l’atelier tout-terrain expliqués simplement." />
       <nav aria-label="Lettres" className="flex flex-wrap gap-2 mb-10">
         {letters.map((l) => (
-          <a key={l} href={`#lettre-${l}`} className="w-9 h-9 inline-flex items-center justify-center rounded-lg bg-[#F2F1ED] text-sm font-medium hover:bg-[#FF5A00] hover:text-white">{l}</a>
+          <a key={l} href={`#lettre-${l}`} className="w-9 h-9 inline-flex items-center justify-center rounded-lg bg-[#F2F1ED] text-sm font-medium hover:bg-[#C2410C] hover:text-white">{l}</a>
         ))}
       </nav>
       <dl className="max-w-3xl divide-y divide-[#E6E4DE]">
@@ -236,6 +257,21 @@ export function GlossaryView() {
           );
         })}
       </dl>
+    </Shell>
+  );
+}
+
+/* ---------------- pages légales ---------------- */
+export function LegalView({ slug }: { slug: string }) {
+  const p = LEGAL_PAGES.find((x) => x.slug === slug)!;
+  const [y, m, d] = p.updated.split('-');
+  return (
+    <Shell>
+      <Crumbs items={[{ label: 'Accueil', href: '/' }, { label: p.title }]} />
+      <PageHead kicker="Informations légales" title={p.title} intro={`Mise à jour le ${d}/${m}/${y}.`} />
+      <div className="max-w-3xl">
+        <Markdown source={p.body} />
+      </div>
     </Shell>
   );
 }

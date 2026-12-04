@@ -23,6 +23,9 @@ export interface LeadPayload {
 
 export type LeadResult = { ok: true; reference: string } | { ok: false; error: string };
 
+/** Heure d'ouverture de la page : un envoi en moins de 3 secondes est le fait d'un robot. */
+const LOADED_AT = typeof performance !== 'undefined' ? performance.timeOrigin : Date.now();
+
 const MAX_FILES = 5;
 const MAX_FILE_BYTES = 8 * 1024 * 1024;
 
@@ -45,6 +48,7 @@ export async function submitLead(payload: LeadPayload, photos: File[] = []): Pro
     if (v !== undefined && v !== null) body.append(k, String(v));
   });
   body.append('page', typeof window !== 'undefined' ? window.location.pathname : '');
+  body.append('elapsed', String(Math.round(Date.now() - LOADED_AT)));
   photos.slice(0, MAX_FILES).forEach((f) => body.append('photos[]', f, f.name));
 
   try {

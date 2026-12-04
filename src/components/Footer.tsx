@@ -1,6 +1,4 @@
-import { useState } from 'react';
 import { Logo } from './Logo';
-import { X } from 'lucide-react';
 import { SITE } from '../config/site';
 import { SERVICE_PAGES } from '../data/servicePages';
 import { LANDING_PAGES } from '../data/landingPages';
@@ -11,8 +9,7 @@ interface FooterProps {
   onOpenBooking: () => void;
 }
 
-export function Footer({ onNavigate, onOpenBooking }: FooterProps) {
-  const [legalModal, setLegalModal] = useState<string | null>(null);
+export function Footer({ onOpenBooking }: FooterProps) {
   return (
     <footer className="bg-[#F2F1ED] border-t border-[#E6E4DE] pt-16 pb-12 text-[#6E6D6A] select-none">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -39,7 +36,7 @@ export function Footer({ onNavigate, onOpenBooking }: FooterProps) {
 
           {/* Col 2: Services */}
           <div className="md:col-span-3">
-            <h3 className="font-heading font-semibold text-sm text-[#141413] mb-4">Services</h3>
+            <h2 className="font-heading font-semibold text-sm text-[#141413] mb-4">Services</h2>
             <ul className="space-y-1 text-sm">
               {SERVICE_PAGES.map((sp) => (
                 <li key={sp.slug}>
@@ -56,88 +53,33 @@ export function Footer({ onNavigate, onOpenBooking }: FooterProps) {
 
           {/* Col 3: Navigation */}
           <div className="md:col-span-2">
-            <h3 className="font-heading font-semibold text-sm text-[#141413] mb-4">
+            <h2 className="font-heading font-semibold text-sm text-[#141413] mb-4">
               Navigation
-            </h3>
+            </h2>
             <ul className="space-y-1 text-sm">
-              <li>
-                <a
-                  href="/#atelier"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    onNavigate('home', 'atelier');
-                  }}
-                  className="py-1.5 hover:text-[#141413] transition-colors cursor-pointer"
-                >
-                  L’atelier
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/services"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    onNavigate('services');
-                  }}
-                  className="py-1.5 hover:text-[#141413] transition-colors cursor-pointer"
-                >
-                  Services & Tarifs
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/motos"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    onNavigate('motos');
-                  }}
-                  className="py-1.5 hover:text-[#141413] transition-colors cursor-pointer"
-                >
-                  Contrôle avant achat
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/blog"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    onNavigate('blog');
-                  }}
-                  className="py-1.5 hover:text-[#141413] transition-colors cursor-pointer"
-                >
-                  Guides techniques
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/contact"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    onNavigate('contact');
-                  }}
-                  className="py-1.5 hover:text-[#141413] transition-colors cursor-pointer"
-                >
-                  Contact
-                </a>
-              </li>
-              <li>
-                <a href="/zone-intervention" className="py-1.5 inline-block hover:text-[#141413] transition-colors">Zone d’intervention</a>
-              </li>
-              <li>
-                <a href="/faq" className="py-1.5 inline-block hover:text-[#141413] transition-colors">Questions fréquentes</a>
-              </li>
-              <li>
-                <a href="/glossaire" className="py-1.5 inline-block hover:text-[#141413] transition-colors">Glossaire</a>
-              </li>
+              {[
+                { href: '/#atelier', label: 'L’atelier' },
+                { href: '/services', label: 'Services' },
+                { href: '/controle-avant-achat-moto', label: 'Contrôle avant achat' },
+                { href: '/blog', label: 'Conseils d’atelier' },
+                { href: '/zone-intervention', label: 'Zone d’intervention' },
+                { href: '/faq', label: 'Questions fréquentes' },
+                { href: '/glossaire', label: 'Glossaire' },
+                { href: '/contact', label: 'Contact' },
+              ].map((l) => (
+                <li key={l.href}>
+                  <a href={l.href} className="py-1.5 inline-block hover:text-[#141413] transition-colors">{l.label}</a>
+                </li>
+              ))}
             </ul>
           </div>
 
           {/* Col 3: Action & Socials */}
           <div className="md:col-span-3 flex flex-col justify-between space-y-6">
             <div>
-              <h3 className="font-heading font-semibold text-sm text-[#141413] mb-4">
+              <h2 className="font-heading font-semibold text-sm text-[#141413] mb-4">
                 Réseaux & Rendez-vous
-              </h3>
+              </h2>
               <ul className="grid grid-cols-2 gap-x-4 gap-y-1 text-sm mb-5">
                 {SITE.socials.map((social) => (
                   <li key={social.label}>
@@ -154,7 +96,7 @@ export function Footer({ onNavigate, onOpenBooking }: FooterProps) {
               </ul>
               <button
                 onClick={onOpenBooking}
-                className="px-5 py-3 bg-[#141413] hover:bg-[#FF5A00] text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
+                className="px-5 py-3 bg-[#141413] hover:bg-[#C2410C] text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
               >
                 Prendre rendez-vous
               </button>
@@ -165,30 +107,15 @@ export function Footer({ onNavigate, onOpenBooking }: FooterProps) {
         {/* Quiet Bottom Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#6E6D6A]">
           <div className="flex items-center gap-3">
-            <span>© {new Date().getFullYear()} Ride Factory Mons</span>
+            <span>© {new Date().getFullYear()} Ride Factory · WILDERNESS SRL · BE0803.247.694</span>
             <span aria-hidden="true">·</span>
-            <span className="font-medium text-[#141413]">Work. Ride. Repeat.</span>
+            <span className="font-medium text-[#141413]">La mécanique n’est pas une approximation.</span>
           </div>
 
           <div className="flex flex-wrap items-center gap-4">
-            <button
-              onClick={() => setLegalModal('mentions')}
-              className="hover:text-[#141413] transition-colors cursor-pointer"
-            >
-              Mentions légales
-            </button>
-            <button
-              onClick={() => setLegalModal('cgv')}
-              className="hover:text-[#141413] transition-colors cursor-pointer"
-            >
-              Conditions générales
-            </button>
-            <button
-              onClick={() => setLegalModal('privacy')}
-              className="hover:text-[#141413] transition-colors cursor-pointer"
-            >
-              Confidentialité
-            </button>
+            <a href="/mentions-legales" className="hover:text-[#141413] transition-colors">Mentions légales</a>
+            <a href="/conditions-generales" className="hover:text-[#141413] transition-colors">Conditions générales</a>
+            <a href="/confidentialite" className="hover:text-[#141413] transition-colors">Confidentialité</a>
             {(SITE.analytics.ga4Id || SITE.analytics.metaPixelId) && (
               <button onClick={openCookieSettings} className="hover:text-[#141413] transition-colors cursor-pointer">
                 Gérer les cookies
@@ -197,80 +124,6 @@ export function Footer({ onNavigate, onOpenBooking }: FooterProps) {
           </div>
         </div>
       </div>
-
-      {/* Legal Modal */}
-      {legalModal && (
-        <div
-          className="fixed inset-0 z-50 bg-black/40 backdrop-blur-xs flex items-center justify-center p-4"
-          onClick={() => setLegalModal(null)}
-        >
-          <div
-            className="bg-white border border-[#E6E4DE] rounded-2xl max-w-lg w-full p-6 sm:p-8 relative max-h-[80vh] overflow-y-auto shadow-2xl"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <button
-              onClick={() => setLegalModal(null)}
-              className="absolute top-5 right-5 p-1.5 text-[#6E6D6A] hover:text-[#141413] rounded-lg hover:bg-[#F2F1ED] cursor-pointer"
-              aria-label="Fermer"
-            >
-              <X className="w-4 h-4" />
-            </button>
-
-            <h3 className="font-heading font-bold text-xl text-[#141413] mb-4">
-              {legalModal === 'mentions'
-                ? 'Mentions légales'
-                : legalModal === 'cgv'
-                ? 'Conditions générales'
-                : 'Politique de confidentialité'}
-            </h3>
-
-            <div className="space-y-4 text-sm text-[#6E6D6A] leading-relaxed">
-              {legalModal === 'mentions' && (
-                <>
-                  <p>
-                    <strong className="text-[#141413]">Éditeur du site :</strong> Ride Factory, Petite Rue des Prés 1, 7000 Mons, Belgique.
-                  </p>
-                  <p>
-                    <strong className="text-[#141413]">Contact :</strong>{' '}
-                    <a href="mailto:info@ride-factory.be" className="text-[#FF5A00] hover:underline">
-                      info@ride-factory.be
-                    </a>{' '}
-                    · 0470/55.66.96
-                  </p>
-                  <p>
-                    <strong className="text-[#141413]">Activité :</strong> Atelier de réparation, entretien et préparation de motocycles, vente de pièces et véhicules.
-                  </p>
-                </>
-              )}
-
-              {legalModal === 'cgv' && (
-                <>
-                  <p>
-                    Toute intervention mécanique fait l’objet d’un ordre de réparation préalable ou d’un devis validé par le client.
-                  </p>
-                  <p>
-                    Les pièces d’usure remplacées sont tenues à disposition du propriétaire lors de la restitution du véhicule.
-                  </p>
-                </>
-              )}
-
-              {legalModal === 'privacy' && (
-                <>
-                  <p>
-                    Les données recueillies dans le cadre des demandes de rendez-vous sont exclusivement destinées au suivi technique de votre dossier par Ride Factory.
-                  </p>
-                  <p>
-                    Conformément au RGPD, vous disposez d’un droit d’accès, de rectification et d’effacement en nous contactant à l’adresse{' '}
-                    <a href="mailto:info@ride-factory.be" className="text-[#FF5A00] hover:underline">
-                      info@ride-factory.be
-                    </a>.
-                  </p>
-                </>
-              )}
-            </div>
-          </div>
-        </div>
-      )}
 
     </footer>
   );

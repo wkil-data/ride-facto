@@ -25,7 +25,7 @@ export function Crumbs({ items }: { items: { label: string; href?: string }[] })
 export function PageHead({ kicker, title, intro, children }: { kicker: string; title: string; intro?: string; children?: ReactNode }) {
   return (
     <header className="max-w-3xl mb-12">
-      <p className="text-sm font-medium text-[#FF5A00] mb-3">{kicker}</p>
+      <p className="text-sm font-medium text-[#C2410C] mb-3">{kicker}</p>
       <h1
         className="font-heading font-extrabold text-[#141413] tracking-tight leading-[1.08] mb-5"
         style={{ fontSize: 'clamp(2.1rem, 4.2vw, 3.4rem)', textWrap: 'balance' }}
@@ -48,7 +48,7 @@ export function Faq({ items, title = 'Questions fréquentes' }: { items: FaqItem
           <details key={i} className="group py-4">
             <summary className="flex cursor-pointer list-none items-start justify-between gap-4 font-medium text-[#141413]">
               <span>{f.q}</span>
-              <ChevronDown className="w-5 h-5 shrink-0 text-[#FF5A00] transition-transform group-open:rotate-180" />
+              <ChevronDown className="w-5 h-5 shrink-0 text-[#C2410C] transition-transform group-open:rotate-180" />
             </summary>
             <p className="mt-3 text-sm text-[#6E6D6A] leading-relaxed">{f.a}</p>
           </details>
@@ -68,7 +68,7 @@ export function CtaBand({ title, text, label, onBook }: { title: string; text: s
       <div className="flex flex-col sm:flex-row gap-3 shrink-0">
         <button
           onClick={onBook}
-          className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
+          className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-[#141413] text-sm font-medium rounded-lg transition-colors cursor-pointer"
         >
           {label}
           <ArrowRight className="w-4 h-4" />
@@ -88,7 +88,7 @@ export function CtaBand({ title, text, label, onBook }: { title: string; text: s
 export function LinkCard({ href, kicker, title, text }: { href: string; kicker?: string; title: string; text?: string }) {
   return (
     <a href={href} className="group block bg-white border border-[#E6E4DE] hover:border-[#C9C6BE] rounded-2xl p-6 transition-colors">
-      {kicker && <span className="block text-xs font-medium text-[#FF5A00] mb-2">{kicker}</span>}
+      {kicker && <span className="block text-xs font-medium text-[#C2410C] mb-2">{kicker}</span>}
       <span className="block font-heading font-bold text-lg text-[#141413] group-hover:text-[#FF5A00] transition-colors leading-snug">{title}</span>
       {text && <span className="block mt-2 text-sm text-[#6E6D6A] leading-relaxed">{text}</span>}
       <span className="mt-4 inline-flex items-center gap-1 text-xs font-medium text-[#141413]">

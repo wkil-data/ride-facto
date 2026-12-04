@@ -151,7 +151,7 @@ export function BikesView({
     <div className="pt-28 pb-24 bg-[#FAFAF8] min-h-screen text-[#141413]">
       {feedbackToast && (
         <div className="fixed bottom-6 left-6 z-50 bg-[#141413] text-white px-4 py-3 rounded-xl text-xs font-medium shadow-xl flex items-center gap-2">
-          <CheckCircle2 className="w-4 h-4 text-[#FF5A00]" />
+          <CheckCircle2 className="w-4 h-4 text-[#C2410C]" />
           <span>{feedbackToast}</span>
         </div>
       )}
@@ -188,7 +188,7 @@ export function BikesView({
         {isAdmin && (
           <div className="mb-10 bg-white border border-[#FF5A00]/40 rounded-2xl p-5 sm:p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div>
-              <div className="flex items-center gap-2 text-xs font-semibold text-[#FF5A00] mb-1">
+              <div className="flex items-center gap-2 text-xs font-semibold text-[#C2410C] mb-1">
                 <Unlock className="w-3.5 h-3.5" />
                 <span>Gestion du parc motos</span>
               </div>
@@ -203,7 +203,7 @@ export function BikesView({
                   setBikeToEdit(null);
                   setAdminModalOpen(true);
                 }}
-                className="px-4 py-2 bg-[#FF5A00] hover:bg-[#E04E00] text-white text-xs font-medium rounded-lg inline-flex items-center gap-1.5 transition-colors cursor-pointer"
+                className="px-4 py-2 bg-[#FF5A00] hover:bg-[#E04E00] text-[#141413] text-xs font-medium rounded-lg inline-flex items-center gap-1.5 transition-colors cursor-pointer"
               >
                 <Plus className="w-4 h-4" />
                 <span>Ajouter une moto</span>
@@ -223,7 +223,7 @@ export function BikesView({
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 border-b border-[#E6E4DE] mb-8">
           <div className="max-w-2xl">
-            <p className="text-sm font-medium text-[#FF5A00] mb-3">
+            <p className="text-sm font-medium text-[#C2410C] mb-3">
               Showroom atelier · Mons
             </p>
             <h1
@@ -305,7 +305,7 @@ export function BikesView({
         {/* Empty State */}
         {filteredBikes.length === 0 && (
           <div className="bg-white border border-[#E6E4DE] rounded-2xl p-14 text-center my-8">
-            <AlertCircle className="w-8 h-8 text-[#FF5A00] mx-auto mb-3" />
+            <AlertCircle className="w-8 h-8 text-[#C2410C] mx-auto mb-3" />
             <h3 className="font-heading font-bold text-lg text-[#141413] mb-2">
               Aucune moto ne correspond à ces critères
             </h3>
@@ -329,7 +329,7 @@ export function BikesView({
                     setBikeToEdit(null);
                     setAdminModalOpen(true);
                   }}
-                  className="px-4 py-2 bg-[#FF5A00] text-white text-xs font-medium rounded-lg cursor-pointer"
+                  className="px-4 py-2 bg-[#FF5A00] text-[#141413] text-xs font-medium rounded-lg cursor-pointer"
                 >
                   Ajouter une moto
                 </button>
@@ -477,7 +477,7 @@ export function BikesView({
               </button>
 
               <div className="text-xs text-[#6E6D6A] mb-2 pr-10">
-                <span className="text-[#FF5A00] font-medium">{selectedBike.brand}</span>
+                <span className="text-[#C2410C] font-medium">{selectedBike.brand}</span>
                 <span className="mx-2">·</span>
                 <span>{selectedBike.category}</span>
                 <span className="mx-2">·</span>
@@ -504,7 +504,7 @@ export function BikesView({
                 <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-[#141413]">
                   {selectedBike.model} ({selectedBike.year})
                 </h2>
-                <div className="font-heading font-extrabold text-2xl sm:text-3xl text-[#FF5A00] tabular-nums shrink-0">
+                <div className="font-heading font-extrabold text-2xl sm:text-3xl text-[#C2410C] tabular-nums shrink-0">
                   {selectedBike.price.toLocaleString('fr-BE')} €
                 </div>
               </div>
@@ -554,7 +554,7 @@ export function BikesView({
                 <ul className="space-y-2 text-sm text-[#141413]/90">
                   {selectedBike.keyFeatures.map((feat, i) => (
                     <li key={i} className="flex items-start gap-2.5">
-                      <span className="text-[#FF5A00] select-none">—</span>
+                      <span className="text-[#C2410C] select-none">—</span>
                       <span>{feat}</span>
                     </li>
                   ))}
@@ -569,7 +569,7 @@ export function BikesView({
                       setSelectedBike(null);
                       onOpenBookingForBike(bikeName);
                     }}
-                    className="flex-1 py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
+                    className="flex-1 py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-[#141413] text-sm font-medium rounded-lg transition-colors cursor-pointer"
                   >
                     Prendre rendez-vous pour cette moto
                   </button>

@@ -6,7 +6,7 @@ export function BrandsSection() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
           <div>
-            <p className="text-sm font-medium text-[#FF5A00] mb-2">
+            <p className="text-sm font-medium text-[#C2410C] mb-2">
               Expertise multimarques
             </p>
             <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-[#141413] tracking-tight">
@@ -34,7 +34,7 @@ export function BrandsSection() {
           ))}
 
           <div className="py-5 px-3 bg-[#F2F1ED] border border-dashed border-[#C9C6BE] rounded-xl flex flex-col items-center justify-center text-center">
-            <span className="font-heading font-bold text-base text-[#FF5A00] tracking-tight">
+            <span className="font-heading font-bold text-base text-[#C2410C] tracking-tight">
               + Toutes autres
             </span>
             <span className="text-[11px] text-[#6E6D6A] mt-1">

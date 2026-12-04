@@ -8,6 +8,8 @@ export interface ServiceItem {
   leadTime: string;
   recommendedFor: string[];
   image: string;
+  /** Texte alternatif descriptif de l'image (visuel d'illustration). */
+  imageAlt: string;
 }
 
 export interface ShopProduct {

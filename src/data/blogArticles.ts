@@ -4,7 +4,7 @@ export interface BlogArticle {
   title: string;
   metaTitle: string;
   metaDescription: string;
-  category: 'Enduro' | 'Pneumatiques' | 'Trail & Adventure' | 'Motocross' | 'Mécanique & Atelier';
+  category: 'Enduro' | 'Pneumatiques' | 'Trail & Voyage' | 'Motocross' | 'Mécanique & Atelier';
   readTime: string;
   publishedDate: string;
   author: string;
@@ -235,7 +235,7 @@ Le bib mousse est une excellente solution pour l'enduro en terrain difficile, à
     metaTitle: 'Préparer son trail pour le voyage et le TET',
     metaDescription:
       "Protections, pneus, révision, bagagerie, outillage : les étapes pour préparer un trail ou maxi-trail avant un voyage aventure ou un tronçon du Trans Euro Trail.",
-    category: 'Trail & Adventure',
+    category: 'Trail & Voyage',
     readTime: '6 min de lecture',
     publishedDate: '02 Février 2026',
     author: 'Atelier Ride Factory Mons',

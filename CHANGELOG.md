@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-04 — Phase 1 : audit et corrections (fix/audit-seo)
+
+Rapport complet : `docs/audit-2026-12-04.md`.
+
+- H1 de l'accueil réparé, hiérarchie des titres contrôlée en CI, vouvoiement partout, anglicismes retirés des titres.
+- Menu harmonisé (un libellé = une URL) ; doublons fusionnés par 301 (`/motos`, `/remise-en-route-moto`, `/preparation-voyage`).
+- hreflang propre à chaque page, `lang="fr-BE"`, lastmod réel dans le sitemap, JSON-LD complété (`legalName`, `vatID`, articles).
+- Images AVIF + WebP, textes alternatifs descriptifs, polices auto-hébergées, cache long des fichiers de build,
+  contraste de l'orange corrigé : Lighthouse mobile ≥ 90 et accessibilité 100 sur les modèles testés.
+- Formulaire : accusé de réception au client, filtre anti-robot temporel.
+- Pages légales réelles (mentions avec BCE, confidentialité RGPD, conditions générales) ; CGV complètes en brouillon.
+- `CLAUDE.md` réécrit (contexte, règles, charte, structure).
+
 ## 2026-12-03 — Mise en route
 
 ### Site

@@ -14,7 +14,7 @@ export function MobileActionBar({ onOpenBooking }: { onOpenBooking: () => void }
         <MessageCircle className="w-5 h-5" />
         WhatsApp
       </a>
-      <button onClick={onOpenBooking} className={`${item} bg-[#FF5A00] cursor-pointer`}>
+      <button onClick={onOpenBooking} className={`${item} bg-[#FF5A00] text-[#141413] font-semibold cursor-pointer`}>
         <CalendarCheck className="w-5 h-5" />
         Rendez-vous
       </button>
