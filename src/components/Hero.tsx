@@ -1,6 +1,6 @@
 import { ArrowRight } from 'lucide-react';
 import heroWorkshopImg from '../assets/images/hero_enduro_workshop_1791293882530.webp';
-import heroWorkshopImgSmall from '../assets/images/hero_enduro_workshop_1791293882530-800.webp';
+import { ResponsiveImage } from './ResponsiveImage';
 
 interface HeroProps {
   onOpenBooking: () => void;
@@ -14,14 +14,14 @@ export function Hero({ onOpenBooking, onScrollToAtelier }: HeroProps) {
         {/* Centered Editorial Typographic Statement on Clean Light Canvas */}
         <div className="max-w-4xl mx-auto text-center mb-14 lg:mb-16">
           {/* Unboxed Discipline Kicker */}
-          <div className="inline-flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 text-xs sm:text-sm font-heading font-bold text-[#FF5A00] uppercase tracking-[0.2em] mb-5 sm:mb-6">
+          <div className="inline-flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 text-xs sm:text-sm font-heading font-bold text-[#C2410C] uppercase tracking-[0.2em] mb-5 sm:mb-6">
             <span>Enduro</span>
             <span className="text-[#C9C6BE]" aria-hidden="true">·</span>
             <span>Trail</span>
             <span className="text-[#C9C6BE]" aria-hidden="true">·</span>
-            <span>MX</span>
+            <span>Motocross</span>
             <span className="text-[#C9C6BE]" aria-hidden="true">·</span>
-            <span>Adventure</span>
+            <span>Rallye raid</span>
           </div>
 
           {/* Bold Stacked Headline */}
@@ -30,8 +30,8 @@ export function Hero({ onOpenBooking, onScrollToAtelier }: HeroProps) {
             style={{ fontSize: 'clamp(3rem, 8vw, 6.75rem)', textWrap: 'balance' }}
           >
             <span className="sr-only">Ride Factory, garage moto à Mons — </span>
-            <span className="block text-[#141413]">TOUTES MOTOS.</span>
-            <span className="block text-[#FF5A00]">ADN</span>
+            <span className="block text-[#141413]">TOUTES MOTOS.</span>{' '}
+            <span className="block text-[#C2410C]">ADN</span>{' '}
             <span className="block text-[#141413]">TOUT-TERRAIN.</span>
           </h1>
 
@@ -41,14 +41,14 @@ export function Hero({ onOpenBooking, onScrollToAtelier }: HeroProps) {
           </p>
 
           <p className="text-sm sm:text-base text-[#6E6D6A] max-w-xl mx-auto mb-9 leading-relaxed">
-            Garage moto à Mons — entretien, réparation, diagnostic, réfection moteur, pneus et préparation. Tu roules. On s’occupe du reste.
+            Garage moto à Mons — entretien, réparation, diagnostic, réfection moteur, pneus et préparation. Vous roulez, nous nous occupons du reste.
           </p>
 
           {/* Primary & Secondary Actions */}
           <div className="flex flex-wrap items-center justify-center gap-5 sm:gap-7">
             <button
               onClick={onOpenBooking}
-              className="inline-flex items-center gap-2.5 px-7 py-3.5 min-h-[44px] bg-[#FF5A00] hover:bg-[#E04E00] text-white font-medium text-sm rounded-lg transition-colors duration-150 cursor-pointer whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5A00] focus-visible:ring-offset-2"
+              className="inline-flex items-center gap-2.5 px-7 py-3.5 min-h-[44px] bg-[#FF5A00] hover:bg-[#E04E00] text-[#141413] font-medium text-sm rounded-lg transition-colors duration-150 cursor-pointer whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5A00] focus-visible:ring-offset-2"
             >
               <span>Prendre rendez-vous</span>
               <ArrowRight className="w-4 h-4" />
@@ -66,21 +66,16 @@ export function Hero({ onOpenBooking, onScrollToAtelier }: HeroProps) {
 
         {/* Clean Framed 16:9 Workshop Visual */}
         <div className="relative aspect-[16/9] w-full overflow-hidden rounded-2xl bg-[#141413] border border-[#E6E4DE]">
-          <img
+          <ResponsiveImage
             src={heroWorkshopImg}
-            srcSet={`${heroWorkshopImgSmall} 800w, ${heroWorkshopImg} 1600w`}
-            sizes="(max-width: 768px) 100vw, 1200px"
-            alt="Illustration : moto enduro en préparation dans un atelier"
-            width={1200}
-            height={630}
-            fetchPriority="high"
-            decoding="async"
-            referrerPolicy="no-referrer"
-            onError={(e) => {
-              (e.target as HTMLImageElement).src = '/images/hero_enduro_workshop.jpg';
-            }}
+            alt="Moto enduro orange sur béquille au milieu d’un atelier, établis et outillage en arrière-plan"
+            width={1600}
+            height={840}
+            sizes="(max-width: 1200px) 100vw, 1104px"
+            priority
             className="w-full h-full object-cover object-center"
           />
+          <span className="absolute bottom-3 right-3 rounded bg-black/60 px-2 py-1 text-[11px] text-white">Visuel d’illustration</span>
         </div>
       </div>
     </section>

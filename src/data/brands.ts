@@ -1,5 +1,5 @@
 export const MOTORCYCLE_BRANDS = [
-  { name: 'KTM', specialty: 'Enduro & Adventure Ready', origin: 'Autriche' },
+  { name: 'KTM', specialty: 'Enduro & Voyage', origin: 'Autriche' },
   { name: 'HUSQVARNA', specialty: 'Heritage & Performance Off-Road', origin: 'Suède / Autriche' },
   { name: 'GASGAS', specialty: 'Action & Pure MX / Enduro', origin: 'Espagne / Autriche' },
   { name: 'SHERCO', specialty: 'Hard Enduro & Compétition', origin: 'France' },

@@ -15,7 +15,7 @@ export function LocationSection({ onOpenBooking }: LocationSectionProps) {
           {/* Left Column: Clean Contact Details */}
           <div className="lg:col-span-6 flex flex-col justify-between">
             <div>
-              <p className="text-sm font-medium text-[#FF5A00] mb-3">
+              <p className="text-sm font-medium text-[#C2410C] mb-3">
                 Localisation & Accès
               </p>
               <h2
@@ -64,7 +64,7 @@ export function LocationSection({ onOpenBooking }: LocationSectionProps) {
             <div className="pt-8 flex flex-wrap items-center gap-3">
               <button
                 onClick={onOpenBooking}
-                className="inline-flex items-center gap-2 px-5 py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-white text-sm font-medium rounded-lg transition-colors cursor-pointer whitespace-nowrap shrink-0"
+                className="inline-flex items-center gap-2 px-5 py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-[#141413] text-sm font-medium rounded-lg transition-colors cursor-pointer whitespace-nowrap shrink-0"
               >
                 <span>Prendre rendez-vous</span>
                 <ArrowUpRight className="w-4 h-4" />
@@ -76,7 +76,7 @@ export function LocationSection({ onOpenBooking }: LocationSectionProps) {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-4 py-3 bg-[#F2F1ED] hover:bg-[#E6E4DE] text-[#141413] text-sm font-medium rounded-lg transition-colors whitespace-nowrap shrink-0"
               >
-                <Navigation className="w-3.5 h-3.5 text-[#FF5A00]" />
+                <Navigation className="w-3.5 h-3.5 text-[#C2410C]" />
                 <span>Google Maps</span>
               </a>
 

@@ -85,7 +85,7 @@ export function CookieBanner() {
       </p>
       <div className="flex flex-wrap gap-2">
         <button onClick={() => save(false, false)} className="px-4 py-2 rounded-lg border border-[#E6E4DE] hover:border-[#141413] cursor-pointer">Refuser</button>
-        <button onClick={() => save(true, true)} className="px-4 py-2 rounded-lg bg-[#141413] hover:bg-[#FF5A00] text-white cursor-pointer">Accepter</button>
+        <button onClick={() => save(true, true)} className="px-4 py-2 rounded-lg bg-[#141413] hover:bg-[#C2410C] text-white cursor-pointer">Accepter</button>
       </div>
     </div>
   );

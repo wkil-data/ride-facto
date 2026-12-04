@@ -7,6 +7,8 @@ const checks = [
   { path: '/blog', expect: 'Ride Factory' },
   { path: '/sitemap.xml', expect: '<urlset' },
   { path: '/robots.txt', expect: 'Sitemap' },
+  { path: '/controle-avant-achat-moto', expect: 'Ride Factory' },
+  { path: '/mentions-legales', expect: 'BE0803.247.694' },
 ];
 let failed = 0;
 for (const c of checks) {
@@ -20,6 +22,23 @@ for (const c of checks) {
   } catch (e) {
     failed++;
     console.log(`KO  ---  ${c.path} ${e.message}`);
+  }
+}
+// Anciennes URL fusionnées : redirection 301 vers la page de référence.
+for (const [from, to] of [
+  ['/motos', '/controle-avant-achat-moto'],
+  ['/remise-en-route-moto', '/services/remise-en-route'],
+  ['/preparation-voyage', '/services/preparation-voyage-competition'],
+]) {
+  try {
+    const res = await fetch(BASE + from, { redirect: 'manual' });
+    const loc = (res.headers.get('location') || '').replace(BASE, '');
+    const ok = res.status === 301 && loc === to;
+    if (!ok) failed++;
+    console.log(`${ok ? 'OK ' : 'KO '} ${res.status} ${from} -> ${loc || '(aucune)'}`);
+  } catch (e) {
+    failed++;
+    console.log(`KO  ---  ${from} ${e.message}`);
   }
 }
 // Le point d'entrée des formulaires doit refuser un GET (405) : preuve que PHP l'exécute.

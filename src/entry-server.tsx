@@ -2,7 +2,7 @@ import { prerender } from 'react-dom/static';
 import App from './App';
 import { ALL_ARTICLES, findArticle, parseFrDate } from './data/articles';
 import { SITE } from './config/site';
-import { parsePath, allPaths } from './lib/routes';
+import { parsePath, allPaths, REDIRECTS } from './lib/routes';
 import { seoFor } from './lib/seo';
 
 export const ROUTES = allPaths(ALL_ARTICLES.map((a) => a.slug));
@@ -32,4 +32,4 @@ export function articleFor(path: string) {
   return { ...art, isoDate: d ? d.toISOString().slice(0, 10) : undefined };
 }
 
-export { SITE };
+export { SITE, REDIRECTS };

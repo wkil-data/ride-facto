@@ -85,7 +85,7 @@
     "titre": "Carburant ancien, prudence au démarrage.",
     "sousTitre": "Après un long arrêt, l'essence a pu vieillir dans le réservoir.",
     "legende": "Une essence restée longtemps dans le réservoir ou la cuve peut gêner le démarrage et encrasser l'alimentation. Contrôle-la avant d'insister au démarreur.",
-    "lien": "https://ride-factory.be/remise-en-route-moto"
+    "lien": "https://ride-factory.be/services/remise-en-route"
   },
   {
     "id": "T12",
@@ -149,7 +149,7 @@
     "titre": "Voyage : contrôle bien avant.",
     "sousTitre": "Une pièce à commander demande parfois du délai.",
     "legende": "Ne fais pas contrôler ta moto la veille du départ. Un peu d'avance laisse le temps de remplacer un pneu, un kit chaîne ou des plaquettes si besoin.",
-    "lien": "https://ride-factory.be/preparation-voyage"
+    "lien": "https://ride-factory.be/services/preparation-voyage-competition"
   },
   {
     "id": "T20",

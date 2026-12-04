@@ -24,7 +24,7 @@ export interface ServicePage {
 }
 
 export interface LandingPage {
-  slug: 'hivernage' | 'preparation-printemps' | 'preparation-voyage' | 'remise-en-route-moto' | 'controle-avant-achat-moto';
+  slug: 'hivernage' | 'preparation-printemps' | 'controle-avant-achat-moto';
   metaTitle: string;
   metaDescription: string;
   kicker: string;
@@ -32,6 +32,8 @@ export interface LandingPage {
   intro: string;
   bullets: string[]; // 4-6 bénéfices concrets, sans promesse chiffrée
   sections: { title: string; text: string }[]; // 2-4
+  /** Points contrôlés, regroupés par famille (affichés en cartes). */
+  checks?: { title: string; items: string[] }[];
   faq: FaqItem[]; // 3-5
   cta: string; // texte du bouton
   bookingLabel: string;

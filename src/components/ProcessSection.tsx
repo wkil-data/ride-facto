@@ -16,7 +16,7 @@ export function ProcessSection({ onOpenBooking }: { onOpenBooking: () => void })
               La mécanique n’est pas une approximation.
             </h2>
           </div>
-          <button onClick={onOpenBooking} className="self-start md:self-auto px-6 py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-white text-sm font-medium rounded-lg transition-colors cursor-pointer">
+          <button onClick={onOpenBooking} className="self-start md:self-auto px-6 py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-[#141413] text-sm font-medium rounded-lg transition-colors cursor-pointer">
             Prendre rendez-vous
           </button>
         </div>

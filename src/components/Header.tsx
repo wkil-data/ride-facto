@@ -1,7 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 import { Logo } from './Logo';
-import { viewPath } from '../lib/routes';
 
 interface HeaderProps {
   currentView: string;
@@ -21,12 +20,13 @@ export function Header({ currentView, onNavigate, onOpenBooking }: HeaderProps) 
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  // Un libellé = une URL, identiques dans l'en-tête et le pied de page.
   const navLinks = [
-    { label: 'Services', view: 'services', sectionId: undefined },
-    { label: 'Contrôle occasion', view: 'motos', sectionId: undefined },
-    { label: 'Conseils', view: 'blog', sectionId: undefined },
-    { label: 'FAQ', view: 'faq', sectionId: undefined },
-    { label: 'Contact', view: 'contact', sectionId: undefined },
+    { label: 'Services', href: '/services', active: ['services', 'service'] },
+    { label: 'Contrôle avant achat', href: '/controle-avant-achat-moto', active: ['landing:controle-avant-achat-moto'] },
+    { label: 'Conseils', href: '/blog', active: ['blog'] },
+    { label: 'FAQ', href: '/faq', active: ['faq'] },
+    { label: 'Contact', href: '/contact', active: ['contact'] },
   ];
 
   const handleLinkClick = (view: string, sectionId?: string) => {
@@ -59,15 +59,12 @@ export function Header({ currentView, onNavigate, onOpenBooking }: HeaderProps) 
         {/* Zone 2: Clean Single-Line Nav Links */}
         <nav className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => {
-            const isActive = currentView === link.view || (link.view === 'services' && currentView === 'service');
+            const isActive = link.active.includes(currentView);
             return (
               <a
                 key={link.label}
-                href={viewPath(link.view)}
-                onClick={(e) => {
-                  e.preventDefault();
-                  handleLinkClick(link.view, link.sectionId);
-                }}
+                href={link.href}
+                aria-current={isActive ? 'page' : undefined}
                 className={`text-sm font-medium transition-colors duration-150 relative py-1 cursor-pointer whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5A00] rounded ${
                   isActive
                     ? 'text-[#141413] font-semibold'
@@ -87,7 +84,7 @@ export function Header({ currentView, onNavigate, onOpenBooking }: HeaderProps) 
         <div className="hidden md:flex items-center shrink-0">
           <button
             onClick={onOpenBooking}
-            className="px-4 py-2 bg-[#141413] hover:bg-[#FF5A00] text-[#FAFAF8] text-sm font-medium rounded-lg transition-colors duration-150 cursor-pointer whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5A00] focus-visible:ring-offset-2"
+            className="px-4 py-2 bg-[#141413] hover:bg-[#C2410C] text-[#FAFAF8] text-sm font-medium rounded-lg transition-colors duration-150 cursor-pointer whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5A00] focus-visible:ring-offset-2"
           >
             Prendre rendez-vous
           </button>
@@ -112,23 +109,21 @@ export function Header({ currentView, onNavigate, onOpenBooking }: HeaderProps) 
             <button
               onClick={() => handleLinkClick('home')}
               className={`text-left py-2.5 text-base font-medium border-b border-[#E6E4DE]/60 cursor-pointer ${
-                currentView === 'home' ? 'text-[#FF5A00]' : 'text-[#141413]'
+                currentView === 'home' ? 'text-[#C2410C]' : 'text-[#141413]'
               }`}
             >
               Accueil
             </button>
             {navLinks.map((link) => {
-              const isActive = currentView === link.view || (link.view === 'services' && currentView === 'service');
+              const isActive = link.active.includes(currentView);
               return (
                 <a
                   key={link.label}
-                  href={viewPath(link.view)}
-                  onClick={(e) => {
-                    e.preventDefault();
-                    handleLinkClick(link.view, link.sectionId);
-                  }}
+                  href={link.href}
+                  aria-current={isActive ? 'page' : undefined}
+                  onClick={() => setMobileMenuOpen(false)}
                   className={`text-left py-2.5 text-base font-medium border-b border-[#E6E4DE]/60 cursor-pointer ${
-                    isActive ? 'text-[#FF5A00]' : 'text-[#141413]'
+                    isActive ? 'text-[#C2410C]' : 'text-[#141413]'
                   }`}
                 >
                   {link.label}
@@ -143,7 +138,7 @@ export function Header({ currentView, onNavigate, onOpenBooking }: HeaderProps) 
                 setMobileMenuOpen(false);
                 onOpenBooking();
               }}
-              className="w-full py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
+              className="w-full py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-[#141413] text-sm font-medium rounded-lg transition-colors cursor-pointer"
             >
               Prendre rendez-vous
             </button>

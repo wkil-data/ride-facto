@@ -238,7 +238,7 @@ Un 2T bien entretenu est fiable. Les priorités : un filtre à air irréprochabl
     title: 'Préparer sa moto trail pour un voyage : la méthode complète',
     metaTitle: 'Préparer sa moto trail pour un voyage : check-list complète',
     metaDescription: 'Révision, pneus, protections, bagagerie, outils et papiers : comment préparer une moto trail pour un voyage sur route et pistes, étape par étape.',
-    category: 'Trail & Adventure',
+    category: 'Trail & Voyage',
     readTime: '6 min de lecture',
     publishedDate: '18 Décembre 2026',
     author: 'Atelier Ride Factory',

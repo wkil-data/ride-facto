@@ -23,6 +23,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     leadTime: 'Sur rendez-vous, délai confirmé au devis',
     recommendedFor: ['Enduro 2T & 4T', 'Trail & Maxi-Trail', 'Motocross', 'Routière'],
     image: engineImg,
+    imageAlt: 'Mécanicien ganté serrant à la clé dynamométrique un moteur de moto posé sur l’établi',
   },
   {
     id: 'reparation',
@@ -41,6 +42,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     leadTime: 'Sur devis après diagnostic',
     recommendedFor: ['Toutes cylindrées', 'Motos accidentées', 'Remise en état après saison'],
     image: heroWorkshopImg,
+    imageAlt: 'Moto enduro orange sur béquille au milieu d’un atelier, établis et outillage en arrière-plan',
   },
   {
     id: 'preparation',
@@ -57,6 +59,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     leadTime: 'Sur rendez-vous, délai confirmé au devis',
     recommendedFor: ['Enduro Extrême', 'Rallye Raid', 'Bivouac Trail', 'Motocross FMB'],
     image: dirtActionImg,
+    imageAlt: 'Pilote d’enduro sur une moto orange dans un chemin boueux en forêt',
   },
   {
     id: 'pneumatiques',
@@ -75,5 +78,6 @@ export const SERVICES_DATA: ServiceItem[] = [
     leadTime: 'Sur rendez-vous, délai confirmé au devis',
     recommendedFor: ['Michelin Bib Mousse', 'Hard Enduro Gummy', 'Adventure Tubeless'],
     image: tiresMousseImg,
+    imageAlt: 'Roue tout-terrain sur un démonte-pneu à côté d’une bib mousse orange, piles de pneus à crampons',
   },
 ];

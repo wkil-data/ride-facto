@@ -128,7 +128,7 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
         {/* Clean Sticky Header */}
         <div className="shrink-0 border-b border-[#E6E4DE] px-6 py-4 flex items-center justify-between">
           <div>
-            <p className="text-xs font-medium text-[#FF5A00]">Ride Factory · Mons</p>
+            <p className="text-xs font-medium text-[#C2410C]">Ride Factory · Mons</p>
             <h2 className="font-heading font-bold text-lg text-[#141413]">
               Prendre rendez-vous
             </h2>
@@ -148,7 +148,7 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
         <div className="flex-1 overflow-y-auto p-6 sm:p-8 overscroll-contain">
           {submitted ? (
             <div className="py-6 text-center space-y-5">
-              <CheckCircle2 className="w-10 h-10 text-[#FF5A00] mx-auto" />
+              <CheckCircle2 className="w-10 h-10 text-[#C2410C] mx-auto" />
 
               <div>
                 <h3 className="font-heading font-bold text-2xl text-[#141413]">
@@ -166,7 +166,7 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                 </div>
                 <div className="flex justify-between">
                   <span className="text-[#6E6D6A]">Intervention</span>
-                  <span className="font-medium text-[#FF5A00]">{formData.typeIntervention}</span>
+                  <span className="font-medium text-[#C2410C]">{formData.typeIntervention}</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-[#6E6D6A]">Date souhaitée</span>
@@ -177,7 +177,7 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
               <button
                 type="button"
                 onClick={onClose}
-                className="px-6 py-2.5 bg-[#141413] hover:bg-[#FF5A00] text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
+                className="px-6 py-2.5 bg-[#141413] hover:bg-[#C2410C] text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
               >
                 Fermer
               </button>
@@ -195,7 +195,7 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                   href={fallbackUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#141413] hover:bg-[#FF5A00] text-white text-sm font-medium rounded-lg transition-colors"
+                  className="flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#141413] hover:bg-[#C2410C] text-white text-sm font-medium rounded-lg transition-colors"
                 >
                   <MessageCircle className="w-4 h-4" />
                   Envoyer ma demande par WhatsApp
@@ -404,7 +404,7 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                   <div>
                     <span className="block text-xs text-[#6E6D6A] mb-1">Photos (optionnel, 5 max)</span>
                     <label className="flex items-center gap-2 px-3.5 py-2.5 bg-[#FAFAF8] border border-dashed border-[#D4D1C9] hover:border-[#FF5A00] rounded-lg cursor-pointer text-xs text-[#6E6D6A] transition-colors">
-                      <Upload className="w-4 h-4 text-[#FF5A00]" />
+                      <Upload className="w-4 h-4 text-[#C2410C]" />
                       <span>{formData.photos.length > 0 ? `${formData.photos.length} photo(s)` : 'Ajouter des photos'}</span>
                       <input
                         type="file"
@@ -449,7 +449,7 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
               type="submit"
               form="booking-modal-form"
               disabled={sending}
-              className="px-6 py-2.5 bg-[#FF5A00] hover:bg-[#E04E00] disabled:opacity-60 text-white text-sm font-medium rounded-lg transition-colors cursor-pointer"
+              className="px-6 py-2.5 bg-[#FF5A00] hover:bg-[#E04E00] disabled:opacity-60 text-[#141413] text-sm font-medium rounded-lg transition-colors cursor-pointer"
             >
               {sending ? 'Envoi…' : 'Envoyer la demande'}
             </button>

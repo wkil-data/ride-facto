@@ -75,7 +75,7 @@ export function Logo({
 
       <div className="flex flex-col leading-none">
         <span className={`font-heading font-extrabold tracking-tight ${primaryText} ${current.text} whitespace-nowrap`}>
-          Ride <span className="text-[#FF5A00]">Factory</span>
+          Ride <span className={tone === "dark" ? "text-[#C2410C]" : "text-[#FF5A00]"}>Factory</span>
         </span>
         {showSubtitle && (
           <span className={`font-sans font-medium ${subtitleText} mt-1 ${current.sub}`}>

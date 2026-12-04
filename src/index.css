@@ -1,9 +1,13 @@
 @import "tailwindcss";
+/* Polices auto-hébergées (aucun appel à Google Fonts : performance et RGPD). */
+@import "@fontsource-variable/dm-sans/index.css";
+@import "@fontsource-variable/plus-jakarta-sans/index.css";
+@import "@fontsource-variable/jetbrains-mono/index.css";
 
 @theme {
-  --font-heading: "Plus Jakarta Sans", sans-serif;
-  --font-sans: "DM Sans", sans-serif;
-  --font-mono: "JetBrains Mono", monospace;
+  --font-heading: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans Variable", "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, monospace;
 
   --color-rf-canvas: #fafaf8;
   --color-rf-surface: #ffffff;

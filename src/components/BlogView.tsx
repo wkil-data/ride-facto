@@ -18,7 +18,7 @@ export function BlogView({ onOpenBooking, onNavigateHome, initialArticleSlug, on
   const [selectedCategory, setSelectedCategory] = useState<string>('TOUS');
   const [copiedLink, setCopiedLink] = useState(false);
 
-  const categories = ['TOUS', 'Enduro', 'Pneumatiques', 'Trail & Adventure', 'Motocross', 'Mécanique & Atelier'];
+  const categories = ['TOUS', 'Enduro', 'Pneumatiques', 'Trail & Voyage', 'Motocross', 'Mécanique & Atelier'];
 
   const filteredArticles = useMemo(() => {
     return BLOG_ARTICLES.filter((art) => {
@@ -84,7 +84,7 @@ export function BlogView({ onOpenBooking, onNavigateHome, initialArticleSlug, on
           <article className="max-w-3xl mx-auto">
             <header className="mb-10 pb-8 border-b border-[#E6E4DE]">
               <div className="flex flex-wrap items-center gap-2 text-xs text-[#6E6D6A] mb-4">
-                <span className="font-medium text-[#FF5A00]">{currentArticle.category}</span>
+                <span className="font-medium text-[#C2410C]">{currentArticle.category}</span>
                 <span>·</span>
                 <span>{currentArticle.publishedDate}</span>
                 <span>·</span>
@@ -127,7 +127,7 @@ export function BlogView({ onOpenBooking, onNavigateHome, initialArticleSlug, on
               </div>
               <button
                 onClick={() => onOpenBooking(currentArticle.category)}
-                className="px-5 py-2.5 bg-[#FF5A00] hover:bg-[#E04E00] text-white text-sm font-medium rounded-lg transition-colors cursor-pointer shrink-0"
+                className="px-5 py-2.5 bg-[#FF5A00] hover:bg-[#E04E00] text-[#141413] text-sm font-medium rounded-lg transition-colors cursor-pointer shrink-0"
               >
                 Prendre rendez-vous
               </button>
@@ -151,7 +151,7 @@ export function BlogView({ onOpenBooking, onNavigateHome, initialArticleSlug, on
                       className="bg-white border border-[#E6E4DE] hover:border-[#C9C6BE] rounded-2xl p-6 text-left transition-colors flex flex-col justify-between group cursor-pointer"
                     >
                       <div>
-                        <span className="text-xs text-[#FF5A00] font-medium block mb-2">
+                        <span className="text-xs text-[#C2410C] font-medium block mb-2">
                           {other.category} · {other.readTime}
                         </span>
                         <h4 className="font-heading font-bold text-base text-[#141413] group-hover:text-[#FF5A00] transition-colors leading-snug">
@@ -170,7 +170,7 @@ export function BlogView({ onOpenBooking, onNavigateHome, initialArticleSlug, on
         ) : (
           <div>
             <div className="max-w-2xl mb-12">
-              <p className="text-sm font-medium text-[#FF5A00] mb-3">
+              <p className="text-sm font-medium text-[#C2410C] mb-3">
                 Guides techniques
               </p>
               <h1
@@ -235,7 +235,7 @@ export function BlogView({ onOpenBooking, onNavigateHome, initialArticleSlug, on
                 filteredArticles.map((art) => (
                   <article key={art.id} className="py-8 first:pt-2 group">
                     <div className="flex flex-wrap items-center gap-2 text-xs text-[#6E6D6A] mb-2">
-                      <span className="font-medium text-[#FF5A00]">{art.category}</span>
+                      <span className="font-medium text-[#C2410C]">{art.category}</span>
                       <span>·</span>
                       <span>{art.publishedDate}</span>
                       <span>·</span>

@@ -66,11 +66,11 @@ Les reels R01 à R10 sont planifiés en phase 1 sous réserve de tournage. En ph
 | Contenu | Lien |
 |---|---|
 | P40, C11 | ride-factory.be/preparation-printemps |
-| P45, T11 | ride-factory.be/remise-en-route-moto |
+| P45, T11 | ride-factory.be/services/remise-en-route |
 | T20 | ride-factory.be/services/remise-en-route |
 | P48, T01, T03, T15 | ride-factory.be/services/entretien |
 | P54, T08, T09, C14 | ride-factory.be/services/pneus-bib-mousse |
-| P58, P73, T19, C13 | ride-factory.be/preparation-voyage |
+| P58, P73, T19, C13 | ride-factory.be/services/preparation-voyage-competition |
 | P62 | ride-factory.be/services/refection-moteur |
 | P69 | ride-factory.be/services/preparation-voyage-competition |
 | P71, T18 | ride-factory.be/controle-avant-achat-moto |

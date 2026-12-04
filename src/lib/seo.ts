@@ -1,6 +1,7 @@
 import { findArticle } from '../data/articles';
 import { SERVICE_PAGES } from '../data/servicePages';
 import { LANDING_PAGES } from '../data/landingPages';
+import { LEGAL_PAGES } from '../data/legalPages';
 import { FAQ_GROUPS } from '../data/faq';
 import { ZONE_FAQ } from '../data/zone';
 import { FaqItem } from '../data/contentTypes';
@@ -27,11 +28,6 @@ const PAGES: Record<string, Omit<PageSeo, 'path'>> = {
     title: 'Entretien, réparation et pneus moto à Mons | Ride Factory',
     description:
       'Entretien toutes marques, diagnostic, réfection moteur 2T et 4T, pneus et bib mousse, préparation voyage et compétition, remise en route à Mons, Hainaut.',
-  },
-  motos: {
-    title: 'Contrôle d’une moto d’occasion avant achat à Mons | Ride Factory',
-    description:
-      'Vous achetez une moto d’occasion ? Faites-la contrôler par l’atelier Ride Factory à Mons avant de signer : moteur, partie cycle, transmission, freinage.',
   },
   contact: {
     title: 'Rendez-vous et contact — garage moto Mons | Ride Factory',
@@ -123,6 +119,12 @@ export function seoFor(route: Route): PageSeo {
       };
     }
   }
+  if (route.view === 'legal' && slug) {
+    const p = LEGAL_PAGES.find((x) => x.slug === slug);
+    if (p) {
+      return { title: p.metaTitle, description: p.metaDescription, path, breadcrumb: [{ name: p.title, path }] };
+    }
+  }
   const base = PAGES[route.view] ?? PAGES.notfound;
   const seo: PageSeo = { ...base, path };
   if (route.view === 'faq') seo.jsonLd = [faqLd(FAQ_GROUPS.flatMap((g) => g.items))];
@@ -148,5 +150,6 @@ export function applySeo(seo: PageSeo) {
   set('meta[name="twitter:title"]', 'content', seo.title);
   set('meta[name="twitter:description"]', 'content', seo.description);
   set('link[rel="canonical"]', 'href', url);
+  document.querySelectorAll('link[rel="alternate"][hreflang]').forEach((el) => el.setAttribute('href', url));
   set('meta[name="robots"]', 'content', seo.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large');
 }

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { SERVICES_DATA } from '../data/services';
+import { ResponsiveImage } from './ResponsiveImage';
 
 interface ServicesDetailViewProps {
   onSelectServiceForBooking: (serviceName: string) => void;
@@ -28,7 +29,7 @@ export function ServicesDetailView({ onSelectServiceForBooking, onNavigateHome }
         )}
 
         <div className="max-w-2xl mb-12">
-          <p className="text-sm font-medium text-[#FF5A00] mb-3">
+          <p className="text-sm font-medium text-[#C2410C] mb-3">
             Services & Protocoles
           </p>
           <h1
@@ -56,7 +57,7 @@ export function ServicesDetailView({ onSelectServiceForBooking, onNavigateHome }
                     : 'text-[#6E6D6A] hover:text-[#141413]'
                 }`}
               >
-                <span className="font-mono text-xs text-[#FF5A00] mr-2">{srv.number}</span>
+                <span className="font-mono text-xs text-[#C2410C] mr-2">{srv.number}</span>
                 <span className="capitalize">{srv.title.toLowerCase()}</span>
               </button>
             );
@@ -68,7 +69,7 @@ export function ServicesDetailView({ onSelectServiceForBooking, onNavigateHome }
           <div className="lg:col-span-7 flex flex-col justify-between">
             <div>
               <div className="text-xs font-mono text-[#6E6D6A] mb-3">
-                <span className="text-[#FF5A00] font-semibold">{currentService.number}</span>
+                <span className="text-[#C2410C] font-semibold">{currentService.number}</span>
                 <span className="mx-2">·</span>
                 <span>Délai estimé : {currentService.leadTime}</span>
               </div>
@@ -92,7 +93,7 @@ export function ServicesDetailView({ onSelectServiceForBooking, onNavigateHome }
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-[#6E6D6A]">
                   {currentService.items.map((item, idx) => (
                     <li key={idx} className="flex items-start gap-2.5">
-                      <span className="text-[#FF5A00] select-none">—</span>
+                      <span className="text-[#C2410C] select-none">—</span>
                       <span className="text-[#141413]/90">{item}</span>
                     </li>
                   ))}
@@ -106,7 +107,7 @@ export function ServicesDetailView({ onSelectServiceForBooking, onNavigateHome }
               </div>
               <button
                 onClick={() => onSelectServiceForBooking(currentService.title)}
-                className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-white text-sm font-medium rounded-lg transition-colors cursor-pointer whitespace-nowrap shrink-0"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-[#141413] text-sm font-medium rounded-lg transition-colors cursor-pointer whitespace-nowrap shrink-0"
               >
                 <span>Réserver cette prestation</span>
                 <ArrowRight className="w-4 h-4" />
@@ -115,15 +116,13 @@ export function ServicesDetailView({ onSelectServiceForBooking, onNavigateHome }
           </div>
 
           <div className="lg:col-span-5 relative min-h-[280px] lg:h-full rounded-xl overflow-hidden bg-[#141413]">
-            <img
-                loading="lazy"
-                decoding="async"
+            <ResponsiveImage
               src={currentService.image}
-              alt={currentService.title}
-              referrerPolicy="no-referrer"
-              onError={(e) => {
-                (e.target as HTMLImageElement).src = '/images/engine_preparation_detail.jpg';
-              }}
+              alt={currentService.imageAlt}
+              width={1600}
+              height={893}
+              sizes="(max-width: 1024px) 100vw, 460px"
+              priority
               className="w-full h-full object-cover object-center"
             />
           </div>

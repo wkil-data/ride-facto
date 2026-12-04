@@ -637,6 +637,10 @@ Les pièces spécifiques ne sont pas toujours disponibles immédiatement. Prévo
 Nous vous aidons à constituer un kit d'outils et de pièces adapté à votre moto : de quoi réparer une crevaison, retendre une chaîne, resserrer ce qui se desserre. Avant chaque sortie, quelques contrôles simples restent indispensables : voir [les vérifications avant une sortie enduro](/blog/controles-avant-sortie-enduro).`,
     faq: [
       {
+        q: 'Préparez-vous les maxi-trails ?',
+        a: "Oui, trails et maxi-trails font partie de nos motos de prédilection. Indiquez le modèle lors de la prise de rendez-vous.",
+      },
+      {
         q: 'Combien de temps à l\'avance faut-il prévoir la préparation ?',
         a: "Le plus tôt possible, surtout si des pièces spécifiques sont à commander. Le délai dépend de la préparation et de la charge de l'atelier : à confirmer lors de la prise de rendez-vous.",
       },

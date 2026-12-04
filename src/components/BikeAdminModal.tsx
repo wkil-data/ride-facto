@@ -155,7 +155,7 @@ export function BikeAdminModal({
       >
         <div className="flex items-start justify-between pb-5 border-b border-[#E6E4DE] mb-6">
           <div>
-            <p className="text-xs font-medium text-[#FF5A00] mb-1">
+            <p className="text-xs font-medium text-[#C2410C] mb-1">
               Administration · Parc motos
             </p>
             <h2 className="font-heading font-bold text-2xl text-[#141413]">
@@ -256,7 +256,7 @@ export function BikeAdminModal({
               </div>
 
               <div>
-                <label className="block text-xs font-medium text-[#FF5A00] mb-1.5">Statut de vente</label>
+                <label className="block text-xs font-medium text-[#C2410C] mb-1.5">Statut de vente</label>
                 <select
                   value={formData.status || 'disponible'}
                   onChange={(e) => setFormData({ ...formData, status: e.target.value as any })}
@@ -356,7 +356,7 @@ export function BikeAdminModal({
                 </div>
 
                 <div className="border border-dashed border-[#D4D1C9] hover:border-[#FF5A00] rounded-xl p-4 text-center bg-[#FAFAF8] transition-colors">
-                  <Upload className="w-5 h-5 text-[#FF5A00] mx-auto mb-2" />
+                  <Upload className="w-5 h-5 text-[#C2410C] mx-auto mb-2" />
                   <label className="cursor-pointer inline-block bg-white border border-[#E6E4DE] hover:border-[#141413] text-[#141413] text-xs font-medium px-4 py-2 rounded-lg transition-colors">
                     <span>Charger depuis votre appareil</span>
                     <input
@@ -482,7 +482,7 @@ export function BikeAdminModal({
             </button>
             <button
               type="submit"
-              className="px-6 py-2.5 bg-[#FF5A00] hover:bg-[#E04E00] text-white text-sm font-medium rounded-lg inline-flex items-center justify-center gap-2 transition-colors cursor-pointer"
+              className="px-6 py-2.5 bg-[#FF5A00] hover:bg-[#E04E00] text-[#141413] text-sm font-medium rounded-lg inline-flex items-center justify-center gap-2 transition-colors cursor-pointer"
             >
               <CheckCircle2 className="w-4 h-4" />
               <span>{bikeToEdit ? 'Enregistrer' : 'Publier la fiche'}</span>
