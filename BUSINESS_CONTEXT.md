@@ -11,7 +11,7 @@ Dernière mise à jour : 2026-12-03.
 - **Téléphone / WhatsApp** : 0470/55.66.96 (+32 470 55 66 96)
 - **Email** : info@ride-factory.be (boîte Hostinger, MX actifs)
 - **Horaires affichés sur le site** : lundi–samedi 09h00–18h00 — **À VALIDER**
-- **Logo officiel** : `public/assets/aistudio/logo_ride_6b371de4.png` (blanc texturé + 3 barres obliques orange sur noir). Une version vectorielle simplifiée existe dans `public/logo.svg` (à remplacer par le vrai vectoriel si disponible).
+- **Logo officiel** : `public/assets/aistudio/logo_ride_6b371de4.png` (blanc texturé + 3 barres obliques orange sur noir). Vectorisé le 2026-12-04 : `public/logo.svg` (fonds sombres), `public/logo-sombre.svg` (fonds clairs), `public/favicon.svg` ; utilisé par `src/components/Logo.tsx`. À remplacer par le fichier vectoriel d'origine du graphiste s'il existe.
 
 ## Positionnement
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-04 — Logo officiel (feat/logo-officiel)
+
+- Le vrai logo (trois barres orange + « RIDE FACTORY ») remplace le monogramme provisoire dans l'en-tête et le pied de page.
+  Vectorisé à partir du fichier fourni : `public/logo.svg`, `public/logo-sombre.svg`, `src/components/logoPaths.ts`.
+- Favicons et icône Apple refaits à partir des trois barres ; `logo.png` (données structurées) = logo officiel en 512 px.
+
 ## 2026-12-04 — Phase 1 : audit et corrections (fix/audit-seo)
 
 Rapport complet : `docs/audit-2026-12-04.md`.

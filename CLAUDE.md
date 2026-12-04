@@ -108,3 +108,5 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
   Les CGV complètes attendent la validation du gérant (`content/a-valider/conditions-generales.md`).
 - 2026-12-04 : `/tarifs` n'est créée qu'avec de vrais prix (phase 2) ; d'ici là, le lien « Services & Tarifs » devient « Services ».
 - 2026-12-04 : pas de bandeau cookies tant qu'aucun outil de mesure n'est actif (aucun cookie non essentiel déposé).
+- 2026-12-04 : logo officiel vectorisé (`public/logo.svg` fonds sombres, `public/logo-sombre.svg` fonds clairs, favicon = les trois barres).
+  Version nette sans texture pour le site ; la texture reste pour les grands formats (réseaux, impression).
