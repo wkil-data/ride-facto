@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-04 — Délivrabilité des e-mails du formulaire (fix/emails-delivrabilite)
+
+- `lead.php` envoie par SMTP authentifié Hostinger (SPF + DKIM) dès que les identifiants existent hors du dépôt ; repli sur `mail()` sinon. Voir `docs/emails-formulaire.md`.
+
 ## 2026-12-04 — Retrait du contrôle avant achat, animation du titre (fix/retrait-controle-avant-achat)
 
 - Service « contrôle avant achat » retiré : page, menu, pied de page et bouton de l'accueil. `/controle-avant-achat-moto` et `/motos` -> 301 vers `/services`.
