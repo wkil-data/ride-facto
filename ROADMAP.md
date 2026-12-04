@@ -6,7 +6,7 @@ Mise à jour : 2026-12-03
 |---|---|
 | TERMINÉ | Phase 1 en ligne (formulaires réels, URL, pré-rendu, sécurité). Phase 2 : 6 pages services, 5 landings saisonnières, zone, FAQ, glossaire, 22 articles (dont 12 programmés jusqu'au 25/02/2027), barre d'action mobile, bannière cookies prête, images WebP, CI + surveillance quotidienne, 65 nouveaux contenus sociaux, 9 vidéos + 3 pubs 6 s avec son, kits offres et partenaires |
 | EN ATTENTE | Vérifier la réception du message de test RF-261202-E0D50 dans info@ride-factory.be |
-| BLOQUÉ (accès) | Search Console, Google Business Profile, Meta Business Suite / Pixel, comptes Instagram et Facebook, panel Hostinger |
+| BLOQUÉ (accès) | Google Business Profile, Meta Business Suite / Pixel, comptes Instagram et Facebook, panel Hostinger |
 | DÉCISION REQUISE | Budget Meta Ads mensuel maximum ; validation des horaires et des réseaux sociaux ; offre « contrôle avant achat » |
 
 ## Phase 1 — Aujourd'hui (fait)
@@ -23,7 +23,8 @@ Mise à jour : 2026-12-03
 ## Phase 2 — Semaine 1 (7–13 décembre)
 
 - [x] Mise en ligne (test formulaire accepté par le serveur, réception à vérifier)
-- [ ] Search Console + sitemap ; fiche Google Business Profile (P0)
+- [x] Search Console + sitemap (2026-12-04)
+- [ ] Fiche Google Business Profile (P0)
 - [ ] Séance photo / vidéo atelier selon la shot list
 - [x] Pages services dédiées + page zone d'intervention
 - [~] Bannière cookies prête ; GA4 + Pixel en attente des identifiants

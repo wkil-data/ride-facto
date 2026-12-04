@@ -41,7 +41,8 @@ Accroches validées : « Tu roules. On s'occupe du reste. » · « Toutes motos.
 | Hébergement Hostinger | Pas d'accès panel. **Confirmé le 2026-12-03 : chaque push sur `main` est reconstruit et mis en ligne automatiquement.** PHP actif (`/api/lead.php`) |
 | Fleety (`wkil-data/fleety`) | Logiciel de gestion garage moto développé en interne (Next.js + Supabase). **C'est la base naturelle de « Factory OS »** — ne pas dupliquer |
 | Odoo | Aucune instance identifiée. Le site contenait seulement un aperçu de payload « Odoo » fictif |
-| Google Search Console / Analytics / Business Profile | Aucun accès, aucun tag GA présent sur le site |
+| Google Search Console | Propriété https://ride-factory.be validée par le gérant le 2026-12-04 (balise HTML dans `index.html`), sitemap envoyé. Accès : compte Google du gérant |
+| Google Analytics / Business Profile | Aucun accès, aucun tag GA présent sur le site |
 | Meta Business Suite / Ads Manager / Pixel | Aucun accès, aucun Pixel installé |
 | Comptes Instagram / Facebook | Non vérifiés — les liens du site (`ridefactory.mons`, etc.) n'ont pas pu être confirmés |
 | Avis Google | Aucune donnée accessible |

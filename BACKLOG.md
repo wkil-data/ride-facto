@@ -7,7 +7,7 @@ Priorités : P0 = cette semaine, bloque le chiffre d'affaires · P1 = ce mois ·
 - [x] Merger la PR et déployer sur Hostinger ; tester `/services`, `/blog/<slug>`, `/contact`, `/sitemap.xml` en production
 - [ ] Vérifier la réception du message de test RF-261202-E0D50 (envoyé le 2026-12-03, accepté par le serveur) dans info@ride-factory.be, spams compris dans info@ride-factory.be (vérifier aussi les spams). Si `mail()` est bloqué : passer en SMTP authentifié (secret hors Git)
 - [ ] Changer le mot de passe « admin » s'il était réutilisé ailleurs (il était public dans le dépôt)
-- [ ] [accès] Search Console (validation DNS Hostinger) + soumission du sitemap
+- [x] Search Console validée (propriété « Préfixe de l'URL », balise HTML) + sitemap envoyé — 2026-12-04
 - [ ] [accès] Google Business Profile : compléter selon `business/seo/GOOGLE_BUSINESS_PROFILE.md`
 - [ ] [accès] Confirmer horaires, URL Instagram / Facebook, accès E19/E42
 
