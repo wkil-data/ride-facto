@@ -1,0 +1,136 @@
+{
+  "lot": "2026-12-posts-illustres",
+  "sortie": "content/a-valider/2026-12-posts-illustres",
+  "visuels": [
+    {
+      "fichier": "01-ride-factory.jpg",
+      "composition": "SitePost",
+      "props": {
+        "numero": "01",
+        "rubrique": "Ride Factory",
+        "titre": "Toutes motos.|*ADN tout-terrain.*",
+        "sousTitre": "Enduro, cross, trail, rallye raid. Et la route aussi.",
+        "piece": "pignon",
+        "theme": "clair",
+        "etiquette": "Petite Rue des Prés 1 — Mons"
+      }
+    },
+    {
+      "fichier": "02-pression-pneus.jpg",
+      "composition": "SitePost",
+      "props": {
+        "numero": "02",
+        "rubrique": "Pneus",
+        "titre": "La pression|se règle *à froid.*",
+        "sousTitre": "Avant de rouler, pas après. La bonne valeur dépend de ta moto et du terrain.",
+        "piece": "manometre",
+        "theme": "sombre",
+        "etiquette": "Valeur constructeur"
+      }
+    },
+    {
+      "fichier": "03-bib-mousse.jpg",
+      "composition": "SitePost",
+      "props": {
+        "numero": "03",
+        "rubrique": "Bib mousse",
+        "titre": "Bib mousse :|*la crevaison en moins.*",
+        "sousTitre": "Montage et conseils à l’atelier, pour l’enduro et le cross.",
+        "piece": "pneu",
+        "theme": "clair",
+        "etiquette": "Montage à l’atelier"
+      }
+    },
+    {
+      "fichier": "04-chaine.jpg",
+      "composition": "SitePost",
+      "props": {
+        "numero": "04",
+        "rubrique": "Transmission",
+        "titre": "Une chaîne sèche|*use tout le reste.*",
+        "sousTitre": "Couronne, pignon, roulements : tout y passe. Nettoie, graisse, règle la tension.",
+        "piece": "chaine",
+        "theme": "sombre",
+        "etiquette": "Tension selon le manuel"
+      }
+    },
+    {
+      "fichier": "05-filtre-a-air.jpg",
+      "composition": "SitePost",
+      "props": {
+        "numero": "05",
+        "rubrique": "Entretien",
+        "titre": "Filtre encrassé,|*moteur qui souffre.*",
+        "sousTitre": "En tout-terrain, il se contrôle souvent : nettoyé, huilé, remonté étanche.",
+        "piece": "filtre",
+        "theme": "clair",
+        "etiquette": "Selon terrain et usage"
+      }
+    },
+    {
+      "fichier": "06-liquide-de-frein.jpg",
+      "composition": "SitePost",
+      "props": {
+        "numero": "06",
+        "rubrique": "Freinage",
+        "titre": "Le liquide de frein|*vieillit aussi.*",
+        "sousTitre": "Il absorbe l’humidité avec le temps, même si la moto roule peu.",
+        "piece": "disque",
+        "theme": "sombre",
+        "etiquette": "Purge selon le constructeur"
+      }
+    },
+    {
+      "fichier": "07-bougie.jpg",
+      "composition": "SitePost",
+      "props": {
+        "numero": "07",
+        "rubrique": "Diagnostic",
+        "titre": "Une bougie|*raconte ton moteur.*",
+        "sousTitre": "Sa couleur en dit long sur la carburation. Montre-la-nous, on t’explique.",
+        "piece": "bougie",
+        "theme": "clair",
+        "etiquette": "Lecture à l’atelier"
+      }
+    },
+    {
+      "fichier": "08-refection-moteur.jpg",
+      "composition": "SitePost",
+      "props": {
+        "numero": "08",
+        "rubrique": "Réfection moteur",
+        "titre": "Piston fatigué ?|*On ouvre, on mesure.*",
+        "sousTitre": "Cotes contrôlées, pièces remplacées selon l’usure réelle.",
+        "piece": "piston",
+        "theme": "sombre",
+        "etiquette": "Tolérances constructeur"
+      }
+    },
+    {
+      "fichier": "09-hivernage.jpg",
+      "composition": "SitePost",
+      "props": {
+        "numero": "09",
+        "rubrique": "Hivernage",
+        "titre": "Bien rangée l’hiver,|*prête au printemps.*",
+        "sousTitre": "Nettoyage, protection, batterie, carburant. Tu le fais, ou on s’en charge.",
+        "piece": "batterie",
+        "theme": "clair",
+        "etiquette": "Sur rendez-vous"
+      }
+    },
+    {
+      "fichier": "10-bruit-nouveau.jpg",
+      "composition": "SitePost",
+      "props": {
+        "numero": "10",
+        "rubrique": "Atelier",
+        "titre": "Un bruit nouveau ?|*Ne l’ignore pas.*",
+        "sousTitre": "Décris-le-nous, ou envoie une vidéo sur WhatsApp au 0470 55 66 96.",
+        "piece": "cle",
+        "theme": "sombre",
+        "etiquette": "Diagnostic sur rendez-vous"
+      }
+    }
+  ]
+}
