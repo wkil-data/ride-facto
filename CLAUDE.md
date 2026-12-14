@@ -126,3 +126,5 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
   Version nette sans texture pour le site ; la texture reste pour les grands formats (réseaux, impression).
 - 2026-12-04 : refonte esthétique « off-road » (le gérant : « base-toi sur off-road.be […] en gardant la structure et les formes/fonds actuels ») :
   police Apple/Inter, gris neutres, dégradé chaud sur les mots forts, halos + relief animés, apparition au défilement. Plus Jakarta Sans et DM Sans retirées.
+- 2026-12-14 : réseaux : série « Posts illustrés » dans la charte du site (Inter, dégradé orange, cartes, pièces au trait, aucune photo),
+  composition Remotion `SitePost` (`studio/src/SitePosts.tsx`). Premier lot de 10 : `content/a-valider/2026-12-posts-illustres/`.

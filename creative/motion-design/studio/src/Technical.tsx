@@ -12,7 +12,7 @@ import { Display, Reveal, Texture } from './parts';
 const mono = loadMono('normal', { weights: ['400', '600'], subsets: ['latin'] }).fontFamily;
 export const COORDS = '50.45°N 3.95°E';
 
-export type Piece = 'pignon' | 'chaine' | 'pneu' | 'batterie' | 'goutte' | 'bougie';
+export type Piece = 'pignon' | 'chaine' | 'pneu' | 'batterie' | 'goutte' | 'bougie' | 'manometre' | 'filtre' | 'disque' | 'piston' | 'cle';
 
 const TAU = Math.PI * 2;
 
@@ -24,7 +24,15 @@ const BBOX: Record<Piece, [number, number, number, number]> = {
   batterie: [170, 205, 830, 780],
   goutte: [250, 140, 750, 870],
   bougie: [380, 80, 620, 840],
+  manometre: [150, 170, 850, 960],
+  filtre: [230, 170, 770, 850],
+  disque: [55, 55, 945, 945],
+  piston: [270, 200, 730, 790],
+  cle: [90, 160, 910, 840],
 };
+
+/** Rotation propre à certaines pièces (la clé est dessinée à plat puis inclinée). */
+const BASE_ROT: Partial<Record<Piece, number>> = { cle: -35 };
 const pt = (r: number, a: number) => `${(500 + r * Math.cos(a)).toFixed(1)} ${(500 + r * Math.sin(a)).toFixed(1)}`;
 const circle = (r: number, cx = 500, cy = 500) => `M${cx - r} ${cy}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0`;
 
@@ -87,6 +95,58 @@ function paths(piece: Piece): string[] {
         'M500 240 C 500 240 330 470 330 620 A 170 170 0 0 0 670 620 C 670 470 500 240 500 240 Z',
         'M300 690 H700', 'M320 740 H680', 'M360 790 H640',
       ];
+    case 'manometre': {
+      const cx = 500, cy = 520, out: string[] = [circle(330, cx, cy), circle(296, cx, cy)];
+      for (let i = 0; i <= 20; i++) {
+        const a = ((135 + i * 13.5) * Math.PI) / 180, r1 = i % 5 === 0 ? 228 : 252;
+        out.push(`M${(cx + r1 * Math.cos(a)).toFixed(1)} ${(cy + r1 * Math.sin(a)).toFixed(1)} L${(cx + 280 * Math.cos(a)).toFixed(1)} ${(cy + 280 * Math.sin(a)).toFixed(1)}`);
+      }
+      const an = (300 * Math.PI) / 180;
+      out.push(`M${cx} ${cy} L${(cx + 215 * Math.cos(an)).toFixed(1)} ${(cy + 215 * Math.sin(an)).toFixed(1)}`, circle(30, cx, cy));
+      out.push('M465 850 V920 H535 V850', 'M480 920 V955 H520 V920');
+      return out;
+    }
+    case 'filtre': {
+      const e = (cy: number, rx: number, ry: number, half = false) =>
+        half ? `M${500 - rx} ${cy} A${rx} ${ry} 0 0 0 ${500 + rx} ${cy}` : `M${500 - rx} ${cy} A${rx} ${ry} 0 1 0 ${500 + rx} ${cy} A${rx} ${ry} 0 1 0 ${500 - rx} ${cy}`;
+      return [e(250, 260, 70), e(250, 120, 32), 'M240 250 V770', 'M760 250 V770', e(770, 260, 70, true), e(420, 260, 70, true), e(600, 260, 70, true)];
+    }
+    case 'disque': {
+      let d = '';
+      const n = 180;
+      for (let i = 0; i <= n; i++) {
+        const a = (i / n) * TAU, r = 420 + 22 * Math.sin(a * 12);
+        d += `${i === 0 ? 'M' : 'L'}${pt(r, a)} `;
+      }
+      const holes = Array.from({ length: 24 }, (_, i) => {
+        const a = (i / 24) * TAU;
+        return circle(14, 500 + 335 * Math.cos(a), 500 + 335 * Math.sin(a));
+      });
+      const bolts = Array.from({ length: 5 }, (_, i) => {
+        const a = (i / 5) * TAU - Math.PI / 2;
+        return circle(18, 500 + 180 * Math.cos(a), 500 + 180 * Math.sin(a));
+      });
+      return [d + 'Z', circle(250), ...holes, circle(110), ...bolts];
+    }
+    case 'piston':
+      return [
+        'M280 270 Q500 200 720 270 V700 Q720 780 640 780 H360 Q280 780 280 700 Z',
+        'M280 310 H720', 'M280 345 H720', 'M280 380 H720',
+        circle(72, 500, 560), circle(42, 500, 560),
+        'M300 700 Q300 640 360 640 M700 700 Q700 640 640 640',
+      ];
+    case 'cle': {
+      const hex = Array.from({ length: 6 }, (_, i) => {
+        const a = (i / 6) * TAU;
+        return `${i === 0 ? 'M' : 'L'}${(830 + 50 * Math.cos(a)).toFixed(1)} ${(500 + 50 * Math.sin(a)).toFixed(1)}`;
+      }).join(' ') + ' Z';
+      return [
+        'M79.6 455 L150 455 L150 545 L79.6 545 A110 110 0 1 0 79.6 455 Z',
+        'M286 470 H740', 'M286 530 H740',
+        'M740 470 A95 95 0 1 1 740 530',
+        hex,
+      ];
+    }
     case 'bougie':
       return [
         'M470 80 H530 V200 H470 Z', 'M430 200 H570 V420 H430 Z', 'M440 250 H560', 'M440 300 H560', 'M440 350 H560',
@@ -97,13 +157,21 @@ function paths(piece: Piece): string[] {
 }
 
 /** Dessin d'une pièce, tracé progressivement (progress 0 → 1), rotation optionnelle en degrés. */
-export const PieceDrawing: React.FC<{ piece: Piece; size: number; progress?: number; rotate?: number; stroke?: number; color?: string; style?: React.CSSProperties }> = ({
-  piece, size, progress = 1, rotate = 0, stroke = 5, color = C.orange, style,
-}) => {
+export const PieceDrawing: React.FC<{
+  piece: Piece; size: number; progress?: number; rotate?: number; stroke?: number; color?: string; gradient?: string[]; style?: React.CSSProperties;
+}> = ({ piece, size, progress = 1, rotate = 0, stroke = 5, color = C.orange, gradient, style }) => {
   const list = paths(piece);
+  const gid = `g-${piece}-${(gradient ?? []).join('').replace(/#/g, '')}`;
   return (
     <svg width={size} height={size} viewBox="0 0 1000 1000" style={{ overflow: 'visible', ...style }}>
-      <g transform={`rotate(${rotate} 500 500)`} fill="none" stroke={color} strokeWidth={stroke} strokeLinejoin="round" strokeLinecap="round">
+      {gradient ? (
+        <defs>
+          <linearGradient id={gid} x1="0" y1="0" x2="1000" y2="1000" gradientUnits="userSpaceOnUse">
+            {gradient.map((c, i) => <stop key={i} offset={i / (gradient.length - 1)} stopColor={c} />)}
+          </linearGradient>
+        </defs>
+      ) : null}
+      <g transform={`rotate(${rotate + (BASE_ROT[piece] ?? 0)} 500 500)`} fill="none" stroke={gradient ? `url(#${gid})` : color} strokeWidth={stroke} strokeLinejoin="round" strokeLinecap="round">
         {list.map((d, i) => {
           const local = Math.min(1, Math.max(0, progress * (1 + list.length * 0.08) - i * 0.08));
           return <path key={i} d={d} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - local} />;
@@ -112,6 +180,9 @@ export const PieceDrawing: React.FC<{ piece: Piece; size: number; progress?: num
     </svg>
   );
 };
+
+/** Zone dessinée d'une pièce (coordonnées 0-1000), pour la cadrer. */
+export const pieceBox = (p: Piece) => BBOX[p];
 
 /** Quadrillage de plan, très discret. */
 export const Grid: React.FC<{ step: number }> = ({ step }) => (
