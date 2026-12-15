@@ -9,10 +9,9 @@
         "numero": "01",
         "rubrique": "Ride Factory",
         "titre": "Toutes motos.|*ADN tout-terrain.*",
-        "sousTitre": "Enduro, cross, trail, rallye raid. Et la route aussi.",
+        "sousTitre": "Enduro, cross, trail, rallye raid. Et la route.",
         "piece": "pignon",
-        "theme": "clair",
-        "etiquette": "Petite Rue des Prés 1 — Mons"
+        "theme": "clair"
       }
     },
     {
@@ -22,10 +21,9 @@
         "numero": "02",
         "rubrique": "Pneus",
         "titre": "La pression|se règle *à froid.*",
-        "sousTitre": "Avant de rouler, pas après. La bonne valeur dépend de ta moto et du terrain.",
+        "sousTitre": "Avant de rouler, pas après.",
         "piece": "manometre",
-        "theme": "sombre",
-        "etiquette": "Valeur constructeur"
+        "theme": "clair"
       }
     },
     {
@@ -35,10 +33,9 @@
         "numero": "03",
         "rubrique": "Bib mousse",
         "titre": "Bib mousse :|*la crevaison en moins.*",
-        "sousTitre": "Montage et conseils à l’atelier, pour l’enduro et le cross.",
+        "sousTitre": "Montage et conseils à l’atelier.",
         "piece": "pneu",
-        "theme": "clair",
-        "etiquette": "Montage à l’atelier"
+        "theme": "clair"
       }
     },
     {
@@ -48,10 +45,9 @@
         "numero": "04",
         "rubrique": "Transmission",
         "titre": "Une chaîne sèche|*use tout le reste.*",
-        "sousTitre": "Couronne, pignon, roulements : tout y passe. Nettoie, graisse, règle la tension.",
+        "sousTitre": "Nettoie, graisse, règle la tension.",
         "piece": "chaine",
-        "theme": "sombre",
-        "etiquette": "Tension selon le manuel"
+        "theme": "clair"
       }
     },
     {
@@ -61,10 +57,9 @@
         "numero": "05",
         "rubrique": "Entretien",
         "titre": "Filtre encrassé,|*moteur qui souffre.*",
-        "sousTitre": "En tout-terrain, il se contrôle souvent : nettoyé, huilé, remonté étanche.",
+        "sousTitre": "Nettoyé, huilé, remonté étanche.",
         "piece": "filtre",
-        "theme": "clair",
-        "etiquette": "Selon terrain et usage"
+        "theme": "clair"
       }
     },
     {
@@ -74,10 +69,9 @@
         "numero": "06",
         "rubrique": "Freinage",
         "titre": "Le liquide de frein|*vieillit aussi.*",
-        "sousTitre": "Il absorbe l’humidité avec le temps, même si la moto roule peu.",
+        "sousTitre": "Il prend l’humidité, même si tu roules peu.",
         "piece": "disque",
-        "theme": "sombre",
-        "etiquette": "Purge selon le constructeur"
+        "theme": "clair"
       }
     },
     {
@@ -87,10 +81,9 @@
         "numero": "07",
         "rubrique": "Diagnostic",
         "titre": "Une bougie|*raconte ton moteur.*",
-        "sousTitre": "Sa couleur en dit long sur la carburation. Montre-la-nous, on t’explique.",
+        "sousTitre": "Montre-la-nous, on t’explique.",
         "piece": "bougie",
-        "theme": "clair",
-        "etiquette": "Lecture à l’atelier"
+        "theme": "clair"
       }
     },
     {
@@ -100,10 +93,9 @@
         "numero": "08",
         "rubrique": "Réfection moteur",
         "titre": "Piston fatigué ?|*On ouvre, on mesure.*",
-        "sousTitre": "Cotes contrôlées, pièces remplacées selon l’usure réelle.",
+        "sousTitre": "Cotes contrôlées, usure réelle.",
         "piece": "piston",
-        "theme": "sombre",
-        "etiquette": "Tolérances constructeur"
+        "theme": "clair"
       }
     },
     {
@@ -113,10 +105,9 @@
         "numero": "09",
         "rubrique": "Hivernage",
         "titre": "Bien rangée l’hiver,|*prête au printemps.*",
-        "sousTitre": "Nettoyage, protection, batterie, carburant. Tu le fais, ou on s’en charge.",
+        "sousTitre": "Tu le fais, ou on s’en charge.",
         "piece": "batterie",
-        "theme": "clair",
-        "etiquette": "Sur rendez-vous"
+        "theme": "clair"
       }
     },
     {
@@ -126,10 +117,9 @@
         "numero": "10",
         "rubrique": "Atelier",
         "titre": "Un bruit nouveau ?|*Ne l’ignore pas.*",
-        "sousTitre": "Décris-le-nous, ou envoie une vidéo sur WhatsApp au 0470 55 66 96.",
+        "sousTitre": "Envoie une vidéo sur WhatsApp : 0470 55 66 96.",
         "piece": "cle",
-        "theme": "sombre",
-        "etiquette": "Diagnostic sur rendez-vous"
+        "theme": "clair"
       }
     }
   ]
