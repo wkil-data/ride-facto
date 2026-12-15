@@ -1,0 +1,140 @@
+{
+  "id": "12-anatomie-piston",
+  "numero": "02",
+  "titre": "Anatomie d’un piston",
+  "fps": 30,
+  "duree": 1047,
+  "lignes": [
+    {
+      "texte": "Un piston, ce n’est pas qu’un simple bloc de métal.",
+      "etat": {
+        "etiquettes": [
+          {
+            "cible": "piston",
+            "texte": "Piston"
+          }
+        ]
+      },
+      "debut": 0,
+      "fin": 118,
+      "voixDebut": 14,
+      "voixFin": 113
+    },
+    {
+      "texte": "En haut, la tête. Elle encaisse la chaleur et la pression de chaque explosion.",
+      "etat": {
+        "culasse": 1,
+        "cylindre": 1,
+        "bas": 0,
+        "bielle": 0,
+        "zoom": 1.6,
+        "cy": 720,
+        "etiquettes": [
+          {
+            "cible": "tete",
+            "texte": "Tête"
+          }
+        ],
+        "focus": [
+          "tete"
+        ]
+      },
+      "sons": [
+        {
+          "type": "whoosh",
+          "a": 0
+        }
+      ],
+      "debut": 118,
+      "fin": 284,
+      "voixDebut": 123,
+      "voixFin": 279
+    },
+    {
+      "texte": "Juste en dessous, les gorges, où se logent les segments.",
+      "etat": {
+        "etiquettes": [
+          {
+            "cible": "gorges",
+            "texte": "Gorges"
+          }
+        ],
+        "focus": [
+          "segments"
+        ]
+      },
+      "debut": 284,
+      "fin": 405,
+      "voixDebut": 289,
+      "voixFin": 400
+    },
+    {
+      "texte": "Au milieu, l’axe, qui le relie à la bielle. Il est tenu par deux clips.",
+      "etat": {
+        "bielle": 0.5,
+        "etiquettes": [
+          {
+            "cible": "axe",
+            "texte": "Axe"
+          },
+          {
+            "cible": "clips",
+            "texte": "Clips"
+          }
+        ],
+        "focus": [
+          "axe",
+          "clips"
+        ]
+      },
+      "debut": 405,
+      "fin": 579,
+      "voixDebut": 410,
+      "voixFin": 574
+    },
+    {
+      "texte": "Et en bas, la jupe, qui le guide dans le cylindre.",
+      "etat": {
+        "bielle": 0,
+        "etiquettes": [
+          {
+            "cible": "jupe",
+            "texte": "Jupe"
+          }
+        ],
+        "focus": [
+          "jupe"
+        ]
+      },
+      "debut": 579,
+      "fin": 690,
+      "voixDebut": 584,
+      "voixFin": 684
+    },
+    {
+      "texte": "Chaque partie s’use à sa façon. C’est pour ça qu’à l’atelier, on mesure tout avant de décider.",
+      "etat": {
+        "etiquettes": [],
+        "focus": [],
+        "micrometre": 1
+      },
+      "sons": [
+        {
+          "type": "clic",
+          "a": 0.55
+        }
+      ],
+      "debut": 690,
+      "fin": 868,
+      "voixDebut": 695,
+      "voixFin": 860
+    }
+  ],
+  "outro": {
+    "debut": 868,
+    "voixDebut": 878,
+    "voixFin": 996,
+    "titre": "Moteur fatigué ?|*On s’en occupe.*",
+    "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
+  }
+}

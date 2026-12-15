@@ -1,0 +1,128 @@
+{
+  "id": "17-changer-piston-mesurer",
+  "numero": "07",
+  "titre": "Changer un piston : mesurer",
+  "fps": 30,
+  "duree": 981,
+  "depart": {
+    "culasse": 1,
+    "piston": 0,
+    "bielle": 0,
+    "bas": 0,
+    "zoom": 1.2,
+    "cy": 820
+  },
+  "lignes": [
+    {
+      "texte": "Avant de remonter quoi que ce soit, on mesure.",
+      "etat": {},
+      "debut": 0,
+      "fin": 116,
+      "voixDebut": 14,
+      "voixFin": 111
+    },
+    {
+      "texte": "L’alésage du cylindre, à plusieurs hauteurs, pour voir s’il est ovalisé.",
+      "etat": {
+        "alesage": 1,
+        "alesageH": 1
+      },
+      "lent": [
+        "alesageH"
+      ],
+      "sons": [
+        {
+          "type": "tic",
+          "a": 0.2
+        },
+        {
+          "type": "tic",
+          "a": 0.55
+        },
+        {
+          "type": "tic",
+          "a": 0.9
+        }
+      ],
+      "debut": 116,
+      "fin": 265,
+      "voixDebut": 121,
+      "voixFin": 260
+    },
+    {
+      "texte": "Le diamètre du piston, pour connaître le jeu entre les deux.",
+      "etat": {
+        "alesage": 0,
+        "murs": 0,
+        "piston": 1,
+        "micrometre": 1
+      },
+      "sons": [
+        {
+          "type": "clic",
+          "a": 0.5
+        }
+      ],
+      "debut": 265,
+      "fin": 401,
+      "voixDebut": 270,
+      "voixFin": 396
+    },
+    {
+      "texte": "Et le jeu à la coupe des segments, placés dans le cylindre.",
+      "etat": {
+        "piston": 0,
+        "micrometre": 0,
+        "jauge": 1
+      },
+      "sons": [
+        {
+          "type": "glisse",
+          "a": 0.4
+        }
+      ],
+      "debut": 401,
+      "fin": 528,
+      "voixDebut": 406,
+      "voixFin": 523
+    },
+    {
+      "texte": "Chaque valeur est comparée aux tolérances du constructeur.",
+      "etat": {
+        "jauge": 0,
+        "murs": 1,
+        "piston": 1,
+        "puces": [
+          "Alésage",
+          "Ovalisation",
+          "Jeu du piston",
+          "Jeu à la coupe"
+        ]
+      },
+      "debut": 528,
+      "fin": 641,
+      "voixDebut": 533,
+      "voixFin": 636
+    },
+    {
+      "texte": "C’est ce qui décide : un piston neuf suffit, ou le cylindre doit être refait.",
+      "etat": {
+        "puces": [
+          "Piston neuf",
+          "Cylindre à refaire"
+        ]
+      },
+      "debut": 641,
+      "fin": 805,
+      "voixDebut": 646,
+      "voixFin": 797
+    }
+  ],
+  "outro": {
+    "debut": 805,
+    "voixDebut": 815,
+    "voixFin": 930,
+    "titre": "Moteur fatigué ?|*On s’en occupe.*",
+    "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
+  }
+}

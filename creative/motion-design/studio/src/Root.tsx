@@ -5,6 +5,7 @@ import { TypoStill, BeforeAfter } from './Stills';
 import { TechReel, TechStill } from './Technical';
 import { SitePost } from './SitePosts';
 import { Moteur4T, MOTEUR4T_DUREE } from './Moteur4T';
+import { ReelPiston, TIMELINE_EXEMPLE } from './SeriePiston';
 
 const tech = { numero: '01', rubrique: 'Entretien', titre: 'Chaque détail compte.', sousTitre: 'Garage moto multimarque à Mons.', piece: 'pignon' as const };
 const reel = {
@@ -36,6 +37,16 @@ export const Root: React.FC = () => (
     />
     <Composition id="Precision" component={Precision} durationInFrames={300} fps={30} width={1080} height={1920} defaultProps={{ tagline: "La mécanique n'est pas une approximation." }} />
     <Composition id="TechReel" component={TechReel} durationInFrames={reel.scenes.length * reel.sceneFrames + 105} fps={30} width={1080} height={1920} defaultProps={reel} />
+    <Composition
+      id="ReelPiston"
+      component={ReelPiston}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={TIMELINE_EXEMPLE.duree + 1}
+      defaultProps={{ tl: TIMELINE_EXEMPLE }}
+      calculateMetadata={({ props }) => ({ durationInFrames: props.tl.duree + 1 })}
+    />
     <Composition id="Moteur4T" component={Moteur4T} width={1080} height={1920} fps={30} durationInFrames={MOTEUR4T_DUREE} />
     <Still id="SitePost" component={SitePost} width={1080} height={1350} defaultProps={{ numero: '01', rubrique: 'Ride Factory', titre: 'Toutes motos. *ADN tout-terrain.*', sousTitre: 'Garage moto multimarque à Mons.', piece: 'pignon' as const, theme: 'clair' as const }} />
     <Still id="TechCarre" component={TechStill} width={1080} height={1080} defaultProps={tech} />

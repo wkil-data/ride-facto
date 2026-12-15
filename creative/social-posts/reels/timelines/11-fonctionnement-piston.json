@@ -1,0 +1,96 @@
+{
+  "id": "11-fonctionnement-piston",
+  "numero": "01",
+  "titre": "Le fonctionnement du piston",
+  "fps": 30,
+  "duree": 896,
+  "lignes": [
+    {
+      "texte": "Le piston, c’est la pièce qui transforme l’explosion en mouvement.",
+      "etat": {
+        "regime": 3,
+        "gaz": 1
+      },
+      "debut": 0,
+      "fin": 145,
+      "voixDebut": 14,
+      "voixFin": 141
+    },
+    {
+      "texte": "Il coulisse dans le cylindre : il monte, il descend, sans jamais s’arrêter.",
+      "etat": {
+        "etiquettes": [
+          {
+            "cible": "piston",
+            "texte": "Piston"
+          },
+          {
+            "cible": "cylindre",
+            "texte": "Cylindre"
+          }
+        ]
+      },
+      "debut": 145,
+      "fin": 294,
+      "voixDebut": 150,
+      "voixFin": 288
+    },
+    {
+      "texte": "Quand le mélange explose au-dessus de lui, il est poussé vers le bas.",
+      "etat": {
+        "etiquettes": [],
+        "flecheCombustion": 1,
+        "regime": 2.2
+      },
+      "debut": 294,
+      "fin": 427,
+      "voixDebut": 299,
+      "voixFin": 422
+    },
+    {
+      "texte": "La bielle transmet cette poussée au vilebrequin, qui se met à tourner.",
+      "etat": {
+        "flecheCombustion": 0,
+        "rotation": 1,
+        "etiquettes": [
+          {
+            "cible": "bielle",
+            "texte": "Bielle"
+          },
+          {
+            "cible": "vilebrequin",
+            "texte": "Vilebrequin"
+          }
+        ]
+      },
+      "debut": 427,
+      "fin": 557,
+      "voixDebut": 432,
+      "voixFin": 552
+    },
+    {
+      "texte": "Et c’est cette rotation qui finit, par la boîte et la chaîne, à la roue arrière.",
+      "etat": {
+        "etiquettes": [],
+        "regime": 7
+      },
+      "sons": [
+        {
+          "type": "whoosh",
+          "a": 0
+        }
+      ],
+      "debut": 557,
+      "fin": 718,
+      "voixDebut": 562,
+      "voixFin": 710
+    }
+  ],
+  "outro": {
+    "debut": 718,
+    "voixDebut": 728,
+    "voixFin": 845,
+    "titre": "Moteur fatigué ?|*On s’en occupe.*",
+    "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
+  }
+}

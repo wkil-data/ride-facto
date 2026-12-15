@@ -1,0 +1,168 @@
+{
+  "id": "18-changer-piston-remontage",
+  "numero": "08",
+  "titre": "Changer un piston : le remontage",
+  "fps": 30,
+  "duree": 1043,
+  "depart": {
+    "culasse": 1,
+    "cylindre": 1,
+    "segments": 1,
+    "axe": 1,
+    "clips": 1,
+    "pistonDy": -110,
+    "zoom": 1.15,
+    "cy": 880
+  },
+  "lignes": [
+    {
+      "texte": "Le remontage demande de la méthode.",
+      "etat": {},
+      "debut": 0,
+      "fin": 97,
+      "voixDebut": 14,
+      "voixFin": 92
+    },
+    {
+      "texte": "Les segments vont dans leurs gorges, avec les coupes décalées.",
+      "etat": {
+        "segments": 0,
+        "coupes": 1
+      },
+      "lent": [
+        "segments"
+      ],
+      "sons": [
+        {
+          "type": "clic",
+          "a": 0.3
+        },
+        {
+          "type": "clic",
+          "a": 0.5
+        },
+        {
+          "type": "clic",
+          "a": 0.7
+        }
+      ],
+      "debut": 97,
+      "fin": 214,
+      "voixDebut": 102,
+      "voixFin": 209
+    },
+    {
+      "texte": "Le piston se monte dans le bon sens : le plus souvent, une flèche sur la tête indique l’échappement.",
+      "etat": {
+        "coupes": 0,
+        "pistonDy": 0,
+        "fleche": 1
+      },
+      "debut": 214,
+      "fin": 416,
+      "voixDebut": 219,
+      "voixFin": 410
+    },
+    {
+      "texte": "On remet l’axe, puis les deux clips, bien en place.",
+      "etat": {
+        "fleche": 0,
+        "axe": 0,
+        "clips": 0
+      },
+      "lent": [
+        "clips"
+      ],
+      "sons": [
+        {
+          "type": "glisse",
+          "a": 0.05
+        },
+        {
+          "type": "clic",
+          "a": 0.6
+        },
+        {
+          "type": "clic",
+          "a": 0.8
+        }
+      ],
+      "debut": 416,
+      "fin": 542,
+      "voixDebut": 421,
+      "voixFin": 537
+    },
+    {
+      "texte": "On huile, puis on redescend le cylindre.",
+      "etat": {
+        "huile": 1,
+        "cylindre": 0
+      },
+      "lent": [
+        "cylindre"
+      ],
+      "sons": [
+        {
+          "type": "glisse",
+          "a": 0.4
+        }
+      ],
+      "debut": 542,
+      "fin": 640,
+      "voixDebut": 547,
+      "voixFin": 635
+    },
+    {
+      "texte": "La culasse se serre au couple, dans l’ordre prescrit.",
+      "etat": {
+        "huile": 0,
+        "culasse": 0,
+        "zoom": 0.88,
+        "cy": 728,
+        "couple": 1
+      },
+      "lent": [
+        "couple"
+      ],
+      "sons": [
+        {
+          "type": "tic",
+          "a": 0.35
+        },
+        {
+          "type": "tic",
+          "a": 0.5
+        },
+        {
+          "type": "tic",
+          "a": 0.65
+        },
+        {
+          "type": "tic",
+          "a": 0.8
+        }
+      ],
+      "debut": 640,
+      "fin": 762,
+      "voixDebut": 645,
+      "voixFin": 757
+    },
+    {
+      "texte": "Un détail oublié, et tout est à refaire.",
+      "etat": {
+        "couple": 0
+      },
+      "debut": 762,
+      "fin": 869,
+      "voixDebut": 767,
+      "voixFin": 861
+    }
+  ],
+  "outro": {
+    "debut": 869,
+    "voixDebut": 879,
+    "voixFin": 992,
+    "titre": "Moteur fatigué ?|*On s’en occupe.*",
+    "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
+  }
+}
