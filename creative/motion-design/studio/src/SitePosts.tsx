@@ -11,8 +11,8 @@ import { loadFont as loadInter } from '@remotion/google-fonts/Inter';
 import { loadFont as loadMono } from '@remotion/google-fonts/JetBrainsMono';
 import { PieceDrawing, pieceBox, type Piece } from './Technical';
 
-const inter = loadInter('normal', { weights: ['500', '600', '700', '800'], subsets: ['latin', 'latin-ext'] }).fontFamily;
-const mono = loadMono('normal', { weights: ['500', '600'], subsets: ['latin'] }).fontFamily;
+export const inter = loadInter('normal', { weights: ['500', '600', '700', '800'], subsets: ['latin', 'latin-ext'] }).fontFamily;
+export const mono = loadMono('normal', { weights: ['500', '600'], subsets: ['latin'] }).fontFamily;
 
 const T = {
   clair: {
@@ -37,7 +37,7 @@ const Halo: React.FC<{ couleur: string; x: string; y: string; taille: number; op
 );
 
 /** Titre : segments *entre astérisques* en dégradé. */
-const Titre: React.FC<{ texte: string; taille: number; couleur: string; degrade: readonly string[] }> = ({ texte, taille, couleur, degrade }) => {
+export const Titre: React.FC<{ texte: string; taille: number; couleur: string; degrade: readonly string[] }> = ({ texte, taille, couleur, degrade }) => {
   // « | » force un retour à la ligne.
   const parts = texte.split(/(\*[^*]+\*|\|)/g).filter(Boolean);
   return (
