@@ -1,7 +1,7 @@
 ---
 lot: 2026-S50
 periode: lundi 2026-12-07 au dimanche 2026-12-13
-reseaux: Instagram @ridefactory.mons + Facebook /ridefactorymons
+reseaux: Instagram @ride_factory.be + Facebook « Ride Factory » (facebook.com/1362881350245787)
 statut: brouillon
 valide: false
 ---

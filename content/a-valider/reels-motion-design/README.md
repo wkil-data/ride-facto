@@ -1,6 +1,6 @@
 ---
 serie: réels motion design (pièces et fonctionnement)
-reseau: Instagram @ridefactory.mons (et Facebook /ridefactorymons)
+reseau: Instagram @ride_factory.be (et Facebook « Ride Factory » (facebook.com/1362881350245787))
 format: vertical 1080 × 1920, 30 i/s
 statut: brouillon
 valide: false
