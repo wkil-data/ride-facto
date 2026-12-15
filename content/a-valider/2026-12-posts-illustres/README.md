@@ -1,6 +1,6 @@
 ---
 lot: 2026-12-posts-illustres
-reseau: Instagram @ridefactory.mons (et Facebook /ridefactorymons)
+reseau: Instagram @ride_factory.be (et Facebook « Ride Factory » (facebook.com/1362881350245787))
 format: 10 posts 4:5 (1080 × 1350)
 statut: brouillon
 valide: false

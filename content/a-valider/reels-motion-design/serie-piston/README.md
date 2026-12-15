@@ -1,6 +1,6 @@
 ---
 serie: piston (10 réels motion design avec voix off)
-reseau: Instagram @ridefactory.mons (et Facebook /ridefactorymons)
+reseau: Instagram @ride_factory.be (et Facebook « Ride Factory » (facebook.com/1362881350245787))
 format: vertical 1080 × 1920, 30 i/s, 22 à 27 s, son AAC (voix + bruitages), volume normalisé à −14 LUFS
 statut: brouillon
 valide: false
@@ -31,6 +31,10 @@ Ordre de publication conseillé : du 01 au 10, deux par semaine (par exemple mar
 ---
 
 ### 01 — Le fonctionnement du piston (`11-fonctionnement-piston.mp4`)
+**Publié le 2026-12-15** (accord du gérant) : https://www.instagram.com/reel/Dg-1a0QTcJd/ et https://www.facebook.com/reel/1156356550567061
+Légende publiée : « Des milliers d'explosions par minute. Et c'est lui qui encaisse. / Le piston, la pièce qui transforme
+chaque explosion en mouvement. Épisode 1 sur 10. / Suis-nous pour comprendre ta moto, une pièce à la fois. / Ride Factory, Mons. »
+Ancienne proposition :
 Le piston, c'est lui qui transforme chaque explosion en mouvement. Il monte, il descend, la bielle pousse, le vilebrequin tourne, et la roue arrière suit.
 Série piston, épisode 1 sur 10. Une question sur ton moteur ? 0470 55 66 96 ou ride-factory.be
 

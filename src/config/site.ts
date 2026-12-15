@@ -21,11 +21,11 @@ export const SITE = {
   /**
    * Réseaux sociaux. Seuls les profils non démentis sont listés :
    * YouTube (@ridefactorymons) renvoyait une 404 le 2026-12-03, LinkedIn et X n'ont pas pu être confirmés.
-   * À VALIDER : confirmer les URL Instagram et Facebook exactes.
+   * Instagram et Facebook confirmés le 2026-12-15 par l'API Meta (compte relié à la page du garage).
    */
   socials: [
-    { label: 'Instagram', url: 'https://www.instagram.com/ridefactory.mons' },
-    { label: 'Facebook', url: 'https://www.facebook.com/ridefactorymons' },
+    { label: 'Instagram', url: 'https://www.instagram.com/ride_factory.be' },
+    { label: 'Facebook', url: 'https://www.facebook.com/1362881350245787' },
   ],
   /** Point d'entrée PHP qui transmet les demandes par email (public/api/lead.php). */
   leadEndpoint: '/api/lead.php',

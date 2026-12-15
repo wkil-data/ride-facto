@@ -17,7 +17,7 @@ Mise à jour : 2026-12-04.
 | Horaires | Lundi au samedi, 9 h – 18 h. Fermé le dimanche |
 | Services | Entretien (vidange, filtres, bougies, révision), réparation et diagnostic électronique, réfection moteur, préparation enduro/cross/trail/rallye raid et voyage, pneumatiques (montage, bib mousse, tubeless), remise en route, hivernage, reprise de saison, prise en charge de moto immobilisée |
 | Marques | KTM, Husqvarna, GasGas, Sherco, Beta, Honda, Yamaha, Kawasaki, Suzuki et autres |
-| Réseaux | Instagram @ridefactory.mons, Facebook /ridefactorymons, Google Business Profile (URL à compléter) |
+| Réseaux | Instagram @ride_factory.be, Facebook « Ride Factory » (facebook.com/1362881350245787), Google Business Profile (URL à compléter) |
 | Zone | Mons + 35 km : Borinage, Centre, La Louvière, Charleroi ouest, Tournai, Nord de la France (Maubeuge, Valenciennes) |
 
 Tout chiffre, prix, avis, partenaire ou témoignage absent d'ici ou du dépôt : placeholder **[À COMPLÉTER]** et question au gérant.
@@ -137,3 +137,6 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
 - 2026-12-15 : réels en 3D (le gérant : « plus réel, 3D vidéo […] plus de détails dans l'explosion ») : `studio/src/Moteur3D.tsx`
   (Three.js, moteur en écorché construit dans le code, combustion en volume), voix lue d'une seule traite par réel,
   fin « Si tu veux en savoir plus sur la mécanique, suis-nous ! » avec le logo en petit en bas au milieu.
+- 2026-12-15 : comptes officiels confirmés par l'API Meta : Instagram @ride_factory.be, page Facebook id 1362881350245787
+  (liens du site corrigés). Publication par l'API (`scripts/publier-meta.mjs`, jeton d'utilisateur système dans `.env`).
+  Légendes de réels : courtes et accrocheuses, ton pro, tutoiement, sans emoji ni hashtag. Réel 01 publié le 2026-12-15 avec l'accord du gérant.

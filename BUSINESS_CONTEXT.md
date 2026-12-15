@@ -43,8 +43,8 @@ Accroches validées : « Tu roules. On s'occupe du reste. » · « Toutes motos.
 | Odoo | Aucune instance identifiée. Le site contenait seulement un aperçu de payload « Odoo » fictif |
 | Google Search Console | Propriété https://ride-factory.be validée par le gérant le 2026-12-04 (balise HTML dans `index.html`), sitemap envoyé. Accès : compte Google du gérant |
 | Google Analytics / Business Profile | Aucun accès, aucun tag GA présent sur le site |
-| Meta Business Suite / Ads Manager / Pixel | Aucun accès, aucun Pixel installé |
-| Comptes Instagram / Facebook | Non vérifiés — les liens du site (`ridefactory.mons`, etc.) n'ont pas pu être confirmés |
+| Meta Business Suite / Ads Manager / Pixel | Accès API de publication depuis le 2026-12-15 (utilisateur système `publication-auto`, jeton dans `.env`, `scripts/publier-meta.mjs`). Aucun Pixel installé |
+| Comptes Instagram / Facebook | Confirmés le 2026-12-15 par l'API Meta : Instagram @ride_factory.be, page Facebook « Ride Factory » (id 1362881350245787) |
 | Avis Google | Aucune donnée accessible |
 
 ## Données à ne jamais inventer
