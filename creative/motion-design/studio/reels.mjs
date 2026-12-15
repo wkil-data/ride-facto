@@ -8,7 +8,7 @@
  * Entrée : creative/social-posts/reels/serie-piston.json
  * Sorties : creative/social-posts/reels/timelines/<id>.json (calage image/voix)
  *           content/a-valider/reels-motion-design/serie-piston/<id>.mp4
- * Voix : Piper (libre, local), voir ../voix/dire.py. Bruitages synthétisés ici (aucun fichier son externe).
+ * Voix : ElevenLabs (../voix/elevenlabs.mjs, clé dans .env) ou Piper (libre, local, ../voix/dire.py), selon serie.voix.moteur. Bruitages synthétisés ici (aucun fichier son externe).
  */
 import path from 'node:path';
 import fs from 'node:fs';
@@ -38,9 +38,14 @@ const run = (cmd, argv, opts = {}) => {
 };
 
 // ---------- Voix ----------
-function voixLignes(id, textes) {
+async function voixLignes(id, textes) {
   const dir = path.join(dossierVoix, 'sortie', id);
   fs.mkdirSync(dir, { recursive: true });
+  if (serie.voix.moteur === 'elevenlabs') {
+    const { direLignes } = await import('../voix/elevenlabs.mjs');
+    const lignes = textes.map((texte, i) => ({ fichier: path.join(dir, `${String(i).padStart(2, '0')}.wav`), texte }));
+    return direLignes(lignes, { voix: serie.voix.voix, modele: serie.voix.modele, reglages: serie.voix.reglages });
+  }
   const req = {
     modele: path.join(dossierVoix, 'modeles', `${serie.voix.modele}.onnx`),
     vitesse: serie.voix.vitesse,
@@ -149,7 +154,7 @@ function poser(piste, x, debutSec, gain = 1) {
 // ---------- Une bobine ----------
 async function produire(reel, serveUrl) {
   const textes = [...reel.lignes.map((l) => l.texte), serie.outro.voix];
-  const voix = voixLignes(reel.id, textes);
+  const voix = await voixLignes(reel.id, textes);
 
   // Calage : la voix s'enchaîne, l'image change un peu avant chaque phrase.
   let t = 0.45;
@@ -157,7 +162,7 @@ async function produire(reel, serveUrl) {
   voix.slice(0, -1).forEach((v, k) => {
     const vd = Math.round(t * FPS), vf = vd + Math.round(v.duree * FPS);
     lignes.push({ ...reel.lignes[k], debut: k === 0 ? 0 : Math.max(0, vd - 5), fin: 0, voixDebut: vd, voixFin: vf, voixSec: t });
-    t += v.duree + 0.34;
+    t += Math.max(v.duree, 1.6) + 0.34; // laisse le temps à l’image sur les phrases très courtes
   });
   t += 0.25;
   const vo = voix[voix.length - 1];
