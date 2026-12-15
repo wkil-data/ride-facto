@@ -1,0 +1,31 @@
+# Publication automatique Instagram + Facebook selon creative/social-posts/publication/calendrier.json
+# (accord permanent du gérant du 2026-12-15 : 1 post, 1 réel, 1 interaction par jour).
+name: Publication réseaux
+on:
+  schedule:
+    - cron: '5,35 7-21 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: publication
+  cancel-in-progress: false
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            creative/social-posts/publication
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/publication-du-jour.mjs
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_IG_ID: ${{ secrets.META_IG_ID }}
+          GH_TOKEN: ${{ github.token }}

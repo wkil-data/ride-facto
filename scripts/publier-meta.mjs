@@ -1,5 +1,8 @@
-// Publie un réel sur Instagram (@ride_factory.be) et sur la page Facebook Ride Factory.
-// Usage : node scripts/publier-meta.mjs <video.mp4> <legende.txt> [--couverture=9.6] [--seulement=instagram|facebook]
+// Publie sur Instagram (@ride_factory.be) et sur la page Facebook Ride Factory :
+//   un réel     : node scripts/publier-meta.mjs <video.mp4> <legende.txt> [--couverture=9.6]
+//   une image   : node scripts/publier-meta.mjs <image.jpg> <legende.txt>
+//   un carrousel: node scripts/publier-meta.mjs <1.jpg> <2.jpg> ... <legende.txt>   (2 à 10 images JPG)
+// Option : --seulement=instagram|facebook
 // Jeton : META_ACCESS_TOKEN (utilisateur système), META_PAGE_ID, META_IG_ID dans .env.
 // Règle : ne publier que des contenus validés par le gérant (CLAUDE.md, règle 4).
 import fs from 'node:fs';
@@ -10,11 +13,17 @@ if (!T || !PAGE || !IG) throw new Error('META_ACCESS_TOKEN, META_PAGE_ID et META
 const V = 'v23.0';
 const G = `https://graph.facebook.com/${V}`;
 
-const [video, fichierLegende, ...opts] = process.argv.slice(2);
-if (!video || !fichierLegende) throw new Error('Usage : node scripts/publier-meta.mjs <video.mp4> <legende.txt>');
-const opt = Object.fromEntries(opts.map((o) => o.replace(/^--/, '').split('=')));
+const args = process.argv.slice(2);
+const opt = Object.fromEntries(args.filter((a) => a.startsWith('--')).map((o) => o.replace(/^--/, '').split('=')));
+const pos = args.filter((a) => !a.startsWith('--'));
+const fichierLegende = pos.pop();
+const medias = pos;
+if (!medias.length || !fichierLegende?.endsWith('.txt')) throw new Error('Usage : node scripts/publier-meta.mjs <media...> <legende.txt>');
 const legende = fs.readFileSync(fichierLegende, 'utf8').trim();
-const octets = fs.readFileSync(video);
+const estVideo = /\.mp4$/i.test(medias[0]);
+if (!estVideo && medias.some((m) => !/\.jpe?g$/i.test(m))) throw new Error('Images : JPG uniquement');
+if (medias.length > 10) throw new Error('10 images au plus');
+const octets = estVideo ? fs.readFileSync(medias[0]) : null;
 const pause = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function api(chemin, { methode = 'GET', params = {}, jeton = T } = {}) {
@@ -65,10 +74,63 @@ async function facebook() {
   return `https://www.facebook.com/reel/${d.video_id}`;
 }
 
+// Images : envoyées une fois sur la page Facebook (non publiées), puis Instagram les récupère à leur adresse.
+let photos = null;
+async function photosPage(jp) {
+  if (photos) return photos;
+  photos = [];
+  for (const m of medias) {
+    const f = new FormData();
+    f.set('published', 'false');
+    f.set('source', new Blob([fs.readFileSync(m)], { type: 'image/jpeg' }), m.split('/').pop());
+    const r = await (await fetch(`${G}/${PAGE}/photos`, { method: 'POST', headers: { Authorization: `Bearer ${jp}` }, body: f })).json();
+    if (r.error) throw new Error(`envoi de ${m} : ${r.error.message}`);
+    const { images } = await api(`/${r.id}`, { params: { fields: 'images' }, jeton: jp });
+    photos.push({ id: r.id, url: images.sort((a, b) => b.width - a.width)[0].source });
+  }
+  return photos;
+}
+const jetonPage = async () => (await api(`/${PAGE}`, { params: { fields: 'access_token' } })).access_token;
+
+async function attendre(id) {
+  for (let i = 0; i < 60; i++) {
+    const s = await api(`/${id}`, { params: { fields: 'status_code,status' } });
+    if (s.status_code === 'FINISHED') return;
+    if (s.status_code === 'ERROR' || s.status_code === 'EXPIRED') throw new Error(`Instagram : ${s.status}`);
+    await pause(3000);
+  }
+}
+
+async function instagramImages() {
+  const ph = await photosPage(await jetonPage());
+  let id;
+  if (ph.length === 1) {
+    id = (await api(`/${IG}/media`, { methode: 'POST', params: { image_url: ph[0].url, caption: legende } })).id;
+  } else {
+    const enfants = [];
+    for (const p of ph) enfants.push((await api(`/${IG}/media`, { methode: 'POST', params: { image_url: p.url, is_carousel_item: 'true' } })).id);
+    for (const e of enfants) await attendre(e);
+    id = (await api(`/${IG}/media`, { methode: 'POST', params: { media_type: 'CAROUSEL', children: enfants.join(','), caption: legende } })).id;
+  }
+  await attendre(id);
+  const p = await api(`/${IG}/media_publish`, { methode: 'POST', params: { creation_id: id } });
+  return (await api(`/${p.id}`, { params: { fields: 'permalink' } })).permalink;
+}
+
+async function facebookImages() {
+  const jp = await jetonPage();
+  const ph = await photosPage(jp);
+  const params = { message: legende };
+  ph.forEach((p, i) => (params[`attached_media[${i}]`] = JSON.stringify({ media_fbid: p.id })));
+  const r = await api(`/${PAGE}/feed`, { methode: 'POST', params, jeton: jp });
+  return `https://www.facebook.com/${r.id}`;
+}
+
 const cibles = opt.seulement ? [opt.seulement] : ['instagram', 'facebook'];
 for (const c of cibles) {
   try {
-    console.log(`${c} : ${await (c === 'instagram' ? instagram() : facebook())}`);
+    const f = estVideo ? (c === 'instagram' ? instagram : facebook) : c === 'instagram' ? instagramImages : facebookImages;
+    console.log(`${c} : ${await f()}`);
   } catch (e) {
     console.log(`${c} : ÉCHEC ${e.message}`);
     process.exitCode = 1;

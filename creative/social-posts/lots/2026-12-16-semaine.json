@@ -1,0 +1,258 @@
+{
+ "lot": "2026-12-16-semaine",
+ "sortie": "content/publication/medias",
+ "visuels": [
+  {
+   "fichier": "2026-12-16-interaction.jpg",
+   "composition": "SiteQuestion",
+   "props": {
+    "rubrique": "Débat",
+    "question": "Ta vidange, tu la fais *toi-même* ?",
+    "options": [
+     {
+      "grand": "Oui",
+      "petit": "Toujours moi"
+     },
+     {
+      "grand": "Non",
+      "petit": "Jamais, c'est l'atelier"
+     }
+    ],
+    "appel": "Réponds en commentaire, et dis-nous ton huile.",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-17-interaction.jpg",
+   "composition": "SiteQuestion",
+   "props": {
+    "rubrique": "Ton avis",
+    "question": "En enduro : *bib mousse*|ou *chambre à air* ?",
+    "options": [
+     {
+      "grand": "Mousse",
+      "petit": "Zéro crevaison"
+     },
+     {
+      "grand": "Chambre",
+      "petit": "Plus souple, moins chère"
+     }
+    ],
+    "appel": "Ton choix en commentaire, et pourquoi.",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-18-interaction.jpg",
+   "composition": "SiteQuestion",
+   "props": {
+    "rubrique": "Débat",
+    "question": "Rodage : *en douceur*|ou *à fond* ?",
+    "options": [
+     {
+      "grand": "Doux",
+      "petit": "Charges légères, régime varié"
+     },
+     {
+      "grand": "Fort",
+      "petit": "Ça segmente mieux"
+     }
+    ],
+    "appel": "Le débat est ouvert. Réponds en commentaire.",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-19-interaction.jpg",
+   "composition": "SiteQuestion",
+   "props": {
+    "rubrique": "Ton avis",
+    "question": "Tu laves ta moto au|*nettoyeur haute pression* ?",
+    "options": [
+     {
+      "grand": "Oui",
+      "petit": "Rapide et efficace"
+     },
+     {
+      "grand": "Jamais",
+      "petit": "Roulements et joints d'abord"
+     }
+    ],
+    "appel": "Réponds en commentaire, sans tricher.",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-20-interaction.jpg",
+   "composition": "SiteQuestion",
+   "props": {
+    "rubrique": "Débat",
+    "question": "L'hiver, ta moto dort|*dehors* ou *au garage* ?",
+    "options": [
+     {
+      "grand": "Dehors",
+      "petit": "Sous une bâche"
+     },
+     {
+      "grand": "Garage",
+      "petit": "Au sec, sur béquille"
+     }
+    ],
+    "appel": "Réponds en commentaire.",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-21-post-1.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "Check-list",
+    "rubrique": "5 contrôles",
+    "titre": "Avant ta|*première sortie.*",
+    "sousTitre": "5 contrôles, 10 minutes.",
+    "piece": "cle",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-21-post-2.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "1/5",
+    "rubrique": "Pneus",
+    "titre": "1. La pression|*des pneus.*",
+    "sousTitre": "À froid, selon le constructeur.",
+    "piece": "manometre",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-21-post-3.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "2/5",
+    "rubrique": "Chaîne",
+    "titre": "2. La chaîne,|*tension et graisse.*",
+    "sousTitre": "Ni trop tendue, ni sèche.",
+    "piece": "chaine",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-21-post-4.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "3/5",
+    "rubrique": "Freins",
+    "titre": "3. Les freins,|*plaquettes et liquide.*",
+    "sousTitre": "Levier ferme, plaquettes épaisses.",
+    "piece": "disque",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-21-post-5.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "4/5",
+    "rubrique": "Batterie",
+    "titre": "4. La batterie,|*chargée.*",
+    "sousTitre": "Un hiver sans charge, ça se paie.",
+    "piece": "batterie",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-21-post-6.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "5/5",
+    "rubrique": "Niveaux",
+    "titre": "5. Les niveaux,|*huile et liquide.*",
+    "sousTitre": "Pas de fuite sous la moto.",
+    "piece": "goutte",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-21-interaction.jpg",
+   "composition": "SiteQuestion",
+   "props": {
+    "rubrique": "Ton avis",
+    "question": "Chaîne usée : tu changes|*tout le kit* ou *juste la chaîne* ?",
+    "options": [
+     {
+      "grand": "Kit",
+      "petit": "Chaîne, pignon, couronne"
+     },
+     {
+      "grand": "Chaîne",
+      "petit": "Seulement la chaîne"
+     }
+    ],
+    "appel": "Ton choix en commentaire.",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-22-interaction.jpg",
+   "composition": "SiteQuestion",
+   "props": {
+    "rubrique": "Débat",
+    "question": "Tes pneus, tu les changes|*trop tôt* ou *trop tard* ?",
+    "options": [
+     {
+      "grand": "Tôt",
+      "petit": "Dès qu'ils fatiguent"
+     },
+     {
+      "grand": "Tard",
+      "petit": "Jusqu'à la corde"
+     }
+    ],
+    "appel": "Réponds en commentaire, sans tricher.",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-23-interaction.jpg",
+   "composition": "SiteQuestion",
+   "props": {
+    "rubrique": "Ton avis",
+    "question": "Plutôt moto *neuve*|ou *occasion bien suivie* ?",
+    "options": [
+     {
+      "grand": "Neuve",
+      "petit": "Garantie, zéro historique"
+     },
+     {
+      "grand": "Occasion",
+      "petit": "Bon prix, si l'entretien suit"
+     }
+    ],
+    "appel": "Ton camp en commentaire.",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-24-interaction.jpg",
+   "composition": "SiteQuestion",
+   "props": {
+    "rubrique": "Débat",
+    "question": "Le 26 décembre,|tu *roules* ?",
+    "options": [
+     {
+      "grand": "Oui",
+      "petit": "Sortie digestive"
+     },
+     {
+      "grand": "Non",
+      "petit": "La moto se repose"
+     }
+    ],
+    "appel": "Réponds en commentaire.",
+    "theme": "clair"
+   }
+  }
+ ]
+}

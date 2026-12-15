@@ -32,8 +32,9 @@ de l'atelier, de l'équipe ou d'une réalisation (les plans IA sont des plans d'
    Le gérant a autorisé le 2026-12-04 la fusion et la mise en ligne sans attendre son OK
    (« n'attends pas mon OK, publie et contrôle tout ») : CI verte obligatoire, contrôle en ligne après chaque mise en ligne.
 3. Aucun secret dans le dépôt : `.env` (ignoré par git) + `.env.example` documenté.
-4. Réseaux sociaux : rien n'est publié, répondu ni supprimé sans validation explicite du gérant, publication par publication
-   (ou lot hebdomadaire validé en entier). Brouillons dans `content/a-valider/`.
+4. Réseaux sociaux : rien n'est répondu ni supprimé sans validation explicite du gérant. Publication : accord permanent du
+   gérant du 2026-12-15 pour 3 publications par jour (1 post, 1 réel, 1 interaction) produites et programmées par l'agent,
+   selon `creative/social-posts/publication/PRODUCTION.md`. Tout autre contenu (publicité, réponse, sujet hors moto) reste à valider.
 5. Avant chaque phase : plan court. Après : résumé de ce qui a changé + comment vérifier.
 6. Langue : français de Belgique. **Site : vouvoiement partout.** Réseaux et publicités : tutoiement.
    Pas d'anglicismes dans les titres (« Built to Ride », « Work. Ride. Repeat. », « Adventure » sont proscrits).
@@ -140,3 +141,7 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
 - 2026-12-15 : comptes officiels confirmés par l'API Meta : Instagram @ride_factory.be, page Facebook id 1362881350245787
   (liens du site corrigés). Publication par l'API (`scripts/publier-meta.mjs`, jeton d'utilisateur système dans `.env`).
   Légendes de réels : courtes et accrocheuses, ton pro, tutoiement, sans emoji ni hashtag. Réel 01 publié le 2026-12-15 avec l'accord du gérant.
+- 2026-12-15 : publication automatique (accord du gérant : « 3 publications par jour : 1 post, 1 réel, 1 intéraction […] post chaque
+  chose à l'heure que tu souhaites le mieux ») : calendrier `creative/social-posts/publication/calendrier.json`, médias dans les
+  releases GitHub `publication-AAAA-MM`, workflow `publication.yml` (toutes les 30 min, fenêtre de 3 h, sans doublon).
+  Créneaux : post 12 h, réel 18 h 30, interaction 20 h 30. Production chaque samedi par une tâche planifiée sur le Mac.
