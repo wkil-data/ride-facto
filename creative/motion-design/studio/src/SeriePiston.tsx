@@ -7,6 +7,7 @@
 import React, { useMemo } from 'react';
 import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame } from 'remotion';
 import { inter, mono, Titre } from './SitePosts';
+import { Moteur3D, camera3D, projeter } from './Moteur3D';
 import { angles, etatA, etatsCumules, type Etat, type Etiquette, type Timeline } from './reelEtat';
 
 const C = { fond: '#F5F5F7', texte: '#1D1D1F', second: '#636366', accent: '#C2410C', degrade: ['#EA580C', '#DC2626', '#E11D48'] as const };
@@ -110,7 +111,10 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
 
   // Caméra
   const camera = `translate(${ECRAN.x + secousse} ${ECRAN.y}) scale(${e.zoom}) translate(${-e.cx} ${-e.cy})`;
-  const versEcran = (x: number, y: number) => ({ x: ECRAN.x + secousse + (x - e.cx) * e.zoom, y: ECRAN.y + (y - e.cy) * e.zoom });
+  const en3D = tl.rendu === '3d';
+  const cam3 = en3D ? camera3D(e, f, secousse) : null;
+  const versEcran = (x: number, y: number) =>
+    cam3 ? projeter(cam3, (x - CX) / 100, -(y - CY) / 100, 0) : { x: ECRAN.x + secousse + (x - e.cx) * e.zoom, y: ECRAN.y + (y - e.cy) * e.zoom };
 
   const mobile = (stroke: string, w = 3.4) => ({ fill: '#FFFFFF', stroke, strokeWidth: w, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const });
   const fondPiston = e.chaleur > 0.01 ? `rgb(255,${Math.round(255 - 50 * e.chaleur)},${Math.round(255 - 65 * e.chaleur)})` : '#FFFFFF';
@@ -173,6 +177,7 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
     <AbsoluteFill style={{ background: C.fond, overflow: 'hidden' }}>
       <div style={{ position: 'absolute', left: '50%', top: 1000, width: 1150, height: 1150, transform: 'translate(-50%, -50%)', background: 'radial-gradient(circle, #FF5A00 0%, transparent 65%)', opacity: (0.07 + 0.25 * flamme + 0.12 * e.chaleur) * sortie }} />
 
+      {en3D ? <Moteur3D e={e} th={th} f={f} poids={poids} secousse={secousse} opacite={sortie} /> : null}
       <svg viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0, opacity: sortie }}>
         <defs>
           <linearGradient id="deg" x1="300" y1="200" x2="780" y2="1300" gradientUnits="userSpaceOnUse">
@@ -193,7 +198,7 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
           </mask>
         </defs>
 
-        <g mask="url(#zone)">
+        {en3D ? null : (<g mask="url(#zone)">
         <g transform={camera}>
           {/* Lueur de chaleur */}
           {e.chaleur > 0.01 ? <circle cx={CX} cy={haut + 70} r={230} fill="#F43F5E" opacity={0.12 * e.chaleur} /> : null}
@@ -510,7 +515,7 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
             </g>
           ) : null}
         </g>
-        </g>
+        </g>)}
 
         {/* Étiquettes (repère de l'écran) */}
         {etiquettes.map(({ x, op, ax, ay, ly }) => {
@@ -520,7 +525,7 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
             <g key={cle(x)} opacity={op}>
               <circle cx={ax} cy={ay} r={7} fill="#EA580C" />
               <path d={`M${ax + 10} ${ay} L${lx - 26} ${ly} H${lx - 12}`} fill="none" stroke={C.texte} strokeOpacity={0.45} strokeWidth={2} />
-              <text x={lx} y={ly + 10} fontFamily={inter} fontWeight={650} fontSize={30} letterSpacing="-0.01em" fill={C.texte}>{x.texte}</text>
+              <text x={lx} y={ly + 10} fontFamily={inter} fontWeight={650} fontSize={30} letterSpacing="-0.01em" fill={C.texte} stroke={C.fond} strokeWidth={7} strokeLinejoin="round" paintOrder="stroke">{x.texte}</text>
             </g>
           );
         })}
@@ -582,9 +587,9 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
         <div style={{ width: `${(f / tl.outro.debut) * 100}%`, height: '100%', borderRadius: 2, background: `linear-gradient(90deg, ${C.degrade[0]}, ${C.degrade[2]})` }} />
       </div>
 
-      {/* Carte de fin */}
+      {/* Carte de fin : la phrase d'appel, et le logo en petit, discret, en bas au milieu */}
       {enOutro ? (
-        <AbsoluteFill style={{ justifyContent: 'center', alignItems: 'flex-start', padding: '0 96px', gap: 34 }}>
+        <AbsoluteFill>
           {(() => {
             const entree = (d: number) => ({
               opacity: interpolate(f, [tl.outro.debut + d, tl.outro.debut + d + 10], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }),
@@ -592,11 +597,12 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
             });
             return (
               <>
-                <div style={entree(6)}><Img src={staticFile('logo-sombre.svg')} style={{ width: 300, height: 'auto' }} /></div>
-                <div style={entree(12)}><Titre texte={tl.outro.titre} taille={100} couleur={C.texte} degrade={C.degrade} /></div>
-                <div style={{ ...entree(18), fontFamily: inter, fontSize: 38, color: C.second, letterSpacing: '-0.01em' }}>{tl.outro.texte}</div>
-                <div style={{ ...entree(24), fontFamily: mono, fontWeight: 500, fontSize: 26, letterSpacing: '0.12em', textTransform: 'uppercase', color: C.accent, marginTop: 10 }}>
-                  ride-factory.be · 0470 55 66 96
+                <AbsoluteFill style={{ justifyContent: 'center', alignItems: 'flex-start', padding: '0 96px', gap: 30 }}>
+                  <div style={entree(8)}><Titre texte={tl.outro.titre} taille={96} couleur={C.texte} degrade={C.degrade} /></div>
+                  {tl.outro.texte ? <div style={{ ...entree(16), fontFamily: inter, fontSize: 38, color: C.second, letterSpacing: '-0.01em' }}>{tl.outro.texte}</div> : null}
+                </AbsoluteFill>
+                <div style={{ ...entree(20), position: 'absolute', left: 0, right: 0, bottom: 150, display: 'flex', justifyContent: 'center' }}>
+                  <Img src={staticFile('logo-sombre.svg')} style={{ width: 150, height: 'auto', opacity: 0.8 }} />
                 </div>
               </>
             );

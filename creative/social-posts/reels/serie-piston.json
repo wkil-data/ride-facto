@@ -5,12 +5,19 @@
     "moteur": "elevenlabs",
     "voix": "aQROLel5sQbj1vuIVi6B",
     "nom": "Nicolas - Narrator (bibliothèque ElevenLabs)",
-    "modele": "eleven_multilingual_v2"
+    "modele": "eleven_multilingual_v2",
+    "prise": "continue",
+    "reglages": {
+      "stability": 0.38,
+      "similarity_boost": 0.8,
+      "style": 0.35,
+      "speed": 1.06
+    }
   },
   "outro": {
-    "voix": "Mécanique moto, à Mons. On s’occupe de ton moteur.",
-    "titre": "Moteur fatigué ?|*On s’en occupe.*",
-    "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
+    "voix": "Si tu veux en savoir plus sur la mécanique, suis-nous !",
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
   },
   "notes": "Chaque ligne = une phrase dite par la voix + l'état visuel visé (voir src/SeriePiston.tsx). 'lent' : champs animés sur toute la durée de la phrase. 'sons' : bruitages placés à une fraction de la phrase (0 = début).",
   "reels": [
@@ -79,7 +86,8 @@
             }
           ]
         }
-      ]
+      ],
+      "rendu": "3d"
     },
     {
       "id": "12-anatomie-piston",

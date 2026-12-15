@@ -42,9 +42,9 @@ async function voixLignes(id, textes) {
   const dir = path.join(dossierVoix, 'sortie', id);
   fs.mkdirSync(dir, { recursive: true });
   if (serie.voix.moteur === 'elevenlabs') {
-    const { direLignes } = await import('../voix/elevenlabs.mjs');
+    const { direLignes, direPrise } = await import('../voix/elevenlabs.mjs');
     const lignes = textes.map((texte, i) => ({ fichier: path.join(dir, `${String(i).padStart(2, '0')}.wav`), texte }));
-    return direLignes(lignes, { voix: serie.voix.voix, modele: serie.voix.modele, reglages: serie.voix.reglages });
+    return (serie.voix.prise === 'continue' ? direPrise : direLignes)(lignes, { voix: serie.voix.voix, modele: serie.voix.modele, reglages: serie.voix.reglages });
   }
   const req = {
     modele: path.join(dossierVoix, 'modeles', `${serie.voix.modele}.onnx`),
@@ -162,15 +162,16 @@ async function produire(reel, serveUrl) {
   voix.slice(0, -1).forEach((v, k) => {
     const vd = Math.round(t * FPS), vf = vd + Math.round(v.duree * FPS);
     lignes.push({ ...reel.lignes[k], debut: k === 0 ? 0 : Math.max(0, vd - 5), fin: 0, voixDebut: vd, voixFin: vf, voixSec: t });
-    t += Math.max(v.duree, 1.6) + 0.34; // laisse le temps à l’image sur les phrases très courtes
+    // pause naturelle de la prise continue (sinon 0,34 s), et assez de temps pour l'image sur les phrases très courtes
+    t += Math.max(v.duree + (v.pause ?? 0.34), 1.9);
   });
-  t += 0.25;
+  if (voix[0].pause === undefined) t += 0.25;
   const vo = voix[voix.length - 1];
   const outroVoix = Math.round(t * FPS);
   const outro = { debut: outroVoix - 10, voixDebut: outroVoix, voixFin: outroVoix + Math.round(vo.duree * FPS), titre: serie.outro.titre, texte: serie.outro.texte, voixSec: t };
   lignes.forEach((l, k) => (l.fin = k < lignes.length - 1 ? lignes[k + 1].debut : outro.debut));
   const duree = outro.voixFin + Math.round(1.7 * FPS);
-  const tl = { id: reel.id, numero: reel.numero, titre: reel.titre, fps: FPS, duree, depart: reel.depart, lignes: lignes.map(({ voixSec, ...l }) => l), outro: (({ voixSec, ...o }) => o)(outro) };
+  const tl = { id: reel.id, numero: reel.numero, titre: reel.titre, fps: FPS, duree, rendu: reel.rendu ?? serie.rendu ?? '2d', depart: reel.depart, lignes: lignes.map(({ voixSec, ...l }) => l), outro: (({ voixSec, ...o }) => o)(outro) };
   fs.writeFileSync(path.join(timelinesDir, `${reel.id}.json`), JSON.stringify(tl, null, 2) + '\n');
 
   // Pistes audio
@@ -224,8 +225,8 @@ async function produire(reel, serveUrl) {
   if (audioSeul) { console.log('  audio', reel.id, (duree / FPS).toFixed(1), 's'); return; }
 
   const muet = path.join(tmp, 'video.mp4');
-  const composition = await selectComposition({ serveUrl, id: 'ReelPiston', inputProps: { tl } });
-  await renderMedia({ serveUrl, composition, inputProps: { tl }, codec: 'h264', crf: 18, pixelFormat: 'yuv420p', outputLocation: muet, muted: true });
+  const composition = await selectComposition({ serveUrl, id: 'ReelPiston', inputProps: { tl }, chromiumOptions: { gl: 'angle' } });
+  await renderMedia({ serveUrl, composition, inputProps: { tl }, codec: 'h264', crf: 18, pixelFormat: 'yuv420p', outputLocation: muet, muted: true, chromiumOptions: { gl: 'angle' }, concurrency: tl.rendu === '3d' ? 4 : null });
   const final = path.join(sortieDir, `${reel.id}.mp4`);
   run('ffmpeg', ['-v', 'error', '-y', '-i', muet, '-i', mix, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', final]);
   console.log('  ', path.relative(racine, final), (duree / FPS).toFixed(1), 's');

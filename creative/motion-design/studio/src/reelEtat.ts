@@ -26,6 +26,8 @@ export type Timeline = {
   lignes: Ligne[];
   outro: { debut: number; voixDebut: number; voixFin: number; titre: string; texte: string };
   audio?: string;
+  /** '3d' : moteur en 3D (Moteur3D.tsx) au lieu du dessin au trait. */
+  rendu?: '2d' | '3d';
 };
 
 export const DEFAUT: Etat = {
