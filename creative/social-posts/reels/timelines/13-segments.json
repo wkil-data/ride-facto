@@ -1,0 +1,115 @@
+{
+  "id": "13-segments",
+  "numero": "03",
+  "titre": "À quoi servent les segments",
+  "fps": 30,
+  "duree": 871,
+  "lignes": [
+    {
+      "texte": "Autour du piston, il y a des segments : des anneaux fins, mais essentiels.",
+      "etat": {
+        "zoom": 1.45,
+        "cy": 700,
+        "focus": [
+          "segments"
+        ],
+        "etiquettes": [
+          {
+            "cible": "segment2",
+            "texte": "Segments"
+          }
+        ]
+      },
+      "sons": [
+        {
+          "type": "whoosh",
+          "a": 0
+        }
+      ],
+      "debut": 0,
+      "fin": 170,
+      "voixDebut": 14,
+      "voixFin": 165
+    },
+    {
+      "texte": "Ceux du haut gardent la compression au-dessus du piston.",
+      "etat": {
+        "pression": 1,
+        "etiquettes": [
+          {
+            "cible": "segment1",
+            "texte": "Compression"
+          }
+        ]
+      },
+      "debut": 170,
+      "fin": 259,
+      "voixDebut": 175,
+      "voixFin": 254
+    },
+    {
+      "texte": "Sur un quatre-temps, celui du bas racle l’huile sur la paroi, pour qu’elle ne brûle pas.",
+      "etat": {
+        "pression": 0.3,
+        "huile": 1,
+        "racle": 1,
+        "regime": 2,
+        "etiquettes": [
+          {
+            "cible": "segment3",
+            "texte": "Racleur"
+          }
+        ]
+      },
+      "debut": 259,
+      "fin": 424,
+      "voixDebut": 264,
+      "voixFin": 419
+    },
+    {
+      "texte": "Quand ils s’usent, la compression s’échappe, et l’huile remonte.",
+      "etat": {
+        "regime": 0,
+        "racle": 0,
+        "pression": 0.7,
+        "fuite": 1,
+        "etiquettes": []
+      },
+      "debut": 424,
+      "fin": 550,
+      "voixDebut": 429,
+      "voixFin": 545
+    },
+    {
+      "texte": "Résultat : moins de puissance, et parfois de la fumée à l’échappement.",
+      "etat": {
+        "zoom": 0.88,
+        "cy": 728,
+        "fuite": 0,
+        "pression": 0,
+        "huile": 0,
+        "focus": [],
+        "fumee": 1,
+        "regime": 3.5,
+        "gaz": 1
+      },
+      "sons": [
+        {
+          "type": "whoosh",
+          "a": 0
+        }
+      ],
+      "debut": 550,
+      "fin": 697,
+      "voixDebut": 555,
+      "voixFin": 690
+    }
+  ],
+  "outro": {
+    "debut": 697,
+    "voixDebut": 707,
+    "voixFin": 820,
+    "titre": "Moteur fatigué ?|*On s’en occupe.*",
+    "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
+  }
+}

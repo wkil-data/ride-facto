@@ -8,3 +8,10 @@ dist-ssr/
 creative/motion-design/studio/out/
 creative/motion-design/studio/node_modules/
 *.log
+
+# Voix off locale (environnements, modèles, fichiers intermédiaires)
+creative/motion-design/voix/.venv-*/
+creative/motion-design/voix/modeles/
+creative/motion-design/voix/sortie/
+creative/motion-design/voix/essais/
+creative/motion-design/voix/kyutai/

@@ -1,0 +1,90 @@
+{
+  "id": "20-serrage-moteur",
+  "numero": "10",
+  "titre": "Le serrage moteur",
+  "fps": 30,
+  "duree": 963,
+  "depart": {
+    "huile": 1
+  },
+  "lignes": [
+    {
+      "texte": "Un serrage moteur, c’est le piston qui colle au cylindre.",
+      "etat": {
+        "regime": 4,
+        "gaz": 1
+      },
+      "debut": 0,
+      "fin": 128,
+      "voixDebut": 14,
+      "voixFin": 123
+    },
+    {
+      "texte": "Il chauffe trop, il se dilate, et le film d’huile disparaît.",
+      "etat": {
+        "chaleur": 1,
+        "huile": 0
+      },
+      "lent": [
+        "chaleur",
+        "huile"
+      ],
+      "debut": 128,
+      "fin": 254,
+      "voixDebut": 133,
+      "voixFin": 250
+    },
+    {
+      "texte": "Le métal frotte contre le métal, et le moteur se bloque.",
+      "etat": {
+        "regime": 0,
+        "stop": 1,
+        "rayures": 1
+      },
+      "sons": [
+        {
+          "type": "blocage",
+          "a": 0.55
+        }
+      ],
+      "debut": 254,
+      "fin": 386,
+      "voixDebut": 259,
+      "voixFin": 380
+    },
+    {
+      "texte": "Les causes classiques : un manque d’huile, un mauvais mélange sur un deux-temps, une surchauffe, ou un rodage bâclé.",
+      "etat": {
+        "stop": 0,
+        "puces": [
+          "Manque d’huile",
+          "Mauvais mélange (2T)",
+          "Surchauffe",
+          "Rodage bâclé"
+        ]
+      },
+      "debut": 386,
+      "fin": 601,
+      "voixDebut": 391,
+      "voixFin": 596
+    },
+    {
+      "texte": "Si ton moteur a serré, ne le relance pas. Amène-le : on l’ouvre, et on regarde.",
+      "etat": {
+        "puces": [],
+        "chaleur": 0.3
+      },
+      "debut": 601,
+      "fin": 791,
+      "voixDebut": 606,
+      "voixFin": 783
+    }
+  ],
+  "outro": {
+    "debut": 791,
+    "voixDebut": 801,
+    "voixFin": 912,
+    "titre": "Moteur fatigué ?|*On s’en occupe.*",
+    "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
+  }
+}

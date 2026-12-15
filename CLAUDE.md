@@ -130,3 +130,5 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
   composition Remotion `SitePost` (`studio/src/SitePosts.tsx`). Premier lot de 10 : `content/a-valider/2026-12-posts-illustres/`.
 - 2026-12-15 : posts illustrés en version claire et épurée uniquement (le gérant : « conserver les illustrations claires […] plus épuré ») :
   fond clair uni, trait fin, pas de carte, de courbes de niveau, d'étiquette ni de fond noir.
+- 2026-12-15 : réels « série piston » (10) avec voix off masculine posée et bruitages : voix gratuite locale (Piper, choix du gérant
+  plutôt qu'un service payant), production `creative/motion-design/studio/reels.mjs`, textes dans `creative/social-posts/reels/serie-piston.json`.

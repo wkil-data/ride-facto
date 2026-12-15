@@ -1,0 +1,119 @@
+{
+  "id": "19-rodage",
+  "numero": "09",
+  "titre": "Le rodage après réfection",
+  "fps": 30,
+  "duree": 964,
+  "lignes": [
+    {
+      "texte": "Moteur refait ? Il faut maintenant le roder.",
+      "etat": {
+        "regime": 2,
+        "gaz": 1
+      },
+      "debut": 0,
+      "fin": 106,
+      "voixDebut": 14,
+      "voixFin": 101
+    },
+    {
+      "texte": "Les segments neufs doivent prendre leur place contre la paroi du cylindre.",
+      "etat": {
+        "zoom": 1.45,
+        "cy": 720,
+        "focus": [
+          "segments"
+        ],
+        "etiquettes": [
+          {
+            "cible": "segment2",
+            "texte": "Segments neufs"
+          }
+        ]
+      },
+      "sons": [
+        {
+          "type": "whoosh",
+          "a": 0
+        }
+      ],
+      "debut": 106,
+      "fin": 242,
+      "voixDebut": 111,
+      "voixFin": 237
+    },
+    {
+      "texte": "Les premiers temps, on évite les longues pleines charges, et on varie le régime.",
+      "etat": {
+        "zoom": 0.88,
+        "cy": 728,
+        "focus": [],
+        "etiquettes": [],
+        "compteTours": 1,
+        "tours": 0.45,
+        "varie": 1
+      },
+      "sons": [
+        {
+          "type": "whoosh",
+          "a": 0
+        }
+      ],
+      "debut": 242,
+      "fin": 395,
+      "voixDebut": 247,
+      "voixFin": 390
+    },
+    {
+      "texte": "On monte en puissance progressivement, sur plusieurs sorties.",
+      "etat": {
+        "varie": 0,
+        "tours": 0.8,
+        "regime": 5,
+        "puces": [
+          "Sortie 1",
+          "Sortie 2",
+          "Sortie 3"
+        ]
+      },
+      "lent": [
+        "tours"
+      ],
+      "debut": 395,
+      "fin": 527,
+      "voixDebut": 400,
+      "voixFin": 522
+    },
+    {
+      "texte": "Et on fait la vidange quand le constructeur ou ton mécanicien le demande.",
+      "etat": {
+        "compteTours": 0,
+        "regime": 0,
+        "vidange": 1,
+        "puces": []
+      },
+      "debut": 527,
+      "fin": 669,
+      "voixDebut": 532,
+      "voixFin": 664
+    },
+    {
+      "texte": "Un rodage bien fait, c’est un moteur qui dure.",
+      "etat": {
+        "vidange": 0,
+        "regime": 3
+      },
+      "debut": 669,
+      "fin": 787,
+      "voixDebut": 674,
+      "voixFin": 780
+    }
+  ],
+  "outro": {
+    "debut": 787,
+    "voixDebut": 797,
+    "voixFin": 913,
+    "titre": "Moteur fatigué ?|*On s’en occupe.*",
+    "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
+  }
+}

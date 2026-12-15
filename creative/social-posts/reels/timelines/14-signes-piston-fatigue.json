@@ -1,0 +1,140 @@
+{
+  "id": "14-signes-piston-fatigue",
+  "numero": "04",
+  "titre": "Les signes d’un piston fatigué",
+  "fps": 30,
+  "duree": 917,
+  "lignes": [
+    {
+      "texte": "Ton moteur te prévient, bien avant de lâcher.",
+      "etat": {
+        "regime": 3,
+        "gaz": 1
+      },
+      "debut": 0,
+      "fin": 106,
+      "voixDebut": 14,
+      "voixFin": 102
+    },
+    {
+      "texte": "Il démarre moins bien, surtout à chaud.",
+      "etat": {
+        "regime": 0.8,
+        "puces": [
+          "Démarre mal à chaud"
+        ],
+        "gaz": 0.5
+      },
+      "debut": 106,
+      "fin": 197,
+      "voixDebut": 111,
+      "voixFin": 191
+    },
+    {
+      "texte": "Il a perdu de la reprise.",
+      "etat": {
+        "regime": 3,
+        "compteTours": 1,
+        "tours": 0.35,
+        "puces": [
+          "Démarre mal à chaud",
+          "Moins de reprise"
+        ],
+        "gaz": 1
+      },
+      "lent": [
+        "tours"
+      ],
+      "debut": 197,
+      "fin": 268,
+      "voixDebut": 202,
+      "voixFin": 263
+    },
+    {
+      "texte": "Il fume plus qu’avant, ou il consomme de l’huile.",
+      "etat": {
+        "compteTours": 0,
+        "fumee": 1,
+        "puces": [
+          "Démarre mal à chaud",
+          "Moins de reprise",
+          "Fumée, huile"
+        ]
+      },
+      "debut": 268,
+      "fin": 373,
+      "voixDebut": 273,
+      "voixFin": 367
+    },
+    {
+      "texte": "Ou tu entends un claquement, moteur froid.",
+      "etat": {
+        "fumee": 0,
+        "claquement": 1,
+        "puces": [
+          "Démarre mal à chaud",
+          "Moins de reprise",
+          "Fumée, huile",
+          "Claquement à froid"
+        ]
+      },
+      "debut": 373,
+      "fin": 478,
+      "voixDebut": 378,
+      "voixFin": 473
+    },
+    {
+      "texte": "Ce sont souvent les signes d’un piston ou de segments fatigués.",
+      "etat": {
+        "claquement": 0,
+        "regime": 0.6,
+        "focus": [
+          "piston",
+          "segments"
+        ],
+        "etiquettes": [
+          {
+            "cible": "piston",
+            "texte": "Piston et segments"
+          }
+        ]
+      },
+      "debut": 478,
+      "fin": 601,
+      "voixDebut": 483,
+      "voixFin": 596
+    },
+    {
+      "texte": "Le bon réflexe : un test de compression, avant que ça casse.",
+      "etat": {
+        "regime": 0,
+        "focus": [],
+        "etiquettes": [],
+        "puces": [],
+        "bougie": 1,
+        "outilCompression": 1,
+        "aiguille": 0.45
+      },
+      "lent": [
+        "aiguille"
+      ],
+      "sons": [
+        {
+          "type": "whoosh",
+          "a": 0
+        }
+      ],
+      "debut": 601,
+      "fin": 741,
+      "voixDebut": 606,
+      "voixFin": 734
+    }
+  ],
+  "outro": {
+    "debut": 741,
+    "voixDebut": 751,
+    "voixFin": 866,
+    "titre": "Moteur fatigué ?|*On s’en occupe.*",
+    "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
+  }
+}

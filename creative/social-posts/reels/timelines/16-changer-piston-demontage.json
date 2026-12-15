@@ -1,0 +1,136 @@
+{
+  "id": "16-changer-piston-demontage",
+  "numero": "06",
+  "titre": "Changer un piston : le démontage",
+  "fps": 30,
+  "duree": 913,
+  "lignes": [
+    {
+      "texte": "Changer un piston, ça commence par le démontage.",
+      "etat": {},
+      "debut": 0,
+      "fin": 127,
+      "voixDebut": 14,
+      "voixFin": 122
+    },
+    {
+      "texte": "On dépose la culasse.",
+      "etat": {
+        "culasse": 1
+      },
+      "sons": [
+        {
+          "type": "whoosh",
+          "a": 0.05
+        }
+      ],
+      "debut": 127,
+      "fin": 196,
+      "voixDebut": 132,
+      "voixFin": 191
+    },
+    {
+      "texte": "Puis on fait glisser le cylindre vers le haut.",
+      "etat": {
+        "cylindre": 1
+      },
+      "lent": [
+        "cylindre"
+      ],
+      "sons": [
+        {
+          "type": "glisse",
+          "a": 0.1
+        }
+      ],
+      "debut": 196,
+      "fin": 281,
+      "voixDebut": 201,
+      "voixFin": 276
+    },
+    {
+      "texte": "Le piston apparaît, toujours fixé à la bielle.",
+      "etat": {
+        "zoom": 1.15,
+        "cy": 880,
+        "etiquettes": [
+          {
+            "cible": "piston",
+            "texte": "Piston"
+          },
+          {
+            "cible": "bielle",
+            "texte": "Bielle"
+          }
+        ]
+      },
+      "debut": 281,
+      "fin": 391,
+      "voixDebut": 286,
+      "voixFin": 385
+    },
+    {
+      "texte": "On retire les deux clips de l’axe, puis on pousse l’axe.",
+      "etat": {
+        "etiquettes": [],
+        "clips": 1,
+        "axe": 1
+      },
+      "lent": [
+        "axe"
+      ],
+      "sons": [
+        {
+          "type": "clic",
+          "a": 0.12
+        },
+        {
+          "type": "clic",
+          "a": 0.3
+        },
+        {
+          "type": "glisse",
+          "a": 0.55
+        }
+      ],
+      "debut": 391,
+      "fin": 508,
+      "voixDebut": 396,
+      "voixFin": 503
+    },
+    {
+      "texte": "Le piston est libre.",
+      "etat": {
+        "pistonDy": -110
+      },
+      "sons": [
+        {
+          "type": "tink",
+          "a": 0.1
+        }
+      ],
+      "debut": 508,
+      "fin": 567,
+      "voixDebut": 513,
+      "voixFin": 562
+    },
+    {
+      "texte": "Avant de nettoyer quoi que ce soit, on observe : les traces racontent ce qui s’est passé.",
+      "etat": {
+        "loupe": 1,
+        "rayures": 0.6
+      },
+      "debut": 567,
+      "fin": 738,
+      "voixDebut": 572,
+      "voixFin": 730
+    }
+  ],
+  "outro": {
+    "debut": 738,
+    "voixDebut": 748,
+    "voixFin": 862,
+    "titre": "Moteur fatigué ?|*On s’en occupe.*",
+    "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
+  }
+}
