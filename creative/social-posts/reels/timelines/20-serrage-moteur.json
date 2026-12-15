@@ -3,7 +3,8 @@
   "numero": "10",
   "titre": "Le serrage moteur",
   "fps": 30,
-  "duree": 769,
+  "duree": 751,
+  "rendu": "3d",
   "depart": {
     "huile": 1
   },
@@ -15,9 +16,9 @@
         "gaz": 1
       },
       "debut": 0,
-      "fin": 96,
+      "fin": 91,
       "voixDebut": 14,
-      "voixFin": 92
+      "voixFin": 93
     },
     {
       "texte": "Il chauffe trop, il se dilate, et le film d’huile disparaît.",
@@ -29,10 +30,10 @@
         "chaleur",
         "huile"
       ],
-      "debut": 96,
-      "fin": 202,
-      "voixDebut": 101,
-      "voixFin": 197
+      "debut": 91,
+      "fin": 192,
+      "voixDebut": 96,
+      "voixFin": 193
     },
     {
       "texte": "Le métal frotte contre le métal, et le moteur se bloque.",
@@ -47,10 +48,10 @@
           "a": 0.55
         }
       ],
-      "debut": 202,
-      "fin": 304,
-      "voixDebut": 207,
-      "voixFin": 299
+      "debut": 192,
+      "fin": 282,
+      "voixDebut": 197,
+      "voixFin": 283
     },
     {
       "texte": "Les causes classiques : un manque d’huile, un mauvais mélange sur un deux-temps, une surchauffe, ou un rodage bâclé.",
@@ -63,10 +64,10 @@
           "Rodage bâclé"
         ]
       },
-      "debut": 304,
-      "fin": 478,
-      "voixDebut": 309,
-      "voixFin": 472
+      "debut": 282,
+      "fin": 465,
+      "voixDebut": 287,
+      "voixFin": 466
     },
     {
       "texte": "Si ton moteur a serré, ne le relance pas. Amène-le : on l’ouvre, et on regarde.",
@@ -74,17 +75,17 @@
         "puces": [],
         "chaleur": 0.3
       },
-      "debut": 478,
-      "fin": 614,
-      "voixDebut": 483,
-      "voixFin": 607
+      "debut": 465,
+      "fin": 607,
+      "voixDebut": 470,
+      "voixFin": 614
     }
   ],
   "outro": {
-    "debut": 614,
-    "voixDebut": 624,
-    "voixFin": 718,
-    "titre": "Moteur fatigué ?|*On s’en occupe.*",
-    "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
+    "debut": 607,
+    "voixDebut": 617,
+    "voixFin": 700,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
   }
 }

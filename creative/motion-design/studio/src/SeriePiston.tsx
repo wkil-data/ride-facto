@@ -7,6 +7,7 @@
 import React, { useMemo } from 'react';
 import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame } from 'remotion';
 import { inter, mono, Titre } from './SitePosts';
+import { Moteur3D, camera3D, projeter } from './Moteur3D';
 import { angles, etatA, etatsCumules, type Etat, type Etiquette, type Timeline } from './reelEtat';
 
 const C = { fond: '#F5F5F7', texte: '#1D1D1F', second: '#636366', accent: '#C2410C', degrade: ['#EA580C', '#DC2626', '#E11D48'] as const };
@@ -109,8 +110,19 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
   const etincelle = e.gaz > 0.5 && m > 352 && m < 376 && e.regime > 0.5;
 
   // Caméra
-  const camera = `translate(${ECRAN.x + secousse} ${ECRAN.y}) scale(${e.zoom}) translate(${-e.cx} ${-e.cy})`;
-  const versEcran = (x: number, y: number) => ({ x: ECRAN.x + secousse + (x - e.cx) * e.zoom, y: ECRAN.y + (y - e.cy) * e.zoom });
+  const camera2D = `translate(${ECRAN.x + secousse} ${ECRAN.y}) scale(${e.zoom}) translate(${-e.cx} ${-e.cy})`;
+  const en3D = tl.rendu === '3d';
+  const cam3 = en3D ? camera3D(e, f, secousse) : null;
+  const versEcran = (x: number, y: number) =>
+    cam3 ? projeter(cam3, (x - CX) / 100, -(y - CY) / 100, 0) : { x: ECRAN.x + secousse + (x - e.cx) * e.zoom, y: ECRAN.y + (y - e.cy) * e.zoom };
+  // En 3D, les annotations (flèches, loupe, repères…) restent dessinées au trait, posées sur le plan du moteur.
+  const trait = !en3D;
+  const camera = (() => {
+    if (!cam3) return camera2D;
+    const p0 = versEcran(CX, CY), px = versEcran(CX + 100, CY), py = versEcran(CX, CY + 100);
+    const a = (px.x - p0.x) / 100, b = (px.y - p0.y) / 100, c = (py.x - p0.x) / 100, d = (py.y - p0.y) / 100;
+    return `matrix(${a} ${b} ${c} ${d} ${p0.x - a * CX - c * CY} ${p0.y - b * CX - d * CY})`;
+  })();
 
   const mobile = (stroke: string, w = 3.4) => ({ fill: '#FFFFFF', stroke, strokeWidth: w, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const });
   const fondPiston = e.chaleur > 0.01 ? `rgb(255,${Math.round(255 - 50 * e.chaleur)},${Math.round(255 - 65 * e.chaleur)})` : '#FFFFFF';
@@ -173,6 +185,7 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
     <AbsoluteFill style={{ background: C.fond, overflow: 'hidden' }}>
       <div style={{ position: 'absolute', left: '50%', top: 1000, width: 1150, height: 1150, transform: 'translate(-50%, -50%)', background: 'radial-gradient(circle, #FF5A00 0%, transparent 65%)', opacity: (0.07 + 0.25 * flamme + 0.12 * e.chaleur) * sortie }} />
 
+      {en3D ? <Moteur3D e={e} th={th} f={f} poids={poids} secousse={secousse} opacite={sortie} /> : null}
       <svg viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0, opacity: sortie }}>
         <defs>
           <linearGradient id="deg" x1="300" y1="200" x2="780" y2="1300" gradientUnits="userSpaceOnUse">
@@ -195,15 +208,17 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
 
         <g mask="url(#zone)">
         <g transform={camera}>
-          {/* Lueur de chaleur */}
+          {trait ? (<>
+{/* Lueur de chaleur */}
           {e.chaleur > 0.01 ? <circle cx={CX} cy={haut + 70} r={230} fill="#F43F5E" opacity={0.12 * e.chaleur} /> : null}
 
+          </>) : null}
           {/* Gaz, pression et flamme (seulement si la culasse est en place) */}
           {opCulasse > 0.05 ? (
             <g opacity={opCulasse}>
-              <rect x={G} y={TOIT} width={D - G} height={Math.max(0, haut - TOIT)} fill={gaz} />
-              {e.pression > 0.01 ? <rect x={G} y={TOIT} width={D - G} height={Math.max(0, haut - TOIT)} fill="#FF5A00" opacity={0.28 * e.pression} /> : null}
-              {flamme > 0 ? <rect x={G} y={TOIT} width={D - G} height={Math.max(0, haut - TOIT)} fill="url(#flamme)" opacity={flamme * 0.9} /> : null}
+              {trait ? <rect x={G} y={TOIT} width={D - G} height={Math.max(0, haut - TOIT)} fill={gaz} /> : null}
+              {trait && e.pression > 0.01 ? <rect x={G} y={TOIT} width={D - G} height={Math.max(0, haut - TOIT)} fill="#FF5A00" opacity={0.28 * e.pression} /> : null}
+              {trait && flamme > 0 ? <rect x={G} y={TOIT} width={D - G} height={Math.max(0, haut - TOIT)} fill="url(#flamme)" opacity={flamme * 0.9} /> : null}
               {e.pression > 0.3 && haut - TOIT > 30
                 ? [450, 540, 630].map((x, i) => {
                     const y = TOIT + 6 + ((f * 0.8 + i * 9) % Math.max(10, haut - TOIT - 26));
@@ -213,7 +228,8 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
             </g>
           ) : null}
 
-          {/* Film d'huile sur la paroi */}
+          {trait ? (<>
+{/* Film d'huile sur la paroi */}
           {e.huile > 0.01 && opCyl > 0.05
             ? [393, 687].flatMap((x) =>
                 Array.from({ length: 18 }, (_, i) => {
@@ -299,9 +315,10 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
             </Piece>
           </g>
 
+          </>) : null}
           {/* Segments */}
           <g opacity={e.piston}>
-            <Piece w={Math.max(poids('segments'), poids('piston'))}>
+            {trait ? <Piece w={Math.max(poids('segments'), poids('piston'))}>
               {(s) => (
                 <>
                   {[0, 1, 2].map((i) => (
@@ -309,18 +326,19 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
                   ))}
                 </>
               )}
-            </Piece>
+            </Piece> : null}
             {e.coupes > 0.01
               ? [430, 540, 650].map((x, i) => (
                   <g key={x} opacity={e.coupes}>
-                    <rect x={x - 5} y={haut + 11 + i * 12 + anneauDy(i)} width={10} height={10} fill={C.fond} />
+                    {trait ? <rect x={x - 5} y={haut + 11 + i * 12 + anneauDy(i)} width={10} height={10} fill={C.fond} /> : null}
                     <path d={`M${x} ${haut + 8 + i * 12 + anneauDy(i)} V${haut - 26 - (2 - i) * 18 + anneauDy(i)}`} stroke={C.accent} strokeWidth={2} strokeDasharray="4 5" />
                   </g>
                 ))
               : null}
           </g>
 
-          {/* Fuite : gaz qui passent les segments, huile qui remonte */}
+          {trait ? (<>
+{/* Fuite : gaz qui passent les segments, huile qui remonte */}
           {e.fuite > 0.01
             ? [395, 685].flatMap((x, j) =>
                 Array.from({ length: 5 }, (_, i) => {
@@ -432,6 +450,7 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
             </g>
           ) : null}
 
+          </>) : null}
           {/* Flèche de poussée (combustion) */}
           {e.flecheCombustion > 0.01 ? (
             <g opacity={e.flecheCombustion} transform={`translate(0 ${8 * Math.sin(f / 5)})`}>
@@ -491,7 +510,8 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
               })
             : null}
 
-          {/* Vidange */}
+          {trait ? (<>
+{/* Vidange */}
           {e.vidange > 0.01
             ? Array.from({ length: 5 }, (_, i) => {
                 const s = (f * 0.025 + i / 5) % 1;
@@ -500,6 +520,7 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
               })
             : null}
 
+          </>) : null}
           {/* Compte-tours */}
           {e.compteTours > 0.01 ? (
             <g opacity={e.compteTours}>
@@ -520,7 +541,7 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
             <g key={cle(x)} opacity={op}>
               <circle cx={ax} cy={ay} r={7} fill="#EA580C" />
               <path d={`M${ax + 10} ${ay} L${lx - 26} ${ly} H${lx - 12}`} fill="none" stroke={C.texte} strokeOpacity={0.45} strokeWidth={2} />
-              <text x={lx} y={ly + 10} fontFamily={inter} fontWeight={650} fontSize={30} letterSpacing="-0.01em" fill={C.texte}>{x.texte}</text>
+              <text x={lx} y={ly + 10} fontFamily={inter} fontWeight={650} fontSize={30} letterSpacing="-0.01em" fill={C.texte} stroke={C.fond} strokeWidth={7} strokeLinejoin="round" paintOrder="stroke">{x.texte}</text>
             </g>
           );
         })}
@@ -582,9 +603,9 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
         <div style={{ width: `${(f / tl.outro.debut) * 100}%`, height: '100%', borderRadius: 2, background: `linear-gradient(90deg, ${C.degrade[0]}, ${C.degrade[2]})` }} />
       </div>
 
-      {/* Carte de fin */}
+      {/* Carte de fin : la phrase d'appel, et le logo en petit, discret, en bas au milieu */}
       {enOutro ? (
-        <AbsoluteFill style={{ justifyContent: 'center', alignItems: 'flex-start', padding: '0 96px', gap: 34 }}>
+        <AbsoluteFill>
           {(() => {
             const entree = (d: number) => ({
               opacity: interpolate(f, [tl.outro.debut + d, tl.outro.debut + d + 10], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }),
@@ -592,11 +613,12 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
             });
             return (
               <>
-                <div style={entree(6)}><Img src={staticFile('logo-sombre.svg')} style={{ width: 300, height: 'auto' }} /></div>
-                <div style={entree(12)}><Titre texte={tl.outro.titre} taille={100} couleur={C.texte} degrade={C.degrade} /></div>
-                <div style={{ ...entree(18), fontFamily: inter, fontSize: 38, color: C.second, letterSpacing: '-0.01em' }}>{tl.outro.texte}</div>
-                <div style={{ ...entree(24), fontFamily: mono, fontWeight: 500, fontSize: 26, letterSpacing: '0.12em', textTransform: 'uppercase', color: C.accent, marginTop: 10 }}>
-                  ride-factory.be · 0470 55 66 96
+                <AbsoluteFill style={{ justifyContent: 'center', alignItems: 'flex-start', padding: '0 96px', gap: 30 }}>
+                  <div style={entree(8)}><Titre texte={tl.outro.titre} taille={96} couleur={C.texte} degrade={C.degrade} /></div>
+                  {tl.outro.texte ? <div style={{ ...entree(16), fontFamily: inter, fontSize: 38, color: C.second, letterSpacing: '-0.01em' }}>{tl.outro.texte}</div> : null}
+                </AbsoluteFill>
+                <div style={{ ...entree(20), position: 'absolute', left: 0, right: 0, bottom: 150, display: 'flex', justifyContent: 'center' }}>
+                  <Img src={staticFile('logo-sombre.svg')} style={{ width: 150, height: 'auto', opacity: 0.8 }} />
                 </div>
               </>
             );

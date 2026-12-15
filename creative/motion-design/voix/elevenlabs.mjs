@@ -85,3 +85,49 @@ export async function direLignes(lignes, { voix, modele, reglages }) {
   }
   return sortie;
 }
+
+/**
+ * Prise continue : tout le texte du réel en UNE requête (intonation et énergie suivies d'un bout à l'autre),
+ * avec l'horodatage de chaque caractère. La prise est ensuite découpée phrase par phrase, et les pauses
+ * naturelles entre les phrases sont conservées (champ pause), pour caler l'image dessus.
+ * @returns [{fichier, duree, pause}]
+ */
+export async function direPrise(lignes, { voix, modele = 'eleven_multilingual_v2', reglages = {} }) {
+  const texte = lignes.map((l) => l.texte.trim()).join(' ');
+  const corps = {
+    text: texte,
+    model_id: modele,
+    voice_settings: { stability: 0.55, similarity_boost: 0.8, style: 0, use_speaker_boost: true, speed: 1, ...reglages },
+  };
+  const empreinte = crypto.createHash('sha1').update(JSON.stringify(['prise', voix, corps])).digest('hex').slice(0, 16);
+  fs.mkdirSync(cacheDir, { recursive: true });
+  const json = path.join(cacheDir, `${empreinte}.json`);
+  const mp3 = path.join(cacheDir, `${empreinte}.mp3`);
+  if (!fs.existsSync(json)) {
+    const r = await api(`/v1/text-to-speech/${voix}/with-timestamps?output_format=mp3_44100_128`, { methode: 'POST', corps });
+    fs.writeFileSync(mp3, Buffer.from(r.audio_base64, 'base64'));
+    fs.writeFileSync(json, JSON.stringify(r.alignment));
+  }
+  const al = JSON.parse(fs.readFileSync(json, 'utf8'));
+  // Bornes de chaque phrase dans la prise
+  const bornes = [];
+  let pos = 0;
+  for (const l of lignes) {
+    const t = l.texte.trim();
+    const i0 = pos, i1 = pos + t.length - 1;
+    bornes.push([al.character_start_times_seconds[i0], al.character_end_times_seconds[i1]]);
+    pos += t.length + 1;
+  }
+  const total = duree(mp3);
+  const sortie = [];
+  for (let k = 0; k < lignes.length; k++) {
+    const debut = Math.max(0, bornes[k][0] - 0.04);
+    const fin = Math.min(total, bornes[k][1] + 0.08);
+    const r = spawnSync('ffmpeg', ['-v', 'error', '-y', '-ss', String(debut), '-to', String(fin), '-i', mp3,
+      '-af', 'afade=t=in:d=0.015,areverse,afade=t=in:d=0.04,areverse', '-ac', '1', '-ar', '48000', lignes[k].fichier]);
+    if (r.status !== 0) throw new Error(`ffmpeg : ${r.stderr}`);
+    const suivant = k + 1 < lignes.length ? Math.max(0, bornes[k + 1][0] - 0.04) : fin;
+    sortie.push({ fichier: lignes[k].fichier, duree: duree(lignes[k].fichier), pause: Math.max(0.12, suivant - fin) });
+  }
+  return sortie;
+}

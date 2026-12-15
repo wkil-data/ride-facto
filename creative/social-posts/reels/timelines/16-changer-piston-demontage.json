@@ -3,15 +3,16 @@
   "numero": "06",
   "titre": "Changer un piston : le démontage",
   "fps": 30,
-  "duree": 727,
+  "duree": 710,
+  "rendu": "3d",
   "lignes": [
     {
       "texte": "Changer un piston, ça commence par le démontage.",
       "etat": {},
       "debut": 0,
-      "fin": 95,
+      "fin": 94,
       "voixDebut": 14,
-      "voixFin": 90
+      "voixFin": 96
     },
     {
       "texte": "On dépose la culasse.",
@@ -24,10 +25,10 @@
           "a": 0.05
         }
       ],
-      "debut": 95,
-      "fin": 153,
-      "voixDebut": 100,
-      "voixFin": 134
+      "debut": 94,
+      "fin": 151,
+      "voixDebut": 99,
+      "voixFin": 140
     },
     {
       "texte": "Puis on fait glisser le cylindre vers le haut.",
@@ -43,10 +44,10 @@
           "a": 0.1
         }
       ],
-      "debut": 153,
-      "fin": 218,
-      "voixDebut": 158,
-      "voixFin": 213
+      "debut": 151,
+      "fin": 215,
+      "voixDebut": 156,
+      "voixFin": 216
     },
     {
       "texte": "Le piston apparaît, toujours fixé à la bielle.",
@@ -64,10 +65,10 @@
           }
         ]
       },
-      "debut": 218,
-      "fin": 308,
-      "voixDebut": 223,
-      "voixFin": 302
+      "debut": 215,
+      "fin": 289,
+      "voixDebut": 220,
+      "voixFin": 290
     },
     {
       "texte": "On retire les deux clips de l’axe, puis on pousse l’axe.",
@@ -93,15 +94,17 @@
           "a": 0.55
         }
       ],
-      "debut": 308,
-      "fin": 391,
-      "voixDebut": 313,
-      "voixFin": 386
+      "debut": 289,
+      "fin": 373,
+      "voixDebut": 294,
+      "voixFin": 375
     },
     {
       "texte": "Le piston est libre.",
       "etat": {
-        "pistonDy": -110
+        "pistonDy": -110,
+        "zoom": 0.95,
+        "cy": 772
       },
       "sons": [
         {
@@ -109,10 +112,10 @@
           "a": 0.1
         }
       ],
-      "debut": 391,
-      "fin": 449,
-      "voixDebut": 396,
-      "voixFin": 425
+      "debut": 373,
+      "fin": 430,
+      "voixDebut": 378,
+      "voixFin": 412
     },
     {
       "texte": "Avant de nettoyer quoi que ce soit, on observe : les traces racontent ce qui s’est passé.",
@@ -120,17 +123,17 @@
         "loupe": 1,
         "rayures": 0.6
       },
-      "debut": 449,
-      "fin": 590,
-      "voixDebut": 454,
-      "voixFin": 582
+      "debut": 430,
+      "fin": 568,
+      "voixDebut": 435,
+      "voixFin": 574
     }
   ],
   "outro": {
-    "debut": 590,
-    "voixDebut": 600,
-    "voixFin": 676,
-    "titre": "Moteur fatigué ?|*On s’en occupe.*",
-    "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
+    "debut": 568,
+    "voixDebut": 578,
+    "voixFin": 659,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
   }
 }

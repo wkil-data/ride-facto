@@ -20,12 +20,16 @@ export type Etat = {
 };
 
 export type Son = { type: string; a: number };
-export type Ligne = { debut: number; fin: number; voixDebut: number; voixFin: number; texte: string; etat: Partial<Etat>; lent?: string[]; sons?: Son[] };
+export type Ligne = {
+  /** Fraction de la phrase (0 à 1) où doit tomber une explosion. */
+  combustion?: number; debut: number; fin: number; voixDebut: number; voixFin: number; texte: string; etat: Partial<Etat>; lent?: string[]; sons?: Son[] };
 export type Timeline = {
   id: string; numero: string; titre: string; fps: number; duree: number; depart?: Partial<Etat>;
   lignes: Ligne[];
   outro: { debut: number; voixDebut: number; voixFin: number; titre: string; texte: string };
   audio?: string;
+  /** '3d' : moteur en 3D (Moteur3D.tsx) au lieu du dessin au trait. */
+  rendu?: '2d' | '3d';
 };
 
 export const DEFAUT: Etat = {
@@ -85,5 +89,21 @@ export function angles(tl: Timeline, cumul: Etat[]): Float64Array {
     th[f] = somme + e.angle;
     somme += e.regime;
   }
+  // Calage des explosions : une phrase peut demander qu'une combustion tombe à un moment précis
+  // (fraction de la phrase). Le moteur accélère un peu avant, sans jamais tourner à l'envers.
+  const ajout = new Float64Array(tl.duree + 1);
+  tl.lignes.forEach((l, k) => {
+    if (typeof l.combustion !== 'number') return;
+    const cible = Math.round(l.voixDebut + l.combustion * (l.voixFin - l.voixDebut));
+    if (cible > tl.duree) return;
+    const m = (((th[cible] + ajout[cible]) % 720) + 720) % 720;
+    const d = (((356 - m) % 720) + 720) % 720;
+    const depuis = k > 0 ? tl.lignes[k - 1].debut : 0;
+    for (let f = depuis; f <= tl.duree; f++) {
+      const u = f >= cible ? 1 : (f - depuis) / Math.max(1, cible - depuis);
+      ajout[f] += d * u * u * (3 - 2 * u);
+    }
+  });
+  for (let f = 0; f <= tl.duree; f++) th[f] += ajout[f];
   return th;
 }

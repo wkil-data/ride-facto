@@ -1,7 +1,7 @@
 ---
 serie: piston (10 réels motion design avec voix off)
 reseau: Instagram @ridefactory.mons (et Facebook /ridefactorymons)
-format: vertical 1080 × 1920, 30 i/s, 24 à 29 s, son AAC (voix + bruitages), volume normalisé à −14 LUFS
+format: vertical 1080 × 1920, 30 i/s, 22 à 27 s, son AAC (voix + bruitages), volume normalisé à −14 LUFS
 statut: brouillon
 valide: false
 ---
@@ -10,10 +10,15 @@ valide: false
 
 Rien n'est publié sans validation du gérant (la série entière ou réel par réel).
 
-- **Image** : coupe moteur dessinée au trait, dans la charte des posts épurés, avec les sous-titres mot à mot
-  (beaucoup de gens regardent sans le son) et la carte de fin Ride Factory.
+- **Image** : moteur monocylindre quatre-temps en 3D, vu en écorché (cylindre à ailettes, culasse avec soupapes,
+  ressorts et arbres à cames, piston et segments, bielle, vilebrequin), caméra qui tourne doucement autour.
+  Combustion rendue en volume : étincelle, front de flamme bleu, gaz brûlés orange qui poussent le piston ; les
+  explosions tombent sur les phrases qui en parlent. Outils en 3D (compressiomètre, comparateur, micromètre, jauge).
+  Moteur entièrement construit par le studio (aucune photo, aucune image générée, aucune marque).
+  Sous-titres mot à mot, fin « Si tu veux en savoir plus sur la mécanique, suis-nous ! » avec le logo discret en bas.
 - **Voix** : « Nicolas », voix masculine française posée de la bibliothèque ElevenLabs (abonnement Starter du garage,
-  usage commercial autorisé), choisie par le gérant le 2026-12-15 parmi 5 essais.
+  usage commercial autorisé), choisie par le gérant le 2026-12-15 parmi 5 essais ; texte lu d'une seule traite
+  par réel (enchaînements naturels), réglages plus énergiques.
   La voix ne dit pas « Ride Factory » : le nom est à l'écran.
 - **Son** : bruitages calés sur l'image (explosions au rythme du moteur, clips, axe qui glisse, clés de serrage,
   blocage du moteur), nappe très discrète qui baisse sous la voix. Tout est synthétisé, il n'y a aucun son externe.

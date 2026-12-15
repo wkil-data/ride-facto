@@ -3,7 +3,8 @@
   "numero": "02",
   "titre": "Anatomie d’un piston",
   "fps": 30,
-  "duree": 864,
+  "duree": 790,
+  "rendu": "3d",
   "lignes": [
     {
       "texte": "Un piston, ce n’est pas qu’un simple bloc de métal.",
@@ -16,9 +17,9 @@
         ]
       },
       "debut": 0,
-      "fin": 103,
+      "fin": 90,
       "voixDebut": 14,
-      "voixFin": 98
+      "voixFin": 92
     },
     {
       "texte": "En haut, la tête. Elle encaisse la chaleur et la pression de chaque explosion.",
@@ -45,10 +46,10 @@
           "a": 0
         }
       ],
-      "debut": 103,
-      "fin": 235,
-      "voixDebut": 108,
-      "voixFin": 230
+      "debut": 90,
+      "fin": 211,
+      "voixDebut": 95,
+      "voixFin": 212
     },
     {
       "texte": "Juste en dessous, les gorges, où se logent les segments.",
@@ -63,10 +64,10 @@
           "segments"
         ]
       },
-      "debut": 235,
-      "fin": 331,
-      "voixDebut": 240,
-      "voixFin": 325
+      "debut": 211,
+      "fin": 301,
+      "voixDebut": 216,
+      "voixFin": 302
     },
     {
       "texte": "Au milieu, l’axe, qui le relie à la bielle. Il est tenu par deux clips.",
@@ -87,10 +88,10 @@
           "clips"
         ]
       },
-      "debut": 331,
-      "fin": 461,
-      "voixDebut": 336,
-      "voixFin": 456
+      "debut": 301,
+      "fin": 426,
+      "voixDebut": 306,
+      "voixFin": 428
     },
     {
       "texte": "Et en bas, la jupe, qui le guide dans le cylindre.",
@@ -106,10 +107,10 @@
           "jupe"
         ]
       },
-      "debut": 461,
-      "fin": 557,
-      "voixDebut": 466,
-      "voixFin": 552
+      "debut": 426,
+      "fin": 510,
+      "voixDebut": 431,
+      "voixFin": 510
     },
     {
       "texte": "Chaque partie s’use à sa façon. C’est pour ça qu’à l’atelier, on mesure tout avant de décider.",
@@ -124,17 +125,17 @@
           "a": 0.55
         }
       ],
-      "debut": 557,
-      "fin": 707,
-      "voixDebut": 562,
-      "voixFin": 699
+      "debut": 510,
+      "fin": 649,
+      "voixDebut": 515,
+      "voixFin": 655
     }
   ],
   "outro": {
-    "debut": 707,
-    "voixDebut": 717,
-    "voixFin": 813,
-    "titre": "Moteur fatigué ?|*On s’en occupe.*",
-    "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
+    "debut": 649,
+    "voixDebut": 659,
+    "voixFin": 739,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
   }
 }

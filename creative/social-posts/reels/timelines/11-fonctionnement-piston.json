@@ -3,7 +3,8 @@
   "numero": "01",
   "titre": "Le fonctionnement du piston",
   "fps": 30,
-  "duree": 750,
+  "duree": 710,
+  "rendu": "3d",
   "lignes": [
     {
       "texte": "Le piston, c’est la pièce qui transforme l’explosion en mouvement.",
@@ -11,10 +12,11 @@
         "regime": 3,
         "gaz": 1
       },
+      "combustion": 0.75,
       "debut": 0,
-      "fin": 109,
+      "fin": 110,
       "voixDebut": 14,
-      "voixFin": 104
+      "voixFin": 112
     },
     {
       "texte": "Il coulisse dans le cylindre : il monte, il descend, sans jamais s’arrêter.",
@@ -30,10 +32,10 @@
           }
         ]
       },
-      "debut": 109,
-      "fin": 233,
-      "voixDebut": 114,
-      "voixFin": 228
+      "debut": 110,
+      "fin": 237,
+      "voixDebut": 115,
+      "voixFin": 238
     },
     {
       "texte": "Quand le mélange explose au-dessus de lui, il est poussé vers le bas.",
@@ -42,10 +44,11 @@
         "flecheCombustion": 1,
         "regime": 2.2
       },
-      "debut": 233,
+      "combustion": 0.3,
+      "debut": 237,
       "fin": 342,
-      "voixDebut": 238,
-      "voixFin": 336
+      "voixDebut": 242,
+      "voixFin": 343
     },
     {
       "texte": "La bielle transmet cette poussée au vilebrequin, qui se met à tourner.",
@@ -64,9 +67,9 @@
         ]
       },
       "debut": 342,
-      "fin": 455,
+      "fin": 446,
       "voixDebut": 347,
-      "voixFin": 450
+      "voixFin": 448
     },
     {
       "texte": "Et c’est cette rotation qui finit, par la boîte et la chaîne, à la roue arrière.",
@@ -80,17 +83,17 @@
           "a": 0
         }
       ],
-      "debut": 455,
-      "fin": 592,
-      "voixDebut": 460,
-      "voixFin": 584
+      "debut": 446,
+      "fin": 569,
+      "voixDebut": 451,
+      "voixFin": 575
     }
   ],
   "outro": {
-    "debut": 592,
-    "voixDebut": 602,
-    "voixFin": 699,
-    "titre": "Moteur fatigué ?|*On s’en occupe.*",
-    "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
+    "debut": 569,
+    "voixDebut": 579,
+    "voixFin": 659,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
   }
 }

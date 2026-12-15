@@ -3,7 +3,8 @@
   "numero": "05",
   "titre": "Le test de compression",
   "fps": 30,
-  "duree": 810,
+  "duree": 784,
+  "rendu": "3d",
   "lignes": [
     {
       "texte": "Le test de compression, c’est un peu la prise de sang de ton moteur.",
@@ -16,9 +17,9 @@
         ]
       },
       "debut": 0,
-      "fin": 99,
+      "fin": 106,
       "voixDebut": 14,
-      "voixFin": 94
+      "voixFin": 108
     },
     {
       "texte": "On démonte la bougie, et on visse le compressiomètre à sa place.",
@@ -37,20 +38,20 @@
           "a": 0.8
         }
       ],
-      "debut": 99,
-      "fin": 213,
-      "voixDebut": 104,
-      "voixFin": 207
+      "debut": 106,
+      "fin": 216,
+      "voixDebut": 111,
+      "voixFin": 217
     },
     {
       "texte": "Puis on lance le moteur au démarreur, gaz ouvert en grand.",
       "etat": {
         "regime": 2.6
       },
-      "debut": 213,
-      "fin": 310,
-      "voixDebut": 218,
-      "voixFin": 305
+      "debut": 216,
+      "fin": 311,
+      "voixDebut": 221,
+      "voixFin": 312
     },
     {
       "texte": "L’aiguille monte, puis se stabilise.",
@@ -60,10 +61,10 @@
       "lent": [
         "aiguille"
       ],
-      "debut": 310,
-      "fin": 374,
-      "voixDebut": 315,
-      "voixFin": 369
+      "debut": 311,
+      "fin": 377,
+      "voixDebut": 316,
+      "voixFin": 378
     },
     {
       "texte": "On compare la valeur à celle donnée par le constructeur.",
@@ -73,10 +74,10 @@
           "Valeur constructeur"
         ]
       },
-      "debut": 374,
-      "fin": 460,
-      "voixDebut": 379,
-      "voixFin": 455
+      "debut": 377,
+      "fin": 458,
+      "voixDebut": 382,
+      "voixFin": 459
     },
     {
       "texte": "Trop basse ? Les segments, le piston ou les soupapes laissent fuir.",
@@ -89,10 +90,10 @@
           "Soupapes"
         ]
       },
-      "debut": 460,
-      "fin": 577,
-      "voixDebut": 465,
-      "voixFin": 572
+      "debut": 458,
+      "fin": 564,
+      "voixDebut": 463,
+      "voixFin": 565
     },
     {
       "texte": "En quelques minutes, on sait où en est ton moteur.",
@@ -100,17 +101,17 @@
         "fuite": 0,
         "puces": []
       },
-      "debut": 577,
-      "fin": 664,
-      "voixDebut": 582,
-      "voixFin": 656
+      "debut": 564,
+      "fin": 645,
+      "voixDebut": 569,
+      "voixFin": 652
     }
   ],
   "outro": {
-    "debut": 664,
-    "voixDebut": 674,
-    "voixFin": 759,
-    "titre": "Moteur fatigué ?|*On s’en occupe.*",
-    "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
+    "debut": 645,
+    "voixDebut": 655,
+    "voixFin": 733,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
   }
 }

@@ -134,3 +134,6 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
   textes dans `creative/social-posts/reels/serie-piston.json`. Voix : ElevenLabs (le gérant a jugé Piper et Kyutai insuffisantes),
   abonnement Starter (usage commercial), voix « Nicolas » ; clé `ELEVENLABS_API_KEY` dans `.env`, phrases en cache
   (`voix/cache-elevenlabs/`, ignoré par git) pour ne pas repayer les crédits à chaque rendu.
+- 2026-12-15 : réels en 3D (le gérant : « plus réel, 3D vidéo […] plus de détails dans l'explosion ») : `studio/src/Moteur3D.tsx`
+  (Three.js, moteur en écorché construit dans le code, combustion en volume), voix lue d'une seule traite par réel,
+  fin « Si tu veux en savoir plus sur la mécanique, suis-nous ! » avec le logo en petit en bas au milieu.

@@ -3,7 +3,8 @@
   "numero": "09",
   "titre": "Le rodage après réfection",
   "fps": 30,
-  "duree": 794,
+  "duree": 769,
+  "rendu": "3d",
   "lignes": [
     {
       "texte": "Moteur refait ? Il faut maintenant le roder.",
@@ -12,9 +13,9 @@
         "gaz": 1
       },
       "debut": 0,
-      "fin": 86,
+      "fin": 78,
       "voixDebut": 14,
-      "voixFin": 82
+      "voixFin": 79
     },
     {
       "texte": "Les segments neufs doivent prendre leur place contre la paroi du cylindre.",
@@ -37,10 +38,10 @@
           "a": 0
         }
       ],
-      "debut": 86,
-      "fin": 198,
-      "voixDebut": 91,
-      "voixFin": 192
+      "debut": 78,
+      "fin": 186,
+      "voixDebut": 83,
+      "voixFin": 188
     },
     {
       "texte": "Les premiers temps, on évite les longues pleines charges, et on varie le régime.",
@@ -59,10 +60,10 @@
           "a": 0
         }
       ],
-      "debut": 198,
-      "fin": 325,
-      "voixDebut": 203,
-      "voixFin": 320
+      "debut": 186,
+      "fin": 330,
+      "voixDebut": 191,
+      "voixFin": 331
     },
     {
       "texte": "On monte en puissance progressivement, sur plusieurs sorties.",
@@ -79,10 +80,10 @@
       "lent": [
         "tours"
       ],
-      "debut": 325,
-      "fin": 424,
-      "voixDebut": 330,
-      "voixFin": 419
+      "debut": 330,
+      "fin": 423,
+      "voixDebut": 335,
+      "voixFin": 425
     },
     {
       "texte": "Et on fait la vidange quand le constructeur ou ton mécanicien le demande.",
@@ -92,10 +93,10 @@
         "vidange": 1,
         "puces": []
       },
-      "debut": 424,
-      "fin": 566,
-      "voixDebut": 429,
-      "voixFin": 561
+      "debut": 423,
+      "fin": 546,
+      "voixDebut": 428,
+      "voixFin": 547
     },
     {
       "texte": "Un rodage bien fait, c’est un moteur qui dure.",
@@ -103,17 +104,17 @@
         "vidange": 0,
         "regime": 3
       },
-      "debut": 566,
-      "fin": 645,
-      "voixDebut": 571,
-      "voixFin": 637
+      "debut": 546,
+      "fin": 623,
+      "voixDebut": 551,
+      "voixFin": 630
     }
   ],
   "outro": {
-    "debut": 645,
-    "voixDebut": 655,
-    "voixFin": 743,
-    "titre": "Moteur fatigué ?|*On s’en occupe.*",
-    "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
+    "debut": 623,
+    "voixDebut": 633,
+    "voixFin": 718,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
   }
 }
