@@ -2,9 +2,10 @@
   "serie": "piston",
   "sortie": "content/a-valider/reels-motion-design/serie-piston",
   "voix": {
-    "moteur": "piper",
-    "modele": "fr_FR-tom-medium",
-    "vitesse": 1.06
+    "moteur": "elevenlabs",
+    "voix": "aQROLel5sQbj1vuIVi6B",
+    "nom": "Nicolas - Narrator (bibliothèque ElevenLabs)",
+    "modele": "eleven_multilingual_v2"
   },
   "outro": {
     "voix": "Mécanique moto, à Mons. On s’occupe de ton moteur.",

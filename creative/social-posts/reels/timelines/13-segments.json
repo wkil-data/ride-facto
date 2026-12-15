@@ -3,7 +3,7 @@
   "numero": "03",
   "titre": "À quoi servent les segments",
   "fps": 30,
-  "duree": 871,
+  "duree": 755,
   "lignes": [
     {
       "texte": "Autour du piston, il y a des segments : des anneaux fins, mais essentiels.",
@@ -27,9 +27,9 @@
         }
       ],
       "debut": 0,
-      "fin": 170,
+      "fin": 134,
       "voixDebut": 14,
-      "voixFin": 165
+      "voixFin": 129
     },
     {
       "texte": "Ceux du haut gardent la compression au-dessus du piston.",
@@ -42,10 +42,10 @@
           }
         ]
       },
-      "debut": 170,
-      "fin": 259,
-      "voixDebut": 175,
-      "voixFin": 254
+      "debut": 134,
+      "fin": 231,
+      "voixDebut": 139,
+      "voixFin": 225
     },
     {
       "texte": "Sur un quatre-temps, celui du bas racle l’huile sur la paroi, pour qu’elle ne brûle pas.",
@@ -61,10 +61,10 @@
           }
         ]
       },
-      "debut": 259,
-      "fin": 424,
-      "voixDebut": 264,
-      "voixFin": 419
+      "debut": 231,
+      "fin": 369,
+      "voixDebut": 236,
+      "voixFin": 364
     },
     {
       "texte": "Quand ils s’usent, la compression s’échappe, et l’huile remonte.",
@@ -75,10 +75,10 @@
         "fuite": 1,
         "etiquettes": []
       },
-      "debut": 424,
-      "fin": 550,
-      "voixDebut": 429,
-      "voixFin": 545
+      "debut": 369,
+      "fin": 477,
+      "voixDebut": 374,
+      "voixFin": 472
     },
     {
       "texte": "Résultat : moins de puissance, et parfois de la fumée à l’échappement.",
@@ -99,16 +99,16 @@
           "a": 0
         }
       ],
-      "debut": 550,
-      "fin": 697,
-      "voixDebut": 555,
-      "voixFin": 690
+      "debut": 477,
+      "fin": 599,
+      "voixDebut": 482,
+      "voixFin": 591
     }
   ],
   "outro": {
-    "debut": 697,
-    "voixDebut": 707,
-    "voixFin": 820,
+    "debut": 599,
+    "voixDebut": 609,
+    "voixFin": 704,
     "titre": "Moteur fatigué ?|*On s’en occupe.*",
     "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
   }

@@ -15,3 +15,6 @@ creative/motion-design/voix/modeles/
 creative/motion-design/voix/sortie/
 creative/motion-design/voix/essais/
 creative/motion-design/voix/kyutai/
+
+# Cache des voix ElevenLabs (régénérable)
+creative/motion-design/voix/cache-elevenlabs/

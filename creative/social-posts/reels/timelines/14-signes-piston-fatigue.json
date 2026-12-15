@@ -3,7 +3,7 @@
   "numero": "04",
   "titre": "Les signes d’un piston fatigué",
   "fps": 30,
-  "duree": 917,
+  "duree": 720,
   "lignes": [
     {
       "texte": "Ton moteur te prévient, bien avant de lâcher.",
@@ -12,9 +12,9 @@
         "gaz": 1
       },
       "debut": 0,
-      "fin": 106,
+      "fin": 82,
       "voixDebut": 14,
-      "voixFin": 102
+      "voixFin": 78
     },
     {
       "texte": "Il démarre moins bien, surtout à chaud.",
@@ -25,10 +25,10 @@
         ],
         "gaz": 0.5
       },
-      "debut": 106,
-      "fin": 197,
-      "voixDebut": 111,
-      "voixFin": 191
+      "debut": 82,
+      "fin": 148,
+      "voixDebut": 87,
+      "voixFin": 143
     },
     {
       "texte": "Il a perdu de la reprise.",
@@ -45,10 +45,10 @@
       "lent": [
         "tours"
       ],
-      "debut": 197,
-      "fin": 268,
-      "voixDebut": 202,
-      "voixFin": 263
+      "debut": 148,
+      "fin": 206,
+      "voixDebut": 153,
+      "voixFin": 200
     },
     {
       "texte": "Il fume plus qu’avant, ou il consomme de l’huile.",
@@ -61,10 +61,10 @@
           "Fumée, huile"
         ]
       },
-      "debut": 268,
-      "fin": 373,
-      "voixDebut": 273,
-      "voixFin": 367
+      "debut": 206,
+      "fin": 284,
+      "voixDebut": 211,
+      "voixFin": 279
     },
     {
       "texte": "Ou tu entends un claquement, moteur froid.",
@@ -78,10 +78,10 @@
           "Claquement à froid"
         ]
       },
-      "debut": 373,
-      "fin": 478,
-      "voixDebut": 378,
-      "voixFin": 473
+      "debut": 284,
+      "fin": 358,
+      "voixDebut": 289,
+      "voixFin": 353
     },
     {
       "texte": "Ce sont souvent les signes d’un piston ou de segments fatigués.",
@@ -99,10 +99,10 @@
           }
         ]
       },
-      "debut": 478,
-      "fin": 601,
-      "voixDebut": 483,
-      "voixFin": 596
+      "debut": 358,
+      "fin": 460,
+      "voixDebut": 363,
+      "voixFin": 454
     },
     {
       "texte": "Le bon réflexe : un test de compression, avant que ça casse.",
@@ -124,16 +124,16 @@
           "a": 0
         }
       ],
-      "debut": 601,
-      "fin": 741,
-      "voixDebut": 606,
-      "voixFin": 734
+      "debut": 460,
+      "fin": 574,
+      "voixDebut": 465,
+      "voixFin": 567
     }
   ],
   "outro": {
-    "debut": 741,
-    "voixDebut": 751,
-    "voixFin": 866,
+    "debut": 574,
+    "voixDebut": 584,
+    "voixFin": 669,
     "titre": "Moteur fatigué ?|*On s’en occupe.*",
     "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
   }

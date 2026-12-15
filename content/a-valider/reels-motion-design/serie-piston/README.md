@@ -1,7 +1,7 @@
 ---
 serie: piston (10 réels motion design avec voix off)
 reseau: Instagram @ridefactory.mons (et Facebook /ridefactorymons)
-format: vertical 1080 × 1920, 30 i/s, 29 à 36 s, son AAC (voix + bruitages), volume normalisé à −14 LUFS
+format: vertical 1080 × 1920, 30 i/s, 24 à 29 s, son AAC (voix + bruitages), volume normalisé à −14 LUFS
 statut: brouillon
 valide: false
 ---
@@ -12,7 +12,8 @@ Rien n'est publié sans validation du gérant (la série entière ou réel par r
 
 - **Image** : coupe moteur dessinée au trait, dans la charte des posts épurés, avec les sous-titres mot à mot
   (beaucoup de gens regardent sans le son) et la carte de fin Ride Factory.
-- **Voix** : voix masculine posée, générée sur l'ordinateur par Piper, un logiciel libre de synthèse vocale.
+- **Voix** : « Nicolas », voix masculine française posée de la bibliothèque ElevenLabs (abonnement Starter du garage,
+  usage commercial autorisé), choisie par le gérant le 2026-12-15 parmi 5 essais.
   La voix ne dit pas « Ride Factory » : le nom est à l'écran.
 - **Son** : bruitages calés sur l'image (explosions au rythme du moteur, clips, axe qui glisse, clés de serrage,
   blocage du moteur), nappe très discrète qui baisse sous la voix. Tout est synthétisé, il n'y a aucun son externe.
@@ -69,7 +70,5 @@ Fin de la série piston.
 ---
 
 ## Points à valider par le gérant
-- [ ] La voix : la garder ou passer à une voix plus naturelle (Kyutai, gratuite elle aussi, à autoriser sur l'ordinateur ;
-      ou un service payant). Seule la piste de voix est à refaire, l'image et les bruitages suivent tout seuls.
 - [ ] Le contenu technique de chaque réel (vocabulaire, ordre des étapes, conseils de rodage).
 - [ ] Le rythme de publication.

@@ -3,15 +3,15 @@
   "numero": "06",
   "titre": "Changer un piston : le démontage",
   "fps": 30,
-  "duree": 913,
+  "duree": 727,
   "lignes": [
     {
       "texte": "Changer un piston, ça commence par le démontage.",
       "etat": {},
       "debut": 0,
-      "fin": 127,
+      "fin": 95,
       "voixDebut": 14,
-      "voixFin": 122
+      "voixFin": 90
     },
     {
       "texte": "On dépose la culasse.",
@@ -24,10 +24,10 @@
           "a": 0.05
         }
       ],
-      "debut": 127,
-      "fin": 196,
-      "voixDebut": 132,
-      "voixFin": 191
+      "debut": 95,
+      "fin": 153,
+      "voixDebut": 100,
+      "voixFin": 134
     },
     {
       "texte": "Puis on fait glisser le cylindre vers le haut.",
@@ -43,10 +43,10 @@
           "a": 0.1
         }
       ],
-      "debut": 196,
-      "fin": 281,
-      "voixDebut": 201,
-      "voixFin": 276
+      "debut": 153,
+      "fin": 218,
+      "voixDebut": 158,
+      "voixFin": 213
     },
     {
       "texte": "Le piston apparaît, toujours fixé à la bielle.",
@@ -64,10 +64,10 @@
           }
         ]
       },
-      "debut": 281,
-      "fin": 391,
-      "voixDebut": 286,
-      "voixFin": 385
+      "debut": 218,
+      "fin": 308,
+      "voixDebut": 223,
+      "voixFin": 302
     },
     {
       "texte": "On retire les deux clips de l’axe, puis on pousse l’axe.",
@@ -93,10 +93,10 @@
           "a": 0.55
         }
       ],
-      "debut": 391,
-      "fin": 508,
-      "voixDebut": 396,
-      "voixFin": 503
+      "debut": 308,
+      "fin": 391,
+      "voixDebut": 313,
+      "voixFin": 386
     },
     {
       "texte": "Le piston est libre.",
@@ -109,10 +109,10 @@
           "a": 0.1
         }
       ],
-      "debut": 508,
-      "fin": 567,
-      "voixDebut": 513,
-      "voixFin": 562
+      "debut": 391,
+      "fin": 449,
+      "voixDebut": 396,
+      "voixFin": 425
     },
     {
       "texte": "Avant de nettoyer quoi que ce soit, on observe : les traces racontent ce qui s’est passé.",
@@ -120,16 +120,16 @@
         "loupe": 1,
         "rayures": 0.6
       },
-      "debut": 567,
-      "fin": 738,
-      "voixDebut": 572,
-      "voixFin": 730
+      "debut": 449,
+      "fin": 590,
+      "voixDebut": 454,
+      "voixFin": 582
     }
   ],
   "outro": {
-    "debut": 738,
-    "voixDebut": 748,
-    "voixFin": 862,
+    "debut": 590,
+    "voixDebut": 600,
+    "voixFin": 676,
     "titre": "Moteur fatigué ?|*On s’en occupe.*",
     "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
   }
