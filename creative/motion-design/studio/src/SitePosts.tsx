@@ -124,3 +124,80 @@ export const SitePost: React.FC<SitePostProps> = ({ numero, rubrique, titre, sou
     </AbsoluteFill>
   );
 };
+
+export type SiteQuestionProps = {
+  /** Petit en-tête, ex. « Débat » ou « Ton avis ». */
+  rubrique: string;
+  /** Question, mots *entre astérisques* en dégradé, « | » pour un retour à la ligne. */
+  question: string;
+  /** 2 à 4 réponses : un repère court en grand (« 2T ») et sa légende (« 2 temps »). */
+  options: { grand: string; petit: string }[];
+  /** Invitation en bas, ex. « Réponds en commentaire : A ou B ? » */
+  appel: string;
+  theme?: 'clair' | 'sombre';
+};
+
+/** Post d’interaction : une question, des réponses au trait fin, même charte que SitePost. */
+export const SiteQuestion: React.FC<SiteQuestionProps> = ({ rubrique, question, options, appel, theme = 'clair' }) => {
+  const { width } = useVideoConfig();
+  const u = width / 1080;
+  const t = T[theme];
+  const pad = 96 * u;
+  const ligneMax = Math.max(...question.replace(/\*/g, '').split('|').map((l) => l.trim().length));
+  const taille = Math.max(64, Math.min(100, (width - 2 * pad) / u / (ligneMax * 0.52))) * u;
+  const n = options.length;
+  const gap = 28 * u;
+  const lettres = ['A', 'B', 'C', 'D'];
+  const grandMax = Math.max(...options.map((o) => o.grand.length));
+  // Le repère tient dans sa case : largeur utile de la case / largeur moyenne d’un caractère.
+  const tailleGrand = Math.min(200, ((888 - 28 * (n - 1)) / n - 64) / (grandMax * 0.62)) * u;
+
+  return (
+    <AbsoluteFill style={{ background: t.fond, overflow: 'hidden' }}>
+      <Halo couleur="#FF5A00" x="50%" y="58%" taille={1000 * u} opacite={0.08} />
+      <div style={{ position: 'absolute', left: pad, top: 92 * u, fontFamily: mono, fontWeight: 500, fontSize: 21 * u, letterSpacing: '0.18em', textTransform: 'uppercase', color: t.second }}>
+        <span style={{ color: t.accent }}>?</span>
+        <span style={{ margin: `0 ${14 * u}px`, opacity: 0.4 }}>/</span>
+        {rubrique}
+      </div>
+
+      <div style={{ position: 'absolute', left: pad, right: pad, top: 190 * u }}>
+        <Titre texte={question} taille={taille} couleur={t.texte} degrade={t.degrade} />
+      </div>
+
+      <div style={{ position: 'absolute', left: pad, right: pad, top: 540 * u, height: 440 * u, display: 'flex', gap }}>
+        {options.map((o, i) => (
+          <div
+            key={i}
+            style={{
+              flex: 1, border: `${2 * u}px solid ${t.texte}`, borderColor: 'rgba(29,29,31,0.14)', borderRadius: 36 * u,
+              display: 'flex', flexDirection: 'column', justifyContent: 'space-between', padding: `${30 * u}px ${32 * u}px`,
+            }}
+          >
+            <span style={{ fontFamily: mono, fontWeight: 600, fontSize: 24 * u, letterSpacing: '0.12em', color: t.accent }}>{lettres[i]}</span>
+            <div>
+              <div
+                style={{
+                  fontFamily: inter, fontWeight: 800, fontSize: tailleGrand, lineHeight: 0.95, letterSpacing: '-0.05em',
+                  backgroundImage: `linear-gradient(100deg, ${t.degrade[0]} 0%, ${t.degrade[1]} 55%, ${t.degrade[2]} 100%)`,
+                  WebkitBackgroundClip: 'text', backgroundClip: 'text', WebkitTextFillColor: 'transparent', paddingBottom: '0.05em',
+                }}
+              >
+                {o.grand}
+              </div>
+              <div style={{ fontFamily: inter, fontWeight: 500, fontSize: 29 * u, lineHeight: 1.25, letterSpacing: '-0.01em', color: t.texte, marginTop: 10 * u }}>{o.petit}</div>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <div style={{ position: 'absolute', left: pad, right: pad, top: 1030 * u, fontFamily: inter, fontWeight: 500, fontSize: 32 * u, letterSpacing: '-0.01em', color: t.second }}>{appel}</div>
+
+      <div style={{ position: 'absolute', left: pad, right: pad, bottom: 150 * u, height: 1.5 * u, background: t.texte, opacity: 0.08 }} />
+      <div style={{ position: 'absolute', left: pad, right: pad, bottom: 76 * u, display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Img src={staticFile(t.logo)} style={{ width: 168 * u, height: 'auto' }} />
+        <span style={{ fontFamily: inter, fontWeight: 500, fontSize: 24 * u, letterSpacing: '-0.01em', color: t.second }}>ride-factory.be</span>
+      </div>
+    </AbsoluteFill>
+  );
+};

@@ -1,0 +1,314 @@
+{
+ "fuseau": "Europe/Brussels",
+ "release": "publication-2026-12",
+ "entrees": [
+  {
+   "date": "2026-12-16",
+   "heure": "12:00",
+   "type": "post",
+   "medias": [
+    "2026-12-16-post.jpg"
+   ],
+   "source": [
+    "content/a-valider/2026-12-posts-illustres/02-pression-pneus.jpg"
+   ],
+   "legende": "Ta pression, tu la règles avant ou après la sortie ?\n\nLa bonne réponse : à froid, avant de rouler. Après, la lecture est faussée. La valeur de référence reste celle du constructeur."
+  },
+  {
+   "date": "2026-12-16",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2026-12-16-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-piston/12-anatomie-piston.mp4"
+   ],
+   "couverture": 6.8,
+   "legende": "Tête, gorges, axe, jupe. Chaque partie du piston a un rôle, et chacune s'use à sa façon.\n\nÉpisode 2 sur 10. Suis-nous pour la suite."
+  },
+  {
+   "date": "2026-12-16",
+   "heure": "20:30",
+   "type": "interaction",
+   "medias": [
+    "2026-12-16-interaction.jpg"
+   ],
+   "legende": "Vidange maison ou atelier ?\n\nOn veut savoir. Réponds en commentaire."
+  },
+  {
+   "date": "2026-12-17",
+   "heure": "12:00",
+   "type": "post",
+   "medias": [
+    "2026-12-17-post.jpg"
+   ],
+   "source": [
+    "content/a-valider/2026-12-posts-illustres/04-chaine.jpg"
+   ],
+   "legende": "Une chaîne sèche ne s'use pas seule : couronne, pignon et roulements suivent.\n\nNettoie après la boue, graisse, règle la tension selon le manuel. Pas à l'œil."
+  },
+  {
+   "date": "2026-12-17",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2026-12-17-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-piston/13-segments.mp4"
+   ],
+   "couverture": 6.6,
+   "legende": "Trois anneaux de quelques millimètres. Sans eux, plus de compression et de l'huile qui brûle.\n\nÉpisode 3 sur 10 de la série piston."
+  },
+  {
+   "date": "2026-12-17",
+   "heure": "20:30",
+   "type": "interaction",
+   "medias": [
+    "2026-12-17-interaction.jpg"
+   ],
+   "legende": "Mousse ou chambre ?\n\nLes deux camps ont leurs arguments. Donne le tien en commentaire."
+  },
+  {
+   "date": "2026-12-18",
+   "heure": "12:00",
+   "type": "post",
+   "medias": [
+    "2026-12-18-post.jpg"
+   ],
+   "source": [
+    "content/a-valider/2026-12-posts-illustres/07-bougie.jpg"
+   ],
+   "legende": "Ta bougie raconte comment ton moteur respire.\n\nTu l'as démontée ? Envoie-nous une photo sur WhatsApp au 0470 55 66 96, on t'explique ce qu'on y voit."
+  },
+  {
+   "date": "2026-12-18",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2026-12-18-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-piston/14-signes-piston-fatigue.mp4"
+   ],
+   "couverture": 4.5,
+   "legende": "Ton moteur te prévient avant de lâcher. Encore faut-il savoir l'écouter.\n\nÉpisode 4 sur 10. Un doute sur le tien ? 0470 55 66 96."
+  },
+  {
+   "date": "2026-12-18",
+   "heure": "20:30",
+   "type": "interaction",
+   "medias": [
+    "2026-12-18-interaction.jpg"
+   ],
+   "legende": "Le sujet qui divise tous les garages.\n\nRodage doux ou rodage fort ? Ton avis en commentaire."
+  },
+  {
+   "date": "2026-12-19",
+   "heure": "12:00",
+   "type": "post",
+   "medias": [
+    "2026-12-19-post.jpg"
+   ],
+   "source": [
+    "content/a-valider/2026-12-posts-illustres/06-liquide-de-frein.jpg"
+   ],
+   "legende": "Ton liquide de frein vieillit même quand la moto ne roule pas : il prend l'humidité.\n\nLevier spongieux ? Ne roule pas avec, appelle-nous : 0470 55 66 96."
+  },
+  {
+   "date": "2026-12-19",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2026-12-19-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-piston/15-test-compression.mp4"
+   ],
+   "couverture": 6.9,
+   "legende": "La prise de sang de ton moteur : quelques minutes pour savoir où il en est.\n\nÉpisode 5 sur 10."
+  },
+  {
+   "date": "2026-12-19",
+   "heure": "20:30",
+   "type": "interaction",
+   "medias": [
+    "2026-12-19-interaction.jpg"
+   ],
+   "legende": "Sois honnête.\n\nNettoyeur haute pression sur ta moto : oui ou jamais ? Réponds en commentaire."
+  },
+  {
+   "date": "2026-12-20",
+   "heure": "12:00",
+   "type": "post",
+   "medias": [
+    "2026-12-20-post.jpg"
+   ],
+   "source": [
+    "content/a-valider/2026-12-posts-illustres/01-ride-factory.jpg"
+   ],
+   "legende": "Enduro, cross, trail, rallye raid, et la route aussi : toutes les motos passent par le même établi.\n\nRide Factory, Petite Rue des Prés 1 à Mons. Du lundi au samedi, de 9 h à 18 h. 0470 55 66 96."
+  },
+  {
+   "date": "2026-12-20",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2026-12-20-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-piston/16-changer-piston-demontage.mp4"
+   ],
+   "couverture": 4.4,
+   "legende": "Changer un piston, ça commence par un démontage dans le bon ordre.\n\nÉpisode 6 sur 10."
+  },
+  {
+   "date": "2026-12-20",
+   "heure": "20:30",
+   "type": "interaction",
+   "medias": [
+    "2026-12-20-interaction.jpg"
+   ],
+   "legende": "Question de saison.\n\nTa moto passe l'hiver dehors ou au garage ? Réponds en commentaire."
+  },
+  {
+   "date": "2026-12-21",
+   "heure": "12:00",
+   "type": "carrousel",
+   "medias": [
+    "2026-12-21-post-1.jpg",
+    "2026-12-21-post-2.jpg",
+    "2026-12-21-post-3.jpg",
+    "2026-12-21-post-4.jpg",
+    "2026-12-21-post-5.jpg",
+    "2026-12-21-post-6.jpg"
+   ],
+   "legende": "Avant ta première sortie de l'année : 5 contrôles, 10 minutes, zéro mauvaise surprise.\n\nGarde ce post pour le jour J."
+  },
+  {
+   "date": "2026-12-21",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2026-12-21-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-piston/17-changer-piston-mesurer.mp4"
+   ],
+   "couverture": 6.3,
+   "legende": "Avant de remonter quoi que ce soit, on mesure. Au centième.\n\nÉpisode 7 sur 10."
+  },
+  {
+   "date": "2026-12-21",
+   "heure": "20:30",
+   "type": "interaction",
+   "medias": [
+    "2026-12-21-interaction.jpg"
+   ],
+   "legende": "Kit complet ou chaîne seule ?\n\nDis-nous ce que tu fais, on te dira ce qu'on en pense."
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "12:00",
+   "type": "post",
+   "medias": [
+    "2026-12-22-post.jpg"
+   ],
+   "source": [
+    "content/a-valider/2026-12-posts-illustres/03-bib-mousse.jpg"
+   ],
+   "legende": "Bib mousse : la crevaison qui t'arrête au milieu d'une spéciale, c'est fini.\n\nIl s'use avec le temps et se monte avec le bon outillage. Montage à l'atelier : 0470 55 66 96."
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2026-12-22-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-piston/18-changer-piston-remontage.mp4"
+   ],
+   "couverture": 5.2,
+   "legende": "Le remontage ne pardonne pas l'à-peu-près : sens du piston, coupes décalées, serrage au couple.\n\nÉpisode 8 sur 10."
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "20:30",
+   "type": "interaction",
+   "medias": [
+    "2026-12-22-interaction.jpg"
+   ],
+   "legende": "Avoue.\n\nPneus changés trop tôt ou trop tard ? Réponds en commentaire."
+  },
+  {
+   "date": "2026-12-23",
+   "heure": "12:00",
+   "type": "post",
+   "medias": [
+    "2026-12-23-post.jpg"
+   ],
+   "source": [
+    "content/a-valider/2026-12-posts-illustres/10-bruit-nouveau.jpg"
+   ],
+   "legende": "Un bruit qui n'était pas là hier ? Ne monte pas le son de ton casque.\n\nUn bruit nouveau, c'est souvent une petite réparation aujourd'hui plutôt qu'une grosse demain."
+  },
+  {
+   "date": "2026-12-23",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2026-12-23-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-piston/19-rodage.mp4"
+   ],
+   "couverture": 6.0,
+   "legende": "Moteur refait ? Les premiers kilomètres décident de sa durée de vie.\n\nÉpisode 9 sur 10."
+  },
+  {
+   "date": "2026-12-23",
+   "heure": "20:30",
+   "type": "interaction",
+   "medias": [
+    "2026-12-23-interaction.jpg"
+   ],
+   "legende": "Neuve ou occasion ?\n\nDonne ton camp et ton argument en commentaire."
+  },
+  {
+   "date": "2026-12-24",
+   "heure": "12:00",
+   "type": "post",
+   "medias": [
+    "2026-12-24-post.jpg"
+   ],
+   "source": [
+    "content/a-valider/2026-12-posts-illustres/08-refection-moteur.jpg"
+   ],
+   "legende": "Perte de compression, fumée, bruit : avant de remplacer, on ouvre et on mesure.\n\nRéfection moteur 2T et 4T à l'atelier. ride-factory.be"
+  },
+  {
+   "date": "2026-12-24",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2026-12-24-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-piston/20-serrage-moteur.mp4"
+   ],
+   "couverture": 6.1,
+   "legende": "Le serrage moteur : quand le piston colle au cylindre. Et comment l'éviter.\n\nDernier épisode de la série piston. Suis-nous pour la prochaine."
+  },
+  {
+   "date": "2026-12-24",
+   "heure": "20:30",
+   "type": "interaction",
+   "medias": [
+    "2026-12-24-interaction.jpg"
+   ],
+   "legende": "Question sérieuse.\n\nLe 26, tu sors la moto ou pas ? Réponds en commentaire."
+  }
+ ]
+}

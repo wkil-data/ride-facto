@@ -3,7 +3,7 @@ import { Composition, Still } from 'remotion';
 import { BrandReveal, Precision, WordSequence } from './Videos';
 import { TypoStill, BeforeAfter } from './Stills';
 import { TechReel, TechStill } from './Technical';
-import { SitePost } from './SitePosts';
+import { SitePost, SiteQuestion } from './SitePosts';
 import { Moteur4T, MOTEUR4T_DUREE } from './Moteur4T';
 import { ReelPiston, TIMELINE_EXEMPLE } from './SeriePiston';
 
@@ -49,6 +49,7 @@ export const Root: React.FC = () => (
     />
     <Composition id="Moteur4T" component={Moteur4T} width={1080} height={1920} fps={30} durationInFrames={MOTEUR4T_DUREE} />
     <Still id="SitePost" component={SitePost} width={1080} height={1350} defaultProps={{ numero: '01', rubrique: 'Ride Factory', titre: 'Toutes motos. *ADN tout-terrain.*', sousTitre: 'Garage moto multimarque à Mons.', piece: 'pignon' as const, theme: 'clair' as const }} />
+    <Still id="SiteQuestion" component={SiteQuestion} width={1080} height={1350} defaultProps={{ rubrique: 'Débat', question: 'En enduro, tu roules|*2 temps* ou *4 temps* ?', options: [{ grand: '2T', petit: '2 temps' }, { grand: '4T', petit: '4 temps' }], appel: 'Réponds en commentaire, avec ton argument.', theme: 'clair' as const }} />
     <Still id="TechCarre" component={TechStill} width={1080} height={1080} defaultProps={tech} />
     <Still id="TechPortrait" component={TechStill} width={1080} height={1350} defaultProps={tech} />
     <Still id="TechStory" component={TechStill} width={1080} height={1920} defaultProps={tech} />

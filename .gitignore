@@ -18,3 +18,7 @@ creative/motion-design/voix/kyutai/
 
 # Cache des voix ElevenLabs (régénérable)
 creative/motion-design/voix/cache-elevenlabs/
+
+# Médias de publication : hébergés dans les releases GitHub (publication-AAAA-MM), pas dans le dépôt
+content/publication/medias/
+content/publication/**/*.mp4
