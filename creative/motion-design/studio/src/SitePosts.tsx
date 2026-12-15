@@ -27,30 +27,6 @@ const T = {
   },
 } as const;
 
-/** Courbes de niveau, même calcul que le site (src/components/Ambiance.tsx). */
-function courbes(cx: number, cy: number, n: number, pas: number, graine: number) {
-  const out: string[] = [];
-  for (let k = 1; k <= n; k++) {
-    const r = k * pas, pts: string[] = [];
-    for (let i = 0; i <= 72; i++) {
-      const a = (i / 72) * Math.PI * 2;
-      const b = 1 + 0.16 * Math.sin(3 * a + graine + k * 0.35) + 0.09 * Math.sin(5 * a - graine * 2 + k * 0.2) + 0.05 * Math.cos(7 * a + k);
-      pts.push(`${(cx + Math.cos(a) * r * b * 1.35).toFixed(1)},${(cy + Math.sin(a) * r * b).toFixed(1)}`);
-    }
-    out.push(`M${pts.join('L')}Z`);
-  }
-  return out;
-}
-
-const Relief: React.FC<{ ton: string; graine: number }> = ({ ton, graine }) => {
-  const d = [...courbes(900, 260, 14, 40, graine), ...courbes(120, 1150, 10, 44, graine + 1.4)];
-  return (
-    <svg viewBox="0 0 1080 1350" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%' }} fill="none">
-      {d.map((p, i) => <path key={i} d={p} stroke={ton} strokeOpacity={0.05 + (i % 4) * 0.02} strokeWidth={1.4} />)}
-    </svg>
-  );
-};
-
 const Halo: React.FC<{ couleur: string; x: string; y: string; taille: number; opacite: number }> = ({ couleur, x, y, taille, opacite }) => (
   <div
     style={{
@@ -94,69 +70,56 @@ export type SitePostProps = {
   sousTitre?: string;
   piece: Piece;
   theme?: 'clair' | 'sombre';
-  etiquette?: string;
 };
 
-export const SitePost: React.FC<SitePostProps> = ({ numero, rubrique, titre, sousTitre, piece, theme = 'clair', etiquette }) => {
+/**
+ * Version épurée (2026-12-15, demande du gérant : « plus design, plus épuré, moins chargé ») :
+ * fond clair uni, pièce au trait fin sans carte ni cadre, un seul halo très léger, pas de courbes de niveau,
+ * pas d’étiquette ni de coordonnées.
+ */
+export const SitePost: React.FC<SitePostProps> = ({ numero, rubrique, titre, sousTitre, piece, theme = 'clair' }) => {
   const { width, height } = useVideoConfig();
   const u = width / 1080;
   const t = T[theme];
-  const pad = 84 * u;
-  // Taille du titre calculée sur sa plus longue ligne (lignes séparées par « | »), entre 80 et 128 px.
+  const pad = 96 * u;
   const ligneMax = Math.max(...titre.replace(/\*/g, '').split('|').map((l) => l.trim().length));
-  const taille = Math.max(80, Math.min(128, (width - 2 * 84 * u) / (ligneMax * 0.5))) * u;
+  const taille = Math.max(72, Math.min(104, (width - 2 * pad) / u / (ligneMax * 0.52))) * u;
 
-  // Carte d'illustration et cadrage de la pièce dans la carte.
-  const carte = { x: pad, y: 170 * u, w: width - 2 * pad, h: (height > width ? 560 : 400) * u };
+  // Zone de l'illustration : centrée, avec beaucoup d'air autour.
+  const zone = { x: pad, y: 210 * u, w: width - 2 * pad, h: (height > width ? 500 : 340) * u };
   const [x0, y0, x1, y1] = pieceBox(piece);
-  const marge = 56 * u;
-  // Place réservée à l'étiquette en bas de la carte.
-  const zone = { w: carte.w - 2 * marge, h: carte.h - 2 * marge - (etiquette ? 40 * u : 0) };
-  const size = Math.min(zone.w / ((x1 - x0) / 1000), zone.h / ((y1 - y0) / 1000));
-  const left = marge + (zone.w - ((x1 - x0) / 1000) * size) / 2 - (x0 / 1000) * size;
-  const top = marge + (zone.h - ((y1 - y0) / 1000) * size) / 2 - (y0 / 1000) * size;
-  const graine = Number(numero) * 0.9;
+  const size = Math.min((zone.w * 0.72) / ((x1 - x0) / 1000), zone.h / ((y1 - y0) / 1000));
+  const left = zone.x + (zone.w - ((x1 - x0) / 1000) * size) / 2 - (x0 / 1000) * size;
+  const top = zone.y + (zone.h - ((y1 - y0) / 1000) * size) / 2 - (y0 / 1000) * size;
+  // Trait d'environ 3 px quelle que soit la taille de la pièce.
+  const trait = (3.2 * u * 1000) / size;
 
   return (
     <AbsoluteFill style={{ background: t.fond, overflow: 'hidden' }}>
-      <Halo couleur="#FF5A00" x="8%" y="10%" taille={900 * u} opacite={t.halo} />
-      <Halo couleur="#FFB020" x="95%" y="30%" taille={760 * u} opacite={t.halo * 0.8} />
-      <Halo couleur="#F43F5E" x="40%" y="105%" taille={820 * u} opacite={t.halo * 0.6} />
-      <Relief ton={t.trait} graine={graine} />
+      <Halo couleur="#FF5A00" x="50%" y={`${((zone.y + zone.h / 2) / height) * 100}%`} taille={900 * u} opacite={0.09} />
 
       {/* En-tête */}
-      <div style={{ position: 'absolute', left: pad, right: pad, top: 80 * u, display: 'flex', justifyContent: 'space-between', fontFamily: mono, fontWeight: 600, fontSize: 22 * u, letterSpacing: '0.16em', textTransform: 'uppercase' }}>
-        <span style={{ color: t.accent }}>{`N°${numero} · ${rubrique}`}</span>
-        <span style={{ color: t.second }}>50.45°N 3.95°E</span>
+      <div style={{ position: 'absolute', left: pad, top: 92 * u, fontFamily: mono, fontWeight: 500, fontSize: 21 * u, letterSpacing: '0.18em', textTransform: 'uppercase', color: t.second }}>
+        <span style={{ color: t.accent }}>{numero}</span>
+        <span style={{ margin: `0 ${14 * u}px`, opacity: 0.4 }}>/</span>
+        {rubrique}
       </div>
 
-      {/* Carte d'illustration */}
-      <div
-        style={{
-          position: 'absolute', left: carte.x, top: carte.y, width: carte.w, height: carte.h, borderRadius: 44 * u,
-          background: t.carte, boxShadow: t.ombre, border: `${1.5 * u}px solid ${t.bord}`, overflow: 'hidden',
-        }}
-      >
-        <PieceDrawing piece={piece} size={size} stroke={6} gradient={[...t.degrade]} style={{ position: 'absolute', left, top }} />
-        {etiquette ? (
-          <div style={{ position: 'absolute', left: 32 * u, bottom: 28 * u, fontFamily: mono, fontWeight: 500, fontSize: 19 * u, letterSpacing: '0.14em', color: t.second, textTransform: 'uppercase' }}>
-            {etiquette}
-          </div>
-        ) : null}
-      </div>
+      <PieceDrawing piece={piece} size={size} stroke={trait} gradient={[...t.degrade]} style={{ position: 'absolute', left, top }} />
 
       {/* Texte */}
-      <div style={{ position: 'absolute', left: pad, right: pad, top: carte.y + carte.h + 64 * u, display: 'flex', flexDirection: 'column', gap: 26 * u }}>
+      <div style={{ position: 'absolute', left: pad, right: pad, bottom: 250 * u, display: 'flex', flexDirection: 'column', gap: 28 * u }}>
         <Titre texte={titre} taille={taille} couleur={t.texte} degrade={t.degrade} />
         {sousTitre ? (
-          <div style={{ fontFamily: inter, fontWeight: 500, fontSize: 34 * u, lineHeight: 1.35, letterSpacing: '-0.01em', color: t.second, maxWidth: 860 * u }}>{sousTitre}</div>
+          <div style={{ fontFamily: inter, fontWeight: 400, fontSize: 31 * u, lineHeight: 1.4, letterSpacing: '-0.01em', color: t.second, maxWidth: 820 * u }}>{sousTitre}</div>
         ) : null}
       </div>
 
-      {/* Pied */}
-      <div style={{ position: 'absolute', left: pad, right: pad, bottom: 72 * u, display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-        <Img src={staticFile(t.logo)} style={{ width: 210 * u, height: 'auto' }} />
-        <span style={{ fontFamily: mono, fontWeight: 500, fontSize: 21 * u, letterSpacing: '0.12em', color: t.second, textTransform: 'uppercase' }}>ride-factory.be · Mons</span>
+      {/* Pied : filet fin, logo, site */}
+      <div style={{ position: 'absolute', left: pad, right: pad, bottom: 150 * u, height: 1.5 * u, background: t.texte, opacity: 0.08 }} />
+      <div style={{ position: 'absolute', left: pad, right: pad, bottom: 76 * u, display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Img src={staticFile(t.logo)} style={{ width: 168 * u, height: 'auto' }} />
+        <span style={{ fontFamily: inter, fontWeight: 500, fontSize: 24 * u, letterSpacing: '-0.01em', color: t.second }}>ride-factory.be</span>
       </div>
     </AbsoluteFill>
   );

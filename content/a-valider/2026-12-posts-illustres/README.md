@@ -9,10 +9,10 @@ valide: false
 # 10 posts illustrés — à valider
 
 Rien n'est publié sans validation du gérant (le lot en entier ou post par post).
-Visuels : charte du site (police Inter, titres gras serrés, mots forts en dégradé orange, cartes, courbes de niveau),
-pièces dessinées au trait. Aucune photo, aucune image générée, aucun logo de marque.
+Visuels (version épurée du 2026-12-15) : fond clair uni, pièce dessinée au trait fin, police Inter du site,
+mots forts en dégradé orange. Aucune photo, aucune image générée, aucun logo de marque.
 Source : `creative/social-posts/lots/2026-12-posts-illustres.json`, rendu `node render.mjs lot 2026-12-posts-illustres`.
-Légendes en tutoiement, sans emoji ni hashtag. Ordre conseillé : du 01 au 10, alternance clair et sombre dans la grille.
+Légendes en tutoiement, sans emoji ni hashtag. Ordre conseillé : du 01 au 10.
 
 ---
 
