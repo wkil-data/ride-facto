@@ -3,7 +3,8 @@
   "numero": "07",
   "titre": "Changer un piston : mesurer",
   "fps": 30,
-  "duree": 776,
+  "duree": 729,
+  "rendu": "3d",
   "depart": {
     "culasse": 1,
     "piston": 0,
@@ -17,9 +18,9 @@
       "texte": "Avant de remonter quoi que ce soit, on mesure.",
       "etat": {},
       "debut": 0,
-      "fin": 91,
+      "fin": 80,
       "voixDebut": 14,
-      "voixFin": 86
+      "voixFin": 82
     },
     {
       "texte": "L’alésage du cylindre, à plusieurs hauteurs, pour voir s’il est ovalisé.",
@@ -44,10 +45,10 @@
           "a": 0.9
         }
       ],
-      "debut": 91,
-      "fin": 210,
-      "voixDebut": 96,
-      "voixFin": 205
+      "debut": 80,
+      "fin": 196,
+      "voixDebut": 85,
+      "voixFin": 197
     },
     {
       "texte": "Le diamètre du piston, pour connaître le jeu entre les deux.",
@@ -63,10 +64,10 @@
           "a": 0.5
         }
       ],
-      "debut": 210,
-      "fin": 298,
-      "voixDebut": 215,
-      "voixFin": 293
+      "debut": 196,
+      "fin": 296,
+      "voixDebut": 201,
+      "voixFin": 298
     },
     {
       "texte": "Et le jeu à la coupe des segments, placés dans le cylindre.",
@@ -81,10 +82,10 @@
           "a": 0.4
         }
       ],
-      "debut": 298,
-      "fin": 401,
-      "voixDebut": 303,
-      "voixFin": 395
+      "debut": 296,
+      "fin": 379,
+      "voixDebut": 301,
+      "voixFin": 380
     },
     {
       "texte": "Chaque valeur est comparée aux tolérances du constructeur.",
@@ -99,10 +100,10 @@
           "Jeu à la coupe"
         ]
       },
-      "debut": 401,
-      "fin": 494,
-      "voixDebut": 406,
-      "voixFin": 488
+      "debut": 379,
+      "fin": 468,
+      "voixDebut": 384,
+      "voixFin": 470
     },
     {
       "texte": "C’est ce qui décide : un piston neuf suffit, ou le cylindre doit être refait.",
@@ -112,17 +113,17 @@
           "Cylindre à refaire"
         ]
       },
-      "debut": 494,
-      "fin": 637,
-      "voixDebut": 499,
-      "voixFin": 629
+      "debut": 468,
+      "fin": 594,
+      "voixDebut": 473,
+      "voixFin": 600
     }
   ],
   "outro": {
-    "debut": 637,
-    "voixDebut": 647,
-    "voixFin": 725,
-    "titre": "Moteur fatigué ?|*On s’en occupe.*",
-    "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
+    "debut": 594,
+    "voixDebut": 604,
+    "voixFin": 678,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
   }
 }

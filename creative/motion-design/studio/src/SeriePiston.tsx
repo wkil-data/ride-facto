@@ -110,11 +110,19 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
   const etincelle = e.gaz > 0.5 && m > 352 && m < 376 && e.regime > 0.5;
 
   // Caméra
-  const camera = `translate(${ECRAN.x + secousse} ${ECRAN.y}) scale(${e.zoom}) translate(${-e.cx} ${-e.cy})`;
+  const camera2D = `translate(${ECRAN.x + secousse} ${ECRAN.y}) scale(${e.zoom}) translate(${-e.cx} ${-e.cy})`;
   const en3D = tl.rendu === '3d';
   const cam3 = en3D ? camera3D(e, f, secousse) : null;
   const versEcran = (x: number, y: number) =>
     cam3 ? projeter(cam3, (x - CX) / 100, -(y - CY) / 100, 0) : { x: ECRAN.x + secousse + (x - e.cx) * e.zoom, y: ECRAN.y + (y - e.cy) * e.zoom };
+  // En 3D, les annotations (flèches, loupe, repères…) restent dessinées au trait, posées sur le plan du moteur.
+  const trait = !en3D;
+  const camera = (() => {
+    if (!cam3) return camera2D;
+    const p0 = versEcran(CX, CY), px = versEcran(CX + 100, CY), py = versEcran(CX, CY + 100);
+    const a = (px.x - p0.x) / 100, b = (px.y - p0.y) / 100, c = (py.x - p0.x) / 100, d = (py.y - p0.y) / 100;
+    return `matrix(${a} ${b} ${c} ${d} ${p0.x - a * CX - c * CY} ${p0.y - b * CX - d * CY})`;
+  })();
 
   const mobile = (stroke: string, w = 3.4) => ({ fill: '#FFFFFF', stroke, strokeWidth: w, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const });
   const fondPiston = e.chaleur > 0.01 ? `rgb(255,${Math.round(255 - 50 * e.chaleur)},${Math.round(255 - 65 * e.chaleur)})` : '#FFFFFF';
@@ -198,17 +206,19 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
           </mask>
         </defs>
 
-        {en3D ? null : (<g mask="url(#zone)">
+        <g mask="url(#zone)">
         <g transform={camera}>
-          {/* Lueur de chaleur */}
+          {trait ? (<>
+{/* Lueur de chaleur */}
           {e.chaleur > 0.01 ? <circle cx={CX} cy={haut + 70} r={230} fill="#F43F5E" opacity={0.12 * e.chaleur} /> : null}
 
+          </>) : null}
           {/* Gaz, pression et flamme (seulement si la culasse est en place) */}
           {opCulasse > 0.05 ? (
             <g opacity={opCulasse}>
-              <rect x={G} y={TOIT} width={D - G} height={Math.max(0, haut - TOIT)} fill={gaz} />
-              {e.pression > 0.01 ? <rect x={G} y={TOIT} width={D - G} height={Math.max(0, haut - TOIT)} fill="#FF5A00" opacity={0.28 * e.pression} /> : null}
-              {flamme > 0 ? <rect x={G} y={TOIT} width={D - G} height={Math.max(0, haut - TOIT)} fill="url(#flamme)" opacity={flamme * 0.9} /> : null}
+              {trait ? <rect x={G} y={TOIT} width={D - G} height={Math.max(0, haut - TOIT)} fill={gaz} /> : null}
+              {trait && e.pression > 0.01 ? <rect x={G} y={TOIT} width={D - G} height={Math.max(0, haut - TOIT)} fill="#FF5A00" opacity={0.28 * e.pression} /> : null}
+              {trait && flamme > 0 ? <rect x={G} y={TOIT} width={D - G} height={Math.max(0, haut - TOIT)} fill="url(#flamme)" opacity={flamme * 0.9} /> : null}
               {e.pression > 0.3 && haut - TOIT > 30
                 ? [450, 540, 630].map((x, i) => {
                     const y = TOIT + 6 + ((f * 0.8 + i * 9) % Math.max(10, haut - TOIT - 26));
@@ -218,7 +228,8 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
             </g>
           ) : null}
 
-          {/* Film d'huile sur la paroi */}
+          {trait ? (<>
+{/* Film d'huile sur la paroi */}
           {e.huile > 0.01 && opCyl > 0.05
             ? [393, 687].flatMap((x) =>
                 Array.from({ length: 18 }, (_, i) => {
@@ -304,9 +315,10 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
             </Piece>
           </g>
 
+          </>) : null}
           {/* Segments */}
           <g opacity={e.piston}>
-            <Piece w={Math.max(poids('segments'), poids('piston'))}>
+            {trait ? <Piece w={Math.max(poids('segments'), poids('piston'))}>
               {(s) => (
                 <>
                   {[0, 1, 2].map((i) => (
@@ -314,18 +326,19 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
                   ))}
                 </>
               )}
-            </Piece>
+            </Piece> : null}
             {e.coupes > 0.01
               ? [430, 540, 650].map((x, i) => (
                   <g key={x} opacity={e.coupes}>
-                    <rect x={x - 5} y={haut + 11 + i * 12 + anneauDy(i)} width={10} height={10} fill={C.fond} />
+                    {trait ? <rect x={x - 5} y={haut + 11 + i * 12 + anneauDy(i)} width={10} height={10} fill={C.fond} /> : null}
                     <path d={`M${x} ${haut + 8 + i * 12 + anneauDy(i)} V${haut - 26 - (2 - i) * 18 + anneauDy(i)}`} stroke={C.accent} strokeWidth={2} strokeDasharray="4 5" />
                   </g>
                 ))
               : null}
           </g>
 
-          {/* Fuite : gaz qui passent les segments, huile qui remonte */}
+          {trait ? (<>
+{/* Fuite : gaz qui passent les segments, huile qui remonte */}
           {e.fuite > 0.01
             ? [395, 685].flatMap((x, j) =>
                 Array.from({ length: 5 }, (_, i) => {
@@ -437,6 +450,7 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
             </g>
           ) : null}
 
+          </>) : null}
           {/* Flèche de poussée (combustion) */}
           {e.flecheCombustion > 0.01 ? (
             <g opacity={e.flecheCombustion} transform={`translate(0 ${8 * Math.sin(f / 5)})`}>
@@ -496,7 +510,8 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
               })
             : null}
 
-          {/* Vidange */}
+          {trait ? (<>
+{/* Vidange */}
           {e.vidange > 0.01
             ? Array.from({ length: 5 }, (_, i) => {
                 const s = (f * 0.025 + i / 5) % 1;
@@ -505,6 +520,7 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
               })
             : null}
 
+          </>) : null}
           {/* Compte-tours */}
           {e.compteTours > 0.01 ? (
             <g opacity={e.compteTours}>
@@ -515,7 +531,7 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
             </g>
           ) : null}
         </g>
-        </g>)}
+        </g>
 
         {/* Étiquettes (repère de l'écran) */}
         {etiquettes.map(({ x, op, ax, ay, ly }) => {

@@ -12,6 +12,7 @@
         "regime": 3,
         "gaz": 1
       },
+      "combustion": 0.75,
       "debut": 0,
       "fin": 110,
       "voixDebut": 14,
@@ -43,6 +44,7 @@
         "flecheCombustion": 1,
         "regime": 2.2
       },
+      "combustion": 0.3,
       "debut": 237,
       "fin": 342,
       "voixDebut": 242,

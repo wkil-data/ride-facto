@@ -3,7 +3,8 @@
   "numero": "08",
   "titre": "Changer un piston : le remontage",
   "fps": 30,
-  "duree": 805,
+  "duree": 732,
+  "rendu": "3d",
   "depart": {
     "culasse": 1,
     "cylindre": 1,
@@ -11,17 +12,17 @@
     "axe": 1,
     "clips": 1,
     "pistonDy": -110,
-    "zoom": 1.15,
-    "cy": 880
+    "zoom": 0.88,
+    "cy": 725
   },
   "lignes": [
     {
       "texte": "Le remontage demande de la méthode.",
       "etat": {},
       "debut": 0,
-      "fin": 69,
+      "fin": 68,
       "voixDebut": 14,
-      "voixFin": 64
+      "voixFin": 70
     },
     {
       "texte": "Les segments vont dans leurs gorges, avec les coupes décalées.",
@@ -46,10 +47,10 @@
           "a": 0.7
         }
       ],
-      "debut": 69,
-      "fin": 176,
-      "voixDebut": 74,
-      "voixFin": 171
+      "debut": 68,
+      "fin": 164,
+      "voixDebut": 73,
+      "voixFin": 166
     },
     {
       "texte": "Le piston se monte dans le bon sens : le plus souvent, une flèche sur la tête indique l’échappement.",
@@ -58,10 +59,10 @@
         "pistonDy": 0,
         "fleche": 1
       },
-      "debut": 176,
-      "fin": 334,
-      "voixDebut": 181,
-      "voixFin": 329
+      "debut": 164,
+      "fin": 306,
+      "voixDebut": 169,
+      "voixFin": 307
     },
     {
       "texte": "On remet l’axe, puis les deux clips, bien en place.",
@@ -87,10 +88,10 @@
           "a": 0.8
         }
       ],
-      "debut": 334,
-      "fin": 421,
-      "voixDebut": 339,
-      "voixFin": 415
+      "debut": 306,
+      "fin": 392,
+      "voixDebut": 311,
+      "voixFin": 393
     },
     {
       "texte": "On huile, puis on redescend le cylindre.",
@@ -107,10 +108,10 @@
           "a": 0.4
         }
       ],
-      "debut": 421,
-      "fin": 505,
-      "voixDebut": 426,
-      "voixFin": 500
+      "debut": 392,
+      "fin": 454,
+      "voixDebut": 397,
+      "voixFin": 455
     },
     {
       "texte": "La culasse se serre au couple, dans l’ordre prescrit.",
@@ -142,27 +143,27 @@
           "a": 0.8
         }
       ],
-      "debut": 505,
-      "fin": 586,
-      "voixDebut": 510,
-      "voixFin": 582
+      "debut": 454,
+      "fin": 529,
+      "voixDebut": 459,
+      "voixFin": 531
     },
     {
       "texte": "Un détail oublié, et tout est à refaire.",
       "etat": {
         "couple": 0
       },
-      "debut": 586,
-      "fin": 661,
-      "voixDebut": 591,
-      "voixFin": 653
+      "debut": 529,
+      "fin": 590,
+      "voixDebut": 534,
+      "voixFin": 596
     }
   ],
   "outro": {
-    "debut": 661,
-    "voixDebut": 671,
-    "voixFin": 754,
-    "titre": "Moteur fatigué ?|*On s’en occupe.*",
-    "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
+    "debut": 590,
+    "voixDebut": 600,
+    "voixFin": 681,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
   }
 }

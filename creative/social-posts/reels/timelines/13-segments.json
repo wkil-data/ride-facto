@@ -3,7 +3,8 @@
   "numero": "03",
   "titre": "À quoi servent les segments",
   "fps": 30,
-  "duree": 755,
+  "duree": 687,
+  "rendu": "3d",
   "lignes": [
     {
       "texte": "Autour du piston, il y a des segments : des anneaux fins, mais essentiels.",
@@ -27,9 +28,9 @@
         }
       ],
       "debut": 0,
-      "fin": 134,
+      "fin": 120,
       "voixDebut": 14,
-      "voixFin": 129
+      "voixFin": 122
     },
     {
       "texte": "Ceux du haut gardent la compression au-dessus du piston.",
@@ -42,10 +43,10 @@
           }
         ]
       },
-      "debut": 134,
-      "fin": 231,
-      "voixDebut": 139,
-      "voixFin": 225
+      "debut": 120,
+      "fin": 207,
+      "voixDebut": 125,
+      "voixFin": 208
     },
     {
       "texte": "Sur un quatre-temps, celui du bas racle l’huile sur la paroi, pour qu’elle ne brûle pas.",
@@ -61,10 +62,10 @@
           }
         ]
       },
-      "debut": 231,
-      "fin": 369,
-      "voixDebut": 236,
-      "voixFin": 364
+      "debut": 207,
+      "fin": 342,
+      "voixDebut": 212,
+      "voixFin": 343
     },
     {
       "texte": "Quand ils s’usent, la compression s’échappe, et l’huile remonte.",
@@ -75,10 +76,10 @@
         "fuite": 1,
         "etiquettes": []
       },
-      "debut": 369,
-      "fin": 477,
-      "voixDebut": 374,
-      "voixFin": 472
+      "debut": 342,
+      "fin": 442,
+      "voixDebut": 347,
+      "voixFin": 444
     },
     {
       "texte": "Résultat : moins de puissance, et parfois de la fumée à l’échappement.",
@@ -99,17 +100,17 @@
           "a": 0
         }
       ],
-      "debut": 477,
-      "fin": 599,
-      "voixDebut": 482,
-      "voixFin": 591
+      "debut": 442,
+      "fin": 545,
+      "voixDebut": 447,
+      "voixFin": 551
     }
   ],
   "outro": {
-    "debut": 599,
-    "voixDebut": 609,
-    "voixFin": 704,
-    "titre": "Moteur fatigué ?|*On s’en occupe.*",
-    "texte": "Réfection moteur deux-temps et quatre-temps, à Mons."
+    "debut": 545,
+    "voixDebut": 555,
+    "voixFin": 636,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
   }
 }

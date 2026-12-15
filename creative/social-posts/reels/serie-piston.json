@@ -31,7 +31,8 @@
           "etat": {
             "regime": 3,
             "gaz": 1
-          }
+          },
+          "combustion": 0.75
         },
         {
           "texte": "Il coulisse dans le cylindre : il monte, il descend, sans jamais s’arrêter.",
@@ -54,7 +55,8 @@
             "etiquettes": [],
             "flecheCombustion": 1,
             "regime": 2.2
-          }
+          },
+          "combustion": 0.3
         },
         {
           "texte": "La bielle transmet cette poussée au vilebrequin, qui se met à tourner.",
@@ -86,8 +88,7 @@
             }
           ]
         }
-      ],
-      "rendu": "3d"
+      ]
     },
     {
       "id": "12-anatomie-piston",
@@ -545,7 +546,9 @@
         {
           "texte": "Le piston est libre.",
           "etat": {
-            "pistonDy": -110
+            "pistonDy": -110,
+            "zoom": 0.95,
+            "cy": 772
           },
           "sons": [
             {
@@ -669,8 +672,8 @@
         "axe": 1,
         "clips": 1,
         "pistonDy": -110,
-        "zoom": 1.15,
-        "cy": 880
+        "zoom": 0.88,
+        "cy": 725
       },
       "lignes": [
         {
@@ -936,5 +939,6 @@
         }
       ]
     }
-  ]
+  ],
+  "rendu": "3d"
 }
