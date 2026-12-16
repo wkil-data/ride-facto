@@ -168,3 +168,6 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
   (`business/social-media/messagerie/reponses-automatiques.md`) sur Messenger, Instagram et WhatsApp Business ; niveau 2 = assistant
   qui répond sur mesure (`assistant.md`), en préparation, rien en service sans accord écrit. Ancien numéro 0470 55 66 96 « pas le bon » :
   nouveau numéro attendu, à remplacer partout (site, publications, Facebook, Instagram).
+- 2026-12-16 : rapport quotidien par e-mail au gérant (« un mail […] tous les jours avec les stat de visite du site, stat des pubs ») :
+  `scripts/rapport-quotidien.mjs` (pixel Meta + publicités hier / 7 jours / mois), envoi par `public/api/rapport.php` (clé : secret
+  `RAPPORT_TOKEN`, empreinte seule dans le dépôt), destinataire dans le secret `RAPPORT_DESTINATAIRE`, workflow `rapport-quotidien.yml` dès 7 h.
