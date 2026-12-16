@@ -1,0 +1,73 @@
+{
+ "budgetMensuel": 300,
+ "valide": "2026-12-16, par écrit par le gérant : « 300 € par mois »",
+ "lien": "https://ride-factory.be",
+ "zone": { "latitude": 50.4542, "longitude": 3.9523 },
+ "dsa": "Ride Factory",
+ "campagnes": [
+  {
+   "nom": "RF Notoriété Mons",
+   "objectif": "OUTCOME_AWARENESS",
+   "parJour": 2,
+   "rayonKm": 25,
+   "optimisation": "REACH",
+   "frequenceMaxParSemaine": 2,
+   "interets": [["6003109672584", "Types de motos"]],
+   "publicites": [
+    { "nom": "Réel 01 piston", "instagram": "18086051861359474" }
+   ]
+  },
+  {
+   "nom": "RF Atelier Mons",
+   "objectif": "OUTCOME_TRAFFIC",
+   "parJour": 5,
+   "rayonKm": 30,
+   "optimisation": "LINK_CLICKS",
+   "interets": [["6003109672584", "Types de motos"]],
+   "publicites": [
+    {
+     "nom": "Entretien",
+     "image": "content/publicite/2026-12/atelier-entretien.jpg",
+     "page": "/services/entretien",
+     "texte": "Révision, kit chaîne, freins, pneus. Tu roules, on s'occupe du reste. Atelier moto à Mons, toutes marques.",
+     "titre": "Entretien moto à Mons",
+     "description": "Toutes motos acceptées"
+    },
+    {
+     "nom": "Diagnostic",
+     "image": "content/publicite/2026-12/atelier-diagnostic.jpg",
+     "page": "/services/reparation-diagnostic",
+     "texte": "Un bruit, une perte de puissance, un voyant ? On cherche la cause avant de remplacer quoi que ce soit.",
+     "titre": "Diagnostic moto à Mons",
+     "description": "Réparation toutes marques"
+    }
+   ]
+  },
+  {
+   "nom": "RF Tout-terrain",
+   "objectif": "OUTCOME_TRAFFIC",
+   "parJour": 3,
+   "rayonKm": 50,
+   "optimisation": "LINK_CLICKS",
+   "interets": [["6003331378637", "Enduro"], ["6003065885007", "Dirt Bikes"], ["6003049314816", "Championnats du monde de motocross"]],
+   "publicites": [
+    {
+     "nom": "Réfection moteur",
+     "image": "content/publicite/2026-12/tt-refection-moteur.jpg",
+     "page": "/services/refection-moteur",
+     "texte": "Piston, segments, haut moteur. Réfection 2T et 4T à Mons. On mesure avant d'ouvrir.",
+     "titre": "Réfection moteur enduro",
+     "description": "2T et 4T"
+    },
+    {
+     "nom": "Bib mousse",
+     "image": "content/publicite/2026-12/tt-bib-mousse.jpg",
+     "page": "/services/pneus-bib-mousse",
+     "texte": "Montage bib mousse sur rendez-vous. Moins de crevaisons, plus de roulage.",
+     "titre": "Bib mousse à Mons",
+     "description": "Enduro et rallye"
+    }
+   ]
+  }
+ ]
+}

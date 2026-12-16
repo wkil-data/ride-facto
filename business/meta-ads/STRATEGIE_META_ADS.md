@@ -1,6 +1,22 @@
 # Stratégie Meta Ads (Facebook / Instagram) — RIDE FACTORY
 
-Version : 2026-12-03
+Version : 2026-12-03, mise en place le 2026-12-16
+
+## Mise en place (2026-12-16)
+Budget validé par écrit par le gérant : **300 € par mois** (scénario A), soit 10 € par jour.
+Les campagnes sont décrites dans `campagnes.json` et créées **en pause** par `node scripts/meta-ads.mjs creer` ;
+le gérant les active lui-même dans le Gestionnaire de publicités. Le script refuse tout total supérieur au budget validé / 30.
+
+| Campagne | Objectif | Par jour | Zone | Publicités |
+|---|---|---|---|---|
+| RF Notoriété Mons | Couverture, 2 vues max par semaine | 2 € | 25 km | Réel 01 (piston), publication Instagram existante |
+| RF Atelier Mons | Trafic vers le site | 5 € | 30 km | Entretien, Diagnostic |
+| RF Tout-terrain | Trafic vers le site | 3 € | 50 km | Réfection moteur, Bib mousse |
+
+Sans Pixel ni cookies (pas de bandeau nécessaire) : les clics sont mesurés par Meta, les liens portent des UTM.
+Visuels : `content/publicite/2026-12/` (lot `creative/social-posts/lots/2026-12-publicite.json`).
+Suivi : `node scripts/meta-ads.mjs rapport` chaque samedi dans le rapport de la semaine. Une publicité sans résultat
+peut être mise en pause ; toute hausse de budget ou nouvelle campagne payante attend l'accord écrit du gérant.
 
 ## Règle absolue
 **Aucune dépense publicitaire n'est engagée sans budget validé par écrit par le gérant.** Ce document est une proposition. Aucune campagne ne doit être activée, ni aucun moyen de paiement ajouté au compte publicitaire, sans cette validation. Toute modification de budget en cours de campagne suit la même règle.
@@ -37,8 +53,8 @@ Paramètres communs :
 - **Placements** : Advantage+ placements, en priorité Reels Instagram/Facebook et Stories.
 - **Angles créatifs**
   1. *Visite d'atelier* — Texte : « Un atelier moto à Mons. Toutes motos, ADN tout-terrain. » / Titre : « Ride Factory, Mons » / Description : « Entretien, réparation, préparation ».
-  2. *Le geste technique* — Texte : « La mécanique n'est pas une approximation. Chaque détail compte. » / Titre : « Built to ride » / Description : « Atelier multimarque ».
-  3. *Avant / après* — Texte : « Elle est arrivée fatiguée. Elle repart prête. » / Titre : « Ready for the next adventure » / Description : « Petite Rue des Prés, Mons ».
+  2. *Le geste technique* — Texte : « La mécanique n'est pas une approximation. Chaque détail compte. » / Titre : « Atelier moto à Mons » / Description : « Atelier multimarque ».
+  3. *Avant / après* — Texte : « Elle est arrivée fatiguée. Elle repart prête. » / Titre : « Prête à repartir » / Description : « Petite Rue des Prés, Mons ».
 - **Landing** : profil Instagram ou page d'accueil `/`.
 - **KPI** : couverture, fréquence (plafond 2-3 par semaine), coût pour 1 000 personnes atteintes, taux de visionnage à 50 %, croissance des abonnés.
 

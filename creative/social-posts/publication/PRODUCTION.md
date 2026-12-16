@@ -36,3 +36,5 @@ Ride Factory, sans validation préalable publication par publication :
 7. Branche `feat/publication-<date>`, PR, CI verte, fusion. Le workflow `publication.yml` publie ensuite tout seul.
 8. Vérifier les publications de la semaine écoulée (`/{ig}/media?fields=caption,like_count,comments_count`) et noter dans
    `business/rapports/publication-<date>.md` ce qui a le mieux marché, pour orienter la semaine suivante.
+   Y ajouter le tableau de `node scripts/meta-ads.mjs rapport` (publicités : dépense, personnes, clics, coût par clic).
+   Ne jamais activer une campagne ni augmenter un budget : le signaler au gérant.
