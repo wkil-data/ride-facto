@@ -32,7 +32,7 @@ export const PubPhoto: React.FC<PubPhotoProps> = ({ photo, cadrage = '50% 50%', 
 
       <div style={{ position: 'absolute', left: pad, right: pad, top: 70 * u, display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
         <Img src={staticFile('logo-vectoriel.svg')} style={{ width: 210 * u, height: 'auto' }} />
-        <span style={{ fontFamily: mono, fontWeight: 600, fontSize: 22 * u, letterSpacing: '0.16em', color: 'rgba(255,255,255,0.85)' }}>50.45°N 3.95°E</span>
+        <span style={{ fontFamily: mono, fontWeight: 600, fontSize: 22 * u, letterSpacing: '0.16em', color: 'rgba(255,255,255,0.85)' }}>50.46°N 3.94°E</span>
       </div>
 
       <div style={{ position: 'absolute', left: pad, right: pad, bottom: 170 * u, display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 30 * u }}>

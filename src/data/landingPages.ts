@@ -1,4 +1,5 @@
 import { LandingPage } from './contentTypes';
+import { BRAND_PAGES } from './brandPages';
 
 /**
  * Pages d'atterrissage saisonnières et thématiques.
@@ -105,4 +106,5 @@ export const LANDING_PAGES: LandingPage[] = [
     bookingLabel: 'Préparation printemps',
     relatedService: 'entretien',
   },
+  ...BRAND_PAGES,
 ];

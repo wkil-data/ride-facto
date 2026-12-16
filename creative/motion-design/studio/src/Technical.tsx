@@ -10,7 +10,7 @@ import { C, F } from './theme';
 import { Display, Reveal, Texture } from './parts';
 
 const mono = loadMono('normal', { weights: ['400', '600'], subsets: ['latin'] }).fontFamily;
-export const COORDS = '50.45°N 3.95°E';
+export const COORDS = '50.46°N 3.94°E';
 
 export type Piece = 'pignon' | 'chaine' | 'pneu' | 'batterie' | 'goutte' | 'bougie' | 'manometre' | 'filtre' | 'disque' | 'piston' | 'cle';
 
