@@ -144,6 +144,18 @@
   },
   {
    "date": "2026-12-18",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2026-12-18-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2026-12-18-diagnostic.jpg"
+   ],
+   "legende": "Un bruit, un voyant ? On trouve la cause.\n\nDiagnostic électronique et mécanique, toutes marques. On cherche avant de remplacer.\n\nRide Factory, Mons. 0470 55 66 96."
+  },
+  {
+   "date": "2026-12-18",
    "heure": "18:30",
    "type": "reel",
    "medias": [
@@ -178,6 +190,18 @@
   },
   {
    "date": "2026-12-19",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2026-12-19-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2026-12-19-remise-en-route.jpg"
+   ],
+   "legende": "Elle dort au garage ? On la réveille.\n\nBatterie, carburant, freins, joints : on contrôle tout avant de la remettre sur la route.\n\nRide Factory, Mons. 0470 55 66 96."
+  },
+  {
+   "date": "2026-12-19",
    "heure": "18:30",
    "type": "reel",
    "medias": [
@@ -209,6 +233,18 @@
     "content/a-valider/2026-12-posts-illustres/01-ride-factory.jpg"
    ],
    "legende": "Enduro, cross, trail, rallye raid, et la route aussi : toutes les motos passent par le même établi.\n\nRide Factory, Petite Rue des Prés 1 à Mons. Du lundi au samedi, de 9 h à 18 h. 0470 55 66 96."
+  },
+  {
+   "date": "2026-12-20",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2026-12-20-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2026-12-20-entretien.jpg"
+   ],
+   "legende": "Moins de pannes. Plus de kilomètres.\n\nUne révision régulière, des pièces vérifiées, des réglages faits. Ta moto te le rend.\n\nRide Factory, Mons."
   },
   {
    "date": "2026-12-20",
@@ -248,6 +284,18 @@
   },
   {
    "date": "2026-12-21",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2026-12-21-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2026-12-21-kit-chaine.jpg"
+   ],
+   "legende": "Chaîne, pignon, couronne : tout se change ensemble.\n\nUn kit usé abîme les pièces neuves. On contrôle l'usure et on remplace le kit complet.\n\nRide Factory, Mons. 0470 55 66 96."
+  },
+  {
+   "date": "2026-12-21",
    "heure": "18:30",
    "type": "reel",
    "medias": [
@@ -279,6 +327,18 @@
     "content/a-valider/2026-12-posts-illustres/03-bib-mousse.jpg"
    ],
    "legende": "Bib mousse : la crevaison qui t'arrête au milieu d'une spéciale, c'est fini.\n\nIl s'use avec le temps et se monte avec le bon outillage. Montage à l'atelier : 0470 55 66 96."
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2026-12-22-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2026-12-22-rallye.jpg"
+   ],
+   "legende": "Le rallye se gagne aussi à l'atelier.\n\nMoteur, protections, fiabilité : on prépare ta moto pour aller au bout.\n\nRide Factory, Mons."
   },
   {
    "date": "2026-12-22",
@@ -316,6 +376,18 @@
   },
   {
    "date": "2026-12-23",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2026-12-23-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2026-12-23-toutes-marques.jpg"
+   ],
+   "legende": "Toutes marques. Un seul atelier.\n\nKTM, Husqvarna, GasGas, Sherco, Beta, Honda, Yamaha, Kawasaki, Suzuki et les autres.\n\nRide Factory, Petite Rue des Prés 1, Mons."
+  },
+  {
+   "date": "2026-12-23",
    "heure": "18:30",
    "type": "reel",
    "medias": [
@@ -347,6 +419,18 @@
     "content/a-valider/2026-12-posts-illustres/08-refection-moteur.jpg"
    ],
    "legende": "Perte de compression, fumée, bruit : avant de remplacer, on ouvre et on mesure.\n\nRéfection moteur 2T et 4T à l'atelier. ride-factory.be"
+  },
+  {
+   "date": "2026-12-24",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2026-12-24-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2026-12-24-revision-hiver.jpg"
+   ],
+   "legende": "L'hiver, on prépare la saison.\n\nRévision complète pendant que ta moto ne roule pas. Elle est prête dès les premiers beaux jours.\n\nRendez-vous : 0470 55 66 96."
   },
   {
    "date": "2026-12-24",
