@@ -43,7 +43,8 @@ export function Footer({ onOpenBooking }: FooterProps) {
                   <a href={`/services/${sp.slug}`} className="inline-block py-1.5 hover:text-[#1D1D1F] transition-colors">{sp.navTitle}</a>
                 </li>
               ))}
-              {LANDING_PAGES.map((lp) => (
+              {/* Pages par marque exclues : liées depuis la section marques de l'accueil */}
+              {LANDING_PAGES.filter((lp) => !lp.slug.startsWith('garage-')).map((lp) => (
                 <li key={lp.slug}>
                   <a href={`/${lp.slug}`} className="inline-block py-1.5 hover:text-[#1D1D1F] transition-colors">{lp.kicker}</a>
                 </li>
