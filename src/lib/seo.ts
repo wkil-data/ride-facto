@@ -20,9 +20,9 @@ export interface PageSeo {
 
 const PAGES: Record<string, Omit<PageSeo, 'path'>> = {
   home: {
-    title: 'Ride Factory Mons — Garage moto multimarque, ADN tout-terrain',
+    title: 'Garage moto à Mons : mécanicien toutes marques | Ride Factory',
     description:
-      'Garage moto à Mons : entretien, réparation, diagnostic, réfection moteur, pneus et préparation. Toutes motos, spécialiste enduro, motocross et trail. 0470/55.66.96.',
+      'Garage et mécanicien moto à Mons : entretien, réparation, diagnostic, réfection moteur, pneus. Toutes marques, spécialiste enduro, motocross et trail.',
   },
   services: {
     title: 'Entretien, réparation et pneus moto à Mons | Ride Factory',
