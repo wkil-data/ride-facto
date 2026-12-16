@@ -37,6 +37,42 @@
    "legende": "Vidange maison ou atelier ?\n\nOn veut savoir. Réponds en commentaire."
   },
   {
+   "date": "2026-12-16",
+   "heure": "21:30",
+   "type": "post",
+   "medias": [
+    "2026-12-16-2130-toutes-motos.jpg"
+   ],
+   "source": [
+    "content/publicite/2026-12/toutes-motos.jpg"
+   ],
+   "legende": "Toutes motos. ADN tout-terrain.\n\nRévision, freins, chaîne, pneus, diagnostic : on s'occupe de ta moto, quelle que soit la marque.\n\nRendez-vous sur WhatsApp : 0470 55 66 96."
+  },
+  {
+   "date": "2026-12-17",
+   "heure": "08:30",
+   "type": "post",
+   "medias": [
+    "2026-12-17-0830-enduro-specialiste.jpg"
+   ],
+   "source": [
+    "content/publicite/2026-12/enduro-specialiste.jpg"
+   ],
+   "legende": "Ton enduro mérite un vrai spécialiste.\n\nEntretien, réparation, préparation : on connaît le terrain et ce qu'il fait subir à ta moto.\n\nRide Factory, Mons."
+  },
+  {
+   "date": "2026-12-17",
+   "heure": "10:30",
+   "type": "post",
+   "medias": [
+    "2026-12-17-1030-refection-moteur.jpg"
+   ],
+   "source": [
+    "content/publicite/2026-12/refection-moteur.jpg"
+   ],
+   "legende": "Moteur fatigué ? On le remet à neuf.\n\nPiston, segments, haut moteur, en 2T comme en 4T. On mesure avant d'ouvrir.\n\nDevis : 0470 55 66 96."
+  },
+  {
    "date": "2026-12-17",
    "heure": "12:00",
    "type": "post",
@@ -47,6 +83,30 @@
     "content/a-valider/2026-12-posts-illustres/04-chaine.jpg"
    ],
    "legende": "Une chaîne sèche ne s'use pas seule : couronne, pignon et roulements suivent.\n\nNettoie après la boue, graisse, règle la tension selon le manuel. Pas à l'œil."
+  },
+  {
+   "date": "2026-12-17",
+   "heure": "14:30",
+   "type": "post",
+   "medias": [
+    "2026-12-17-1430-bib-mousse.jpg"
+   ],
+   "source": [
+    "content/publicite/2026-12/bib-mousse.jpg"
+   ],
+   "legende": "Fini les crevaisons.\n\nBib mousse et tubeless montés sur rendez-vous à l'atelier.\n\nRide Factory, Mons. 0470 55 66 96."
+  },
+  {
+   "date": "2026-12-17",
+   "heure": "16:30",
+   "type": "post",
+   "medias": [
+    "2026-12-17-1630-preparation-trail.jpg"
+   ],
+   "source": [
+    "content/publicite/2026-12/preparation-trail.jpg"
+   ],
+   "legende": "Prête pour le grand départ.\n\nRévision, protections, pneus : on prépare ta moto pour la piste, le voyage ou le rallye.\n\nRide Factory, Mons."
   },
   {
    "date": "2026-12-17",
