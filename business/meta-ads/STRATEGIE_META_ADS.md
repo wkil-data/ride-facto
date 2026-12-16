@@ -9,12 +9,15 @@ le gérant les active lui-même dans le Gestionnaire de publicités. Le script r
 
 | Campagne | Objectif | Par jour | Zone | Publicités |
 |---|---|---|---|---|
-| RF Notoriété Mons | Couverture, 2 vues max par semaine | 2 € | 25 km | Réel 01 (piston), publication Instagram existante |
-| RF Atelier Mons | Trafic vers le site | 5 € | 30 km | Entretien, Diagnostic |
-| RF Tout-terrain | Trafic vers le site | 3 € | 50 km | Réfection moteur, Bib mousse |
+| RF Notoriété Mons | Couverture, 2 vues max par semaine | 2 € | 25 km | Réel 01 (piston), Nouveau garage off-road |
+| RF Atelier Mons | Trafic vers le site | 5 € | 30 km | Nouveau garage off-road, Toutes motos |
+| RF Tout-terrain | Trafic vers le site | 3 € | 50 km | Enduro spécialiste, Réfection moteur, Bib mousse, Préparation trail |
 
 Sans Pixel ni cookies (pas de bandeau nécessaire) : les clics sont mesurés par Meta, les liens portent des UTM.
-Visuels : `content/publicite/2026-12/` (lot `creative/social-posts/lots/2026-12-publicite.json`).
+Visuels : `content/publicite/2026-12/` (lot `creative/social-posts/lots/2026-12-publicite.json`, composition `PubPhoto`) :
+photos d'ambiance Unsplash (licence Unsplash, usage commercial libre, sans logo de marque lisible, sources dans
+`creative/motion-design/studio/public/photos/SOURCES.md`) + titres vendeurs, à la demande du gérant (« Prends des images
+sur unsplash des disciplines […] et ajoute-y des titres vendeurs »). Les visuels au trait du 2026-12-16 ont été jugés trop faibles.
 Suivi : `node scripts/meta-ads.mjs rapport` chaque samedi dans le rapport de la semaine. Une publicité sans résultat
 peut être mise en pause ; toute hausse de budget ou nouvelle campagne payante attend l'accord écrit du gérant.
 
