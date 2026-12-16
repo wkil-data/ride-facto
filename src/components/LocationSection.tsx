@@ -1,6 +1,7 @@
 import { ArrowUpRight, Navigation } from 'lucide-react';
 import type React from 'react';
 import { Relief } from './Ambiance';
+import { SITE } from '../config/site';
 
 interface LocationSectionProps {
   onOpenBooking: () => void;
@@ -128,13 +129,13 @@ export function LocationSection({ onOpenBooking }: LocationSectionProps) {
                   7000 Mons, Belgique
                 </div>
                 <div className="text-[11px] font-mono text-[#636366] mt-3 pt-3 border-t border-[#E0E0E5] tabular-nums">
-                  50.4542° N, 3.9523° E
+                  50.4602° N, 3.9420° E
                 </div>
               </div>
             </div>
 
-            <div className="px-6 py-4 bg-white border-t border-[#E0E0E5] flex items-center justify-between text-xs text-[#636366]">
-              <span>Stationnement camionnette et remorque devant l’atelier</span>
+            <div className="px-6 py-4 bg-white border-t border-[#E0E0E5] flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-[#636366]">
+              <span className="mr-auto">Stationnement camionnette et remorque devant l’atelier</span>
               <a
                 href={addressUrl}
                 target="_blank"
@@ -142,6 +143,15 @@ export function LocationSection({ onOpenBooking }: LocationSectionProps) {
                 className="text-[#1D1D1F] hover:text-[#FF5A00] font-medium inline-flex items-center gap-1 whitespace-nowrap shrink-0"
               >
                 <span>Itinéraire</span>
+                <ArrowUpRight className="w-3.5 h-3.5" />
+              </a>
+              <a
+                href={SITE.googleBusinessUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#1D1D1F] hover:text-[#FF5A00] font-medium inline-flex items-center gap-1 whitespace-nowrap shrink-0"
+              >
+                <span>Avis Google</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </a>
             </div>

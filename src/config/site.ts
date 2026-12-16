@@ -27,6 +27,8 @@ export const SITE = {
     { label: 'Instagram', url: 'https://www.instagram.com/ride_factory.be' },
     { label: 'Facebook', url: 'https://www.facebook.com/1362881350245787' },
   ],
+  /** Fiche Google Business Profile (identifiant CID de la fiche, relevé sur Google Maps le 2026-12-16). */
+  googleBusinessUrl: 'https://maps.google.com/?cid=10777884390480990321',
   /** Point d'entrée PHP qui transmet les demandes par email (public/api/lead.php). */
   leadEndpoint: '/api/lead.php',
   /**

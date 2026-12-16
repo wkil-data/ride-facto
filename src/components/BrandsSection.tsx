@@ -20,8 +20,9 @@ export function BrandsSection() {
 
         <div className="grid grid-cols-2 sm:grid-cols-5 gap-3 sm:gap-4">
           {MOTORCYCLE_BRANDS.map((brand, i) => (
-            <div
+            <a
               key={brand.name}
+              href={`/${brand.page}`}
               data-apparition
               style={{ transitionDelay: `${(i % 5) * 0.05}s` }}
               className="carte-vivante group py-6 px-3 bg-white border border-[#E0E0E5] rounded-xl flex flex-col items-center justify-center text-center hover:border-[#FF5A00]/50"
@@ -32,7 +33,7 @@ export function BrandsSection() {
               <span className="text-[11px] text-[#636366] mt-1">
                 {brand.origin}
               </span>
-            </div>
+            </a>
           ))}
 
           <div data-apparition className="py-6 px-3 bg-[#E8E8ED] border border-dashed border-[#C7C7CC] rounded-xl flex flex-col items-center justify-center text-center">

@@ -11,7 +11,7 @@ Mise à jour : 2026-12-04.
 | Nom | Ride Factory. Garage moto multimarque, spécialité tout-terrain (enduro, motocross, trail, rallye raid), toutes motos acceptées |
 | Exploitant | WILDERNESS SRL, BCE BE0803.247.694, siège Rue Bonneels 13, 1210 Saint-Josse-ten-Noode (repris du dossier comptable ; à confirmer si une autre société exploite le garage) |
 | Adresse atelier | Petite Rue des Prés 1, 7000 Mons, Belgique. Accès E19/E42, stationnement remorque |
-| Géo | 50.4542, 3.9523 (≈ 50.45°N 3.95°E) |
+| Géo | 50.4602, 3.9420 (épingle Google Business Profile, confirmée par OpenStreetMap le 2026-12-16) (≈ 50.46°N 3.94°E) |
 | Téléphone / WhatsApp | 0470 55 66 96 (+32 470 55 66 96) |
 | E-mail | info@ride-factory.be |
 | Horaires | Lundi au samedi, 9 h – 18 h. Fermé le dimanche |
@@ -52,7 +52,7 @@ Charte en ligne depuis le 2026-12-04 : « off-road » (reprise du site off-road.
 | Texte | `#1D1D1F`, secondaire `#636366` (contraste ≥ 4,5:1 sur tous les fonds clairs) | blanc cassé `#F2EFEA` |
 | Accent | orange `#FF5A00` (texte orange sur fond clair : `#C2410C`) ; mots forts en dégradé chaud orange → rouge → rose (`.degrade`, `.degrade-anime`) | orange signal `#FF5A1F` |
 | Titres et texte | police Apple (SF Pro sur Mac/iPhone), Inter auto-hébergée ailleurs ; titres gras serrés (`.titre-section`) | Anton ou Archivo Black |
-| Détails techniques | JetBrains Mono : « N°01 », « 50.45°N 3.95°E » | idem |
+| Détails techniques | JetBrains Mono : « N°01 », « 50.46°N 3.94°E » | idem |
 | Effets | halos qui dérivent, courbes de niveau animées, mots du titre qui montent un par un, apparition au défilement, cartes qui se soulèvent (`src/components/Ambiance.tsx`, `src/index.css`) | |
 
 Règle de performance des effets : jamais d'opacité de départ à 0 sur un texte ou une image visible au chargement

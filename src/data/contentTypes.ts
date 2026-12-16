@@ -24,7 +24,7 @@ export interface ServicePage {
 }
 
 export interface LandingPage {
-  slug: 'hivernage' | 'preparation-printemps';
+  slug: string;
   metaTitle: string;
   metaDescription: string;
   kicker: string;

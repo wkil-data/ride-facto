@@ -88,7 +88,7 @@ export function Hero({ onOpenBooking, onScrollToAtelier }: HeroProps) {
 
           {/* Repères techniques */}
           <p className="fondu mt-10 font-mono text-[11px] sm:text-xs uppercase tracking-[0.18em] text-[#636366] tabular-nums" style={{ animationDelay: `${D_FORT + 0.75}s` }}>
-            Mons <span className="text-[#C7C7CC]" aria-hidden="true">·</span> 50.45°N 3.95°E<span className="hidden sm:inline"> <span className="text-[#C7C7CC]" aria-hidden="true">·</span> {SITE.hoursDisplay}</span>
+            Mons <span className="text-[#C7C7CC]" aria-hidden="true">·</span> 50.46°N 3.94°E<span className="hidden sm:inline"> <span className="text-[#C7C7CC]" aria-hidden="true">·</span> {SITE.hoursDisplay}</span>
           </p>
         </div>
 

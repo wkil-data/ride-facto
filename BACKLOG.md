@@ -16,7 +16,7 @@ Priorités : P0 = cette semaine, bloque le chiffre d'affaires · P1 = ce mois ·
 
 ## P1
 - [ ] [accès] Prix « à partir de » pour la page `/tarifs` (phase 2)
-- [ ] [accès] URL de la fiche Google Business Profile (sameAs + lien d'avis)
+- [x] URL de la fiche Google Business Profile (sameAs + lien d’avis) : relevée le 2026-12-16, plan dans `business/seo/PLAN_SEO_2026-12.md`
 - [ ] Bannière cookies : renseigner `SITE.analytics.ga4Id` / `metaPixelId` (la bannière s'active alors seule)
 - [ ] Faire valider par l'atelier les points « à confirmer » des pages services, FAQ et zone (distances, paiements, gardiennage, suspensions)
 - [ ] Séance photo/vidéo atelier (shot list : `business/social-media/LIGNE_EDITORIALE.md`), puis remplacer toutes les images IA du site
