@@ -151,3 +151,7 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
 - 2026-12-16 : publicités en photo (le gérant : « Les visuels des publicités sont nul ! Prends des images sur unsplash […] et ajoute-y
   des titres vendeurs : "Nouveau garage moto à Mons - spécialisé OFF ROAD" ») : composition `PubPhoto`, photos Unsplash d'ambiance
   des disciplines, sans logo de marque lisible, jamais présentées comme l'atelier. « off-road » admis dans les titres publicitaires.
+- 2026-12-16 : le gérant a validé les visuels photo et l'activation des campagnes (« Concernant les campagnes, je valide, tu peux publier ») :
+  3 campagnes actives à 10 €/jour (`node scripts/meta-ads.mjs activer`). Toute hausse de budget ou nouvelle campagne payante reste à
+  valider par écrit ; `node scripts/meta-ads.mjs pause` arrête toute dépense. Les 6 visuels ont aussi été publiés en posts
+  (1 le 16 à 19 h 55, 5 programmés dans les 24 h, à la demande du gérant : « publier 1 maintenant et le reste en 24h »).

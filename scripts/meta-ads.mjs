@@ -114,7 +114,23 @@ async function rapport() {
   console.log(`\nDépense totale du compte depuis l'ouverture : ${n(Number(compteInfo.amount_spent) / 100)} ${compteInfo.currency}.`);
 }
 
+/** activer : uniquement sur accord écrit du gérant ; pause : toujours permis (arrête la dépense). */
+async function changerEtat(etat) {
+  const noms = new Set(plan.campagnes.map((c) => c.nom));
+  const campagnes = (await api(`${compte}/campaigns`, { fields: 'name,adsets{id,ads{id,effective_status}}', limit: 200 }, 'GET')).data.filter((c) => noms.has(c.name));
+  for (const c of campagnes) {
+    for (const e of c.adsets.data) {
+      for (const a of e.ads?.data ?? []) if (a.effective_status !== 'ARCHIVED') await api(a.id, { status: etat });
+      await api(e.id, { status: etat });
+    }
+    await api(c.id, { status: etat });
+    console.log(`${etat === 'ACTIVE' ? '▶' : '⏸'} ${c.name}`);
+  }
+}
+
 const commande = process.argv[2];
 if (commande === 'creer') await creer();
 else if (commande === 'rapport') await rapport();
-else console.log('Usage : node scripts/meta-ads.mjs creer|rapport');
+else if (commande === 'activer') await changerEtat('ACTIVE');
+else if (commande === 'pause') await changerEtat('PAUSED');
+else console.log('Usage : node scripts/meta-ads.mjs creer|rapport|activer|pause');
