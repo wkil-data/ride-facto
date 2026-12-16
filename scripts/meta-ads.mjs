@@ -98,11 +98,14 @@ async function creerPublicite(c, p, ensembleId) {
   await api(`${compte}/ads`, { name: p.nom, adset_id: ensembleId, creative: { creative_id: creatif.id }, status: 'PAUSED' });
 }
 
+const jour = (decalage) => new Date(Date.now() + decalage * 864e5).toLocaleDateString('sv-SE', { timeZone: 'Europe/Brussels' });
+
 async function rapport() {
   const compteInfo = await api(compte, { fields: 'amount_spent,currency' }, 'GET');
   const campagnes = (await api(`${compte}/campaigns`, { fields: 'name,effective_status,daily_budget', limit: 200 }, 'GET')).data;
   const stats = (await api(`${compte}/insights`, {
-    level: 'campaign', date_preset: 'last_7d',
+    // last_7d de Meta exclut aujourd'hui : 7 jours glissants, aujourd'hui compris (heure de Bruxelles, celle du compte).
+    level: 'campaign', time_range: { since: jour(-6), until: jour(0) },
     fields: 'campaign_name,spend,reach,impressions,frequency,inline_link_clicks,cost_per_inline_link_click,ctr',
   }, 'GET')).data;
   const n = (x, d = 2) => (x == null ? '–' : Number(x).toFixed(d).replace('.', ','));
