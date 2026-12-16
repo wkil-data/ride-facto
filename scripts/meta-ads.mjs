@@ -1,0 +1,104 @@
+#!/usr/bin/env node
+/**
+ * Publicités Meta (Facebook + Instagram) de Ride Factory, d'après business/meta-ads/campagnes.json.
+ *
+ *   node scripts/meta-ads.mjs creer     -> crée les campagnes absentes, TOUT EN PAUSE (le gérant active lui-même)
+ *   node scripts/meta-ads.mjs rapport   -> résultats des 7 derniers jours par campagne (Markdown)
+ *
+ * .env : META_ACCESS_TOKEN (ads_management, ads_read), META_AD_ACCOUNT_ID, META_PAGE_ID, META_IG_ID.
+ * Ce script ne crée jamais rien d'actif et refuse un total par jour supérieur au budget mensuel validé / 30.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+
+const racine = path.resolve(import.meta.dirname, '..');
+const { META_ACCESS_TOKEN: jeton, META_AD_ACCOUNT_ID: compte, META_PAGE_ID: page, META_IG_ID: ig } = process.env;
+if (!jeton || !compte || !page || !ig) throw new Error('META_ACCESS_TOKEN, META_AD_ACCOUNT_ID, META_PAGE_ID et META_IG_ID requis dans .env');
+const plan = JSON.parse(fs.readFileSync(path.join(racine, 'business/meta-ads/campagnes.json'), 'utf8'));
+
+const parJour = plan.campagnes.reduce((s, c) => s + c.parJour, 0);
+if (parJour * 30 > plan.budgetMensuel) throw new Error(`Budget dépassé : ${parJour} €/jour × 30 > ${plan.budgetMensuel} € validés`);
+
+async function api(chemin, params, methode = params ? 'POST' : 'GET') {
+  const url = new URL(`https://graph.facebook.com/v23.0/${chemin}`);
+  const corps = new URLSearchParams();
+  for (const [k, v] of Object.entries(params ?? {})) corps.set(k, typeof v === 'string' ? v : JSON.stringify(v));
+  if (methode === 'GET') for (const [k, v] of corps) url.searchParams.set(k, v);
+  const r = await fetch(url, { method: methode, headers: { Authorization: `Bearer ${jeton}` }, body: methode === 'GET' ? undefined : corps });
+  const j = await r.json();
+  if (j.error) throw new Error(`${chemin} : ${j.error.error_user_msg || j.error.message}`);
+  return j;
+}
+
+async function creer() {
+  const existantes = new Set((await api(`${compte}/campaigns`, { fields: 'name', limit: 200 }, 'GET')).data.map((c) => c.name));
+  for (const c of plan.campagnes) {
+    // shortcut: une campagne déjà présente (même nom) est laissée telle quelle ; la modifier se fait à la main ou en la supprimant d'abord.
+    if (existantes.has(c.nom)) { console.log(`= ${c.nom} existe déjà`); continue; }
+    const campagne = await api(`${compte}/campaigns`, {
+      name: c.nom, objective: c.objectif, status: 'PAUSED', special_ad_categories: [], is_adset_budget_sharing_enabled: false,
+    });
+    const ensemble = await api(`${compte}/adsets`, {
+      name: `${c.nom} · ${c.rayonKm} km`,
+      campaign_id: campagne.id,
+      status: 'PAUSED',
+      daily_budget: String(c.parJour * 100),
+      billing_event: 'IMPRESSIONS',
+      optimization_goal: c.optimisation,
+      bid_strategy: 'LOWEST_COST_WITHOUT_CAP',
+      ...(c.frequenceMaxParSemaine && { frequency_control_specs: [{ event: 'IMPRESSIONS', interval_days: 7, max_frequency: c.frequenceMaxParSemaine }] }),
+      ...(c.objectif === 'OUTCOME_AWARENESS' && { promoted_object: { page_id: page } }),
+      targeting: {
+        geo_locations: { custom_locations: [{ ...plan.zone, radius: c.rayonKm, distance_unit: 'kilometer' }], location_types: ['home', 'recent'] },
+        age_min: 18,
+        age_max: 65,
+        flexible_spec: [{ interests: c.interets.map(([id, name]) => ({ id, name })) }],
+        targeting_automation: { advantage_audience: 1 },
+      },
+      dsa_beneficiary: plan.dsa,
+      dsa_payor: plan.dsa,
+    });
+    for (const p of c.publicites) {
+      let creation;
+      if (p.instagram) {
+        creation = { name: p.nom, object_id: page, instagram_user_id: ig, source_instagram_media_id: p.instagram };
+      } else {
+        const octets = fs.readFileSync(path.join(racine, p.image)).toString('base64');
+        const images = (await api(`${compte}/adimages`, { bytes: octets })).images;
+        const lien = `${plan.lien}${p.page}?utm_source=meta&utm_medium=paid&utm_campaign=${encodeURIComponent(c.nom)}&utm_content=${encodeURIComponent(p.nom)}`;
+        creation = {
+          name: p.nom,
+          object_story_spec: {
+            page_id: page,
+            instagram_user_id: ig,
+            link_data: { image_hash: Object.values(images)[0].hash, link: lien, message: p.texte, name: p.titre, description: p.description, call_to_action: { type: 'LEARN_MORE', value: { link: lien } } },
+          },
+        };
+      }
+      const creatif = await api(`${compte}/adcreatives`, creation);
+      await api(`${compte}/ads`, { name: p.nom, adset_id: ensemble.id, creative: { creative_id: creatif.id }, status: 'PAUSED' });
+    }
+    console.log(`+ ${c.nom} : ${c.parJour} €/jour, ${c.publicites.length} publicité(s), en pause`);
+  }
+}
+
+async function rapport() {
+  const compteInfo = await api(compte, { fields: 'amount_spent,currency' }, 'GET');
+  const campagnes = (await api(`${compte}/campaigns`, { fields: 'name,effective_status,daily_budget', limit: 200 }, 'GET')).data;
+  const stats = (await api(`${compte}/insights`, {
+    level: 'campaign', date_preset: 'last_7d',
+    fields: 'campaign_name,spend,reach,impressions,frequency,inline_link_clicks,cost_per_inline_link_click,ctr',
+  }, 'GET')).data;
+  const n = (x, d = 2) => (x == null ? '–' : Number(x).toFixed(d).replace('.', ','));
+  console.log(`| Campagne | État | Dépense 7 j | Personnes | Fréquence | Clics lien | Coût par clic |\n|---|---|---|---|---|---|---|`);
+  for (const c of campagnes) {
+    const s = stats.find((x) => x.campaign_name === c.name) ?? {};
+    console.log(`| ${c.name} | ${c.effective_status} | ${n(s.spend)} € | ${s.reach ?? 0} | ${n(s.frequency)} | ${s.inline_link_clicks ?? 0} | ${n(s.cost_per_inline_link_click)} € |`);
+  }
+  console.log(`\nDépense totale du compte depuis l'ouverture : ${n(Number(compteInfo.amount_spent) / 100)} ${compteInfo.currency}.`);
+}
+
+const commande = process.argv[2];
+if (commande === 'creer') await creer();
+else if (commande === 'rapport') await rapport();
+else console.log('Usage : node scripts/meta-ads.mjs creer|rapport');

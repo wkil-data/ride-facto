@@ -145,3 +145,6 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
   chose à l'heure que tu souhaites le mieux ») : calendrier `creative/social-posts/publication/calendrier.json`, médias dans les
   releases GitHub `publication-AAAA-MM`, workflow `publication.yml` (toutes les 30 min, fenêtre de 3 h, sans doublon).
   Créneaux : post 12 h, réel 18 h 30, interaction 20 h 30. Production chaque samedi par une tâche planifiée sur le Mac.
+- 2026-12-16 : Meta Ads lancées sur budget écrit du gérant (« 300 € par mois ») : compte publicitaire « Ride Factory »
+  (Mastercard du gérant), 3 campagnes créées **en pause** par `scripts/meta-ads.mjs` d'après `business/meta-ads/campagnes.json`
+  (notoriété 2 €/j, atelier 5 €/j, tout-terrain 3 €/j). Le gérant active lui-même ; rapport publicitaire chaque samedi.

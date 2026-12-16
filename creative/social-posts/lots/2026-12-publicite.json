@@ -1,0 +1,26 @@
+{
+ "lot": "2026-12-publicite",
+ "sortie": "content/publicite/2026-12",
+ "visuels": [
+  {
+   "fichier": "atelier-entretien.jpg",
+   "composition": "SitePost",
+   "props": { "numero": "Mons", "rubrique": "Entretien", "titre": "Entretien moto|*à Mons.*", "sousTitre": "Révision, freins, chaîne, pneus. Toutes motos.", "piece": "cle", "theme": "clair" }
+  },
+  {
+   "fichier": "atelier-diagnostic.jpg",
+   "composition": "SitePost",
+   "props": { "numero": "Mons", "rubrique": "Diagnostic", "titre": "Un bruit, un voyant ?|*On cherche d'abord.*", "sousTitre": "Diagnostic et réparation, toutes marques.", "piece": "bougie", "theme": "clair" }
+  },
+  {
+   "fichier": "tt-refection-moteur.jpg",
+   "composition": "SitePost",
+   "props": { "numero": "2T · 4T", "rubrique": "Réfection moteur", "titre": "Réfection moteur|*enduro et cross.*", "sousTitre": "Piston, segments, haut moteur. On mesure avant d'ouvrir.", "piece": "piston", "theme": "clair" }
+  },
+  {
+   "fichier": "tt-bib-mousse.jpg",
+   "composition": "SitePost",
+   "props": { "numero": "Enduro", "rubrique": "Pneus", "titre": "Bib mousse|*sur rendez-vous.*", "sousTitre": "Moins de crevaisons, plus de roulage.", "piece": "pneu", "theme": "clair" }
+  }
+ ]
+}
