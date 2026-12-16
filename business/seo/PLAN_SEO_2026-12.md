@@ -33,4 +33,6 @@ Search Console d'un garage local restent modestes en volume ; ce qui compte, ce 
 | 6 | **Liens entrants** : clubs d'enduro et de motocross du Hainaut, organisateurs de randonnées, circuits (partenariats réels uniquement) | Gérant + agent |
 | 7 | Remplacer l'ancien numéro partout (site, données structurées, annuaires) dès réception du nouveau | Agent |
 
+Mots-clés suivis et relevé mensuel : `MOTS_CLES.md`.
+
 Règles : aucun faux avis, aucun avis acheté ou échangé, aucune page de ville vide ou dupliquée (Google les pénalise).
