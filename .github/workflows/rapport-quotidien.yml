@@ -1,0 +1,43 @@
+# Rapport quotidien au gérant : visites du site (pixel Meta) et publicités (scripts/rapport-quotidien.mjs).
+# Demande du gérant (2026-12-16) : « un mail […] tous les jours avec les stat de visite du site, stat des pubs ».
+# Les « schedule » de GitHub sont irréguliers : un essai chaque heure à partir de 7 h (Bruxelles), un seul envoi par jour.
+name: Rapport quotidien
+on:
+  schedule:
+    - cron: '17 6-20 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read # savoir si le rapport du jour est déjà parti
+concurrency:
+  group: rapport-quotidien
+  cancel-in-progress: false
+jobs:
+  envoyer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Déjà envoyé aujourd'hui ?
+        id: deja
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh run list -R "$GITHUB_REPOSITORY" --workflow rapport-quotidien.yml --status success \
+              --created ">=$(TZ=Europe/Brussels date +%F)" --json databaseId -q length)
+          echo "n=$n" >> "$GITHUB_OUTPUT"
+      - if: steps.deja.outputs.n == '0' || github.event_name == 'workflow_dispatch'
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - if: steps.deja.outputs.n == '0' || github.event_name == 'workflow_dispatch'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - if: steps.deja.outputs.n == '0' || github.event_name == 'workflow_dispatch'
+        name: Envoyer le rapport
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_AD_ACCOUNT_ID: ${{ secrets.META_AD_ACCOUNT_ID }}
+          RAPPORT_TOKEN: ${{ secrets.RAPPORT_TOKEN }}
+          RAPPORT_DESTINATAIRE: ${{ secrets.RAPPORT_DESTINATAIRE }}
+        run: node scripts/rapport-quotidien.mjs envoyer
