@@ -1,10 +1,11 @@
 // Publie les entrées du calendrier (creative/social-posts/publication/calendrier.json) dont l'heure est passée.
-// Lancé par .github/workflows/publication.yml toutes les 30 minutes, ou à la main : node scripts/publication-du-jour.mjs [--essai]
+// Lancé toutes les 5 minutes par la boucle de .github/workflows/publication.yml, ou à la main : node scripts/publication-du-jour.mjs [--essai]
 // Sans état : une entrée déjà en ligne (légende retrouvée sur Instagram) n'est jamais republiée.
 // Fenêtre de rattrapage : 3 heures après l'heure prévue, pour ne pas publier en pleine nuit après une panne.
 // Médias : dans content/publication/medias/ (localement) ou téléchargés depuis la release GitHub du calendrier.
 import fs from 'node:fs';
 import path from 'node:path';
+import os from 'node:os';
 import { execFileSync } from 'node:child_process';
 
 try { process.loadEnvFile('.env'); } catch {}
@@ -32,9 +33,15 @@ const enLigne = new Set(recents.data.map((m) => norm(m.caption)));
 
 const dossier = 'content/publication/medias';
 fs.mkdirSync(dossier, { recursive: true });
+// Une entrée en échec n'empêche pas les suivantes ; 3 essais au plus par entrée et par boucle (la boucle garde os.tmpdir()).
+const fichierEssais = path.join(os.tmpdir(), 'rf-publication-essais.json');
+const essais = fs.existsSync(fichierEssais) ? JSON.parse(fs.readFileSync(fichierEssais, 'utf8')) : {};
+let echecs = 0;
 for (const e of dues) {
   const nom = `${e.date} ${e.heure} ${e.type}`;
   if (enLigne.has(norm(e.legende))) { console.log(`${nom} : déjà en ligne`); continue; }
+  if ((essais[nom] ?? 0) >= 3) { console.log(`${nom} : abandonné après 3 échecs`); continue; }
+  try {
   for (const m of e.medias) {
     if (!fs.existsSync(path.join(dossier, m))) execFileSync('gh', ['release', 'download', cal.release, '--pattern', m, '--dir', dossier, '--clobber'], { stdio: 'inherit' });
   }
@@ -44,4 +51,11 @@ for (const e of dues) {
   if (e.couverture) args.push(`--couverture=${e.couverture}`);
   console.log(`${nom} : ${essai ? 'ESSAI, rien publié' : 'publication'}`);
   if (!essai) execFileSync('node', args, { stdio: 'inherit' });
+  } catch (err) {
+    essais[nom] = (essais[nom] ?? 0) + 1;
+    fs.writeFileSync(fichierEssais, JSON.stringify(essais));
+    console.log(`::warning::${nom} : échec ${essais[nom]}/3 (${err.message.split('\n')[0]})`);
+    echecs++;
+  }
 }
+if (echecs) process.exitCode = 1;

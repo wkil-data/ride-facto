@@ -1,5 +1,7 @@
 # Publication automatique Instagram + Facebook selon creative/social-posts/publication/calendrier.json
-# (accord permanent du gérant du 2026-12-15 : 1 post, 1 réel, 1 interaction par jour).
+# (accord permanent du gérant du 2026-12-15, étendu le 2026-12-16 : 4 publications par jour).
+# Les déclenchements « schedule » de GitHub sont trop irréguliers (2 en 24 h le 2026-12-16) : chaque exécution tourne
+# donc en boucle près de 6 h (un essai toutes les 5 min) puis se relance elle-même ; le schedule ne sert qu'à redémarrer la chaîne.
 name: Publication réseaux
 on:
   schedule:
@@ -7,13 +9,14 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: write # relance de la boucle (gh workflow run)
 concurrency:
   group: publication
   cancel-in-progress: false
 jobs:
   publier:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
         with:
@@ -23,9 +26,21 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/publication-du-jour.mjs
+      - name: Publier, un essai toutes les 5 minutes pendant 5 h 45
+        run: |
+          fin=$((SECONDS + 20700))
+          while [ $SECONDS -lt $fin ]; do
+            git pull -q --ff-only || true # calendrier fusionné entre-temps
+            node scripts/publication-du-jour.mjs || echo "::warning::échec, nouvel essai dans 5 minutes"
+            sleep 300
+          done
         env:
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
           META_IG_ID: ${{ secrets.META_IG_ID }}
+          GH_TOKEN: ${{ github.token }}
+      - name: Relancer la boucle
+        if: always()
+        run: gh workflow run publication.yml --ref main
+        env:
           GH_TOKEN: ${{ github.token }}
