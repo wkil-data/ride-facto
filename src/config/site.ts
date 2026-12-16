@@ -36,11 +36,13 @@ export const SITE = {
    */
   showBikeListings: false,
   /**
-   * Outils de mesure. Vides = rien n'est chargé et aucune bannière cookies n'apparaît (pas de cookie déposé).
-   * Renseigner les identifiants pour activer la bannière de consentement et le chargement après accord.
+   * Outils de mesure (identifiants publics, pas des secrets).
+   * umamiId : mesure d'audience sans cookie (umami.is), chargée pour tous, aucune donnée personnelle.
+   * ga4Id / metaPixelId : déposent des cookies, chargés seulement après accord dans le bandeau.
    */
   analytics: {
+    umamiId: '' as string, // identifiant du site dans Umami (À COMPLÉTER : compte du gérant)
     ga4Id: '' as string, // ex. G-XXXXXXXXXX
-    metaPixelId: '' as string, // ex. 123456789012345
+    metaPixelId: '1114718744867928' as string, // pixel « Ride Factory site », compte publicitaire act_1686010579653192
   },
 } as const;

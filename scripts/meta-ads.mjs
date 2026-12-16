@@ -4,6 +4,7 @@
  *
  *   node scripts/meta-ads.mjs creer     -> crée les campagnes absentes, TOUT EN PAUSE (le gérant active lui-même)
  *   node scripts/meta-ads.mjs rapport   -> résultats des 7 derniers jours par campagne (Markdown)
+ *   node scripts/meta-ads.mjs pixel     -> relie le pixel du site aux publicités (suivi des visites, contacts, demandes)
  *
  * .env : META_ACCESS_TOKEN (ads_management, ads_read), META_AD_ACCOUNT_ID, META_PAGE_ID, META_IG_ID.
  * Ce script ne crée jamais rien d'actif et refuse un total par jour supérieur au budget mensuel validé / 30.
@@ -95,7 +96,20 @@ async function creerPublicite(c, p, ensembleId) {
     };
   }
   const creatif = await api(`${compte}/adcreatives`, creation);
-  await api(`${compte}/ads`, { name: p.nom, adset_id: ensembleId, creative: { creative_id: creatif.id }, status: 'PAUSED' });
+  await api(`${compte}/ads`, { name: p.nom, adset_id: ensembleId, creative: { creative_id: creatif.id }, status: 'PAUSED', tracking_specs: suivi });
+}
+
+/** Pixel du site (src/config/site.ts) : relie visites, appels, WhatsApp et demandes aux publicités. */
+const PIXEL = '1114718744867928';
+const suivi = [{ 'action.type': ['offsite_conversion'], fb_pixel: [PIXEL] }];
+
+/** Ajoute le suivi du pixel aux publicités existantes (ne change ni budget, ni état, ni ciblage). */
+async function brancherPixel() {
+  const pubs = (await api(`${compte}/ads`, { fields: 'name,effective_status', limit: 200 }, 'GET')).data.filter((a) => a.effective_status !== 'ARCHIVED');
+  for (const a of pubs) {
+    await api(a.id, { tracking_specs: suivi });
+    console.log(`pixel ✓ ${a.name}`);
+  }
 }
 
 const jour = (decalage) => new Date(Date.now() + decalage * 864e5).toLocaleDateString('sv-SE', { timeZone: 'Europe/Brussels' });
@@ -106,13 +120,15 @@ async function rapport() {
   const stats = (await api(`${compte}/insights`, {
     // last_7d de Meta exclut aujourd'hui : 7 jours glissants, aujourd'hui compris (heure de Bruxelles, celle du compte).
     level: 'campaign', time_range: { since: jour(-6), until: jour(0) },
-    fields: 'campaign_name,spend,reach,impressions,frequency,inline_link_clicks,cost_per_inline_link_click,ctr',
+    fields: 'campaign_name,spend,reach,impressions,frequency,inline_link_clicks,cost_per_inline_link_click,ctr,actions',
   }, 'GET')).data;
   const n = (x, d = 2) => (x == null ? '–' : Number(x).toFixed(d).replace('.', ','));
-  console.log(`| Campagne | État | Dépense 7 j | Personnes | Fréquence | Clics lien | Coût par clic |\n|---|---|---|---|---|---|---|`);
+  // max et non somme : Meta renvoie le même événement sous plusieurs noms (offsite_conversion.fb_pixel_lead, lead…).
+  const action = (s, mot) => Math.max(0, ...(s.actions ?? []).filter((a) => a.action_type.includes(mot)).map((a) => Number(a.value)));
+  console.log(`| Campagne | État | Dépense 7 j | Personnes | Fréquence | Clics lien | Coût par clic | Arrivées sur le site | Appels / WhatsApp | Demandes |\n|---|---|---|---|---|---|---|---|---|---|`);
   for (const c of campagnes) {
     const s = stats.find((x) => x.campaign_name === c.name) ?? {};
-    console.log(`| ${c.name} | ${c.effective_status} | ${n(s.spend)} € | ${s.reach ?? 0} | ${n(s.frequency)} | ${s.inline_link_clicks ?? 0} | ${n(s.cost_per_inline_link_click)} € |`);
+    console.log(`| ${c.name} | ${c.effective_status} | ${n(s.spend)} € | ${s.reach ?? 0} | ${n(s.frequency)} | ${s.inline_link_clicks ?? 0} | ${n(s.cost_per_inline_link_click)} € | ${action(s, 'landing_page_view')} | ${action(s, 'contact')} | ${action(s, 'lead')} |`);
   }
   console.log(`\nDépense totale du compte depuis l'ouverture : ${n(Number(compteInfo.amount_spent) / 100)} ${compteInfo.currency}.`);
 }
@@ -136,4 +152,5 @@ if (commande === 'creer') await creer();
 else if (commande === 'rapport') await rapport();
 else if (commande === 'activer') await changerEtat('ACTIVE');
 else if (commande === 'pause') await changerEtat('PAUSED');
+else if (commande === 'pixel') await brancherPixel();
 else console.log('Usage : node scripts/meta-ads.mjs creer|rapport|activer|pause');

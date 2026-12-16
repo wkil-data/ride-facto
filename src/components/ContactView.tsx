@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Navigation, CheckCircle2, ArrowLeft, AlertCircle, MessageCircle } from 'lucide-react';
 import { AppointmentFormData } from '../data/types';
+import { ChampConnu } from './ChampConnu';
 import { submitLead, whatsappFallbackUrl, LeadPayload } from '../lib/leads';
 import { SITE } from '../config/site';
 
@@ -423,6 +424,8 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                         className="w-full bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] p-3 text-sm focus:outline-none"
                       />
 
+                      <ChampConnu id="cv-connu" />
+
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 items-end">
                         <div>
                           <label htmlFor="cv-date" className="block text-xs text-[#636366] mb-1.5">Date souhaitée</label>
@@ -516,6 +519,8 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
                       onChange={(e) => setMessageForm({ ...messageForm, message: e.target.value })}
                       className="w-full bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] p-3.5 text-sm focus:outline-none"
                     />
+
+                    <ChampConnu id="cv-connu-message" />
 
                     <button
                       type="submit"

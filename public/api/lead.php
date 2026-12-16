@@ -190,6 +190,8 @@ $fields = [
     'Heures moteur' => clean('heuresMoteur', 20),
     'Date souhaitée' => clean('dateSouhaitee', 30),
     'Page' => clean('page', 120),
+    'Nous a connus' => clean('connu', 60),
+    'Origine visite' => clean('origine', 160),
 ];
 $description = clean('description', 4000);
 
