@@ -2,7 +2,10 @@
  "budgetMensuel": 300,
  "valide": "2026-12-16, par écrit par le gérant : « 300 € par mois »",
  "lien": "https://ride-factory.be",
- "zone": { "latitude": 50.4542, "longitude": 3.9523 },
+ "zone": {
+  "latitude": 50.4542,
+  "longitude": 3.9523
+ },
  "dsa": "Ride Factory",
  "campagnes": [
   {
@@ -12,9 +15,25 @@
    "rayonKm": 25,
    "optimisation": "REACH",
    "frequenceMaxParSemaine": 2,
-   "interets": [["6003109672584", "Types de motos"]],
+   "interets": [
+    [
+     "6003109672584",
+     "Types de motos"
+    ]
+   ],
    "publicites": [
-    { "nom": "Réel 01 piston", "instagram": "18086051861359474" }
+    {
+     "nom": "Réel 01 piston",
+     "instagram": "18086051861359474"
+    },
+    {
+     "nom": "Nouveau garage off-road",
+     "image": "content/publicite/2026-12/nouveau-garage-off-road.jpg",
+     "page": "/",
+     "texte": "Nouveau garage moto à Mons, spécialisé off-road. Enduro, cross, trail, rallye : on entretient, on répare, on prépare. Toutes motos acceptées.",
+     "titre": "Nouveau garage moto à Mons",
+     "description": "Spécialisé off-road"
+    }
    ]
   },
   {
@@ -23,23 +42,28 @@
    "parJour": 5,
    "rayonKm": 30,
    "optimisation": "LINK_CLICKS",
-   "interets": [["6003109672584", "Types de motos"]],
+   "interets": [
+    [
+     "6003109672584",
+     "Types de motos"
+    ]
+   ],
    "publicites": [
     {
-     "nom": "Entretien",
-     "image": "content/publicite/2026-12/atelier-entretien.jpg",
-     "page": "/services/entretien",
-     "texte": "Révision, kit chaîne, freins, pneus. Tu roules, on s'occupe du reste. Atelier moto à Mons, toutes marques.",
-     "titre": "Entretien moto à Mons",
-     "description": "Toutes motos acceptées"
+     "nom": "Nouveau garage off-road",
+     "image": "content/publicite/2026-12/nouveau-garage-off-road.jpg",
+     "page": "/",
+     "texte": "Nouveau garage moto à Mons, spécialisé off-road. Enduro, cross, trail, rallye : on entretient, on répare, on prépare. Toutes motos acceptées.",
+     "titre": "Nouveau garage moto à Mons",
+     "description": "Spécialisé off-road"
     },
     {
-     "nom": "Diagnostic",
-     "image": "content/publicite/2026-12/atelier-diagnostic.jpg",
-     "page": "/services/reparation-diagnostic",
-     "texte": "Un bruit, une perte de puissance, un voyant ? On cherche la cause avant de remplacer quoi que ce soit.",
-     "titre": "Diagnostic moto à Mons",
-     "description": "Réparation toutes marques"
+     "nom": "Toutes motos",
+     "image": "content/publicite/2026-12/toutes-motos.jpg",
+     "page": "/services/entretien",
+     "texte": "Révision, kit chaîne, freins, pneus, diagnostic. Toutes motos, ADN tout-terrain. Tu roules, on s'occupe du reste.",
+     "titre": "Entretien moto à Mons",
+     "description": "Toutes motos acceptées"
     }
    ]
   },
@@ -49,23 +73,52 @@
    "parJour": 3,
    "rayonKm": 50,
    "optimisation": "LINK_CLICKS",
-   "interets": [["6003331378637", "Enduro"], ["6003065885007", "Dirt Bikes"], ["6003049314816", "Championnats du monde de motocross"]],
+   "interets": [
+    [
+     "6003331378637",
+     "Enduro"
+    ],
+    [
+     "6003065885007",
+     "Dirt Bikes"
+    ],
+    [
+     "6003049314816",
+     "Championnats du monde de motocross"
+    ]
+   ],
    "publicites": [
     {
-     "nom": "Réfection moteur",
-     "image": "content/publicite/2026-12/tt-refection-moteur.jpg",
-     "page": "/services/refection-moteur",
-     "texte": "Piston, segments, haut moteur. Réfection 2T et 4T à Mons. On mesure avant d'ouvrir.",
-     "titre": "Réfection moteur enduro",
-     "description": "2T et 4T"
+     "nom": "Enduro spécialiste",
+     "image": "content/publicite/2026-12/enduro-specialiste.jpg",
+     "page": "/services/",
+     "texte": "Ton enduro mérite un vrai spécialiste. Entretien, réparation, préparation : on connaît le terrain. Atelier à Mons.",
+     "titre": "Spécialiste enduro et cross",
+     "description": "Atelier off-road à Mons"
     },
     {
-     "nom": "Bib mousse",
-     "image": "content/publicite/2026-12/tt-bib-mousse.jpg",
+     "nom": "Réfection moteur (photo)",
+     "image": "content/publicite/2026-12/refection-moteur.jpg",
+     "page": "/services/refection-moteur",
+     "texte": "Moteur fatigué ? Piston, segments, haut moteur : on le remet à neuf. 2T et 4T, mesuré avant d'ouvrir.",
+     "titre": "Réfection moteur 2T et 4T",
+     "description": "Enduro et cross"
+    },
+    {
+     "nom": "Bib mousse (photo)",
+     "image": "content/publicite/2026-12/bib-mousse.jpg",
      "page": "/services/pneus-bib-mousse",
-     "texte": "Montage bib mousse sur rendez-vous. Moins de crevaisons, plus de roulage.",
+     "texte": "Fini les crevaisons. Bib mousse et tubeless montés sur rendez-vous à Mons.",
      "titre": "Bib mousse à Mons",
      "description": "Enduro et rallye"
+    },
+    {
+     "nom": "Préparation trail",
+     "image": "content/publicite/2026-12/preparation-trail.jpg",
+     "page": "/services/preparation-voyage-competition",
+     "texte": "Tu pars sur la piste ? Révision, protections, pneus : on prépare ta moto pour le grand départ.",
+     "titre": "Préparation trail et rallye",
+     "description": "Voyage et compétition"
     }
    ]
   }

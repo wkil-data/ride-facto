@@ -148,3 +148,6 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
 - 2026-12-16 : Meta Ads lancées sur budget écrit du gérant (« 300 € par mois ») : compte publicitaire « Ride Factory »
   (Mastercard du gérant), 3 campagnes créées **en pause** par `scripts/meta-ads.mjs` d'après `business/meta-ads/campagnes.json`
   (notoriété 2 €/j, atelier 5 €/j, tout-terrain 3 €/j). Le gérant active lui-même ; rapport publicitaire chaque samedi.
+- 2026-12-16 : publicités en photo (le gérant : « Les visuels des publicités sont nul ! Prends des images sur unsplash […] et ajoute-y
+  des titres vendeurs : "Nouveau garage moto à Mons - spécialisé OFF ROAD" ») : composition `PubPhoto`, photos Unsplash d'ambiance
+  des disciplines, sans logo de marque lisible, jamais présentées comme l'atelier. « off-road » admis dans les titres publicitaires.

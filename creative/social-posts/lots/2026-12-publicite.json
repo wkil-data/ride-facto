@@ -2,25 +2,17 @@
  "lot": "2026-12-publicite",
  "sortie": "content/publicite/2026-12",
  "visuels": [
-  {
-   "fichier": "atelier-entretien.jpg",
-   "composition": "SitePost",
-   "props": { "numero": "Mons", "rubrique": "Entretien", "titre": "Entretien moto|*à Mons.*", "sousTitre": "Révision, freins, chaîne, pneus. Toutes motos.", "piece": "cle", "theme": "clair" }
-  },
-  {
-   "fichier": "atelier-diagnostic.jpg",
-   "composition": "SitePost",
-   "props": { "numero": "Mons", "rubrique": "Diagnostic", "titre": "Un bruit, un voyant ?|*On cherche d'abord.*", "sousTitre": "Diagnostic et réparation, toutes marques.", "piece": "bougie", "theme": "clair" }
-  },
-  {
-   "fichier": "tt-refection-moteur.jpg",
-   "composition": "SitePost",
-   "props": { "numero": "2T · 4T", "rubrique": "Réfection moteur", "titre": "Réfection moteur|*enduro et cross.*", "sousTitre": "Piston, segments, haut moteur. On mesure avant d'ouvrir.", "piece": "piston", "theme": "clair" }
-  },
-  {
-   "fichier": "tt-bib-mousse.jpg",
-   "composition": "SitePost",
-   "props": { "numero": "Enduro", "rubrique": "Pneus", "titre": "Bib mousse|*sur rendez-vous.*", "sousTitre": "Moins de crevaisons, plus de roulage.", "piece": "pneu", "theme": "clair" }
-  }
+  { "fichier": "nouveau-garage-off-road.jpg", "composition": "PubPhoto",
+    "props": { "photo": "photos/unsplash-1531650954154.jpg", "cadrage": "45% 40%", "badge": "Nouveau à Mons", "titre": "Nouveau garage|moto à Mons.|*Spécialisé off-road.*", "sousTitre": "Enduro, cross, trail, rallye. Toutes motos acceptées." } },
+  { "fichier": "toutes-motos.jpg", "composition": "PubPhoto",
+    "props": { "photo": "photos/unsplash-1638406958081.jpg", "cadrage": "50% 40%", "badge": "Entretien · Réparation", "titre": "Toutes motos.|*ADN tout-terrain.*", "sousTitre": "Entretien, diagnostic et réparation à Mons." } },
+  { "fichier": "enduro-specialiste.jpg", "composition": "PubPhoto",
+    "props": { "photo": "photos/unsplash-1660337287928.jpg", "cadrage": "50% 30%", "badge": "Enduro · Cross", "titre": "Ton enduro mérite|*un vrai spécialiste.*", "sousTitre": "Entretien, réparation, préparation. On connaît le terrain." } },
+  { "fichier": "refection-moteur.jpg", "composition": "PubPhoto",
+    "props": { "photo": "photos/unsplash-1605918229840.jpg", "cadrage": "55% 35%", "badge": "Réfection moteur", "titre": "Moteur fatigué ?|*On le remet à neuf.*", "sousTitre": "Piston, segments, haut moteur. 2T et 4T, mesuré avant d'ouvrir." } },
+  { "fichier": "bib-mousse.jpg", "composition": "PubPhoto",
+    "props": { "photo": "photos/unsplash-1615398692432.jpg", "cadrage": "75% 40%", "badge": "Pneus · Bib mousse", "titre": "Fini les|*crevaisons.*", "sousTitre": "Bib mousse et tubeless montés sur rendez-vous." } },
+  { "fichier": "preparation-trail.jpg", "composition": "PubPhoto",
+    "props": { "photo": "photos/unsplash-1615398692031.jpg", "cadrage": "50% 50%", "badge": "Trail · Rallye", "titre": "Prête pour|*le grand départ.*", "sousTitre": "Révision, protections, pneus : on prépare ta moto pour la piste." } }
  ]
 }

@@ -31,10 +31,24 @@ async function api(chemin, params, methode = params ? 'POST' : 'GET') {
 }
 
 async function creer() {
-  const existantes = new Set((await api(`${compte}/campaigns`, { fields: 'name', limit: 200 }, 'GET')).data.map((c) => c.name));
+  const existantes = (await api(`${compte}/campaigns`, { fields: 'name,adsets{id}', limit: 200 }, 'GET')).data;
   for (const c of plan.campagnes) {
-    // shortcut: une campagne déjà présente (même nom) est laissée telle quelle ; la modifier se fait à la main ou en la supprimant d'abord.
-    if (existantes.has(c.nom)) { console.log(`= ${c.nom} existe déjà`); continue; }
+    // Campagne existante : budget et ciblage laissés tels quels (shortcut: les modifier se fait à la main) ;
+    // ses publicités sont alignées sur le plan (absentes créées en pause, retirées du plan archivées).
+    const deja = existantes.find((x) => x.name === c.nom);
+    if (deja) {
+      const ensembleId = deja.adsets.data[0].id;
+      const pubs = (await api(`${ensembleId}/ads`, { fields: 'name,effective_status', limit: 100 }, 'GET')).data.filter((a) => a.effective_status !== 'ARCHIVED');
+      for (const a of pubs.filter((a) => !c.publicites.some((p) => p.nom === a.name))) {
+        await api(a.id, { status: 'ARCHIVED' });
+        console.log(`- ${c.nom} : « ${a.name} » archivée`);
+      }
+      for (const p of c.publicites.filter((p) => !pubs.some((a) => a.name === p.nom))) {
+        await creerPublicite(c, p, ensembleId);
+        console.log(`+ ${c.nom} : « ${p.nom} » créée en pause`);
+      }
+      continue;
+    }
     const campagne = await api(`${compte}/campaigns`, {
       name: c.nom, objective: c.objectif, status: 'PAUSED', special_ad_categories: [], is_adset_budget_sharing_enabled: false,
     });
@@ -58,28 +72,30 @@ async function creer() {
       dsa_beneficiary: plan.dsa,
       dsa_payor: plan.dsa,
     });
-    for (const p of c.publicites) {
-      let creation;
-      if (p.instagram) {
-        creation = { name: p.nom, object_id: page, instagram_user_id: ig, source_instagram_media_id: p.instagram };
-      } else {
-        const octets = fs.readFileSync(path.join(racine, p.image)).toString('base64');
-        const images = (await api(`${compte}/adimages`, { bytes: octets })).images;
-        const lien = `${plan.lien}${p.page}?utm_source=meta&utm_medium=paid&utm_campaign=${encodeURIComponent(c.nom)}&utm_content=${encodeURIComponent(p.nom)}`;
-        creation = {
-          name: p.nom,
-          object_story_spec: {
-            page_id: page,
-            instagram_user_id: ig,
-            link_data: { image_hash: Object.values(images)[0].hash, link: lien, message: p.texte, name: p.titre, description: p.description, call_to_action: { type: 'LEARN_MORE', value: { link: lien } } },
-          },
-        };
-      }
-      const creatif = await api(`${compte}/adcreatives`, creation);
-      await api(`${compte}/ads`, { name: p.nom, adset_id: ensemble.id, creative: { creative_id: creatif.id }, status: 'PAUSED' });
-    }
+    for (const p of c.publicites) await creerPublicite(c, p, ensemble.id);
     console.log(`+ ${c.nom} : ${c.parJour} €/jour, ${c.publicites.length} publicité(s), en pause`);
   }
+}
+
+async function creerPublicite(c, p, ensembleId) {
+  let creation;
+  if (p.instagram) {
+    creation = { name: p.nom, object_id: page, instagram_user_id: ig, source_instagram_media_id: p.instagram };
+  } else {
+    const octets = fs.readFileSync(path.join(racine, p.image)).toString('base64');
+    const images = (await api(`${compte}/adimages`, { bytes: octets })).images;
+    const lien = `${plan.lien}${p.page}?utm_source=meta&utm_medium=paid&utm_campaign=${encodeURIComponent(c.nom)}&utm_content=${encodeURIComponent(p.nom)}`;
+    creation = {
+      name: p.nom,
+      object_story_spec: {
+        page_id: page,
+        instagram_user_id: ig,
+        link_data: { image_hash: Object.values(images)[0].hash, link: lien, message: p.texte, name: p.titre, description: p.description, call_to_action: { type: 'LEARN_MORE', value: { link: lien } } },
+      },
+    };
+  }
+  const creatif = await api(`${compte}/adcreatives`, creation);
+  await api(`${compte}/ads`, { name: p.nom, adset_id: ensembleId, creative: { creative_id: creatif.id }, status: 'PAUSED' });
 }
 
 async function rapport() {
