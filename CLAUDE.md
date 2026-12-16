@@ -164,3 +164,7 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
   référent) dans l'e-mail de demande ; (3) pixel Meta « Ride Factory site » (1114718744867928), chargé **seulement après accord**
   dans le bandeau : la décision « pas de bandeau cookies » du 2026-12-04 est levée. Pixel relié aux publicités
   (`node scripts/meta-ads.mjs pixel`), rapport avec arrivées sur le site, appels/WhatsApp et demandes. Politique de confidentialité à jour.
+- 2026-12-16 : messagerie (le gérant : « Oui niveau 1 et prépare niveau 2 ») : niveau 1 = réponses automatiques fixes validées
+  (`business/social-media/messagerie/reponses-automatiques.md`) sur Messenger, Instagram et WhatsApp Business ; niveau 2 = assistant
+  qui répond sur mesure (`assistant.md`), en préparation, rien en service sans accord écrit. Ancien numéro 0470 55 66 96 « pas le bon » :
+  nouveau numéro attendu, à remplacer partout (site, publications, Facebook, Instagram).
