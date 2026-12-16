@@ -40,15 +40,63 @@ function loadPixel(id: string) {
   fbq('track', 'PageView');
 }
 
+/** Mesure d'audience sans cookie ni donnée personnelle : chargée pour tous, sans consentement. */
+function loadUmami(id: string) {
+  if (!id || document.getElementById('rf-umami')) return;
+  const s = document.createElement('script');
+  s.id = 'rf-umami';
+  s.defer = true;
+  s.src = 'https://cloud.umami.is/script.js';
+  s.dataset.websiteId = id;
+  document.head.appendChild(s);
+}
+
+type Mesure = { umami?: { track: (n: string, d?: object) => void }; fbq?: (...a: unknown[]) => void };
+
+/** Clics sur « Appeler » et « WhatsApp », où qu'ils soient sur le site. */
+function onContactClick(e: MouseEvent) {
+  const href = (e.target as Element | null)?.closest?.('a')?.getAttribute('href') || '';
+  const canal = href.startsWith('tel:') ? 'Appel' : href.includes('wa.me/') ? 'WhatsApp' : '';
+  if (!canal) return;
+  const w = window as unknown as Mesure;
+  try {
+    w.umami?.track(canal, { page: window.location.pathname });
+    w.fbq?.('track', 'Contact', { content_category: canal });
+  } catch {
+    /* mesure optionnelle */
+  }
+}
+
+/** Retient d'où vient le visiteur (lien de publicité ou site référent) pour l'indiquer dans sa demande. */
+function noterOrigine() {
+  try {
+    const q = new URLSearchParams(window.location.search);
+    const utm = ['utm_source', 'utm_campaign', 'utm_content'].map((k) => q.get(k)).filter(Boolean).join(' / ');
+    const ref = document.referrer ? new URL(document.referrer).hostname : '';
+    const origine = utm || (ref && ref !== window.location.hostname ? ref : '');
+    // rf_origine : relu par submitLead (src/lib/leads.ts)
+    if (origine && !sessionStorage.getItem('rf_origine')) sessionStorage.setItem('rf_origine', origine);
+  } catch {
+    /* navigation privée */
+  }
+}
+
 function apply(c: Consent) {
   if (c.analytics) loadGa4(SITE.analytics.ga4Id);
   if (c.ads) loadPixel(SITE.analytics.metaPixelId);
 }
 
-/** Bannière de consentement : n'apparaît que si un outil de mesure est configuré dans SITE.analytics. */
+/** Mesure du site, et bannière de consentement si un outil à cookies (GA4, pixel Meta) est configuré. */
 export function CookieBanner() {
   const enabled = Boolean(SITE.analytics.ga4Id || SITE.analytics.metaPixelId);
   const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    loadUmami(SITE.analytics.umamiId);
+    noterOrigine();
+    document.addEventListener('click', onContactClick, true);
+    return () => document.removeEventListener('click', onContactClick, true);
+  }, []);
 
   useEffect(() => {
     if (!enabled) return;
@@ -79,9 +127,9 @@ export function CookieBanner() {
 
   return (
     <div role="dialog" aria-label="Cookies" className="fixed bottom-20 md:bottom-6 left-4 right-4 md:left-6 md:right-auto md:max-w-md z-[90] bg-white border border-[#E0E0E5] rounded-2xl shadow-2xl p-5 text-sm">
-      <p className="text-[#1D1D1F] font-medium mb-1">Mesure d’audience</p>
+      <p className="text-[#1D1D1F] font-medium mb-1">Cookies publicitaires</p>
       <p className="text-[#636366] leading-relaxed mb-4">
-        Avec votre accord, nous mesurons la fréquentation du site{SITE.analytics.metaPixelId ? ' et l’efficacité de nos publicités' : ''}. Aucun cookie de ce type n’est déposé si vous refusez.
+        Avec votre accord, nous mesurons {SITE.analytics.metaPixelId ? 'l’efficacité de nos publicités sur Facebook et Instagram (cookies Meta)' : 'la fréquentation du site'}. Aucun cookie de ce type n’est déposé si vous refusez. <a href="/confidentialite" className="underline hover:text-[#1D1D1F]">En savoir plus</a>
       </p>
       <div className="flex flex-wrap gap-2">
         <button onClick={() => save(false, false)} className="px-4 py-2 rounded-lg border border-[#E0E0E5] hover:border-[#1D1D1F] cursor-pointer">Refuser</button>

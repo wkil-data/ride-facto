@@ -55,15 +55,15 @@ Voir la [politique de confidentialité](/confidentialite).`,
     title: 'Politique de confidentialité',
     metaTitle: 'Confidentialité et données personnelles | Ride Factory',
     metaDescription:
-      'Comment Ride Factory traite les données envoyées par les formulaires du site : finalité, base légale, durée de conservation, aucun cookie de suivi, vos droits.',
-    updated: '2026-12-04',
+      'Données des formulaires, mesure d’audience sans cookie et cookies publicitaires Meta (sur accord) : comment Ride Factory les traite et quels sont vos droits.',
+    updated: '2026-12-16',
     body: `## Responsable du traitement
 
 WILDERNESS SRL (Ride Factory), Rue Bonneels 13, 1210 Saint-Josse-ten-Noode, BCE BE0803.247.694. Contact : [info@ride-factory.be](mailto:info@ride-factory.be).
 
 ## Données collectées
 
-Lorsque vous envoyez une demande de rendez-vous, de devis ou un message, nous recevons les informations que vous saisissez : nom, prénom, adresse e-mail, téléphone, marque, modèle, année et kilométrage ou heures moteur de votre moto, date souhaitée, description de votre demande et, si vous en ajoutez, des photos.
+Lorsque vous envoyez une demande de rendez-vous, de devis ou un message, nous recevons les informations que vous saisissez : nom, prénom, adresse e-mail, téléphone, marque, modèle, année et kilométrage ou heures moteur de votre moto, date souhaitée, description de votre demande et, si vous en ajoutez, des photos. Le formulaire vous demande aussi, sans obligation, comment vous nous avez connus, et transmet la provenance de votre visite (par exemple le nom de la publicité sur laquelle vous avez cliqué).
 
 ## Finalité et base légale
 
@@ -79,9 +79,15 @@ Si vous nous contactez par WhatsApp ou par téléphone, les conditions de ces se
 
 Les échanges sont conservés le temps nécessaire au traitement de votre demande et au suivi de votre moto. Les documents comptables (devis acceptés, factures) sont conservés pendant la durée imposée par la loi.
 
-## Cookies
+## Mesure d'audience
 
-Le site ne dépose aucun cookie de mesure d'audience ni de publicité. Les polices de caractères sont servies depuis notre propre hébergement. Si un outil de mesure est ajouté un jour, il ne sera activé qu'après votre accord, via un bandeau de consentement.
+Nous comptons les visites avec Umami, un outil de mesure d'audience qui ne dépose aucun cookie et ne conserve ni votre adresse IP ni aucune donnée permettant de vous identifier : il produit uniquement des statistiques globales (pages vues, provenance des visites, clics sur « Appeler » et « WhatsApp », demandes envoyées). Le traitement repose sur notre intérêt légitime à savoir comment le site est utilisé (article 6.1.f du RGPD).
+
+## Cookies publicitaires (Meta)
+
+Avec votre accord seulement, le site charge le pixel de Meta Platforms Ireland Ltd (Facebook, Instagram). Il dépose des cookies et transmet à Meta les pages visitées et certaines actions (appel, WhatsApp, demande envoyée), pour mesurer l'efficacité de nos publicités et les montrer aux bonnes personnes. Meta traite ces données selon sa propre politique (facebook.com/privacy/policy) et peut les transférer hors de l'Union européenne. Le traitement repose sur votre consentement (article 6.1.a du RGPD) : si vous refusez, rien n'est chargé. Vous pouvez changer d'avis à tout moment avec le lien « Gérer les cookies » en bas de chaque page.
+
+Les polices de caractères sont servies depuis notre propre hébergement.
 
 ## Vos droits
 

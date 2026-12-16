@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { X, CheckCircle2, AlertCircle, Upload, MessageCircle } from 'lucide-react';
 import { AppointmentFormData } from '../data/types';
+import { ChampConnu } from './ChampConnu';
 import { submitLead, filterPhotos, whatsappFallbackUrl, LeadPayload } from '../lib/leads';
 import { SITE } from '../config/site';
 import { BIKE_BRANDS, BIKE_CATALOG } from '../data/bikeCatalog';
@@ -388,6 +389,8 @@ export function BookingModal({ isOpen, onClose, preselectedService }: BookingMod
                     className="w-full bg-[#F5F5F7] border border-[#E0E0E5] focus:border-[#FF5A00] rounded-lg text-[#1D1D1F] p-3 text-sm focus:outline-none"
                   />
                 </div>
+
+                <ChampConnu id="bm-connu" />
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>

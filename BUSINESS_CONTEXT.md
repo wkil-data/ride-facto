@@ -42,8 +42,8 @@ Accroches validées : « Tu roules. On s'occupe du reste. » · « Toutes motos.
 | Fleety (`wkil-data/fleety`) | Logiciel de gestion garage moto développé en interne (Next.js + Supabase). **C'est la base naturelle de « Factory OS »** — ne pas dupliquer |
 | Odoo | Aucune instance identifiée. Le site contenait seulement un aperçu de payload « Odoo » fictif |
 | Google Search Console | Propriété https://ride-factory.be validée par le gérant le 2026-12-04 (balise HTML dans `index.html`), sitemap envoyé. Accès : compte Google du gérant |
-| Google Analytics / Business Profile | Aucun accès, aucun tag GA présent sur le site |
-| Meta Business Suite / Ads Manager / Pixel | Accès API de publication depuis le 2026-12-15 (utilisateur système `publication-auto`, jeton dans `.env`, `scripts/publier-meta.mjs`). Aucun Pixel installé |
+| Google Analytics / Business Profile | Aucun accès, aucun tag GA présent sur le site. Mesure d'audience : Umami sans cookie (identifiant à fournir par le gérant) |
+| Meta Business Suite / Ads Manager / Pixel | Accès API de publication depuis le 2026-12-15 (utilisateur système `publication-auto`, jeton dans `.env`, `scripts/publier-meta.mjs`). Pixel « Ride Factory site » 1114718744867928 installé le 2026-12-16 (après consentement), relié aux publicités |
 | Comptes Instagram / Facebook | Confirmés le 2026-12-15 par l'API Meta : Instagram @ride_factory.be, page Facebook « Ride Factory » (id 1362881350245787) |
 | Avis Google | Aucune donnée accessible |
 

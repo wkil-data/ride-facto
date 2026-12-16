@@ -158,3 +158,9 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
 - 2026-12-16 : 4e publication quotidienne, un post photo à 15 h 30 (le gérant : « ajouter un post en plus par jour qui serait une belle
   photo comme ça avec du texte identique ») : photo Unsplash d'ambiance sans logo lisible + titre vendeur (`PubPhoto`), procédure dans
   `PRODUCTION.md`. Premier lot du 18 au 24 décembre.
+- 2026-12-16 : mesure du site (le gérant : « Installe les 3 ») : (1) Umami, mesure d'audience sans cookie chargée pour tous
+  (`SITE.analytics.umamiId`, compte à créer par le gérant), clics « Appel » et « WhatsApp » et demandes envoyées ;
+  (2) champ facultatif « Comment nous avez-vous connus ? » sur les 3 formulaires + provenance de la visite (utm de la pub ou site
+  référent) dans l'e-mail de demande ; (3) pixel Meta « Ride Factory site » (1114718744867928), chargé **seulement après accord**
+  dans le bandeau : la décision « pas de bandeau cookies » du 2026-12-04 est levée. Pixel relié aux publicités
+  (`node scripts/meta-ads.mjs pixel`), rapport avec arrivées sur le site, appels/WhatsApp et demandes. Politique de confidentialité à jour.

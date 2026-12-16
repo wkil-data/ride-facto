@@ -42,8 +42,21 @@ export function filterPhotos(files: File[]): { kept: File[]; rejected: string[] 
   return { kept, rejected };
 }
 
+/** Réponse à « Comment nous avez-vous connus ? » (champ ChampConnu, commun aux formulaires). */
+let connu = '';
+export const setConnu = (v: string) => {
+  connu = v;
+};
+export const getConnu = () => connu;
+
 export async function submitLead(payload: LeadPayload, photos: File[] = []): Promise<LeadResult> {
   const body = new FormData();
+  body.append('connu', connu);
+  try {
+    body.append('origine', sessionStorage.getItem('rf_origine') || '');
+  } catch {
+    /* navigation privée */
+  }
   Object.entries(payload).forEach(([k, v]) => {
     if (v !== undefined && v !== null) body.append(k, String(v));
   });
@@ -82,8 +95,13 @@ export function whatsappFallbackUrl(p: LeadPayload): string {
 
 /** Envoie un événement de conversion aux outils de mesure s'ils sont installés (après consentement). */
 function trackLead(kind: LeadKind) {
-  const w = window as unknown as { gtag?: (...a: unknown[]) => void; fbq?: (...a: unknown[]) => void };
+  const w = window as unknown as {
+    gtag?: (...a: unknown[]) => void;
+    fbq?: (...a: unknown[]) => void;
+    umami?: { track: (n: string, d?: object) => void };
+  };
   try {
+    w.umami?.track('Demande', { type: kind });
     w.gtag?.('event', 'generate_lead', { lead_type: kind });
     w.fbq?.('track', 'Lead', { content_category: kind });
   } catch {
