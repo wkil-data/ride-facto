@@ -33,7 +33,7 @@ de l'atelier, de l'équipe ou d'une réalisation (les plans IA sont des plans d'
    (« n'attends pas mon OK, publie et contrôle tout ») : CI verte obligatoire, contrôle en ligne après chaque mise en ligne.
 3. Aucun secret dans le dépôt : `.env` (ignoré par git) + `.env.example` documenté.
 4. Réseaux sociaux : rien n'est répondu ni supprimé sans validation explicite du gérant. Publication : accord permanent du
-   gérant du 2026-12-15 pour 3 publications par jour (1 post, 1 réel, 1 interaction) produites et programmées par l'agent,
+   gérant du 2026-12-15, étendu le 2026-12-16, pour 4 publications par jour (1 post, 1 post photo, 1 réel, 1 interaction) produites et programmées par l'agent,
    selon `creative/social-posts/publication/PRODUCTION.md`. Tout autre contenu (publicité, réponse, sujet hors moto) reste à valider.
 5. Avant chaque phase : plan court. Après : résumé de ce qui a changé + comment vérifier.
 6. Langue : français de Belgique. **Site : vouvoiement partout.** Réseaux et publicités : tutoiement.
@@ -155,3 +155,6 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
   3 campagnes actives à 10 €/jour (`node scripts/meta-ads.mjs activer`). Toute hausse de budget ou nouvelle campagne payante reste à
   valider par écrit ; `node scripts/meta-ads.mjs pause` arrête toute dépense. Les 6 visuels ont aussi été publiés en posts
   (1 le 16 à 19 h 55, 5 programmés dans les 24 h, à la demande du gérant : « publier 1 maintenant et le reste en 24h »).
+- 2026-12-16 : 4e publication quotidienne, un post photo à 15 h 30 (le gérant : « ajouter un post en plus par jour qui serait une belle
+  photo comme ça avec du texte identique ») : photo Unsplash d'ambiance sans logo lisible + titre vendeur (`PubPhoto`), procédure dans
+  `PRODUCTION.md`. Premier lot du 18 au 24 décembre.

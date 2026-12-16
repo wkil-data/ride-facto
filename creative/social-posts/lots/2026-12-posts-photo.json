@@ -1,0 +1,13 @@
+{
+ "lot": "2026-12-posts-photo",
+ "sortie": "content/publication/posts-photo",
+ "visuels": [
+  { "fichier": "2026-12-18-diagnostic.jpg", "composition": "PubPhoto", "props": { "photo": "photos/unsplash-1707985030524.jpg", "cadrage": "35% 40%", "badge": "Diagnostic", "titre": "Un bruit, un voyant ?|*On trouve la cause.*", "sousTitre": "Diagnostic électronique et mécanique, toutes marques. On cherche avant de remplacer." } },
+  { "fichier": "2026-12-19-remise-en-route.jpg", "composition": "PubPhoto", "props": { "photo": "photos/unsplash-1658410436849.jpg", "cadrage": "70% 50%", "badge": "Remise en route", "titre": "Elle dort au garage ?|*On la réveille.*", "sousTitre": "Batterie, carburant, freins, joints : remise en route complète avant de rouler." } },
+  { "fichier": "2026-12-20-entretien.jpg", "composition": "PubPhoto", "props": { "photo": "photos/unsplash-1690463230075.jpg", "cadrage": "50% 40%", "badge": "Entretien", "titre": "Moins de pannes.|*Plus de kilomètres.*", "sousTitre": "Révision régulière, pièces vérifiées, réglages faits. Ta moto te le rend." } },
+  { "fichier": "2026-12-21-kit-chaine.jpg", "composition": "PubPhoto", "props": { "photo": "photos/unsplash-1746011123985.jpg", "cadrage": "60% 40%", "badge": "Transmission", "titre": "Chaîne, pignon, couronne :|*tout se change ensemble.*", "sousTitre": "Un kit usé abîme les pièces neuves. Contrôle et remplacement à l'atelier." } },
+  { "fichier": "2026-12-22-rallye.jpg", "composition": "PubPhoto", "props": { "photo": "photos/unsplash-1682413011198.jpg", "cadrage": "30% 60%", "badge": "Rallye raid", "titre": "Le rallye se gagne|*aussi à l'atelier.*", "sousTitre": "Moteur, protections, fiabilité : on prépare ta moto pour aller au bout." } },
+  { "fichier": "2026-12-23-toutes-marques.jpg", "composition": "PubPhoto", "props": { "photo": "photos/unsplash-1740762965438.jpg", "cadrage": "50% 40%", "badge": "Multimarque", "titre": "Toutes marques.|*Un seul atelier.*", "sousTitre": "KTM, Husqvarna, GasGas, Sherco, Beta, Honda, Yamaha, Kawasaki, Suzuki et les autres." } },
+  { "fichier": "2026-12-24-revision-hiver.jpg", "composition": "PubPhoto", "props": { "photo": "photos/unsplash-1660337288537.jpg", "cadrage": "45% 30%", "badge": "Révision d'hiver", "titre": "L'hiver, on prépare|*la saison.*", "sousTitre": "Révision complète pendant que ta moto ne roule pas. Prête dès les premiers beaux jours." } }
+ ]
+}
