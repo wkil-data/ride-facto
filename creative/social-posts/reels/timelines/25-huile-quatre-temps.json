@@ -1,0 +1,109 @@
+{
+  "id": "25-huile-quatre-temps",
+  "numero": "05",
+  "titre": "L’huile d’un quatre-temps",
+  "serie": "4 temps",
+  "total": 7,
+  "fps": 30,
+  "duree": 765,
+  "rendu": "3d",
+  "depart": {
+    "huile": 0
+  },
+  "lignes": [
+    {
+      "texte": "Dans un quatre-temps, l’huile fait bien plus que graisser.",
+      "etat": {
+        "regime": 3,
+        "gaz": 1,
+        "huile": 1
+      },
+      "lent": [
+        "huile"
+      ],
+      "debut": 0,
+      "fin": 96,
+      "voixDebut": 14,
+      "voixFin": 98
+    },
+    {
+      "texte": "Elle sépare les pièces en mouvement par un film très fin.",
+      "etat": {
+        "focus": [
+          "piston",
+          "cylindre"
+        ],
+        "puces": [
+          "Elle lubrifie"
+        ]
+      },
+      "debut": 96,
+      "fin": 184,
+      "voixDebut": 101,
+      "voixFin": 185
+    },
+    {
+      "texte": "Elle évacue une partie de la chaleur.",
+      "etat": {
+        "focus": [],
+        "chaleur": 0.4,
+        "puces": [
+          "Elle lubrifie",
+          "Elle refroidit"
+        ]
+      },
+      "debut": 184,
+      "fin": 251,
+      "voixDebut": 189,
+      "voixFin": 253
+    },
+    {
+      "texte": "Elle emporte les particules d’usure jusqu’au filtre.",
+      "etat": {
+        "chaleur": 0,
+        "puces": [
+          "Elle lubrifie",
+          "Elle refroidit",
+          "Elle nettoie"
+        ]
+      },
+      "debut": 251,
+      "fin": 337,
+      "voixDebut": 256,
+      "voixFin": 337
+    },
+    {
+      "texte": "Sur beaucoup de motos, la même huile lubrifie aussi la boîte et l’embrayage.",
+      "etat": {
+        "puces": [
+          "Elle lubrifie",
+          "Elle refroidit",
+          "Elle nettoie",
+          "Boîte et embrayage"
+        ]
+      },
+      "debut": 337,
+      "fin": 469,
+      "voixDebut": 342,
+      "voixFin": 470
+    },
+    {
+      "texte": "Alors on respecte la norme et l’intervalle du constructeur, et on change le filtre en même temps.",
+      "etat": {
+        "puces": [],
+        "vidange": 1
+      },
+      "debut": 469,
+      "fin": 615,
+      "voixDebut": 474,
+      "voixFin": 621
+    }
+  ],
+  "outro": {
+    "debut": 615,
+    "voixDebut": 625,
+    "voixFin": 714,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

@@ -1,0 +1,83 @@
+{
+ "lot": "2026-12-25-posts-photo",
+ "sortie": "content/publication/posts-photo",
+ "visuels": [
+  {
+   "fichier": "2026-12-25-freins.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1604482311771.jpg",
+    "cadrage": "55% 50%",
+    "badge": "Freins",
+    "titre": "Freiner fort,|*freiner juste.*",
+    "sousTitre": "Plaquettes, disques, liquide et purge : on contrôle tout le circuit."
+   }
+  },
+  {
+   "fichier": "2026-12-26-moto-immobilisee.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1582092722992.jpg",
+    "cadrage": "40% 60%",
+    "badge": "Moto immobilisée",
+    "titre": "Elle ne démarre plus ?|*On s'en occupe.*",
+    "sousTitre": "Moto en panne ou à l'arrêt depuis longtemps : on la prend en charge."
+   }
+  },
+  {
+   "fichier": "2026-12-27-preparation-enduro.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1741006142023.jpg",
+    "cadrage": "50% 55%",
+    "badge": "Enduro",
+    "titre": "Ton enduro,|*prêt pour la boue.*",
+    "sousTitre": "Révision, protections, transmission, pneus : préparation complète à l'atelier."
+   }
+  },
+  {
+   "fichier": "2026-12-28-pneus.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1608566048123.jpg",
+    "cadrage": "50% 50%",
+    "badge": "Pneus",
+    "titre": "Le bon pneu|*pour ton terrain.*",
+    "sousTitre": "Montage, équilibrage, bib mousse et tubeless, toutes motos."
+   }
+  },
+  {
+   "fichier": "2026-12-29-preparation-voyage.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1746011124213.jpg",
+    "cadrage": "50% 50%",
+    "badge": "Voyage",
+    "titre": "Un long voyage ?|*On prépare ta moto.*",
+    "sousTitre": "Révision, pneus, freins, bagagerie : elle part prête, elle revient entière."
+   }
+  },
+  {
+   "fichier": "2026-12-30-refection-moteur.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1628996796796.jpg",
+    "cadrage": "50% 50%",
+    "badge": "Moteur",
+    "titre": "Un moteur qui tire fort,|*ça s'entretient.*",
+    "sousTitre": "Réfection moteur 2T et 4T : on ouvre, on mesure, on remonte au propre."
+   }
+  },
+  {
+   "fichier": "2026-12-31-reprise-saison.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1674738521220.jpg",
+    "cadrage": "50% 45%",
+    "badge": "Reprise de saison",
+    "titre": "2027 commence|*à l'atelier.*",
+    "sousTitre": "Vidange, filtres, révision complète : ta saison démarre sans surprise."
+   }
+  }
+ ]
+}

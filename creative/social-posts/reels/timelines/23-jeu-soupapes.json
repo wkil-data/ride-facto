@@ -1,0 +1,104 @@
+{
+  "id": "23-jeu-soupapes",
+  "numero": "03",
+  "titre": "Le jeu aux soupapes",
+  "serie": "4 temps",
+  "total": 7,
+  "fps": 30,
+  "duree": 855,
+  "rendu": "3d",
+  "lignes": [
+    {
+      "texte": "Entre la came et la soupape, il faut un tout petit jeu, de l’ordre du dixième de millimètre.",
+      "etat": {
+        "focus": [
+          "soupapes"
+        ],
+        "regime": 0.8,
+        "gaz": 1
+      },
+      "debut": 0,
+      "fin": 152,
+      "voixDebut": 14,
+      "voixFin": 154
+    },
+    {
+      "texte": "Ce jeu laisse la place à la dilatation quand le moteur chauffe.",
+      "etat": {
+        "chaleur": 0.6
+      },
+      "lent": [
+        "chaleur"
+      ],
+      "debut": 152,
+      "fin": 246,
+      "voixDebut": 157,
+      "voixFin": 243
+    },
+    {
+      "texte": "Plus assez de jeu, et la soupape ne se ferme plus complètement : elle fuit, et elle peut brûler.",
+      "etat": {
+        "chaleur": 0,
+        "fuite": 1,
+        "puces": [
+          "Pas assez de jeu : fuite"
+        ]
+      },
+      "debut": 246,
+      "fin": 391,
+      "voixDebut": 251,
+      "voixFin": 392
+    },
+    {
+      "texte": "Trop de jeu, c’est un claquement et une soupape qui s’ouvre moins.",
+      "etat": {
+        "fuite": 0,
+        "claquement": 1,
+        "puces": [
+          "Pas assez de jeu : fuite",
+          "Trop de jeu : claquement"
+        ]
+      },
+      "debut": 391,
+      "fin": 482,
+      "voixDebut": 396,
+      "voixFin": 484
+    },
+    {
+      "texte": "On le contrôle moteur froid, avec des cales d’épaisseur.",
+      "etat": {
+        "claquement": 0,
+        "regime": 0,
+        "puces": [
+          "Moteur froid",
+          "Cales d’épaisseur"
+        ],
+        "gaz": 0
+      },
+      "debut": 482,
+      "fin": 580,
+      "voixDebut": 487,
+      "voixFin": 582
+    },
+    {
+      "texte": "En tout-terrain, l’intervalle est souvent court : il est dans le manuel du constructeur.",
+      "etat": {
+        "puces": [
+          "Intervalle : manuel constructeur"
+        ],
+        "focus": []
+      },
+      "debut": 580,
+      "fin": 707,
+      "voixDebut": 585,
+      "voixFin": 714
+    }
+  ],
+  "outro": {
+    "debut": 707,
+    "voixDebut": 717,
+    "voixFin": 804,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

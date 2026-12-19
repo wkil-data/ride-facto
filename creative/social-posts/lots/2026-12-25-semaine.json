@@ -1,0 +1,362 @@
+{
+ "lot": "2026-12-25-semaine",
+ "sortie": "content/publication/medias",
+ "visuels": [
+  {
+   "fichier": "2026-12-25-post.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "Conseil",
+    "rubrique": "Freins",
+    "titre": "Tes plaquettes|*ont un témoin.*",
+    "sousTitre": "Quand le repère disparaît, on change.",
+    "piece": "disque",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-26-post-1.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "Check-list",
+    "rubrique": "Après la boue",
+    "titre": "Après une sortie|*dans la boue.*",
+    "sousTitre": "5 gestes avant de ranger la moto.",
+    "piece": "cle",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-26-post-2.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "1/5",
+    "rubrique": "Lavage",
+    "titre": "1. Laver sans viser|*les roulements.*",
+    "sousTitre": "Pas de jet puissant sur les joints.",
+    "piece": "goutte",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-26-post-3.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "2/5",
+    "rubrique": "Chaîne",
+    "titre": "2. Sécher et|*graisser la chaîne.*",
+    "sousTitre": "Une chaîne mouillée rouille vite.",
+    "piece": "chaine",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-26-post-4.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "3/5",
+    "rubrique": "Filtre à air",
+    "titre": "3. Contrôler|*le filtre à air.*",
+    "sousTitre": "Sale ? On le nettoie.",
+    "piece": "filtre",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-26-post-5.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "4/5",
+    "rubrique": "Freins",
+    "titre": "4. Vérifier|*les plaquettes.*",
+    "sousTitre": "La boue les use plus vite.",
+    "piece": "disque",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-26-post-6.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "5/5",
+    "rubrique": "Serrages",
+    "titre": "5. Faire le tour|*des serrages.*",
+    "sousTitre": "Rayons, axes, vis : rien ne bouge.",
+    "piece": "pneu",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-27-post.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "Conseil",
+    "rubrique": "Roues",
+    "titre": "Le test|*des roulements.*",
+    "sousTitre": "Roue levée, secoue-la : aucun jeu.",
+    "piece": "pneu",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-28-post.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "Conseil",
+    "rubrique": "Embrayage",
+    "titre": "La garde|*d'embrayage.*",
+    "sousTitre": "Un peu de jeu au levier, toujours.",
+    "piece": "cle",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-29-post-1.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "Check-list",
+    "rubrique": "Occasion",
+    "titre": "Un tout-terrain|*d'occasion ?*",
+    "sousTitre": "6 points à regarder avant de payer.",
+    "piece": "cle",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-29-post-2.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "1/6",
+    "rubrique": "Historique",
+    "titre": "1. L'historique|*d'entretien.*",
+    "sousTitre": "Factures, heures moteur, vidanges.",
+    "piece": "goutte",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-29-post-3.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "2/6",
+    "rubrique": "Démarrage",
+    "titre": "2. Le démarrage|*à froid.*",
+    "sousTitre": "Moteur déjà chaud à l'arrivée ? Méfiance.",
+    "piece": "bougie",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-29-post-4.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "3/6",
+    "rubrique": "Moteur",
+    "titre": "3. Fumée|*et bruits.*",
+    "sousTitre": "Fumée bleue, claquement : on creuse.",
+    "piece": "piston",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-29-post-5.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "4/6",
+    "rubrique": "Transmission",
+    "titre": "4. Chaîne|*et couronne.*",
+    "sousTitre": "Dents pointues : kit à changer.",
+    "piece": "pignon",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-29-post-6.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "5/6",
+    "rubrique": "Roues",
+    "titre": "5. Roues, rayons,|*roulements.*",
+    "sousTitre": "Aucun jeu, aucun rayon détendu.",
+    "piece": "pneu",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-29-post-7.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "6/6",
+    "rubrique": "Fourche",
+    "titre": "6. La fourche,|*sans fuite.*",
+    "sousTitre": "Pas d'huile sur les tubes.",
+    "piece": "goutte",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-30-post.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "Conseil",
+    "rubrique": "Direction",
+    "titre": "Un point dur|*dans le guidon ?*",
+    "sousTitre": "Roue avant levée, tourne lentement.",
+    "piece": "cle",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-31-post.jpg",
+   "composition": "SitePost",
+   "props": {
+    "numero": "Conseil",
+    "rubrique": "Roues",
+    "titre": "Tes rayons|*sonnent juste ?*",
+    "sousTitre": "Un rayon détendu sonne creux.",
+    "piece": "pneu",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-25-interaction.jpg",
+   "composition": "SiteQuestion",
+   "props": {
+    "rubrique": "Ton avis",
+    "question": "Sous le sapin :|*pièce* ou *équipement* ?",
+    "options": [
+     {
+      "grand": "Pièce",
+      "petit": "Pour la moto"
+     },
+     {
+      "grand": "Équipement",
+      "petit": "Pour le pilote"
+     }
+    ],
+    "appel": "Réponds en commentaire.",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-26-interaction.jpg",
+   "composition": "SiteQuestion",
+   "props": {
+    "rubrique": "Débat",
+    "question": "Après la boue, tu laves|*tout de suite* ?",
+    "options": [
+     {
+      "grand": "Direct",
+      "petit": "Avant que ça sèche"
+     },
+     {
+      "grand": "Demain",
+      "petit": "D'abord une douche"
+     }
+    ],
+    "appel": "Réponds en commentaire, sans tricher.",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-27-interaction.jpg",
+   "composition": "SiteQuestion",
+   "props": {
+    "rubrique": "Ton avis",
+    "question": "Sur les chemins :|*seul* ou *en groupe* ?",
+    "options": [
+     {
+      "grand": "Seul",
+      "petit": "Liberté totale"
+     },
+     {
+      "grand": "Groupe",
+      "petit": "Plus sûr, plus fun"
+     }
+    ],
+    "appel": "Ton camp en commentaire.",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-28-interaction.jpg",
+   "composition": "SiteQuestion",
+   "props": {
+    "rubrique": "Débat",
+    "question": "En enduro, tu roules|*assis* ou *debout* ?",
+    "options": [
+     {
+      "grand": "Assis",
+      "petit": "Moins fatigant"
+     },
+     {
+      "grand": "Debout",
+      "petit": "Plus de contrôle"
+     }
+    ],
+    "appel": "Le débat est ouvert. Réponds en commentaire.",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-29-interaction.jpg",
+   "composition": "SiteQuestion",
+   "props": {
+    "rubrique": "Ton avis",
+    "question": "Ton suivi d'entretien :|*carnet* ou *appli* ?",
+    "options": [
+     {
+      "grand": "Carnet",
+      "petit": "Papier, au garage"
+     },
+     {
+      "grand": "Appli",
+      "petit": "Sur le téléphone"
+     }
+    ],
+    "appel": "Réponds en commentaire.",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-30-interaction.jpg",
+   "composition": "SiteQuestion",
+   "props": {
+    "rubrique": "Débat",
+    "question": "Pour démarrer :|*kick* ou *démarreur* ?",
+    "options": [
+     {
+      "grand": "Kick",
+      "petit": "Old school"
+     },
+     {
+      "grand": "Démarreur",
+      "petit": "Un bouton, c'est tout"
+     }
+    ],
+    "appel": "Ton choix en commentaire, et pourquoi.",
+    "theme": "clair"
+   }
+  },
+  {
+   "fichier": "2026-12-31-interaction.jpg",
+   "composition": "SiteQuestion",
+   "props": {
+    "rubrique": "Dernière de l'année",
+    "question": "Ton objectif moto|pour *2027* ?",
+    "options": [
+     {
+      "grand": "Rouler plus",
+      "petit": "Plus de sorties"
+     },
+     {
+      "grand": "Progresser",
+      "petit": "Technique, pilotage"
+     }
+    ],
+    "appel": "Réponds en commentaire.",
+    "theme": "clair"
+   }
+  }
+ ]
+}

@@ -551,7 +551,7 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
       {!enOutro ? (
         <div style={{ position: 'absolute', left: 96, right: 96, top: 150 }}>
           <div style={{ fontFamily: mono, fontWeight: 500, fontSize: 23, letterSpacing: '0.16em', textTransform: 'uppercase', color: C.second }}>
-            <span style={{ color: C.accent }}>Piston {tl.numero}/10</span>
+            <span style={{ color: C.accent }}>{tl.serie ?? 'Piston'} {tl.numero}/{tl.total ?? 10}</span>
             <span style={{ margin: '0 14px', opacity: 0.4 }}>/</span>
             {tl.titre}
           </div>

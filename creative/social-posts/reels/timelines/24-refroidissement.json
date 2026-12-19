@@ -1,0 +1,115 @@
+{
+  "id": "24-refroidissement",
+  "numero": "04",
+  "titre": "Le refroidissement",
+  "serie": "4 temps",
+  "total": 7,
+  "fps": 30,
+  "duree": 978,
+  "rendu": "3d",
+  "lignes": [
+    {
+      "texte": "La combustion produit énormément de chaleur.",
+      "etat": {
+        "regime": 3,
+        "gaz": 1,
+        "chaleur": 0.6
+      },
+      "combustion": 0.6,
+      "lent": [
+        "chaleur"
+      ],
+      "debut": 0,
+      "fin": 85,
+      "voixDebut": 14,
+      "voixFin": 87
+    },
+    {
+      "texte": "Une partie part à l’échappement. Le reste chauffe le cylindre et la culasse, et il faut l’évacuer.",
+      "etat": {
+        "etiquettes": [
+          {
+            "cible": "cylindre",
+            "texte": "Cylindre"
+          }
+        ]
+      },
+      "debut": 85,
+      "fin": 247,
+      "voixDebut": 90,
+      "voixFin": 248
+    },
+    {
+      "texte": "Sur la plupart des tout-terrain modernes, c’est le liquide de refroidissement qui s’en charge, avec les radiateurs.",
+      "etat": {
+        "etiquettes": [],
+        "chaleur": 0.3
+      },
+      "lent": [
+        "chaleur"
+      ],
+      "debut": 247,
+      "fin": 412,
+      "voixDebut": 252,
+      "voixFin": 414
+    },
+    {
+      "texte": "Liquide trop vieux, radiateur plein de boue, durite fendue : la température grimpe.",
+      "etat": {
+        "chaleur": 1,
+        "puces": [
+          "Liquide trop vieux",
+          "Radiateur bouché",
+          "Durite fendue"
+        ]
+      },
+      "lent": [
+        "chaleur"
+      ],
+      "debut": 412,
+      "fin": 556,
+      "voixDebut": 417,
+      "voixFin": 557
+    },
+    {
+      "texte": "Et un moteur qui surchauffe met en danger le joint de culasse, le piston et les soupapes.",
+      "etat": {
+        "focus": [
+          "piston",
+          "soupapes"
+        ],
+        "puces": []
+      },
+      "debut": 556,
+      "fin": 706,
+      "voixDebut": 561,
+      "voixFin": 707
+    },
+    {
+      "texte": "Radiateurs propres, niveau contrôlé, liquide remplacé selon le constructeur.",
+      "etat": {
+        "chaleur": 0,
+        "focus": [],
+        "puces": [
+          "Radiateurs propres",
+          "Niveau contrôlé",
+          "Liquide remplacé"
+        ]
+      },
+      "lent": [
+        "chaleur"
+      ],
+      "debut": 706,
+      "fin": 832,
+      "voixDebut": 711,
+      "voixFin": 837
+    }
+  ],
+  "outro": {
+    "debut": 832,
+    "voixDebut": 842,
+    "voixFin": 927,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

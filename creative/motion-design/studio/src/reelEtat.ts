@@ -24,7 +24,7 @@ export type Ligne = {
   /** Fraction de la phrase (0 à 1) où doit tomber une explosion. */
   combustion?: number; debut: number; fin: number; voixDebut: number; voixFin: number; texte: string; etat: Partial<Etat>; lent?: string[]; sons?: Son[] };
 export type Timeline = {
-  id: string; numero: string; titre: string; fps: number; duree: number; depart?: Partial<Etat>;
+  id: string; numero: string; titre: string; serie?: string; total?: number; fps: number; duree: number; depart?: Partial<Etat>;
   lignes: Ligne[];
   outro: { debut: number; voixDebut: number; voixFin: number; titre: string; texte: string };
   audio?: string;

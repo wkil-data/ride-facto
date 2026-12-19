@@ -16,3 +16,10 @@ Photos d'ambiance des disciplines, jamais présentées comme l'atelier, l'équip
 - `unsplash-1682413011198.jpg` : https://images.unsplash.com/photo-1682413011198-4e3621cf9f11
 - `unsplash-1740762965438.jpg` : https://images.unsplash.com/photo-1740762965438-30233efbf925
 - `unsplash-1660337288537.jpg` : https://images.unsplash.com/photo-1660337288537-71ae329ba2f0
+- `unsplash-1604482311771.jpg` : https://images.unsplash.com/photo-1604482311771-f9148b32a8c2
+- `unsplash-1582092722992.jpg` : https://images.unsplash.com/photo-1582092722992-b2f960bafbfb
+- `unsplash-1741006142023.jpg` : https://images.unsplash.com/photo-1741006142023-439351b09986
+- `unsplash-1608566048123.jpg` : https://images.unsplash.com/photo-1608566048123-c266ed1c7cd8
+- `unsplash-1746011124213.jpg` : https://images.unsplash.com/photo-1746011124213-24166a97e75a
+- `unsplash-1628996796796.jpg` : https://images.unsplash.com/photo-1628996796796-bcd82e0899d4
+- `unsplash-1674738521220.jpg` : https://images.unsplash.com/photo-1674738521220-e39a92905e7e
