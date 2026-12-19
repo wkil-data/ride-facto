@@ -1,0 +1,120 @@
+{
+  "id": "21-quatre-temps",
+  "numero": "01",
+  "titre": "Les 4 temps du moteur",
+  "serie": "4 temps",
+  "total": 7,
+  "fps": 30,
+  "duree": 925,
+  "rendu": "3d",
+  "lignes": [
+    {
+      "texte": "Un moteur quatre-temps fait tout son travail en deux tours de vilebrequin.",
+      "etat": {
+        "regime": 1.4,
+        "gaz": 1
+      },
+      "debut": 0,
+      "fin": 109,
+      "voixDebut": 14,
+      "voixFin": 111
+    },
+    {
+      "texte": "Premier temps, l’admission : le piston descend, la soupape s’ouvre, le mélange entre.",
+      "etat": {
+        "focus": [
+          "soupapes"
+        ],
+        "puces": [
+          "Admission"
+        ]
+      },
+      "debut": 109,
+      "fin": 250,
+      "voixDebut": 114,
+      "voixFin": 251
+    },
+    {
+      "texte": "Deuxième temps, la compression : les soupapes sont fermées, le piston remonte et comprime.",
+      "etat": {
+        "puces": [
+          "Admission",
+          "Compression"
+        ],
+        "focus": [
+          "piston"
+        ]
+      },
+      "debut": 250,
+      "fin": 398,
+      "voixDebut": 255,
+      "voixFin": 399
+    },
+    {
+      "texte": "Troisième temps, la combustion : la bougie allume le mélange, le piston est poussé vers le bas.",
+      "etat": {
+        "puces": [
+          "Admission",
+          "Compression",
+          "Combustion"
+        ],
+        "focus": [],
+        "etiquettes": [
+          {
+            "cible": "bougie",
+            "texte": "Bougie"
+          }
+        ]
+      },
+      "combustion": 0.5,
+      "debut": 398,
+      "fin": 538,
+      "voixDebut": 403,
+      "voixFin": 540
+    },
+    {
+      "texte": "Quatrième temps, l’échappement : l’autre soupape s’ouvre, les gaz brûlés sortent.",
+      "etat": {
+        "puces": [
+          "Admission",
+          "Compression",
+          "Combustion",
+          "Échappement"
+        ],
+        "etiquettes": [],
+        "focus": [
+          "soupapes"
+        ]
+      },
+      "debut": 538,
+      "fin": 693,
+      "voixDebut": 543,
+      "voixFin": 695
+    },
+    {
+      "texte": "Et tout recommence, des milliers de fois par minute.",
+      "etat": {
+        "puces": [],
+        "focus": [],
+        "regime": 7
+      },
+      "sons": [
+        {
+          "type": "whoosh",
+          "a": 0
+        }
+      ],
+      "debut": 693,
+      "fin": 787,
+      "voixDebut": 698,
+      "voixFin": 783
+    }
+  ],
+  "outro": {
+    "debut": 787,
+    "voixDebut": 797,
+    "voixFin": 874,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

@@ -44,7 +44,7 @@ avec du texte identique […] en plus du programme de publication automatique »
 2. Écrire les visuels dans `creative/social-posts/lots/<AAAA-MM-JJ>-semaine.json` (sortie `content/publication/medias`,
    fichiers `<date>-post.jpg`, `<date>-post-<n>.jpg`, `<date>-interaction.jpg`), rendre avec
    `cd creative/motion-design/studio && node render.mjs lot <lot>`.
-3. Réels : ajouter les textes dans `creative/social-posts/reels/<serie>.json` et rendre avec `node reels.mjs` ;
+3. Réels : ajouter les textes dans `creative/social-posts/reels/<serie>.json` et rendre avec `node reels.mjs --serie=<serie>` (série `creative/social-posts/reels/serie-<serie>.json`, champ `etiquette` affiché en haut du réel) ;
    copier chaque MP4 en `content/publication/medias/<date>-reel.mp4`. Crédits ElevenLabs : ~40 000 par mois, vérifier le solde.
 4. Contrôler chaque visuel (lecture de l'image) et chaque réel (planche d'images + durée + volume ≈ −14 LUFS).
 5. Ajouter les 28 entrées au calendrier (`date`, `heure`, `type`, `medias`, `legende`, `couverture` pour les réels).

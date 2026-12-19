@@ -1,0 +1,95 @@
+{
+  "id": "26-moteur-froid",
+  "numero": "06",
+  "titre": "Moteur froid",
+  "serie": "4 temps",
+  "total": 7,
+  "fps": 30,
+  "duree": 805,
+  "rendu": "3d",
+  "lignes": [
+    {
+      "texte": "Moteur froid ? N’attaque pas tout de suite.",
+      "etat": {
+        "regime": 1,
+        "gaz": 1
+      },
+      "debut": 0,
+      "fin": 88,
+      "voixDebut": 14,
+      "voixFin": 90
+    },
+    {
+      "texte": "À froid, l’huile est plus épaisse et circule moins bien.",
+      "etat": {
+        "huile": 0.5
+      },
+      "lent": [
+        "huile"
+      ],
+      "debut": 88,
+      "fin": 184,
+      "voixDebut": 93,
+      "voixFin": 185
+    },
+    {
+      "texte": "Et les pièces n’ont pas encore leur taille de fonctionnement : elles se dilatent en chauffant.",
+      "etat": {
+        "chaleur": 0.5,
+        "focus": [
+          "piston",
+          "cylindre"
+        ]
+      },
+      "lent": [
+        "chaleur"
+      ],
+      "debut": 184,
+      "fin": 317,
+      "voixDebut": 189,
+      "voixFin": 318
+    },
+    {
+      "texte": "Monter haut dans les tours à ce moment-là, c’est de l’usure en plus pour le piston, les segments et les soupapes.",
+      "etat": {
+        "compteTours": 1,
+        "tours": 0.9,
+        "regime": 6,
+        "focus": [
+          "piston",
+          "segments",
+          "soupapes"
+        ]
+      },
+      "lent": [
+        "tours"
+      ],
+      "debut": 317,
+      "fin": 493,
+      "voixDebut": 322,
+      "voixFin": 494
+    },
+    {
+      "texte": "Le bon réflexe : rouler à allure modérée quelques minutes, jusqu’à ce que le moteur soit en température.",
+      "etat": {
+        "tours": 0.35,
+        "regime": 2.5,
+        "focus": []
+      },
+      "lent": [
+        "tours"
+      ],
+      "debut": 493,
+      "fin": 663,
+      "voixDebut": 498,
+      "voixFin": 669
+    }
+  ],
+  "outro": {
+    "debut": 663,
+    "voixDebut": 673,
+    "voixFin": 754,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

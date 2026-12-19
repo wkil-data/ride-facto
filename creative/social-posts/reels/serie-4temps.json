@@ -1,0 +1,529 @@
+{
+  "serie": "4temps",
+  "etiquette": "4 temps",
+  "sortie": "content/a-valider/reels-motion-design/serie-4temps",
+  "voix": {
+    "moteur": "elevenlabs",
+    "voix": "aQROLel5sQbj1vuIVi6B",
+    "nom": "Nicolas - Narrator (bibliothèque ElevenLabs)",
+    "modele": "eleven_multilingual_v2",
+    "prise": "continue",
+    "reglages": {
+      "stability": 0.38,
+      "similarity_boost": 0.8,
+      "style": 0.35,
+      "speed": 1.06
+    }
+  },
+  "outro": {
+    "voix": "Si tu veux en savoir plus sur la mécanique, suis-nous !",
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  },
+  "notes": "Chaque ligne = une phrase dite par la voix + l’état visuel visé (voir src/SeriePiston.tsx). ’lent’ : champs animés sur toute la durée de la phrase. ’sons’ : bruitages placés à une fraction de la phrase (0 = début).",
+  "rendu": "3d",
+  "reels": [
+    {
+      "id": "21-quatre-temps",
+      "numero": "01",
+      "titre": "Les 4 temps du moteur",
+      "lignes": [
+        {
+          "texte": "Un moteur quatre-temps fait tout son travail en deux tours de vilebrequin.",
+          "etat": {
+            "regime": 1.4,
+            "gaz": 1
+          }
+        },
+        {
+          "texte": "Premier temps, l’admission : le piston descend, la soupape s’ouvre, le mélange entre.",
+          "etat": {
+            "focus": [
+              "soupapes"
+            ],
+            "puces": [
+              "Admission"
+            ]
+          }
+        },
+        {
+          "texte": "Deuxième temps, la compression : les soupapes sont fermées, le piston remonte et comprime.",
+          "etat": {
+            "puces": [
+              "Admission",
+              "Compression"
+            ],
+            "focus": [
+              "piston"
+            ]
+          }
+        },
+        {
+          "texte": "Troisième temps, la combustion : la bougie allume le mélange, le piston est poussé vers le bas.",
+          "etat": {
+            "puces": [
+              "Admission",
+              "Compression",
+              "Combustion"
+            ],
+            "focus": [],
+            "etiquettes": [
+              {
+                "cible": "bougie",
+                "texte": "Bougie"
+              }
+            ]
+          },
+          "combustion": 0.5
+        },
+        {
+          "texte": "Quatrième temps, l’échappement : l’autre soupape s’ouvre, les gaz brûlés sortent.",
+          "etat": {
+            "puces": [
+              "Admission",
+              "Compression",
+              "Combustion",
+              "Échappement"
+            ],
+            "etiquettes": [],
+            "focus": [
+              "soupapes"
+            ]
+          }
+        },
+        {
+          "texte": "Et tout recommence, des milliers de fois par minute.",
+          "etat": {
+            "puces": [],
+            "focus": [],
+            "regime": 7
+          },
+          "sons": [
+            {
+              "type": "whoosh",
+              "a": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "22-soupapes",
+      "numero": "02",
+      "titre": "Les soupapes",
+      "lignes": [
+        {
+          "texte": "Les soupapes, ce sont les portes de ton moteur.",
+          "etat": {
+            "regime": 1.4,
+            "gaz": 1,
+            "focus": [
+              "soupapes"
+            ]
+          }
+        },
+        {
+          "texte": "L’admission fait entrer le mélange, l’échappement fait sortir les gaz brûlés.",
+          "etat": {
+            "puces": [
+              "Admission : le mélange entre",
+              "Échappement : les gaz sortent"
+            ]
+          }
+        },
+        {
+          "texte": "Ce sont les arbres à cames qui les ouvrent, au bon moment, à la moitié du régime moteur.",
+          "etat": {
+            "puces": [],
+            "regime": 2.2
+          }
+        },
+        {
+          "texte": "Fermées, elles doivent être parfaitement étanches pour garder la compression.",
+          "etat": {
+            "regime": 0,
+            "gaz": 0
+          }
+        },
+        {
+          "texte": "Une soupape qui fuit, c’est de la compression perdue : démarrage difficile, moteur creux.",
+          "etat": {
+            "fuite": 1,
+            "puces": [
+              "Démarrage difficile",
+              "Moteur creux"
+            ]
+          }
+        },
+        {
+          "texte": "On le vérifie à l’atelier, avec un test de compression.",
+          "etat": {
+            "fuite": 0,
+            "puces": [],
+            "focus": [],
+            "bougie": 1,
+            "outilCompression": 1,
+            "aiguille": 0.7
+          },
+          "sons": [
+            {
+              "type": "clic",
+              "a": 0.4
+            }
+          ],
+          "lent": [
+            "aiguille"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "23-jeu-soupapes",
+      "numero": "03",
+      "titre": "Le jeu aux soupapes",
+      "lignes": [
+        {
+          "texte": "Entre la came et la soupape, il faut un tout petit jeu, de l’ordre du dixième de millimètre.",
+          "etat": {
+            "focus": [
+              "soupapes"
+            ],
+            "regime": 0.8,
+            "gaz": 1
+          }
+        },
+        {
+          "texte": "Ce jeu laisse la place à la dilatation quand le moteur chauffe.",
+          "etat": {
+            "chaleur": 0.6
+          },
+          "lent": [
+            "chaleur"
+          ]
+        },
+        {
+          "texte": "Plus assez de jeu, et la soupape ne se ferme plus complètement : elle fuit, et elle peut brûler.",
+          "etat": {
+            "chaleur": 0,
+            "fuite": 1,
+            "puces": [
+              "Pas assez de jeu : fuite"
+            ]
+          }
+        },
+        {
+          "texte": "Trop de jeu, c’est un claquement et une soupape qui s’ouvre moins.",
+          "etat": {
+            "fuite": 0,
+            "claquement": 1,
+            "puces": [
+              "Pas assez de jeu : fuite",
+              "Trop de jeu : claquement"
+            ]
+          }
+        },
+        {
+          "texte": "On le contrôle moteur froid, avec des cales d’épaisseur.",
+          "etat": {
+            "claquement": 0,
+            "regime": 0,
+            "puces": [
+              "Moteur froid",
+              "Cales d’épaisseur"
+            ],
+            "gaz": 0
+          }
+        },
+        {
+          "texte": "En tout-terrain, l’intervalle est souvent court : il est dans le manuel du constructeur.",
+          "etat": {
+            "puces": [
+              "Intervalle : manuel constructeur"
+            ],
+            "focus": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "24-refroidissement",
+      "numero": "04",
+      "titre": "Le refroidissement",
+      "lignes": [
+        {
+          "texte": "La combustion produit énormément de chaleur.",
+          "etat": {
+            "regime": 3,
+            "gaz": 1,
+            "chaleur": 0.6
+          },
+          "combustion": 0.6,
+          "lent": [
+            "chaleur"
+          ]
+        },
+        {
+          "texte": "Une partie part à l’échappement. Le reste chauffe le cylindre et la culasse, et il faut l’évacuer.",
+          "etat": {
+            "etiquettes": [
+              {
+                "cible": "cylindre",
+                "texte": "Cylindre"
+              }
+            ]
+          }
+        },
+        {
+          "texte": "Sur la plupart des tout-terrain modernes, c’est le liquide de refroidissement qui s’en charge, avec les radiateurs.",
+          "etat": {
+            "etiquettes": [],
+            "chaleur": 0.3
+          },
+          "lent": [
+            "chaleur"
+          ]
+        },
+        {
+          "texte": "Liquide trop vieux, radiateur plein de boue, durite fendue : la température grimpe.",
+          "etat": {
+            "chaleur": 1,
+            "puces": [
+              "Liquide trop vieux",
+              "Radiateur bouché",
+              "Durite fendue"
+            ]
+          },
+          "lent": [
+            "chaleur"
+          ]
+        },
+        {
+          "texte": "Et un moteur qui surchauffe met en danger le joint de culasse, le piston et les soupapes.",
+          "etat": {
+            "focus": [
+              "piston",
+              "soupapes"
+            ],
+            "puces": []
+          }
+        },
+        {
+          "texte": "Radiateurs propres, niveau contrôlé, liquide remplacé selon le constructeur.",
+          "etat": {
+            "chaleur": 0,
+            "focus": [],
+            "puces": [
+              "Radiateurs propres",
+              "Niveau contrôlé",
+              "Liquide remplacé"
+            ]
+          },
+          "lent": [
+            "chaleur"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25-huile-quatre-temps",
+      "numero": "05",
+      "titre": "L’huile d’un quatre-temps",
+      "lignes": [
+        {
+          "texte": "Dans un quatre-temps, l’huile fait bien plus que graisser.",
+          "etat": {
+            "regime": 3,
+            "gaz": 1,
+            "huile": 1
+          },
+          "lent": [
+            "huile"
+          ]
+        },
+        {
+          "texte": "Elle sépare les pièces en mouvement par un film très fin.",
+          "etat": {
+            "focus": [
+              "piston",
+              "cylindre"
+            ],
+            "puces": [
+              "Elle lubrifie"
+            ]
+          }
+        },
+        {
+          "texte": "Elle évacue une partie de la chaleur.",
+          "etat": {
+            "focus": [],
+            "chaleur": 0.4,
+            "puces": [
+              "Elle lubrifie",
+              "Elle refroidit"
+            ]
+          }
+        },
+        {
+          "texte": "Elle emporte les particules d’usure jusqu’au filtre.",
+          "etat": {
+            "chaleur": 0,
+            "puces": [
+              "Elle lubrifie",
+              "Elle refroidit",
+              "Elle nettoie"
+            ]
+          }
+        },
+        {
+          "texte": "Sur beaucoup de motos, la même huile lubrifie aussi la boîte et l’embrayage.",
+          "etat": {
+            "puces": [
+              "Elle lubrifie",
+              "Elle refroidit",
+              "Elle nettoie",
+              "Boîte et embrayage"
+            ]
+          }
+        },
+        {
+          "texte": "Alors on respecte la norme et l’intervalle du constructeur, et on change le filtre en même temps.",
+          "etat": {
+            "puces": [],
+            "vidange": 1
+          }
+        }
+      ],
+      "depart": {
+        "huile": 0
+      }
+    },
+    {
+      "id": "26-moteur-froid",
+      "numero": "06",
+      "titre": "Moteur froid",
+      "lignes": [
+        {
+          "texte": "Moteur froid ? N’attaque pas tout de suite.",
+          "etat": {
+            "regime": 1,
+            "gaz": 1
+          }
+        },
+        {
+          "texte": "À froid, l’huile est plus épaisse et circule moins bien.",
+          "etat": {
+            "huile": 0.5
+          },
+          "lent": [
+            "huile"
+          ]
+        },
+        {
+          "texte": "Et les pièces n’ont pas encore leur taille de fonctionnement : elles se dilatent en chauffant.",
+          "etat": {
+            "chaleur": 0.5,
+            "focus": [
+              "piston",
+              "cylindre"
+            ]
+          },
+          "lent": [
+            "chaleur"
+          ]
+        },
+        {
+          "texte": "Monter haut dans les tours à ce moment-là, c’est de l’usure en plus pour le piston, les segments et les soupapes.",
+          "etat": {
+            "compteTours": 1,
+            "tours": 0.9,
+            "regime": 6,
+            "focus": [
+              "piston",
+              "segments",
+              "soupapes"
+            ]
+          },
+          "lent": [
+            "tours"
+          ]
+        },
+        {
+          "texte": "Le bon réflexe : rouler à allure modérée quelques minutes, jusqu’à ce que le moteur soit en température.",
+          "etat": {
+            "tours": 0.35,
+            "regime": 2.5,
+            "focus": []
+          },
+          "lent": [
+            "tours"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "27-filtre-a-air",
+      "numero": "07",
+      "titre": "Le filtre à air",
+      "lignes": [
+        {
+          "texte": "En tout-terrain, le filtre à air, c’est la première protection de ton moteur.",
+          "etat": {
+            "regime": 2,
+            "gaz": 1
+          }
+        },
+        {
+          "texte": "Ce qu’il ne retient pas passe par la soupape d’admission, jusque dans le cylindre.",
+          "etat": {
+            "focus": [
+              "soupapes",
+              "cylindre"
+            ]
+          }
+        },
+        {
+          "texte": "La poussière agit comme un abrasif : elle use le cylindre, le piston et les segments.",
+          "etat": {
+            "focus": [
+              "piston",
+              "segments"
+            ],
+            "rayures": 1
+          }
+        },
+        {
+          "texte": "Mais un filtre colmaté étouffe le moteur : il perd de la puissance.",
+          "etat": {
+            "rayures": 0,
+            "focus": [],
+            "regime": 1.2
+          }
+        },
+        {
+          "texte": "Après une sortie poussiéreuse ou boueuse : on nettoie, on huile si c’est de la mousse, on remonte bien en place.",
+          "etat": {
+            "puces": [
+              "Nettoyer",
+              "Huiler (mousse)",
+              "Bien remonter"
+            ],
+            "regime": 0
+          }
+        },
+        {
+          "texte": "Quelques minutes d’entretien, et tout ton moteur respire mieux.",
+          "etat": {
+            "puces": [],
+            "regime": 3
+          },
+          "sons": [
+            {
+              "type": "whoosh",
+              "a": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

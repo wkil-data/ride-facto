@@ -453,6 +453,318 @@
     "2026-12-24-interaction.jpg"
    ],
    "legende": "Question sérieuse.\n\nLe 26, tu sors la moto ou pas ? Réponds en commentaire."
+  },
+  {
+   "date": "2026-12-25",
+   "heure": "12:00",
+   "type": "post",
+   "medias": [
+    "2026-12-25-post.jpg"
+   ],
+   "legende": "Tes plaquettes ont un témoin d'usure. Encore faut-il le regarder.\n\nUne rainure ou un repère : quand il disparaît, on change, avant que le métal touche le disque. L'épaisseur minimale, c'est ton constructeur qui la donne."
+  },
+  {
+   "date": "2026-12-25",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2026-12-25-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2026-12-25-freins.jpg"
+   ],
+   "legende": "Freiner fort, freiner juste.\n\nPlaquettes, disques, liquide et purge : on contrôle tout le circuit de freinage, toutes motos.\n\nRide Factory, Petite Rue des Prés 1, Mons. ride-factory.be"
+  },
+  {
+   "date": "2026-12-25",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2026-12-25-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-4temps/21-quatre-temps.mp4"
+   ],
+   "couverture": 5.3,
+   "legende": "Admission, compression, combustion, échappement. Quatre temps, deux tours de vilebrequin.\n\nNouvelle série : le moteur 4 temps. Épisode 1 sur 7."
+  },
+  {
+   "date": "2026-12-25",
+   "heure": "20:30",
+   "type": "interaction",
+   "medias": [
+    "2026-12-25-interaction.jpg"
+   ],
+   "legende": "Question du jour.\n\nSous le sapin, tu préfères une pièce pour la moto ou de l'équipement pour toi ? Réponds en commentaire."
+  },
+  {
+   "date": "2026-12-26",
+   "heure": "12:00",
+   "type": "carrousel",
+   "medias": [
+    "2026-12-26-post-1.jpg",
+    "2026-12-26-post-2.jpg",
+    "2026-12-26-post-3.jpg",
+    "2026-12-26-post-4.jpg",
+    "2026-12-26-post-5.jpg",
+    "2026-12-26-post-6.jpg"
+   ],
+   "legende": "Après une sortie dans la boue, la moto ne se range pas sale.\n\nLaver sans jet puissant sur les roulements, sécher et graisser la chaîne, contrôler le filtre à air et les plaquettes, faire le tour des serrages. Enregistre ce post pour ta prochaine sortie."
+  },
+  {
+   "date": "2026-12-26",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2026-12-26-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2026-12-26-moto-immobilisee.jpg"
+   ],
+   "legende": "Elle ne démarre plus ? On s'en occupe.\n\nMoto en panne ou à l'arrêt depuis longtemps : on la prend en charge et on cherche la cause.\n\nRendez-vous sur ride-factory.be."
+  },
+  {
+   "date": "2026-12-26",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2026-12-26-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-4temps/22-soupapes.mp4"
+   ],
+   "couverture": 4.6,
+   "legende": "Les soupapes, ce sont les portes de ton moteur. Et une porte qui fuit, ça se sent.\n\nÉpisode 2 sur 7."
+  },
+  {
+   "date": "2026-12-26",
+   "heure": "20:30",
+   "type": "interaction",
+   "medias": [
+    "2026-12-26-interaction.jpg"
+   ],
+   "legende": "Sois honnête.\n\nAprès la boue, tu laves tout de suite ou le lendemain ? Réponds en commentaire."
+  },
+  {
+   "date": "2026-12-27",
+   "heure": "12:00",
+   "type": "post",
+   "medias": [
+    "2026-12-27-post.jpg"
+   ],
+   "legende": "Roue levée, attrape-la en haut et en bas, et secoue. Elle ne doit avoir aucun jeu.\n\nUn jeu, ou un grattement quand elle tourne ? Les roulements sont à contrôler. L'eau et le jet haute pression les fatiguent vite."
+  },
+  {
+   "date": "2026-12-27",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2026-12-27-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2026-12-27-preparation-enduro.jpg"
+   ],
+   "legende": "Ton enduro, prêt pour la boue.\n\nRévision, protections, transmission, pneus : préparation complète à l'atelier.\n\nRide Factory, Petite Rue des Prés 1, Mons."
+  },
+  {
+   "date": "2026-12-27",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2026-12-27-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-4temps/23-jeu-soupapes.mp4"
+   ],
+   "couverture": 6.7,
+   "legende": "Un dixième de millimètre. C'est tout ce qui sépare un moteur sain d'une soupape brûlée.\n\nÉpisode 3 sur 7."
+  },
+  {
+   "date": "2026-12-27",
+   "heure": "20:30",
+   "type": "interaction",
+   "medias": [
+    "2026-12-27-interaction.jpg"
+   ],
+   "legende": "Seul ou en groupe ?\n\nSur les chemins, tu roules comment ? Donne ton camp en commentaire."
+  },
+  {
+   "date": "2026-12-28",
+   "heure": "12:00",
+   "type": "post",
+   "medias": [
+    "2026-12-28-post.jpg"
+   ],
+   "legende": "Ton levier d'embrayage doit garder un peu de jeu avant de commencer à débrayer.\n\nSur un embrayage à câble, sans garde, il peut patiner et chauffer. La valeur est dans le manuel de ta moto, le réglage prend deux minutes."
+  },
+  {
+   "date": "2026-12-28",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2026-12-28-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2026-12-28-pneus.jpg"
+   ],
+   "legende": "Le bon pneu pour ton terrain.\n\nMontage, équilibrage, bib mousse et tubeless, toutes motos. On te conseille selon ta pratique.\n\nRendez-vous sur ride-factory.be."
+  },
+  {
+   "date": "2026-12-28",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2026-12-28-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-4temps/24-refroidissement.mp4"
+   ],
+   "couverture": 4.5,
+   "legende": "Radiateur plein de boue, liquide trop vieux : la surchauffe arrive plus vite que tu crois.\n\nÉpisode 4 sur 7."
+  },
+  {
+   "date": "2026-12-28",
+   "heure": "20:30",
+   "type": "interaction",
+   "medias": [
+    "2026-12-28-interaction.jpg"
+   ],
+   "legende": "Le débat de l'enduro.\n\nAssis ou debout ? Ton avis en commentaire."
+  },
+  {
+   "date": "2026-12-29",
+   "heure": "12:00",
+   "type": "carrousel",
+   "medias": [
+    "2026-12-29-post-1.jpg",
+    "2026-12-29-post-2.jpg",
+    "2026-12-29-post-3.jpg",
+    "2026-12-29-post-4.jpg",
+    "2026-12-29-post-5.jpg",
+    "2026-12-29-post-6.jpg",
+    "2026-12-29-post-7.jpg"
+   ],
+   "legende": "Un tout-terrain d'occasion, ça s'achète les yeux ouverts.\n\nHistorique d'entretien, démarrage à froid, fumée et bruits, chaîne et couronne, roues et roulements, fourche sans fuite. Enregistre ce post avant ta prochaine visite."
+  },
+  {
+   "date": "2026-12-29",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2026-12-29-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2026-12-29-preparation-voyage.jpg"
+   ],
+   "legende": "Un long voyage ? On prépare ta moto.\n\nRévision, pneus, freins, bagagerie : elle part prête, elle revient entière.\n\nRide Factory, Petite Rue des Prés 1, Mons."
+  },
+  {
+   "date": "2026-12-29",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2026-12-29-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-4temps/25-huile-quatre-temps.mp4"
+   ],
+   "couverture": 4.9,
+   "legende": "Lubrifier, refroidir, nettoyer : l'huile de ton quatre-temps fait trois métiers.\n\nÉpisode 5 sur 7."
+  },
+  {
+   "date": "2026-12-29",
+   "heure": "20:30",
+   "type": "interaction",
+   "medias": [
+    "2026-12-29-interaction.jpg"
+   ],
+   "legende": "Carnet ou appli ?\n\nComment tu suis l'entretien de ta moto ? Réponds en commentaire."
+  },
+  {
+   "date": "2026-12-30",
+   "heure": "12:00",
+   "type": "post",
+   "medias": [
+    "2026-12-30-post.jpg"
+   ],
+   "legende": "Roue avant levée, tourne le guidon lentement d'une butée à l'autre. Il doit tourner sans point dur ni cran.\n\nUn cran au milieu, c'est souvent le roulement de direction qui fatigue. Ça se contrôle et ça se change à l'atelier."
+  },
+  {
+   "date": "2026-12-30",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2026-12-30-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2026-12-30-refection-moteur.jpg"
+   ],
+   "legende": "Un moteur qui tire fort, ça s'entretient.\n\nRéfection moteur 2T et 4T : on ouvre, on mesure, on remonte au propre.\n\nRendez-vous sur ride-factory.be."
+  },
+  {
+   "date": "2026-12-30",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2026-12-30-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-4temps/26-moteur-froid.mp4"
+   ],
+   "couverture": 4.6,
+   "legende": "Moteur froid, poignée en coin ? Mauvaise idée. On t'explique pourquoi.\n\nÉpisode 6 sur 7."
+  },
+  {
+   "date": "2026-12-30",
+   "heure": "20:30",
+   "type": "interaction",
+   "medias": [
+    "2026-12-30-interaction.jpg"
+   ],
+   "legende": "Kick ou démarreur ?\n\nDonne ton choix et ton argument en commentaire."
+  },
+  {
+   "date": "2026-12-31",
+   "heure": "12:00",
+   "type": "post",
+   "medias": [
+    "2026-12-31-post.jpg"
+   ],
+   "legende": "Passe un tournevis sur tes rayons, un par un : ils doivent tous sonner pareil.\n\nUn rayon qui sonne creux est détendu. Il fatigue les autres et peut voiler la jante. En tout-terrain, on les contrôle souvent."
+  },
+  {
+   "date": "2026-12-31",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2026-12-31-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2026-12-31-reprise-saison.jpg"
+   ],
+   "legende": "2027 commence à l'atelier.\n\nVidange, filtres, révision complète : ta saison démarre sans surprise.\n\nRide Factory, Petite Rue des Prés 1, Mons. ride-factory.be"
+  },
+  {
+   "date": "2026-12-31",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2026-12-31-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-4temps/27-filtre-a-air.mp4"
+   ],
+   "couverture": 5.9,
+   "legende": "En tout-terrain, ton moteur respire par le filtre à air. Et la poussière ne pardonne pas.\n\nDernier épisode de la série 4 temps."
+  },
+  {
+   "date": "2026-12-31",
+   "heure": "20:30",
+   "type": "interaction",
+   "medias": [
+    "2026-12-31-interaction.jpg"
+   ],
+   "legende": "Dernière question de l'année.\n\nRouler plus ou progresser : c'est quoi ton objectif moto pour 2027 ? Réponds en commentaire."
   }
  ]
 }

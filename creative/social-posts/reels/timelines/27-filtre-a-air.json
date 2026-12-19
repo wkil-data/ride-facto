@@ -1,0 +1,101 @@
+{
+  "id": "27-filtre-a-air",
+  "numero": "07",
+  "titre": "Le filtre à air",
+  "serie": "4 temps",
+  "total": 7,
+  "fps": 30,
+  "duree": 918,
+  "rendu": "3d",
+  "lignes": [
+    {
+      "texte": "En tout-terrain, le filtre à air, c’est la première protection de ton moteur.",
+      "etat": {
+        "regime": 2,
+        "gaz": 1
+      },
+      "debut": 0,
+      "fin": 128,
+      "voixDebut": 14,
+      "voixFin": 130
+    },
+    {
+      "texte": "Ce qu’il ne retient pas passe par la soupape d’admission, jusque dans le cylindre.",
+      "etat": {
+        "focus": [
+          "soupapes",
+          "cylindre"
+        ]
+      },
+      "debut": 128,
+      "fin": 241,
+      "voixDebut": 133,
+      "voixFin": 242
+    },
+    {
+      "texte": "La poussière agit comme un abrasif : elle use le cylindre, le piston et les segments.",
+      "etat": {
+        "focus": [
+          "piston",
+          "segments"
+        ],
+        "rayures": 1
+      },
+      "debut": 241,
+      "fin": 388,
+      "voixDebut": 246,
+      "voixFin": 389
+    },
+    {
+      "texte": "Mais un filtre colmaté étouffe le moteur : il perd de la puissance.",
+      "etat": {
+        "rayures": 0,
+        "focus": [],
+        "regime": 1.2
+      },
+      "debut": 388,
+      "fin": 497,
+      "voixDebut": 393,
+      "voixFin": 499
+    },
+    {
+      "texte": "Après une sortie poussiéreuse ou boueuse : on nettoie, on huile si c’est de la mousse, on remonte bien en place.",
+      "etat": {
+        "puces": [
+          "Nettoyer",
+          "Huiler (mousse)",
+          "Bien remonter"
+        ],
+        "regime": 0
+      },
+      "debut": 497,
+      "fin": 683,
+      "voixDebut": 502,
+      "voixFin": 684
+    },
+    {
+      "texte": "Quelques minutes d’entretien, et tout ton moteur respire mieux.",
+      "etat": {
+        "puces": [],
+        "regime": 3
+      },
+      "sons": [
+        {
+          "type": "whoosh",
+          "a": 0
+        }
+      ],
+      "debut": 683,
+      "fin": 778,
+      "voixDebut": 688,
+      "voixFin": 784
+    }
+  ],
+  "outro": {
+    "debut": 778,
+    "voixDebut": 788,
+    "voixFin": 867,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

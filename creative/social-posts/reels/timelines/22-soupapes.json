@@ -1,0 +1,106 @@
+{
+  "id": "22-soupapes",
+  "numero": "02",
+  "titre": "Les soupapes",
+  "serie": "4 temps",
+  "total": 7,
+  "fps": 30,
+  "duree": 876,
+  "rendu": "3d",
+  "lignes": [
+    {
+      "texte": "Les soupapes, ce sont les portes de ton moteur.",
+      "etat": {
+        "regime": 1.4,
+        "gaz": 1,
+        "focus": [
+          "soupapes"
+        ]
+      },
+      "debut": 0,
+      "fin": 87,
+      "voixDebut": 14,
+      "voixFin": 89
+    },
+    {
+      "texte": "L’admission fait entrer le mélange, l’échappement fait sortir les gaz brûlés.",
+      "etat": {
+        "puces": [
+          "Admission : le mélange entre",
+          "Échappement : les gaz sortent"
+        ]
+      },
+      "debut": 87,
+      "fin": 213,
+      "voixDebut": 92,
+      "voixFin": 214
+    },
+    {
+      "texte": "Ce sont les arbres à cames qui les ouvrent, au bon moment, à la moitié du régime moteur.",
+      "etat": {
+        "puces": [],
+        "regime": 2.2
+      },
+      "debut": 213,
+      "fin": 365,
+      "voixDebut": 218,
+      "voixFin": 366
+    },
+    {
+      "texte": "Fermées, elles doivent être parfaitement étanches pour garder la compression.",
+      "etat": {
+        "regime": 0,
+        "gaz": 0
+      },
+      "debut": 365,
+      "fin": 495,
+      "voixDebut": 370,
+      "voixFin": 497
+    },
+    {
+      "texte": "Une soupape qui fuit, c’est de la compression perdue : démarrage difficile, moteur creux.",
+      "etat": {
+        "fuite": 1,
+        "puces": [
+          "Démarrage difficile",
+          "Moteur creux"
+        ]
+      },
+      "debut": 495,
+      "fin": 650,
+      "voixDebut": 500,
+      "voixFin": 647
+    },
+    {
+      "texte": "On le vérifie à l’atelier, avec un test de compression.",
+      "etat": {
+        "fuite": 0,
+        "puces": [],
+        "focus": [],
+        "bougie": 1,
+        "outilCompression": 1,
+        "aiguille": 0.7
+      },
+      "sons": [
+        {
+          "type": "clic",
+          "a": 0.4
+        }
+      ],
+      "lent": [
+        "aiguille"
+      ],
+      "debut": 650,
+      "fin": 733,
+      "voixDebut": 655,
+      "voixFin": 739
+    }
+  ],
+  "outro": {
+    "debut": 733,
+    "voixDebut": 743,
+    "voixFin": 825,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}
