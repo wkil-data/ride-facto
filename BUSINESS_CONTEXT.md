@@ -8,7 +8,7 @@ Dernière mise à jour : 2026-12-03.
 - **Nom** : RIDE FACTORY
 - **Site** : https://ride-factory.be (hébergé chez Hostinger, CDN hcdn)
 - **Adresse** : Petite Rue des Prés 1, 7000 Mons, Belgique
-- **Téléphone / WhatsApp** : 0470/55.66.96 (+32 470 55 66 96)
+- **Téléphone / WhatsApp** : 0472/98.72.53 (+32 472 98 72 53)
 - **Email** : info@ride-factory.be (boîte Hostinger, MX actifs)
 - **Horaires affichés sur le site** : lundi–samedi 09h00–18h00 — **À VALIDER**
 - **Logo officiel** : `public/assets/aistudio/logo_ride_6b371de4.png` (blanc texturé + 3 barres obliques orange sur noir). Vectorisé le 2026-12-04 : `public/logo.svg` (fonds sombres), `public/logo-sombre.svg` (fonds clairs), `public/favicon.svg` ; utilisé par `src/components/Logo.tsx`. À remplacer par le fichier vectoriel d'origine du graphiste s'il existe.

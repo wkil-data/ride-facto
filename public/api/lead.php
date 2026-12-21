@@ -267,7 +267,7 @@ $ackText = implode("\n", [
     "L'atelier vous recontacte rapidement, par téléphone ou par e-mail, pour convenir d'un créneau.",
     '',
     'Pour toute précision, répondez simplement à cet e-mail ou contactez-nous :',
-    'Téléphone et WhatsApp : 0470 55 66 96',
+    'Téléphone et WhatsApp : 0472 98 72 53',
     'Atelier : Petite Rue des Prés 1, 7000 Mons (lundi au samedi, 9 h - 18 h)',
     '',
     "À bientôt à l'atelier,",

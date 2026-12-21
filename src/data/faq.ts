@@ -11,7 +11,7 @@ export const FAQ_GROUPS: { title: string; items: FaqItem[] }[] = [
     items: [
       {
         q: 'Comment prendre rendez-vous ?',
-        a: "Par téléphone ou WhatsApp au +32 470 55 66 96, par e-mail à info@ride-factory.be ou via le formulaire du site. Indiquez le modèle de votre moto et l'intervention souhaitée.",
+        a: "Par téléphone ou WhatsApp au +32 472 98 72 53, par e-mail à info@ride-factory.be ou via le formulaire du site. Indiquez le modèle de votre moto et l'intervention souhaitée.",
       },
       {
         q: 'Puis-je passer sans rendez-vous ?',

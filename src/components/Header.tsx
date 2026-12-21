@@ -147,8 +147,8 @@ export function Header({ currentView, onNavigate, onOpenBooking }: HeaderProps) 
                 <a href="mailto:info@ride-factory.be" className="text-[#1D1D1F] hover:text-[#FF5A00]">
                   info@ride-factory.be
                 </a>
-                <a href="tel:+32470556696" className="font-mono text-[#1D1D1F]">
-                  0470/55.66.96
+                <a href="tel:+32472987253" className="font-mono text-[#1D1D1F]">
+                  0472/98.72.53
                 </a>
               </div>
             </div>

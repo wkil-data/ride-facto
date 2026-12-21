@@ -45,10 +45,10 @@ export function LocationSection({ onOpenBooking }: LocationSectionProps) {
                 <div className="py-4 flex justify-between gap-4">
                   <span className="text-[#636366]">Téléphone & WhatsApp</span>
                   <a
-                    href="tel:+32470556696"
+                    href="tel:+32472987253"
                     className="font-mono font-medium text-[#1D1D1F] hover:text-[#FF5A00] transition-colors tabular-nums"
                   >
-                    0470/55.66.96
+                    0472/98.72.53
                   </a>
                 </div>
                 <div className="py-4 flex justify-between gap-4">

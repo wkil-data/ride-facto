@@ -36,7 +36,7 @@ Légende publiée : « Des milliers d'explosions par minute. Et c'est lui qui en
 chaque explosion en mouvement. Épisode 1 sur 10. / Suis-nous pour comprendre ta moto, une pièce à la fois. / Ride Factory, Mons. »
 Ancienne proposition :
 Le piston, c'est lui qui transforme chaque explosion en mouvement. Il monte, il descend, la bielle pousse, le vilebrequin tourne, et la roue arrière suit.
-Série piston, épisode 1 sur 10. Une question sur ton moteur ? 0470 55 66 96 ou ride-factory.be
+Série piston, épisode 1 sur 10. Une question sur ton moteur ? 0472 98 72 53 ou ride-factory.be
 
 ### 02 — Anatomie d'un piston (`12-anatomie-piston.mp4`)
 Tête, gorges, segments, axe, clips, jupe : chaque partie du piston a son rôle, et chacune s'use à sa façon.
@@ -49,7 +49,7 @@ Quand ils fatiguent, ton moteur perd de la puissance et peut se mettre à fumer.
 ### 04 — Les signes d'un piston fatigué (`14-signes-piston-fatigue.mp4`)
 Démarrage difficile à chaud, moins de reprise, fumée, consommation d'huile, claquement à froid.
 Si tu reconnais ta moto, un test de compression te dira où tu en es. Épisode 4 sur 10.
-Rendez-vous au 0470 55 66 96 (appel ou WhatsApp).
+Rendez-vous au 0472 98 72 53 (appel ou WhatsApp).
 
 ### 05 — Le test de compression (`15-test-compression.mp4`)
 On enlève la bougie, on visse le compressiomètre, on lance le moteur gaz en grand et on lit la valeur.
@@ -73,7 +73,7 @@ Moteur refait ? Les segments neufs doivent se faire leur place. Pas de longues p
 
 ### 10 — Le serrage moteur (`20-serrage-moteur.mp4`)
 Manque d'huile, mauvais mélange sur un deux-temps, surchauffe, rodage bâclé : le piston colle au cylindre et le moteur se bloque.
-Si ton moteur a serré, ne le relance pas. Amène-le, on l'ouvre et on regarde. 0470 55 66 96 ou ride-factory.be
+Si ton moteur a serré, ne le relance pas. Amène-le, on l'ouvre et on regarde. 0472 98 72 53 ou ride-factory.be
 Fin de la série piston.
 
 ---

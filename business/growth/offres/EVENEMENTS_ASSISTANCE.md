@@ -52,7 +52,7 @@ Nombre de pilotes aidés, chiffre d'affaires sur place, nouveaux clients atelier
 > **RIDE FACTORY — Assistance mécanique pour vos événements**
 >
 > Atelier moto multimarque à Mons, ADN tout-terrain.
-> Petite Rue des Prés 1, 7000 Mons — +32 470 55 66 96 — info@ride-factory.be — ride-factory.be
+> Petite Rue des Prés 1, 7000 Mons — +32 472 98 72 53 — info@ride-factory.be — ride-factory.be
 >
 > **Ce que nous apportons à votre événement**
 > - Un stand d'assistance au paddock, tenu par un ou deux mécaniciens.
@@ -84,4 +84,4 @@ Mise en page : une page A4 recto ou un PDF, charte noir `#0B0B0B` / blanc cassé
 ---
 
 ## 3. Message court (formulaire de contact d'un organisateur ou message privé)
-> Bonjour, RIDE FACTORY, atelier moto tout-terrain à Mons. Nous proposons une assistance mécanique au paddock pour les événements de la région (interventions courantes, pièces de dépannage, stand propre). Si cela peut être utile pour [nom de l'événement], je vous envoie volontiers notre présentation. +32 470 55 66 96 — info@ride-factory.be
+> Bonjour, RIDE FACTORY, atelier moto tout-terrain à Mons. Nous proposons une assistance mécanique au paddock pour les événements de la région (interventions courantes, pièces de dépannage, stand propre). Si cela peut être utile pour [nom de l'événement], je vous envoie volontiers notre présentation. +32 472 98 72 53 — info@ride-factory.be

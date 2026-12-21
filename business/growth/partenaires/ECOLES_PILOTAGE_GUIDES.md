@@ -68,7 +68,7 @@ Distance : Grez-Doiceau et Mettet sont hors zone. L'intérêt est surtout l'**im
 >
 > Bien à vous,
 > [Prénom Nom]
-> RIDE FACTORY — +32 470 55 66 96 — info@ride-factory.be — ride-factory.be
+> RIDE FACTORY — +32 472 98 72 53 — info@ride-factory.be — ride-factory.be
 >
 > Si vous ne souhaitez pas recevoir d'autre message de notre part, répondez simplement à cet email.
 
@@ -87,7 +87,7 @@ Distance : Grez-Doiceau et Mettet sont hors zone. L'intérêt est surtout l'**im
 >
 > Bien à vous,
 > [Prénom Nom]
-> RIDE FACTORY — +32 470 55 66 96 — info@ride-factory.be
+> RIDE FACTORY — +32 472 98 72 53 — info@ride-factory.be
 >
 > Si vous ne souhaitez pas recevoir d'autre message de notre part, répondez simplement à cet email.
 
@@ -103,7 +103,7 @@ Distance : Grez-Doiceau et Mettet sont hors zone. L'intérêt est surtout l'**im
 > Pourrions-nous vous déposer quelques cartes de présentation, et convenir éventuellement d'un avantage pour vos élèves sur leur première révision ?
 >
 > Bien à vous,
-> [Prénom Nom] — RIDE FACTORY — +32 470 55 66 96
+> [Prénom Nom] — RIDE FACTORY — +32 472 98 72 53
 
 ## 5. Relance (commune)
 
@@ -116,4 +116,4 @@ Distance : Grez-Doiceau et Mettet sont hors zone. L'intérêt est surtout l'**im
 > Je me permets de revenir vers vous au sujet de ma proposition. Si le moment n'est pas idéal, dites-moi simplement quand vous recontacter, ou si le sujet ne vous concerne pas : nous n'insisterons pas.
 >
 > Bien à vous,
-> [Prénom Nom] — RIDE FACTORY — +32 470 55 66 96
+> [Prénom Nom] — RIDE FACTORY — +32 472 98 72 53

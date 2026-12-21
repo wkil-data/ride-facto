@@ -69,7 +69,7 @@ Rappel : une journée d'événement mobilise un ou deux mécaniciens hors de l'a
 >
 > Bien à vous,
 > [Prénom Nom]
-> RIDE FACTORY — Petite Rue des Prés 1, 7000 Mons — +32 470 55 66 96 — info@ride-factory.be
+> RIDE FACTORY — Petite Rue des Prés 1, 7000 Mons — +32 472 98 72 53 — info@ride-factory.be
 >
 > Si vous ne souhaitez pas recevoir d'autre message de notre part, répondez simplement à cet email.
 
@@ -84,4 +84,4 @@ Rappel : une journée d'événement mobilise un ou deux mécaniciens hors de l'a
 > Je reviens vers vous au sujet de notre proposition pour [nom de l'événement]. Si l'organisation de l'assistance est déjà réglée, l'offre de préparation des pilotes à l'atelier reste valable et ne demande rien de votre part, sinon de la transmettre aux inscrits. Dites-moi ce qui vous convient.
 >
 > Bien à vous,
-> [Prénom Nom] — RIDE FACTORY — +32 470 55 66 96
+> [Prénom Nom] — RIDE FACTORY — +32 472 98 72 53

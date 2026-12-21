@@ -22,7 +22,7 @@ avec du texte identique […] en plus du programme de publication automatique »
 - Images : illustrations du studio (charte claire, pièces au trait, dégradé orange) et, pour le post photo, photos d'ambiance Unsplash.
   Aucune photo ou image générée présentée comme l'atelier, l'équipe ou une réalisation ; aucun logo de marque lisible.
 - Débats : uniquement des sujets moto (technique, entretien, pratique). Jamais de politique, religion ou sujet blessant.
-- Coordonnées autorisées : 0470 55 66 96 (appel ou WhatsApp), ride-factory.be, Petite Rue des Prés 1 à Mons.
+- Coordonnées autorisées : 0472 98 72 53 (appel ou WhatsApp), ride-factory.be, Petite Rue des Prés 1 à Mons.
 - Varier les sujets (entretien, pneus, freins, transmission, moteur, suspension, préparation, saison, sécurité, achat d'occasion…),
   ne pas répéter un sujet publié dans les 4 dernières semaines (voir le calendrier).
 

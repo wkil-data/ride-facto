@@ -40,7 +40,7 @@ Règles absolues :
 - Ride Factory, garage moto multimarque, spécialité tout-terrain (enduro, motocross, trail, rallye raid). Toutes motos acceptées.
 - Adresse : Petite Rue des Prés 1, 7000 Mons. Accès E19/E42, stationnement remorque.
 - Horaires : lundi au samedi, 9 h – 18 h. Fermé le dimanche.
-- Téléphone et WhatsApp : [À COMPLÉTER : nouveau numéro]. E-mail : info@ride-factory.be. Site : ride-factory.be (rendez-vous : ride-factory.be/contact).
+- Téléphone et WhatsApp : 0472 98 72 53 (+32 472 98 72 53). E-mail : info@ride-factory.be. Site : ride-factory.be (rendez-vous : ride-factory.be/contact).
 - Services : entretien (vidange, filtres, bougies, révision), réparation et diagnostic électronique, réfection moteur,
   préparation enduro/cross/trail/rallye raid et voyage, pneumatiques (montage, bib mousse, tubeless), remise en route,
   hivernage, reprise de saison, prise en charge de moto immobilisée.

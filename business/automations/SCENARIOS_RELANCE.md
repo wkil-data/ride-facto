@@ -56,7 +56,7 @@ Email :
 > Le devis est valable jusqu'au [date de validité]. Vous pouvez l'accepter directement depuis le lien reçu.
 >
 > Bien à vous,
-> [Prénom] — RIDE FACTORY — +32 470 55 66 96
+> [Prénom] — RIDE FACTORY — +32 472 98 72 53
 
 WhatsApp :
 > Salut [Prénom], tu as pu regarder le devis pour ta [modèle] ? Si une ligne n'est pas claire, je t'explique volontiers. Il est valable jusqu'au [date]. [Prénom], Ride Factory
@@ -140,7 +140,7 @@ Note : d'éventuels frais de gardiennage ne s'appliquent que s'ils figurent dans
 > Bonjour [Prénom],
 >
 > Il y a un an, nous avons travaillé sur votre [marque modèle] ([intervention]). Si elle a roulé depuis, un contrôle peut être utile avant la prochaine saison : [pack pertinent, ex. Pack Entretien Trail].
-> Pour prendre rendez-vous : +32 470 55 66 96 ou en répondant à ce message.
+> Pour prendre rendez-vous : +32 472 98 72 53 ou en répondant à ce message.
 >
 > Bien à vous,
 > RIDE FACTORY
@@ -186,10 +186,10 @@ Règles : répondre à **tous** les avis, dans un délai de `[DÉLAI À DÉFINIR
 > Merci [Prénom] pour votre retour. [Détail réel et non sensible, ex. : Content que votre trail soit prêt pour le voyage.] Au plaisir de vous revoir à l'atelier. [Prénom], RIDE FACTORY
 
 **Avis neutre (3 étoiles, ou positif avec réserve)**
-> Merci [Prénom] pour votre avis. Nous prenons note de votre remarque sur [point évoqué, ex. le délai]. Nous y travaillons. Si vous voulez en parler, appelez-nous au +32 470 55 66 96 ou écrivez à info@ride-factory.be. [Prénom], RIDE FACTORY
+> Merci [Prénom] pour votre avis. Nous prenons note de votre remarque sur [point évoqué, ex. le délai]. Nous y travaillons. Si vous voulez en parler, appelez-nous au +32 472 98 72 53 ou écrivez à info@ride-factory.be. [Prénom], RIDE FACTORY
 
 **Avis négatif**
-> Bonjour [Prénom], merci d'avoir pris le temps d'écrire. Nous sommes désolés que votre expérience n'ait pas été à la hauteur. Nous souhaitons comprendre ce qui s'est passé et trouver une solution : pouvez-vous nous contacter au +32 470 55 66 96 ou à info@ride-factory.be ? [Prénom], RIDE FACTORY
+> Bonjour [Prénom], merci d'avoir pris le temps d'écrire. Nous sommes désolés que votre expérience n'ait pas été à la hauteur. Nous souhaitons comprendre ce qui s'est passé et trouver une solution : pouvez-vous nous contacter au +32 472 98 72 53 ou à info@ride-factory.be ? [Prénom], RIDE FACTORY
 
 Règles complémentaires pour les avis négatifs :
 - Escalade immédiate au gérant ; pas de réponse sous le coup de l'émotion ; validation de la réponse par le gérant.

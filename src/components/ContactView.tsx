@@ -183,8 +183,8 @@ export function ContactView({ onNavigateHome }: ContactViewProps) {
               </div>
               <div className="py-4 flex justify-between gap-4">
                 <span className="text-[#636366]">Téléphone</span>
-                <a href="tel:+32470556696" className="font-mono font-medium text-[#1D1D1F] hover:text-[#FF5A00] tabular-nums">
-                  0470/55.66.96
+                <a href="tel:+32472987253" className="font-mono font-medium text-[#1D1D1F] hover:text-[#FF5A00] tabular-nums">
+                  0472/98.72.53
                 </a>
               </div>
               <div className="py-4 flex justify-between gap-4">
