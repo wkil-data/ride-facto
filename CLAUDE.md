@@ -12,7 +12,7 @@ Mise à jour : 2026-12-04.
 | Exploitant | WILDERNESS SRL, BCE BE0803.247.694, siège Rue Bonneels 13, 1210 Saint-Josse-ten-Noode (repris du dossier comptable ; à confirmer si une autre société exploite le garage) |
 | Adresse atelier | Petite Rue des Prés 1, 7000 Mons, Belgique. Accès E19/E42, stationnement remorque |
 | Géo | 50.4602, 3.9420 (épingle Google Business Profile, confirmée par OpenStreetMap le 2026-12-16) (≈ 50.46°N 3.94°E) |
-| Téléphone / WhatsApp | 0470 55 66 96 (+32 470 55 66 96) |
+| Téléphone / WhatsApp | 0472 98 72 53 (+32 472 98 72 53) |
 | E-mail | info@ride-factory.be |
 | Horaires | Lundi au samedi, 9 h – 18 h. Fermé le dimanche |
 | Services | Entretien (vidange, filtres, bougies, révision), réparation et diagnostic électronique, réfection moteur, préparation enduro/cross/trail/rallye raid et voyage, pneumatiques (montage, bib mousse, tubeless), remise en route, hivernage, reprise de saison, prise en charge de moto immobilisée |
@@ -171,3 +171,6 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
 - 2026-12-16 : rapport quotidien par e-mail au gérant (« un mail […] tous les jours avec les stat de visite du site, stat des pubs ») :
   `scripts/rapport-quotidien.mjs` (pixel Meta + publicités hier / 7 jours / mois), envoi par `public/api/rapport.php` (clé : secret
   `RAPPORT_TOKEN`, empreinte seule dans le dépôt), destinataire dans le secret `RAPPORT_DESTINATAIRE`, workflow `rapport-quotidien.yml` dès 7 h.
+- 2026-12-21 : nouveau numéro de Ride Factory (le gérant : « ajuster partout le numéro de Ride Factory : +32 472 98 72 53 ») :
+  0472 98 72 53, appel et WhatsApp, remplacé sur le site, dans les données structurées, les e-mails, les modèles et les documents.
+  L'ancien 0470 55 66 96 ne doit plus apparaître nulle part.

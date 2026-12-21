@@ -64,7 +64,7 @@ Spécificité trial : motos légères, entretien spécifique (embrayage, pneus t
 >
 > Bien à vous,
 > [Prénom Nom]
-> RIDE FACTORY — +32 470 55 66 96 — info@ride-factory.be — ride-factory.be
+> RIDE FACTORY — +32 472 98 72 53 — info@ride-factory.be — ride-factory.be
 >
 > Si vous ne souhaitez pas recevoir d'autre message de notre part, il suffit de nous le dire en répondant à cet email.
 
@@ -79,4 +79,4 @@ Spécificité trial : motos légères, entretien spécifique (embrayage, pneus t
 > Je me permets de revenir vers vous au sujet de notre proposition pour les membres du club. Si le moment est mieux choisi avant la reprise de la saison, nous pouvons aussi en reparler plus tard : dites-nous simplement ce qui vous convient.
 >
 > Bien à vous,
-> [Prénom Nom] — RIDE FACTORY — +32 470 55 66 96
+> [Prénom Nom] — RIDE FACTORY — +32 472 98 72 53

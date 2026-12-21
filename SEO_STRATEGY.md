@@ -116,7 +116,7 @@ Uniquement si la page apporte un contenu propre et vérifiable :
 Sinon : rester sur la page unique.
 
 ### 2.3 Cohérence NAP
-Nom, adresse, téléphone strictement identiques partout : site (pied de page + page contact), GBP, Facebook, Instagram, annuaires (Pages d'Or / goldenpages.be, AutoScout24 si usage vente, idGarages si pertinent, annuaire de la Ville de Mons). Format : `RIDE FACTORY — Petite Rue des Prés 1, 7000 Mons — +32 470 55 66 96`.
+Nom, adresse, téléphone strictement identiques partout : site (pied de page + page contact), GBP, Facebook, Instagram, annuaires (Pages d'Or / goldenpages.be, AutoScout24 si usage vente, idGarages si pertinent, annuaire de la Ville de Mons). Format : `RIDE FACTORY — Petite Rue des Prés 1, 7000 Mons — +32 472 98 72 53`.
 
 ## 3. Architecture d'URL cible
 
@@ -290,7 +290,7 @@ Contexte : site Vite/React hébergé chez Hostinger. Un site en rendu client pur
 - [ ] Images en WebP/AVIF, dimensionnées, `loading="lazy"` sous la ligne de flottaison, `width`/`height` déclarés.
 - [ ] Vidéos hébergées hors site ou compressées ; pas de vidéo lourde en autoplay au-dessus de la ligne.
 - [ ] Polices auto-hébergées, `font-display: swap`.
-- [ ] Bouton d'appel et WhatsApp cliquables sur mobile (`tel:`, `https://wa.me/32470556696`).
+- [ ] Bouton d'appel et WhatsApp cliquables sur mobile (`tel:`, `https://wa.me/32472987253`).
 
 ### Contenu et confiance
 - [ ] Texte alternatif descriptif sur les images.

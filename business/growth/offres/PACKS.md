@@ -86,7 +86,7 @@ Une enduro s'use en heures, pas en kilomètres, et une casse moteur coûte bien 
 > Une enduro se surveille en heures moteur.
 > Notre Pack Entretien Enduro : vidange, filtre à air, chaîne, freins, roulements, suspensions, serrage complet. Avec l'option heures moteur, on mesure aussi la compression avant qu'elle ne te lâche en pleine spéciale.
 > Main-d'œuvre forfaitaire, pièces au réel, rapport photo.
-> Rendez-vous : 0470/55.66.96 ou ride-factory.be
+> Rendez-vous : 0472/98.72.53 ou ride-factory.be
 > Ride Factory, Mons. Toutes motos. ADN tout-terrain.
 
 (Photo : une moto réelle de l'atelier avec l'accord du propriétaire. Pas d'image générée.)
@@ -134,7 +134,7 @@ Un trail fait la route et les chemins : il mérite un entretien qui regarde les 
 > Route le matin, chemin l'après-midi. Ton trail encaisse les deux.
 > Pack Entretien Trail : révision constructeur, transmission, freins, pneus, roulements, batterie, essai routier, rapport écrit.
 > Main-d'œuvre forfaitaire, pièces au réel.
-> Prends rendez-vous : 0470/55.66.96 — ride-factory.be
+> Prends rendez-vous : 0472/98.72.53 — ride-factory.be
 > Ride Factory, Mons.
 
 ---
@@ -187,7 +187,7 @@ Une moto restée immobile peut cacher un carburateur bouché, des freins grippé
 > Elle dort depuis trois hivers au fond du garage ?
 > Avant de mettre le contact, on vérifie : essence, carburateur, freins, batterie, pneus. Diagnostic d'abord, devis ensuite, et rien n'est fait sans votre accord.
 > Pack Remise en route — Ride Factory, Mons.
-> 0470/55.66.96 — ride-factory.be
+> 0472/98.72.53 — ride-factory.be
 
 (Saisonnalité suggérée : février–mars, voir `NOUVELLES_SOURCES_REVENUS.md`.)
 
@@ -236,7 +236,7 @@ Loin de chez soi, une petite panne peut coûter un voyage entier. Nous préparon
 > Prête pour l'inconnu ?
 > Avant un départ, on prépare la moto pour le vrai parcours : entretien anticipé, pneus, protections, bagagerie, kit de secours, et 20 minutes pour apprendre les réparations de bord de piste.
 > Pack Préparation voyage — à réserver plusieurs semaines avant le départ.
-> Ride Factory, Mons — 0470/55.66.96
+> Ride Factory, Mons — 0472/98.72.53
 
 (Saisonnalité suggérée : avril–juin.)
 
@@ -283,7 +283,7 @@ En course, une pièce négligée se paie en abandon. Nous préparons la moto ave
 > La course commence à l'atelier.
 > Pack Préparation compétition : entretien heures moteur, contrôle selon le règlement de ton épreuve, freins, roues, mousses, réglages à ton gabarit, liste de pièces pour le paddock.
 > Réserve avant la saison.
-> Ride Factory, Mons — 0470/55.66.96 — ride-factory.be
+> Ride Factory, Mons — 0472/98.72.53 — ride-factory.be
 
 ---
 
@@ -335,7 +335,7 @@ Une occasion peut cacher une compression faible, une chute mal réparée ou une 
 > Avant de payer une occasion, mesure.
 > Contrôle avant achat : compression, cadre, roulements, suspensions, transmission, freins, électricité. Rapport écrit des constatations du jour, avec les frais à prévoir.
 > Sur rendez-vous, avec l'accord du vendeur.
-> Ride Factory, Mons — 0470/55.66.96
+> Ride Factory, Mons — 0472/98.72.53
 
 ---
 

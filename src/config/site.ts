@@ -5,9 +5,9 @@
 export const SITE = {
   name: 'Ride Factory',
   url: 'https://ride-factory.be',
-  phoneDisplay: '0470/55.66.96',
-  phoneE164: '+32470556696',
-  whatsapp: '32470556696',
+  phoneDisplay: '0472/98.72.53',
+  phoneE164: '+32472987253',
+  whatsapp: '32472987253',
   email: 'info@ride-factory.be',
   address: {
     street: 'Petite Rue des Prés 1',

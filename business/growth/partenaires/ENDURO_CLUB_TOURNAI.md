@@ -58,12 +58,12 @@ Distance : Tournai est **hors de la zone de 30 km** envisagée pour la collecte 
 >
 > Bien à vous,
 > [Prénom Nom]
-> RIDE FACTORY — Petite Rue des Prés 1, 7000 Mons — +32 470 55 66 96 — info@ride-factory.be
+> RIDE FACTORY — Petite Rue des Prés 1, 7000 Mons — +32 472 98 72 53 — info@ride-factory.be
 >
 > Si vous ne souhaitez pas recevoir d'autre message de notre part, répondez simplement à cet email.
 
 **Variante message privé (Facebook, tutoiement)** :
-> Salut, ici Ride Factory, atelier moto tout-terrain à Mons. On aimerait proposer aux membres du club une journée check-up avant saison et des conditions sur nos forfaits enduro. Qui peut-on contacter pour en parler ? +32 470 55 66 96
+> Salut, ici Ride Factory, atelier moto tout-terrain à Mons. On aimerait proposer aux membres du club une journée check-up avant saison et des conditions sur nos forfaits enduro. Qui peut-on contacter pour en parler ? +32 472 98 72 53
 
 ## 5. Relance
 
@@ -76,4 +76,4 @@ Distance : Tournai est **hors de la zone de 30 km** envisagée pour la collecte 
 > Je reviens vers vous pour la journée de contrôle avant saison que nous pourrions organiser pour vos membres. Si vous préférez en parler plus près de la reprise, dites-moi simplement à quelle période vous recontacter.
 >
 > Bien à vous,
-> [Prénom Nom] — RIDE FACTORY — +32 470 55 66 96
+> [Prénom Nom] — RIDE FACTORY — +32 472 98 72 53

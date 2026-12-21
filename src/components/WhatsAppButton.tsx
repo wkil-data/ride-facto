@@ -7,8 +7,8 @@ interface WhatsAppButtonProps {
 }
 
 export function WhatsAppButton({
-  phoneNumber = '32470556696',
-  displayPhone = '0470/55.66.96',
+  phoneNumber = '32472987253',
+  displayPhone = '0472/98.72.53',
 }: WhatsAppButtonProps) {
   const [isOpen, setIsOpen] = useState(false);
   const [message, setMessage] = useState('');

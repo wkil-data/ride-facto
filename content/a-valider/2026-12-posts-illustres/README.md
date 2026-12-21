@@ -21,7 +21,7 @@ Enduro, motocross, trail, rallye raid, et la route aussi : toutes les motos pass
 Entretien, diagnostic, réfection moteur, pneus, préparation.
 
 Ride Factory, Petite Rue des Prés 1 à Mons. Du lundi au samedi, de 9 h à 18 h.
-Rendez-vous au 0470 55 66 96 (appel ou WhatsApp) ou sur ride-factory.be
+Rendez-vous au 0472 98 72 53 (appel ou WhatsApp) ou sur ride-factory.be
 
 ### 02 — La pression se règle à froid.
 La pression se contrôle avant de rouler, pneus froids. Après une sortie, la lecture est faussée.
@@ -31,7 +31,7 @@ Un doute sur ta pression en enduro ou en trail ? Pose ta question en commentaire
 ### 03 — Bib mousse : la crevaison en moins.
 En enduro et en cross, le bib mousse remplace la chambre à air : plus de crevaison qui t'arrête au milieu d'une spéciale.
 Il s'use avec le temps et se monte avec le bon outillage.
-Montage et conseils à l'atelier : 0470 55 66 96 ou ride-factory.be
+Montage et conseils à l'atelier : 0472 98 72 53 ou ride-factory.be
 
 ### 04 — Une chaîne sèche use tout le reste.
 Une chaîne mal entretenue use plus vite la couronne, le pignon et les roulements.
@@ -50,7 +50,7 @@ Ton levier est devenu spongieux ? Ne roule pas avec, appelle-nous.
 
 ### 07 — Une bougie raconte ton moteur.
 La couleur et l'état d'une bougie en disent long sur la carburation et la combustion.
-Tu as démonté la tienne ? Envoie-nous une photo sur WhatsApp au 0470 55 66 96, on t'explique ce qu'on y voit.
+Tu as démonté la tienne ? Envoie-nous une photo sur WhatsApp au 0472 98 72 53, on t'explique ce qu'on y voit.
 
 ### 08 — Piston fatigué ? On ouvre, on mesure.
 Perte de compression, fumée, bruit : avant de remplacer, on ouvre et on mesure.
@@ -60,11 +60,11 @@ Réfection moteur 2T et 4T à l'atelier : ride-factory.be
 ### 09 — Bien rangée l'hiver, prête au printemps.
 Nettoyage, protection des parties métalliques, batterie, carburant : quelques gestes avant l'hiver évitent les pannes au printemps.
 Tu le fais toi-même ou tu nous la confies, et on la remet en route à la reprise.
-Créneau : 0470 55 66 96 ou ride-factory.be/hivernage
+Créneau : 0472 98 72 53 ou ride-factory.be/hivernage
 
 ### 10 — Un bruit nouveau ? Ne l'ignore pas.
 Un cliquetis, un frottement, un bruit qui n'était pas là la semaine dernière : c'est souvent le premier signe d'une usure.
-Décris-le-nous ou envoie une courte vidéo sur WhatsApp au 0470 55 66 96. On te dit s'il faut passer à l'atelier.
+Décris-le-nous ou envoie une courte vidéo sur WhatsApp au 0472 98 72 53. On te dit s'il faut passer à l'atelier.
 
 ---
 

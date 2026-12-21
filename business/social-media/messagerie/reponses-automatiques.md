@@ -1,7 +1,7 @@
 # Réponses automatiques — niveau 1 (sans IA)
 
 Validées par le gérant le 2026-12-16 (« Oui je valide » pour les textes, « Oui niveau 1 » pour les réponses par mots-clés).
-Canaux : Messenger (page Ride Factory), Instagram @ride_factory.be, WhatsApp Business (nouveau numéro, à venir).
+Canaux : Messenger (page Ride Factory), Instagram @ride_factory.be, WhatsApp Business (0472 98 72 53).
 Tutoiement, ni emoji ni hashtag, aucun prix ni délai promis. `{prénom}` = prénom de la personne (Messenger et Instagram).
 
 ## Message d'accueil (Messenger, Instagram, WhatsApp)
@@ -31,6 +31,6 @@ Business Suite crée une règle par mot-clé : une règle par marque, avec le no
 ## Où se règle quoi
 - **Messenger et Instagram** : Meta Business Suite > Boîte de réception > Automatisations
   (Réponse instantanée, Message d'absence avec les horaires, Questions fréquentes, Mots-clés personnalisés).
-- **WhatsApp Business** (application sur le téléphone, nouveau numéro) : Outils pour les entreprises >
+- **WhatsApp Business** (application sur le téléphone, 0472 98 72 53) : Outils pour les entreprises >
   Message d'accueil, Message d'absence (« En dehors des heures d'ouverture »), Réponses rapides (« /rdv », « /devis », « /adresse »).
   L'application ne gère pas les mots-clés : ils viendront avec le niveau 2.

@@ -27,7 +27,7 @@ Le site ride-factory.be est édité par **WILDERNESS SRL**, société à respons
 - Siège social : Rue Bonneels 13, 1210 Saint-Josse-ten-Noode, Belgique
 - Numéro d'entreprise (BCE) et TVA : BE0803.247.694
 - Atelier : Ride Factory, Petite Rue des Prés 1, 7000 Mons, Belgique
-- Téléphone : 0470 55 66 96
+- Téléphone : 0472 98 72 53
 - E-mail : [info@ride-factory.be](mailto:info@ride-factory.be)
 
 ## Activité
@@ -110,6 +110,6 @@ Les pièces d'usure remplacées sont tenues à disposition du propriétaire lors
 
 ## Conditions complètes
 
-Les conditions applicables à votre intervention (délais, paiement, garantie) vous sont communiquées avec le devis ou l'ordre de réparation. Pour toute question : [info@ride-factory.be](mailto:info@ride-factory.be) ou 0470 55 66 96.`,
+Les conditions applicables à votre intervention (délais, paiement, garantie) vous sont communiquées avec le devis ou l'ordre de réparation. Pour toute question : [info@ride-factory.be](mailto:info@ride-factory.be) ou 0472 98 72 53.`,
   },
 ];

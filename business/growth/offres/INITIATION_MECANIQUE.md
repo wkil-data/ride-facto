@@ -115,7 +115,7 @@ Mention sous le formulaire :
 > Vos données servent uniquement à gérer votre inscription. Elles sont conservées `[DURÉE À DÉFINIR]`. Vous pouvez y accéder, les corriger ou demander leur suppression à info@ride-factory.be. Politique de confidentialité : `[LIEN À CRÉER / VÉRIFIER]`.
 
 **Confirmation (email automatique ou manuel)**
-> Bonjour [Prénom], votre inscription à l'atelier « [nom] » du [date] à [heure] est enregistrée. Adresse : Petite Rue des Prés 1, 7000 Mons. Prévoyez des chaussures fermées. Paiement : `[MODALITÉ À DÉFINIR]`. Pour annuler : `[CONDITIONS]`. À bientôt, RIDE FACTORY — +32 470 55 66 96
+> Bonjour [Prénom], votre inscription à l'atelier « [nom] » du [date] à [heure] est enregistrée. Adresse : Petite Rue des Prés 1, 7000 Mons. Prévoyez des chaussures fermées. Paiement : `[MODALITÉ À DÉFINIR]`. Pour annuler : `[CONDITIONS]`. À bientôt, RIDE FACTORY — +32 472 98 72 53
 
 Technique : le formulaire actuel du site (`lead.php`) peut recevoir ces demandes avec une valeur « Initiation mécanique » dans le champ intervention, en attendant un module d'inscription. Gestion des places à la main au lancement.
 

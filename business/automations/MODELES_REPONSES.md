@@ -67,7 +67,7 @@ Format de transfert interne (WhatsApp interne ou note Fleety) :
 >
 > Bien à vous,
 > [Prénom] — RIDE FACTORY
-> Petite Rue des Prés 1, 7000 Mons — +32 470 55 66 96 — ride-factory.be
+> Petite Rue des Prés 1, 7000 Mons — +32 472 98 72 53 — ride-factory.be
 
 **WhatsApp / Messenger**
 > Salut [Prénom], bien reçu, merci. On revient vers toi rapidement avec une réponse complète. [Prénom], Ride Factory
@@ -99,7 +99,7 @@ Format de transfert interne (WhatsApp interne ou note Fleety) :
 > Salut [Prénom], merci pour ta demande. Pour préparer l'entretien, tu peux m'envoyer : marque, modèle, année, km ou heures moteur, date du dernier entretien si tu l'as, et tes dispos pour déposer la moto ? Une photo du compteur aide aussi. Main-d'œuvre forfaitaire, pièces au réel, devis avant tout extra. [Prénom], Ride Factory
 
 **Messenger**
-> Salut [Prénom], merci. Envoie-moi marque, modèle, année, km ou heures, et tes dispos : je te propose un créneau. Si c'est plus simple, on continue sur WhatsApp au 0470/55.66.96.
+> Salut [Prénom], merci. Envoie-moi marque, modèle, année, km ou heures, et tes dispos : je te propose un créneau. Si c'est plus simple, on continue sur WhatsApp au 0472/98.72.53.
 
 ### Cas 2 — Panne
 
@@ -125,7 +125,7 @@ Format de transfert interne (WhatsApp interne ou note Fleety) :
 > Salut [Prénom], désolé pour la panne. Pour y voir clair : marque, modèle, année, km ou heures ? Qu'est-ce qui se passe exactement et depuis quand ? La moto roule encore ou il faut la transporter ? Si c'est un bruit, une courte vidéo avec le son aide beaucoup. Si ça touche aux freins, à la direction ou s'il y a une fuite d'essence, ne roule pas avec. [Prénom], Ride Factory
 
 **Messenger**
-> Salut [Prénom], pour t'aider : marque, modèle, année, et ce qui se passe exactement ? Une photo ou une vidéo avec le son aide. Le plus simple pour la suite : WhatsApp au 0470/55.66.96.
+> Salut [Prénom], pour t'aider : marque, modèle, année, et ce qui se passe exactement ? Une photo ou une vidéo avec le son aide. Le plus simple pour la suite : WhatsApp au 0472/98.72.53.
 
 Escalade : toujours vers le mécanicien avant de proposer une cause ou un montant.
 
@@ -153,7 +153,7 @@ Escalade : toujours vers le mécanicien avant de proposer une cause ou un montan
 > Salut [Prénom], pour les pneus envoie-moi : moto (marque, modèle, année), une photo du flanc avec les dimensions, ton usage (route, chemin, enduro, voyage), avant/arrière/les deux, mousse ou chambre, et si tu viens avec les roues ou la moto. Je te fais un devis. [Prénom], Ride Factory
 
 **Messenger**
-> Salut [Prénom], envoie-moi la moto, une photo des dimensions sur le flanc et ton usage, je te fais un devis. On peut continuer sur WhatsApp : 0470/55.66.96.
+> Salut [Prénom], envoie-moi la moto, une photo des dimensions sur le flanc et ton usage, je te fais un devis. On peut continuer sur WhatsApp : 0472/98.72.53.
 
 ### Cas 4 — Réfection moteur (2T / 4T)
 
@@ -206,7 +206,7 @@ Escalade : systématique vers le mécanicien.
 > Salut [Prénom], beau projet. Pour préparer la moto : marque, modèle, année, km, dernier entretien ? Date de départ, destination, durée, type de terrain ? Solo ou duo, bagagerie ? Plus tu nous préviens tôt, plus on a le temps de commander pneus et pièces. [Prénom], Ride Factory
 
 **Messenger**
-> Salut [Prénom], envoie-moi la moto, la date de départ et la destination, je te propose une préparation. Pour la suite, WhatsApp : 0470/55.66.96.
+> Salut [Prénom], envoie-moi la moto, la date de départ et la destination, je te propose une préparation. Pour la suite, WhatsApp : 0472/98.72.53.
 
 ### Cas 6 — Demande de prix sans informations (« c'est combien un entretien ? »)
 
@@ -257,7 +257,7 @@ Règle : tant que les forfaits ne sont pas validés (`PACKS.md`), ne donner aucu
 > Salut [Prénom], belle machine. Envoie-moi marque, modèle, année, depuis combien de temps elle dort, ce que tu veux faire et quelques photos (moteur, réservoir ouvert si possible). On commence par un diagnostic sans forcer le moteur, puis devis. [Prénom], Ride Factory
 
 **Messenger**
-> Salut [Prénom], envoie-moi marque, modèle, année et quelques photos, je regarde avec le mécano. Pour la suite : WhatsApp 0470/55.66.96.
+> Salut [Prénom], envoie-moi marque, modèle, année et quelques photos, je regarde avec le mécano. Pour la suite : WhatsApp 0472/98.72.53.
 
 Escalade : vers le mécanicien pour confirmer que l'atelier prend ce modèle.
 

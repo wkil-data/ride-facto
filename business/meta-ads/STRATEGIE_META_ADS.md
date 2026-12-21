@@ -90,7 +90,7 @@ Paramètres communs :
 - **Angles créatifs**
   1. *Preuve* — Texte : « Ce qu'on a fait cette semaine à l'atelier. » (carrousel d'interventions réelles) / Titre : « Prendre rendez-vous » / Description : « Réponse sur WhatsApp ».
   2. *Avis* — Texte : citation d'un avis Google réel, avec accord, sans modification. / Titre : « Ils nous ont confié leur moto » / Description : « Avis Google ».
-  3. *Rappel simple* — Texte : « Tu cherchais un atelier pour ta moto ? On est à Mons, Petite Rue des Prés 1. » / Titre : « Écris-nous sur WhatsApp » / Description : « +32 470 55 66 96 ».
+  3. *Rappel simple* — Texte : « Tu cherchais un atelier pour ta moto ? On est à Mons, Petite Rue des Prés 1. » / Titre : « Écris-nous sur WhatsApp » / Description : « +32 472 98 72 53 ».
 - **Landing** : `/contact` ou WhatsApp.
 - **KPI** : coût par prospect (doit être inférieur aux campagnes froides), fréquence (plafond 4 par semaine), taux de conversion.
 - **Condition** : ne démarrer que lorsque l'audience dépasse le seuil minimal fixé par Meta (environ 1 000 personnes) ; sinon, intégrer ces personnes à la campagne 2.

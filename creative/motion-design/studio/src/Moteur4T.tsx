@@ -280,7 +280,7 @@ export const Moteur4T: React.FC = () => {
           </div>
           <div style={{ ...entree(OUTRO + 26), fontFamily: inter, fontSize: 38, color: C.second, letterSpacing: '-0.01em' }}>Réfection moteur 2T et 4T, à Mons.</div>
           <div style={{ ...entree(OUTRO + 34), fontFamily: mono, fontWeight: 500, fontSize: 26, letterSpacing: '0.12em', textTransform: 'uppercase', color: C.accent, marginTop: 10 }}>
-            ride-factory.be · 0470 55 66 96
+            ride-factory.be · 0472 98 72 53
           </div>
         </AbsoluteFill>
       ) : null}

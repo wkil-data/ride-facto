@@ -9,12 +9,12 @@ Statut : **aucun accès à la fiche à ce jour.** Avant toute action : vérifier
 |---|---|---|
 | Nom | RIDE FACTORY | Nom réel uniquement, sans mot-clé ajouté (« Ride Factory garage moto Mons » est interdit par les règles Google) |
 | Adresse | Petite Rue des Prés 1, 7000 Mons | Confirmé |
-| Téléphone | +32 470 55 66 96 | Confirmé |
+| Téléphone | +32 472 98 72 53 | Confirmé |
 | Site | https://ride-factory.be (ajouter un paramètre UTM : `?utm_source=google&utm_medium=organic&utm_campaign=gbp`) | Confirmé |
 | Horaires | Lundi–samedi 09h00–18h00 | **À VALIDER** — renseigner aussi les horaires exceptionnels (jours fériés, congés) |
 | Zone desservie | Laisser l'adresse visible (l'atelier reçoit les clients). Ajouter une zone de service seulement si une collecte/livraison est lancée | — |
 | Date d'ouverture | — | **À VALIDER** |
-| Lien de prise de rendez-vous | https://ride-factory.be/contact ou lien WhatsApp `https://wa.me/32470556696` | — |
+| Lien de prise de rendez-vous | https://ride-factory.be/contact ou lien WhatsApp `https://wa.me/32472987253` | — |
 
 ### Description (750 caractères max, sans URL ni promo)
 > RIDE FACTORY est un atelier moto multimarque à Mons, avec un ADN tout-terrain. Enduro, motocross, trail, adventure, rallye, motos anciennes et motos de route : nous assurons l'entretien, la réparation, le diagnostic, la réfection moteur 2 temps et 4 temps, les pneus et le montage de bib mousse, la transmission, le freinage, la préparation voyage et compétition, et la remise en route de motos immobilisées. Chaque intervention est expliquée avant d'être réalisée. Rendez-vous par téléphone ou WhatsApp. Tu roules. On s'occupe du reste.
@@ -84,7 +84,7 @@ Rythme : 4 à 8 nouvelles photos par mois, issues du travail réel.
 La fonction Q&R a évolué sur certaines fiches ; si elle est disponible, publier depuis le compte propriétaire les questions fréquentes et y répondre. Sinon, intégrer ces réponses dans la description, les publications et la FAQ du site.
 
 1. **Vous travaillez sur toutes les marques ?** — Oui, atelier multimarque : enduro, cross, trail, route, anciennes. Appelle-nous pour confirmer pour un modèle précis.
-2. **Faut-il prendre rendez-vous ?** — Oui, de préférence par téléphone ou WhatsApp au +32 470 55 66 96.
+2. **Faut-il prendre rendez-vous ?** — Oui, de préférence par téléphone ou WhatsApp au +32 472 98 72 53.
 3. **Vous montez des bib mousse ?** — Oui, montage sur rendez-vous.
 4. **Vous faites les réfections moteur 2 temps ?** — Oui, 2T et 4T, après diagnostic et devis.
 5. **Ma moto ne roule plus depuis des années, vous pouvez la remettre en route ?** — Oui, c'est une de nos spécialités. Ne la démarre pas avant contrôle.
@@ -147,7 +147,7 @@ Rythme : 1 publication par semaine minimum.
 > Si un point n'est pas à la hauteur, répondez simplement à cet email, nous reviendrons vers vous.
 >
 > L'équipe Ride Factory
-> Petite Rue des Prés 1, 7000 Mons — +32 470 55 66 96
+> Petite Rue des Prés 1, 7000 Mons — +32 472 98 72 53
 
 ### Modèles de réponse
 
@@ -155,10 +155,10 @@ Rythme : 1 publication par semaine minimum.
 > Merci [Prénom] pour ce retour. Content que ta [moto] soit repartie comme il faut après [intervention]. À la prochaine sortie, et tu sais où nous trouver.
 
 **Avis neutre (3 étoiles, remarque sur délai ou communication)**
-> Merci [Prénom] d'avoir pris le temps d'écrire. Tu as raison sur [point soulevé] : on travaille à [action concrète, ex. vous prévenir dès qu'une pièce est en retard]. Si tu veux en parler, appelle-nous au +32 470 55 66 96.
+> Merci [Prénom] d'avoir pris le temps d'écrire. Tu as raison sur [point soulevé] : on travaille à [action concrète, ex. vous prévenir dès qu'une pièce est en retard]. Si tu veux en parler, appelle-nous au +32 472 98 72 53.
 
 **Avis négatif**
-> Bonjour [Prénom], nous sommes désolés que votre expérience ne soit pas à la hauteur. Nous ne retrouvons pas tous les éléments ici et préférons en parler directement : pouvez-vous nous appeler au +32 470 55 66 96 ou écrire à info@ride-factory.be ? Nous voulons comprendre ce qui s'est passé et trouver une solution.
+> Bonjour [Prénom], nous sommes désolés que votre expérience ne soit pas à la hauteur. Nous ne retrouvons pas tous les éléments ici et préférons en parler directement : pouvez-vous nous appeler au +32 472 98 72 53 ou écrire à info@ride-factory.be ? Nous voulons comprendre ce qui s'est passé et trouver une solution.
 
 Règles de réponse : rester factuel, ne jamais divulguer d'informations personnelles ou de détails de facture, ne pas argumenter en public, signaler à Google uniquement les avis qui enfreignent ses règles (spam, contenu hors sujet, conflit d'intérêts), jamais un avis simplement négatif.
 

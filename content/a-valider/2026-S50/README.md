@@ -34,7 +34,7 @@ Enduro, motocross, trail, rallye raid, anciennes ou motos de route : elles passe
 Entretien, diagnostic, réfection moteur, pneus, préparation. Ici, la mécanique n'est pas une approximation.
 
 Petite Rue des Prés 1, 7000 Mons — du lundi au samedi, 9 h à 18 h.
-Rendez-vous : 0470 55 66 96 (appel ou WhatsApp) ou ride-factory.be
+Rendez-vous : 0472 98 72 53 (appel ou WhatsApp) ou ride-factory.be
 
 #mons #garagemoto #enduro #motocross #hainaut
 
@@ -45,7 +45,7 @@ nettoyage, protection des parties métalliques, batterie, carburant, pneus.
 Tu peux le faire toi-même (le carrousel de jeudi t'explique comment) ou nous la confier à l'atelier.
 Et au printemps, on la remet en route.
 
-Créneau : 0470 55 66 96 ou ride-factory.be/hivernage
+Créneau : 0472 98 72 53 ou ride-factory.be/hivernage
 
 #hivernagemoto #mons #garagemoto #enduro #borinage
 
@@ -68,7 +68,7 @@ En cas de doute, demande-nous avant de ranger la moto.
 Nettoyer. Protéger. Charger. Décider pour le carburant.
 4 gestes avant de ranger ta moto pour l'hiver. Le manuel de ta moto reste la référence pour les détails.
 
-Tu préfères qu'on s'en charge ? Réserve ton créneau : 0470 55 66 96 ou ride-factory.be/hivernage
+Tu préfères qu'on s'en charge ? Réserve ton créneau : 0472 98 72 53 ou ride-factory.be/hivernage
 
 #hivernagemoto #enduro #motocross #garagemoto #mons
 

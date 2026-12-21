@@ -75,10 +75,10 @@ La recherche web n'a pas fait ressortir d'organisateur belge actuel de raids tra
 >
 > Bien à vous,
 > [Prénom Nom]
-> RIDE FACTORY — +32 470 55 66 96 — info@ride-factory.be — ride-factory.be
+> RIDE FACTORY — +32 472 98 72 53 — info@ride-factory.be — ride-factory.be
 
 ### Variante courte (message privé Facebook / Instagram, tutoiement)
-> Salut, ici Ride Factory, atelier moto tout-terrain à Mons. On aimerait proposer à vos membres un check-up avant saison et des conditions sur nos packs entretien enduro. Est-ce qu'on peut en parler 10 minutes par téléphone ? +32 470 55 66 96.
+> Salut, ici Ride Factory, atelier moto tout-terrain à Mons. On aimerait proposer à vos membres un check-up avant saison et des conditions sur nos packs entretien enduro. Est-ce qu'on peut en parler 10 minutes par téléphone ? +32 472 98 72 53.
 
 ## 4. Fiche d'accord (à compléter après accord verbal)
 - Parties, contacts, durée (6 ou 12 mois, renouvelable).

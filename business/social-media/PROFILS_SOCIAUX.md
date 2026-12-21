@@ -8,9 +8,9 @@ Source des faits : `BUSINESS_CONTEXT.md`. Ton et règles : `LIGNE_EDITORIALE.md`
 
 | Variante | Texte | Caractères |
 |---|---|---|
-| A — identité | Garage moto multimarque à Mons. ADN tout-terrain. Entretien, diagnostic, moteur, pneus, préparation. WhatsApp 0470/55.66.96 | 123 |
+| A — identité | Garage moto multimarque à Mons. ADN tout-terrain. Entretien, diagnostic, moteur, pneus, préparation. WhatsApp 0472/98.72.53 | 123 |
 | B — accroche | Tu roules. On s'occupe du reste. Atelier moto multimarque, enduro, trail, route, anciennes. Petite Rue des Prés 1, Mons | 119 |
-| C — services | Toutes motos. ADN tout-terrain. Entretien, réfection moteur 2T/4T, bib mousse, préparation voyage. Mons. WhatsApp 0470/55.66.96 | 127 |
+| C — services | Toutes motos. ADN tout-terrain. Entretien, réfection moteur 2T/4T, bib mousse, préparation voyage. Mons. WhatsApp 0472/98.72.53 | 127 |
 
 Recommandation : variante A au lancement, variante C pendant la saison (mars à juin). Champ « Nom » du profil : `RIDE FACTORY | Garage moto Mons` (le champ nom est indexé par la recherche Instagram).
 
@@ -28,7 +28,7 @@ Recommandation : variante A au lancement, variante C pendant la saison (mars à 
 >
 > Ici, la mécanique n'est pas une approximation : chaque intervention suit les préconisations du constructeur.
 >
-> Petite Rue des Prés 1, 7000 Mons. Téléphone et WhatsApp : 0470/55.66.96. Email : info@ride-factory.be. Site : ride-factory.be
+> Petite Rue des Prés 1, 7000 Mons. Téléphone et WhatsApp : 0472/98.72.53. Email : info@ride-factory.be. Site : ride-factory.be
 
 ## 3. Catégories de page
 
@@ -100,15 +100,15 @@ Règles : tutoiement en message direct, vouvoiement en commentaire public. Répo
 
 | # | Situation | Réponse type |
 |---|---|---|
-| 1 | « C'est combien pour… ? » (commentaire) | Bonjour, le tarif dépend de la moto et de l'intervention. Écrivez-nous en message ou par WhatsApp au 0470/55.66.96 avec le modèle et l'année, on vous répond. |
+| 1 | « C'est combien pour… ? » (commentaire) | Bonjour, le tarif dépend de la moto et de l'intervention. Écrivez-nous en message ou par WhatsApp au 0472/98.72.53 avec le modèle et l'année, on vous répond. |
 | 2 | Demande de prix (message) | Salut, merci pour ton message. Pour te donner une réponse juste, envoie-nous le modèle, l'année, le kilométrage ou les heures moteur, et ce que tu souhaites faire. On revient vers toi avec un devis. |
-| 3 | « Vous êtes ouverts quand ? » | Bonjour, nos horaires : [horaires validés par l'atelier]. Le plus simple pour un rendez-vous : WhatsApp au 0470/55.66.96. |
+| 3 | « Vous êtes ouverts quand ? » | Bonjour, nos horaires : [horaires validés par l'atelier]. Le plus simple pour un rendez-vous : WhatsApp au 0472/98.72.53. |
 | 4 | « Vous travaillez sur ma marque ? » | Bonjour, oui : nous sommes un garage multimarque. Enduro, motocross, trail, adventure, route ou ancienne, écrivez-nous avec le modèle pour en parler. |
 | 5 | Question technique en commentaire | Bonne question. La réponse dépend de votre moto : la référence reste le manuel constructeur. Si vous voulez, écrivez-nous en message avec le modèle, on regarde ça ensemble. |
-| 6 | Symptôme / panne décrit en message | Merci pour la description. À distance, on ne peut pas poser de diagnostic fiable : plusieurs causes sont possibles. En attendant, évite de rouler si la sécurité est en jeu (freins, direction, fuite). Tu peux passer à l'atelier ou nous appeler au 0470/55.66.96 pour prévoir un contrôle. |
+| 6 | Symptôme / panne décrit en message | Merci pour la description. À distance, on ne peut pas poser de diagnostic fiable : plusieurs causes sont possibles. En attendant, évite de rouler si la sécurité est en jeu (freins, direction, fuite). Tu peux passer à l'atelier ou nous appeler au 0472/98.72.53 pour prévoir un contrôle. |
 | 7 | « Vous pouvez contrôler une moto avant que je l'achète ? » | Oui, c'est possible. Les infos sont ici : ride-factory.be/controle-avant-achat-moto. Écris-nous le modèle et où se trouve la moto, on voit comment s'organiser. |
 | 8 | « Vous venez jusqu'à… ? » / zone | Bonjour, la zone couverte est détaillée ici : ride-factory.be/zone-intervention. Pour un cas particulier, écrivez-nous en message. |
 | 9 | Compliment / remerciement | Merci beaucoup, ça fait plaisir. Bonne route et à bientôt à l'atelier. |
-| 10 | Avis négatif ou réclamation publique | Bonjour, merci d'avoir pris le temps de nous écrire. Nous voulons comprendre ce qui s'est passé : pouvez-vous nous envoyer un message privé ou nous appeler au 0470/55.66.96 ? Nous regarderons votre situation en détail. |
+| 10 | Avis négatif ou réclamation publique | Bonjour, merci d'avoir pris le temps de nous écrire. Nous voulons comprendre ce qui s'est passé : pouvez-vous nous envoyer un message privé ou nous appeler au 0472/98.72.53 ? Nous regarderons votre situation en détail. |
 
 À ne jamais faire en réponse : promettre un délai ou un prix non validé, contredire publiquement un client, donner une valeur chiffrée universelle (pression, couple, intervalle), supprimer un commentaire critique non injurieux.
