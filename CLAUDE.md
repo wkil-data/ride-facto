@@ -33,7 +33,7 @@ de l'atelier, de l'équipe ou d'une réalisation (les plans IA sont des plans d'
    (« n'attends pas mon OK, publie et contrôle tout ») : CI verte obligatoire, contrôle en ligne après chaque mise en ligne.
 3. Aucun secret dans le dépôt : `.env` (ignoré par git) + `.env.example` documenté.
 4. Réseaux sociaux : rien n'est répondu ni supprimé sans validation explicite du gérant. Publication : accord permanent du
-   gérant du 2026-12-15, étendu le 2026-12-16, pour 4 publications par jour (1 post, 1 post photo, 1 réel, 1 interaction) produites et programmées par l'agent,
+   gérant du 2026-12-15, étendu le 2026-12-16, pour 4 publications par jour (depuis le 2026-12-26 : 2 réels 3D et 2 posts photo Unsplash) produites et programmées par l'agent,
    selon `creative/social-posts/publication/PRODUCTION.md`. Tout autre contenu (publicité, réponse, sujet hors moto) reste à valider.
 5. Avant chaque phase : plan court. Après : résumé de ce qui a changé + comment vérifier.
 6. Langue : français de Belgique. **Site : vouvoiement partout.** Réseaux et publicités : tutoiement.
@@ -180,3 +180,9 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
   à 15 h 30 du 26 au 30 décembre à la place des posts photo ; publicités regroupées sur « RF Tout-terrain » (10 €/jour, total inchangé),
   hommes 30–55 ans, 30 km autour de l'atelier, intérêts enduro, motocross, rallye, voyage moto, Advantage+ audience coupée ;
   « RF Notoriété Mons » et « RF Atelier Mons » en pause (`enPause` dans `campagnes.json`). Aucun prix affiché tant que le gérant ne les a pas fixés.
+- 2026-12-25 : nouveau programme de publication dès le 2026-12-26 (le gérant : « arrêter les posts visuels sans image […] 2x/jour un post
+  avec les images que tu fais via unsplash + 2x/réel que tu génères en 3D design motion […] amortisseur, freins, embrayage, pneus » ;
+  « augmenter le texte avec les posts ? Pour créer plus d'intéractions ») : réel 3D 12 h, post photo 15 h 30, réel 3D 18 h 30, post photo
+  20 h 30 ; plus de post illustré ni de visuel interaction ; légendes de 4 à 8 lignes avec une question qui invite à commenter ;
+  une série 3D par pièce (`PRODUCTION.md`). Du 26 au 31 décembre : posts illustrés et interactions retirés, posts photo à 20 h 30, pas de
+  réel à 12 h (les nouvelles pièces 3D arrivent avec la production du 26 pour la semaine du 1er janvier).
