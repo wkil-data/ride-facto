@@ -174,3 +174,9 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
 - 2026-12-21 : nouveau numéro de Ride Factory (le gérant : « ajuster partout le numéro de Ride Factory : +32 472 98 72 53 ») :
   0472 98 72 53, appel et WhatsApp, remplacé sur le site, dans les données structurées, les e-mails, les modèles et les documents.
   L'ancien 0470 55 66 96 ne doit plus apparaître nulle part.
+- 2026-12-25 : promotions (le gérant : « Tu peux lancer les 5 visuels en posts dès demain. Les prix ce sera vu en interne. Tu peux aussi
+  changer les publicités par celle-la ? Cible les enduro/trails/rallye/aventure moto Homme entre 30 à 55 ans Région Wallonie (Mons) à 30km ») :
+  5 visuels `content/a-valider/2026-12-promotions/` (bilan reprise offert, révision d'hiver, forfaits enduro et trail, parrainage) publiés
+  à 15 h 30 du 26 au 30 décembre à la place des posts photo ; publicités regroupées sur « RF Tout-terrain » (10 €/jour, total inchangé),
+  hommes 30–55 ans, 30 km autour de l'atelier, intérêts enduro, motocross, rallye, voyage moto, Advantage+ audience coupée ;
+  « RF Notoriété Mons » et « RF Atelier Mons » en pause (`enPause` dans `campagnes.json`). Aucun prix affiché tant que le gérant ne les a pas fixés.

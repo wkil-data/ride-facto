@@ -2,7 +2,8 @@
 /**
  * Publicités Meta (Facebook + Instagram) de Ride Factory, d'après business/meta-ads/campagnes.json.
  *
- *   node scripts/meta-ads.mjs creer     -> crée les campagnes absentes, TOUT EN PAUSE (le gérant active lui-même)
+ *   node scripts/meta-ads.mjs creer     -> crée les campagnes absentes TOUT EN PAUSE, aligne budget, ciblage et publicités des existantes,
+ *                                          met en pause celles de « enPause »
  *   node scripts/meta-ads.mjs rapport   -> résultats des 7 derniers jours par campagne (Markdown)
  *   node scripts/meta-ads.mjs pixel     -> relie le pixel du site aux publicités (suivi des visites, contacts, demandes)
  *
@@ -31,14 +32,34 @@ async function api(chemin, params, methode = params ? 'POST' : 'GET') {
   return j;
 }
 
+/** Ciblage d'un ensemble : rayon autour de l'atelier, âge, genre et intérêts du plan. */
+function ciblage(c) {
+  return {
+    geo_locations: { custom_locations: [{ ...plan.zone, radius: c.rayonKm, distance_unit: 'kilometer' }], location_types: ['home', 'recent'] },
+    age_min: c.ageMin ?? 18,
+    age_max: c.ageMax ?? 65,
+    ...(c.genres && { genders: c.genres }),
+    flexible_spec: [{ interests: c.interets.map(([id, name]) => ({ id, name })) }],
+    // Avantage+ audience désactivée quand le plan fixe âge et genre : sinon Meta les traite comme de simples suggestions.
+    targeting_automation: { advantage_audience: c.genres || c.ageMax ? 0 : 1 },
+  };
+}
+
 async function creer() {
   const existantes = (await api(`${compte}/campaigns`, { fields: 'name,adsets{id}', limit: 200 }, 'GET')).data;
+  // Campagnes retirées du plan : mises en pause (aucune dépense), jamais supprimées.
+  for (const nom of plan.enPause ?? []) {
+    const x = existantes.find((e) => e.name === nom);
+    if (x) { await api(x.id, { status: 'PAUSED' }); console.log(`⏸ ${nom}`); }
+  }
   for (const c of plan.campagnes) {
-    // Campagne existante : budget et ciblage laissés tels quels (shortcut: les modifier se fait à la main) ;
+    // Campagne existante : budget et ciblage remis sur le plan (sans changer son état) ;
     // ses publicités sont alignées sur le plan (absentes créées en pause, retirées du plan archivées).
     const deja = existantes.find((x) => x.name === c.nom);
     if (deja) {
       const ensembleId = deja.adsets.data[0].id;
+      await api(ensembleId, { name: `${c.nom} · ${c.rayonKm} km`, daily_budget: String(c.parJour * 100), targeting: ciblage(c) });
+      console.log(`= ${c.nom} : ${c.parJour} €/jour, ciblage aligné sur le plan`);
       const pubs = (await api(`${ensembleId}/ads`, { fields: 'name,effective_status', limit: 100 }, 'GET')).data.filter((a) => a.effective_status !== 'ARCHIVED');
       for (const a of pubs.filter((a) => !c.publicites.some((p) => p.nom === a.name))) {
         await api(a.id, { status: 'ARCHIVED' });
@@ -63,13 +84,7 @@ async function creer() {
       bid_strategy: 'LOWEST_COST_WITHOUT_CAP',
       ...(c.frequenceMaxParSemaine && { frequency_control_specs: [{ event: 'IMPRESSIONS', interval_days: 7, max_frequency: c.frequenceMaxParSemaine }] }),
       ...(c.objectif === 'OUTCOME_AWARENESS' && { promoted_object: { page_id: page } }),
-      targeting: {
-        geo_locations: { custom_locations: [{ ...plan.zone, radius: c.rayonKm, distance_unit: 'kilometer' }], location_types: ['home', 'recent'] },
-        age_min: 18,
-        age_max: 65,
-        flexible_spec: [{ interests: c.interets.map(([id, name]) => ({ id, name })) }],
-        targeting_automation: { advantage_audience: 1 },
-      },
+      targeting: ciblage(c),
       dsa_beneficiary: plan.dsa,
       dsa_payor: plan.dsa,
     });
