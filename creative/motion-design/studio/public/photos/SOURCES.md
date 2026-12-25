@@ -23,3 +23,4 @@ Photos d'ambiance des disciplines, jamais présentées comme l'atelier, l'équip
 - `unsplash-1746011124213.jpg` : https://images.unsplash.com/photo-1746011124213-24166a97e75a
 - `unsplash-1628996796796.jpg` : https://images.unsplash.com/photo-1628996796796-bcd82e0899d4
 - `unsplash-1674738521220.jpg` : https://images.unsplash.com/photo-1674738521220-e39a92905e7e
+- `unsplash-1709228886139.jpg` : https://images.unsplash.com/photo-1709228886139-7c4c25745c0d
