@@ -9,69 +9,10 @@
  "dsa": "Ride Factory",
  "campagnes": [
   {
-   "nom": "RF Notoriété Mons",
-   "objectif": "OUTCOME_AWARENESS",
-   "parJour": 2,
-   "rayonKm": 25,
-   "optimisation": "REACH",
-   "frequenceMaxParSemaine": 2,
-   "interets": [
-    [
-     "6003109672584",
-     "Types de motos"
-    ]
-   ],
-   "publicites": [
-    {
-     "nom": "Réel 01 piston",
-     "instagram": "18086051861359474"
-    },
-    {
-     "nom": "Nouveau garage off-road",
-     "image": "content/publicite/2026-12/nouveau-garage-off-road.jpg",
-     "page": "/",
-     "texte": "Nouveau garage moto à Mons, spécialisé off-road. Enduro, cross, trail, rallye : on entretient, on répare, on prépare. Toutes motos acceptées.",
-     "titre": "Nouveau garage moto à Mons",
-     "description": "Spécialisé off-road"
-    }
-   ]
-  },
-  {
-   "nom": "RF Atelier Mons",
-   "objectif": "OUTCOME_TRAFFIC",
-   "parJour": 5,
-   "rayonKm": 30,
-   "optimisation": "LINK_CLICKS",
-   "interets": [
-    [
-     "6003109672584",
-     "Types de motos"
-    ]
-   ],
-   "publicites": [
-    {
-     "nom": "Nouveau garage off-road",
-     "image": "content/publicite/2026-12/nouveau-garage-off-road.jpg",
-     "page": "/",
-     "texte": "Nouveau garage moto à Mons, spécialisé off-road. Enduro, cross, trail, rallye : on entretient, on répare, on prépare. Toutes motos acceptées.",
-     "titre": "Nouveau garage moto à Mons",
-     "description": "Spécialisé off-road"
-    },
-    {
-     "nom": "Toutes motos",
-     "image": "content/publicite/2026-12/toutes-motos.jpg",
-     "page": "/services/entretien",
-     "texte": "Révision, kit chaîne, freins, pneus, diagnostic. Toutes motos, ADN tout-terrain. Tu roules, on s'occupe du reste.",
-     "titre": "Entretien moto à Mons",
-     "description": "Toutes motos acceptées"
-    }
-   ]
-  },
-  {
    "nom": "RF Tout-terrain",
    "objectif": "OUTCOME_TRAFFIC",
-   "parJour": 3,
-   "rayonKm": 50,
+   "parJour": 10,
+   "rayonKm": 30,
    "optimisation": "LINK_CLICKS",
    "interets": [
     [
@@ -83,44 +24,83 @@
      "Dirt Bikes"
     ],
     [
+     "6003061857928",
+     "Rallye Dakar"
+    ],
+    [
+     "6003160142784",
+     "Motorcycle touring"
+    ],
+    [
      "6003049314816",
      "Championnats du monde de motocross"
+    ],
+    [
+     "6003290231525",
+     "Motocross"
+    ],
+    [
+     "6003224651449",
+     "KTM"
+    ],
+    [
+     "6003107259033",
+     "Husqvarna Motorcycles"
     ]
    ],
    "publicites": [
     {
-     "nom": "Enduro spécialiste",
-     "image": "content/publicite/2026-12/enduro-specialiste.jpg",
-     "page": "/services/",
-     "texte": "Ton enduro mérite un vrai spécialiste. Entretien, réparation, préparation : on connaît le terrain. Atelier à Mons.",
-     "titre": "Spécialiste enduro et cross",
+     "nom": "Bilan reprise offert",
+     "image": "content/a-valider/2026-12-promotions/01-bilan-reprise-offert.jpg",
+     "page": "/contact",
+     "texte": "Avant de reprendre la saison, on contrôle ta moto. C'est offert, sans engagement, sur rendez-vous à Mons.",
+     "titre": "Bilan reprise de saison offert",
+     "description": "Garage moto off-road à Mons"
+    },
+    {
+     "nom": "Révision d'hiver",
+     "image": "content/a-valider/2026-12-promotions/02-revision-hiver.jpg",
+     "page": "/services/entretien",
+     "texte": "L'hiver, c'est le bon moment pour réviser ta moto. Vidange, filtres, transmission, freins : devis avant toute intervention.",
+     "titre": "Révision d'hiver à Mons",
+     "description": "Prête au printemps"
+    },
+    {
+     "nom": "Forfait enduro",
+     "image": "content/a-valider/2026-12-promotions/03-forfait-enduro.jpg",
+     "page": "/services/entretien",
+     "texte": "Ton enduro entretenu au forfait : vidange, filtre à air, transmission, serrages. Main-d'œuvre forfaitaire, pièces au réel.",
+     "titre": "Forfait entretien enduro",
      "description": "Atelier off-road à Mons"
     },
     {
-     "nom": "Réfection moteur (photo)",
-     "image": "content/publicite/2026-12/refection-moteur.jpg",
-     "page": "/services/refection-moteur",
-     "texte": "Moteur fatigué ? Piston, segments, haut moteur : on le remet à neuf. 2T et 4T, mesuré avant d'ouvrir.",
-     "titre": "Réfection moteur 2T et 4T",
-     "description": "Enduro et cross"
+     "nom": "Forfait trail",
+     "image": "content/a-valider/2026-12-promotions/04-forfait-trail.jpg",
+     "page": "/services/entretien",
+     "texte": "Révision complète de ton trail avant tes sorties et tes voyages. Main-d'œuvre forfaitaire, pièces au réel.",
+     "titre": "Forfait entretien trail",
+     "description": "Atelier off-road à Mons"
     },
     {
-     "nom": "Bib mousse (photo)",
-     "image": "content/publicite/2026-12/bib-mousse.jpg",
-     "page": "/services/pneus-bib-mousse",
-     "texte": "Fini les crevaisons. Bib mousse et tubeless montés sur rendez-vous à Mons.",
-     "titre": "Bib mousse à Mons",
-     "description": "Enduro et rallye"
-    },
-    {
-     "nom": "Préparation trail",
-     "image": "content/publicite/2026-12/preparation-trail.jpg",
-     "page": "/services/preparation-voyage-competition",
-     "texte": "Tu pars sur la piste ? Révision, protections, pneus : on prépare ta moto pour le grand départ.",
-     "titre": "Préparation trail et rallye",
-     "description": "Voyage et compétition"
+     "nom": "Parrainage",
+     "image": "content/a-valider/2026-12-promotions/05-parrainage.jpg",
+     "page": "/contact",
+     "texte": "Recommande-nous à un pote : à sa première visite, une prestation offerte pour toi et pour lui.",
+     "titre": "Parrainage Ride Factory",
+     "description": "Garage moto à Mons"
     }
-   ]
+   ],
+   "genres": [
+    1
+   ],
+   "ageMin": 30,
+   "ageMax": 55,
+   "ciblageValide": "2026-12-25, par écrit par le gérant : « Cible les enduro/trails/rallye/aventure moto Homme entre 30 à 55 ans Région Wallonie (Mons) à 30km »"
   }
- ]
+ ],
+ "enPause": [
+  "RF Notoriété Mons",
+  "RF Atelier Mons"
+ ],
+ "noteEnPause": "2026-12-25 : budget regroupé sur RF Tout-terrain (10 €/jour, total inchangé) avec les 5 visuels promotions, à la demande du gérant (« Tu peux aussi changer les publicités par celle-la »)."
 }
