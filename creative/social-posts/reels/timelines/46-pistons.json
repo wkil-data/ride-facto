@@ -1,0 +1,116 @@
+{
+  "id": "46-pistons",
+  "numero": "06",
+  "titre": "Les pistons d'étrier",
+  "serie": "Freins",
+  "total": 7,
+  "fps": 30,
+  "duree": 677,
+  "rendu": "3d",
+  "scene": "frein",
+  "depart": {
+    "zoom": 0.85,
+    "cx": 540,
+    "cy": 744
+  },
+  "lignes": [
+    {
+      "texte": "Ta roue freine toute seule, ou le frein colle ?",
+      "etat": {
+        "zoom": 0.85,
+        "cx": 540,
+        "cy": 744,
+        "roue": 0.4,
+        "serrage": 0.8
+      },
+      "debut": 0,
+      "fin": 76,
+      "voixDebut": 14,
+      "voixFin": 78
+    },
+    {
+      "texte": "Souvent, ce sont les pistons d'étrier qui coulissent mal.",
+      "etat": {
+        "zoom": 2,
+        "cx": 570,
+        "cy": 630,
+        "focus": [
+          "piston"
+        ],
+        "etiquettes": [
+          {
+            "cible": "piston",
+            "texte": "Pistons"
+          }
+        ]
+      },
+      "debut": 76,
+      "fin": 208,
+      "voixDebut": 81,
+      "voixFin": 208
+    },
+    {
+      "texte": "La saleté s'accumule autour, et le joint ne les ramène plus en arrière.",
+      "etat": {
+        "focus": [
+          "joint"
+        ],
+        "etiquettes": [
+          {
+            "cible": "joint",
+            "texte": "Joint"
+          }
+        ]
+      },
+      "debut": 208,
+      "fin": 318,
+      "voixDebut": 213,
+      "voixFin": 320
+    },
+    {
+      "texte": "On démonte, on nettoie, on contrôle les pistons, et on change les joints si besoin.",
+      "etat": {
+        "zoom": 1.6,
+        "cx": 540,
+        "cy": 470,
+        "serrage": 0,
+        "demonte": 1,
+        "focus": [
+          "piston",
+          "joint"
+        ],
+        "etiquettes": []
+      },
+      "debut": 318,
+      "fin": 454,
+      "voixDebut": 323,
+      "voixFin": 455
+    },
+    {
+      "texte": "Un frein qui frotte chauffe, s'use et te ralentit.",
+      "etat": {
+        "zoom": 0.85,
+        "cx": 540,
+        "cy": 744,
+        "demonte": 0,
+        "roue": 0.4,
+        "chaleurDisque": 0.5,
+        "focus": []
+      },
+      "lent": [
+        "chaleurDisque"
+      ],
+      "debut": 454,
+      "fin": 535,
+      "voixDebut": 459,
+      "voixFin": 541
+    }
+  ],
+  "outro": {
+    "debut": 535,
+    "voixDebut": 545,
+    "voixFin": 626,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

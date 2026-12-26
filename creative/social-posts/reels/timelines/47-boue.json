@@ -1,0 +1,128 @@
+{
+  "id": "47-boue",
+  "numero": "07",
+  "titre": "Après la boue",
+  "serie": "Freins",
+  "total": 7,
+  "fps": 30,
+  "duree": 592,
+  "rendu": "3d",
+  "scene": "frein",
+  "depart": {
+    "zoom": 0.85,
+    "cx": 540,
+    "cy": 744
+  },
+  "lignes": [
+    {
+      "texte": "Après une sortie dans la boue, ton freinage mérite un coup d'œil.",
+      "etat": {
+        "zoom": 0.85,
+        "cx": 540,
+        "cy": 744,
+        "roue": 1
+      },
+      "debut": 0,
+      "fin": 104,
+      "voixDebut": 14,
+      "voixFin": 106
+    },
+    {
+      "texte": "La boue et le sable usent les plaquettes et le disque beaucoup plus vite.",
+      "etat": {
+        "zoom": 2,
+        "cx": 570,
+        "cy": 630,
+        "roue": 0.3,
+        "focus": [
+          "plaquette",
+          "disque"
+        ],
+        "etiquettes": [
+          {
+            "cible": "plaquette",
+            "texte": "Plaquettes"
+          }
+        ]
+      },
+      "debut": 104,
+      "fin": 211,
+      "voixDebut": 109,
+      "voixFin": 210
+    },
+    {
+      "texte": "Rince à l'eau claire, sans jet haute pression sur l'étrier.",
+      "etat": {
+        "zoom": 0.85,
+        "cx": 540,
+        "cy": 744,
+        "roue": 0,
+        "focus": [
+          "etrier"
+        ],
+        "etiquettes": [
+          {
+            "cible": "etrier",
+            "texte": "Étrier"
+          }
+        ]
+      },
+      "debut": 211,
+      "fin": 301,
+      "voixDebut": 216,
+      "voixFin": 301
+    },
+    {
+      "texte": "Contrôle l'épaisseur des plaquettes avant la prochaine sortie.",
+      "etat": {
+        "zoom": 1.6,
+        "cx": 540,
+        "cy": 470,
+        "demonte": 1,
+        "usure": 0.5,
+        "focus": [
+          "plaquette"
+        ],
+        "etiquettes": [
+          {
+            "cible": "temoin",
+            "texte": "Rainure témoin"
+          }
+        ]
+      },
+      "debut": 301,
+      "fin": 394,
+      "voixDebut": 306,
+      "voixFin": 396
+    },
+    {
+      "texte": "Et jamais de produit gras sur le disque.",
+      "etat": {
+        "zoom": 0.85,
+        "cx": 540,
+        "cy": 744,
+        "demonte": 0,
+        "focus": [
+          "disque"
+        ],
+        "etiquettes": [
+          {
+            "cible": "disque",
+            "texte": "Disque"
+          }
+        ]
+      },
+      "debut": 394,
+      "fin": 446,
+      "voixDebut": 399,
+      "voixFin": 450
+    }
+  ],
+  "outro": {
+    "debut": 446,
+    "voixDebut": 456,
+    "voixFin": 541,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

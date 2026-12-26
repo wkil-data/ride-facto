@@ -1,0 +1,152 @@
+{
+  "id": "34-reglages",
+  "numero": "04",
+  "titre": "Les réglages",
+  "serie": "Amortisseurs",
+  "total": 7,
+  "fps": 30,
+  "duree": 678,
+  "rendu": "3d",
+  "scene": "amortisseur",
+  "depart": {
+    "zoom": 0.92,
+    "cx": 600,
+    "cy": 627
+  },
+  "lignes": [
+    {
+      "texte": "Sur beaucoup d'amortisseurs tout-terrain, deux réglages se font à la main.",
+      "etat": {
+        "zoom": 0.92,
+        "cx": 600,
+        "cy": 627
+      },
+      "debut": 0,
+      "fin": 108,
+      "voixDebut": 14,
+      "voixFin": 110
+    },
+    {
+      "texte": "La compression, souvent en haut du réservoir : la résistance quand la roue monte.",
+      "etat": {
+        "zoom": 1.7,
+        "cx": 690,
+        "cy": 457,
+        "reglage": 1,
+        "focus": [
+          "compression"
+        ],
+        "etiquettes": [
+          {
+            "cible": "compression",
+            "texte": "Compression"
+          }
+        ]
+      },
+      "lent": [
+        "reglage"
+      ],
+      "sons": [
+        {
+          "type": "clic",
+          "a": 0.4
+        },
+        {
+          "type": "clic",
+          "a": 0.55
+        },
+        {
+          "type": "clic",
+          "a": 0.7
+        }
+      ],
+      "debut": 108,
+      "fin": 245,
+      "voixDebut": 113,
+      "voixFin": 247
+    },
+    {
+      "texte": "La détente, en bas : la vitesse à laquelle l'amortisseur revient.",
+      "etat": {
+        "zoom": 1.6,
+        "cx": 540,
+        "cy": 880,
+        "reglage": 2,
+        "focus": [
+          "detente"
+        ],
+        "etiquettes": [
+          {
+            "cible": "detente",
+            "texte": "Détente"
+          }
+        ]
+      },
+      "lent": [
+        "reglage"
+      ],
+      "sons": [
+        {
+          "type": "clic",
+          "a": 0.4
+        },
+        {
+          "type": "clic",
+          "a": 0.6
+        }
+      ],
+      "debut": 245,
+      "fin": 351,
+      "voixDebut": 250,
+      "voixFin": 352
+    },
+    {
+      "texte": "Règle par petits pas, en comptant les clics depuis la position fermée.",
+      "etat": {
+        "reglage": 2.5
+      },
+      "lent": [
+        "reglage"
+      ],
+      "sons": [
+        {
+          "type": "clic",
+          "a": 0.3
+        },
+        {
+          "type": "clic",
+          "a": 0.45
+        },
+        {
+          "type": "clic",
+          "a": 0.6
+        }
+      ],
+      "debut": 351,
+      "fin": 453,
+      "voixDebut": 356,
+      "voixFin": 455
+    },
+    {
+      "texte": "Et note tout : c'est ta base pour revenir en arrière.",
+      "etat": {
+        "zoom": 0.92,
+        "cx": 600,
+        "cy": 627,
+        "focus": [],
+        "etiquettes": []
+      },
+      "debut": 453,
+      "fin": 536,
+      "voixDebut": 458,
+      "voixFin": 542
+    }
+  ],
+  "outro": {
+    "debut": 536,
+    "voixDebut": 546,
+    "voixFin": 627,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

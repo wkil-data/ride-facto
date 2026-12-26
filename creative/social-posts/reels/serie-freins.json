@@ -1,0 +1,632 @@
+{
+ "serie": "freins",
+ "etiquette": "Freins",
+ "sortie": "content/a-valider/reels-motion-design/serie-freins",
+ "voix": {
+  "moteur": "elevenlabs",
+  "voix": "aQROLel5sQbj1vuIVi6B",
+  "nom": "Nicolas - Narrator (bibliothèque ElevenLabs)",
+  "modele": "eleven_multilingual_v2",
+  "prise": "continue",
+  "reglages": {
+   "stability": 0.38,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.06
+  }
+ },
+ "outro": {
+  "voix": "Si tu veux en savoir plus sur la mécanique, suis-nous !",
+  "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+  "texte": ""
+ },
+ "notes": "Comme serie-4temps.json ; scene choisit la pièce 3D (src/Frein3D.tsx).",
+ "rendu": "3d",
+ "scene": "frein",
+ "reels": [
+  {
+   "id": "41-freinage",
+   "numero": "01",
+   "titre": "Comment ça freine",
+   "depart": {
+    "zoom": 0.85,
+    "cx": 540,
+    "cy": 744
+   },
+   "lignes": [
+    {
+     "texte": "Quand tu serres le levier, tu pousses du liquide dans la durite.",
+     "etat": {
+      "zoom": 1.8,
+      "cx": 490,
+      "cy": 440,
+      "roue": 1,
+      "focus": [
+       "durite",
+       "liquide"
+      ],
+      "etiquettes": [
+       {
+        "cible": "liquide",
+        "texte": "Liquide de frein"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Ce liquide ne se comprime pas : il pousse les pistons de l'étrier.",
+     "etat": {
+      "zoom": 2.0,
+      "cx": 570,
+      "cy": 630,
+      "serrage": 0.6,
+      "focus": [
+       "piston"
+      ],
+      "etiquettes": [
+       {
+        "cible": "piston",
+        "texte": "Pistons"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Les pistons plaquent les plaquettes contre le disque.",
+     "etat": {
+      "serrage": 1,
+      "roue": 0.3,
+      "focus": [
+       "piston",
+       "plaquette"
+      ],
+      "etiquettes": [
+       {
+        "cible": "plaquette",
+        "texte": "Plaquettes"
+       }
+      ]
+     },
+     "lent": [
+      "roue"
+     ]
+    },
+    {
+     "texte": "Le frottement transforme ta vitesse en chaleur.",
+     "etat": {
+      "zoom": 0.85,
+      "cx": 540,
+      "cy": 744,
+      "roue": 0,
+      "chaleurDisque": 0.8,
+      "focus": [],
+      "etiquettes": [
+       {
+        "cible": "disque",
+        "texte": "Disque"
+       }
+      ]
+     },
+     "lent": [
+      "roue",
+      "chaleurDisque"
+     ]
+    },
+    {
+     "texte": "C'est pour ça qu'un disque chauffe autant après une longue descente.",
+     "etat": {
+      "etiquettes": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "42-plaquettes",
+   "numero": "02",
+   "titre": "Les plaquettes",
+   "depart": {
+    "zoom": 0.85,
+    "cx": 540,
+    "cy": 744
+   },
+   "lignes": [
+    {
+     "texte": "Tes plaquettes s'usent à chaque freinage.",
+     "etat": {
+      "zoom": 0.85,
+      "cx": 540,
+      "cy": 744,
+      "roue": 1
+     }
+    },
+    {
+     "texte": "Beaucoup ont une rainure au milieu : quand elle disparaît, il est temps de les changer.",
+     "etat": {
+      "zoom": 1.6,
+      "cx": 540,
+      "cy": 470,
+      "roue": 0,
+      "demonte": 1,
+      "usure": 0.75,
+      "focus": [
+       "plaquette"
+      ],
+      "etiquettes": [
+       {
+        "cible": "temoin",
+        "texte": "Rainure témoin"
+       }
+      ]
+     },
+     "lent": [
+      "usure"
+     ]
+    },
+    {
+     "texte": "Ne descends jamais jusqu'au support métallique : là, c'est le disque qui trinque.",
+     "etat": {
+      "usure": 1,
+      "etiquettes": [
+       {
+        "cible": "plaquette",
+        "texte": "Support métallique"
+       }
+      ]
+     },
+     "lent": [
+      "usure"
+     ]
+    },
+    {
+     "texte": "Change toujours les deux plaquettes d'un même étrier ensemble.",
+     "etat": {
+      "zoom": 2.0,
+      "cx": 570,
+      "cy": 630,
+      "demonte": 0,
+      "usure": 0,
+      "focus": [
+       "plaquette"
+      ],
+      "etiquettes": [
+       {
+        "cible": "plaquette",
+        "texte": "Plaquettes"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "L'épaisseur minimale, ton constructeur l'indique.",
+     "etat": {
+      "zoom": 0.85,
+      "cx": 540,
+      "cy": 744,
+      "focus": [],
+      "etiquettes": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "43-disque",
+   "numero": "03",
+   "titre": "Le disque",
+   "depart": {
+    "zoom": 0.85,
+    "cx": 540,
+    "cy": 744
+   },
+   "lignes": [
+    {
+     "texte": "Le disque s'use aussi, plus lentement que les plaquettes.",
+     "etat": {
+      "zoom": 0.85,
+      "cx": 540,
+      "cy": 744,
+      "roue": 1,
+      "focus": [
+       "disque"
+      ],
+      "etiquettes": [
+       {
+        "cible": "disque",
+        "texte": "Disque"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Son épaisseur minimale est souvent gravée dessus, sinon donnée par le constructeur.",
+     "etat": {
+      "zoom": 1.8,
+      "cx": 760,
+      "cy": 808,
+      "roue": 0,
+      "etiquettes": [
+       {
+        "cible": "epaisseur",
+        "texte": "Épaisseur"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "On la contrôle au micromètre, à plusieurs endroits du disque.",
+     "etat": {
+      "etiquettes": [
+       {
+        "cible": "epaisseur",
+        "texte": "Au micromètre"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Un disque voilé fait pulser le levier au freinage.",
+     "etat": {
+      "zoom": 0.85,
+      "cx": 540,
+      "cy": 744,
+      "roue": 0.6,
+      "etiquettes": []
+     }
+    },
+    {
+     "texte": "Et un disque trop fin chauffe plus vite et freine moins bien.",
+     "etat": {
+      "roue": 0.2,
+      "chaleurDisque": 0.6,
+      "focus": []
+     },
+     "lent": [
+      "chaleurDisque"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "44-liquide",
+   "numero": "04",
+   "titre": "Le liquide de frein",
+   "depart": {
+    "zoom": 0.85,
+    "cx": 540,
+    "cy": 744
+   },
+   "lignes": [
+    {
+     "texte": "Ton liquide de frein vieillit, même si la moto ne roule pas.",
+     "etat": {
+      "zoom": 1.8,
+      "cx": 490,
+      "cy": 440,
+      "liquide": 0.5,
+      "focus": [
+       "liquide",
+       "durite"
+      ],
+      "etiquettes": [
+       {
+        "cible": "liquide",
+        "texte": "Liquide de frein"
+       }
+      ]
+     },
+     "lent": [
+      "liquide"
+     ]
+    },
+    {
+     "texte": "Il absorbe l'humidité de l'air, et son point d'ébullition baisse.",
+     "etat": {
+      "liquide": 0.8
+     },
+     "lent": [
+      "liquide"
+     ]
+    },
+    {
+     "texte": "Dans une longue descente, il peut bouillir : des bulles se forment, et le levier devient mou.",
+     "etat": {
+      "bulles": 1,
+      "etiquettes": [
+       {
+        "cible": "liquide",
+        "texte": "Bulles"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Un liquide foncé, c'est le signe qu'il faut le changer.",
+     "etat": {
+      "bulles": 0,
+      "liquide": 1,
+      "etiquettes": [
+       {
+        "cible": "liquide",
+        "texte": "Liquide foncé"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "L'intervalle de remplacement, c'est ton constructeur qui le donne.",
+     "etat": {
+      "zoom": 0.85,
+      "cx": 540,
+      "cy": 744,
+      "focus": [],
+      "etiquettes": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "45-purge",
+   "numero": "05",
+   "titre": "La purge",
+   "depart": {
+    "zoom": 0.85,
+    "cx": 540,
+    "cy": 744
+   },
+   "lignes": [
+    {
+     "texte": "Un levier mou, spongieux ? Souvent, il y a de l'air dans le circuit.",
+     "etat": {
+      "zoom": 1.8,
+      "cx": 490,
+      "cy": 440,
+      "bulles": 1,
+      "focus": [
+       "liquide",
+       "durite"
+      ],
+      "etiquettes": [
+       {
+        "cible": "liquide",
+        "texte": "Air"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "L'air se comprime, lui : ta force part dans les bulles au lieu des plaquettes.",
+     "etat": {
+      "etiquettes": []
+     }
+    },
+    {
+     "texte": "La purge chasse cet air par la vis de purge, sur l'étrier.",
+     "etat": {
+      "zoom": 1.9,
+      "cx": 460,
+      "cy": 569,
+      "focus": [
+       "purge"
+      ],
+      "etiquettes": [
+       {
+        "cible": "purge",
+        "texte": "Vis de purge"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "On remplit avec du liquide neuf, du type indiqué sur le bocal.",
+     "etat": {
+      "zoom": 1.8,
+      "cx": 490,
+      "cy": 440,
+      "bulles": 0,
+      "liquide": 0,
+      "focus": [
+       "liquide",
+       "durite"
+      ],
+      "etiquettes": [
+       {
+        "cible": "liquide",
+        "texte": "Liquide neuf"
+       }
+      ]
+     },
+     "lent": [
+      "liquide"
+     ]
+    },
+    {
+     "texte": "Puis on vérifie que le levier est bien ferme avant de rouler.",
+     "etat": {
+      "zoom": 0.85,
+      "cx": 540,
+      "cy": 744,
+      "focus": [],
+      "etiquettes": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "46-pistons",
+   "numero": "06",
+   "titre": "Les pistons d'étrier",
+   "depart": {
+    "zoom": 0.85,
+    "cx": 540,
+    "cy": 744
+   },
+   "lignes": [
+    {
+     "texte": "Ta roue freine toute seule, ou le frein colle ?",
+     "etat": {
+      "zoom": 0.85,
+      "cx": 540,
+      "cy": 744,
+      "roue": 0.4,
+      "serrage": 0.8
+     }
+    },
+    {
+     "texte": "Souvent, ce sont les pistons d'étrier qui coulissent mal.",
+     "etat": {
+      "zoom": 2.0,
+      "cx": 570,
+      "cy": 630,
+      "focus": [
+       "piston"
+      ],
+      "etiquettes": [
+       {
+        "cible": "piston",
+        "texte": "Pistons"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "La saleté s'accumule autour, et le joint ne les ramène plus en arrière.",
+     "etat": {
+      "focus": [
+       "joint"
+      ],
+      "etiquettes": [
+       {
+        "cible": "joint",
+        "texte": "Joint"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "On démonte, on nettoie, on contrôle les pistons, et on change les joints si besoin.",
+     "etat": {
+      "zoom": 1.6,
+      "cx": 540,
+      "cy": 470,
+      "serrage": 0,
+      "demonte": 1,
+      "focus": [
+       "piston",
+       "joint"
+      ],
+      "etiquettes": []
+     }
+    },
+    {
+     "texte": "Un frein qui frotte chauffe, s'use et te ralentit.",
+     "etat": {
+      "zoom": 0.85,
+      "cx": 540,
+      "cy": 744,
+      "demonte": 0,
+      "roue": 0.4,
+      "chaleurDisque": 0.5,
+      "focus": []
+     },
+     "lent": [
+      "chaleurDisque"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "47-boue",
+   "numero": "07",
+   "titre": "Après la boue",
+   "depart": {
+    "zoom": 0.85,
+    "cx": 540,
+    "cy": 744
+   },
+   "lignes": [
+    {
+     "texte": "Après une sortie dans la boue, ton freinage mérite un coup d'œil.",
+     "etat": {
+      "zoom": 0.85,
+      "cx": 540,
+      "cy": 744,
+      "roue": 1
+     }
+    },
+    {
+     "texte": "La boue et le sable usent les plaquettes et le disque beaucoup plus vite.",
+     "etat": {
+      "zoom": 2.0,
+      "cx": 570,
+      "cy": 630,
+      "roue": 0.3,
+      "focus": [
+       "plaquette",
+       "disque"
+      ],
+      "etiquettes": [
+       {
+        "cible": "plaquette",
+        "texte": "Plaquettes"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Rince à l'eau claire, sans jet haute pression sur l'étrier.",
+     "etat": {
+      "zoom": 0.85,
+      "cx": 540,
+      "cy": 744,
+      "roue": 0,
+      "focus": [
+       "etrier"
+      ],
+      "etiquettes": [
+       {
+        "cible": "etrier",
+        "texte": "Étrier"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Contrôle l'épaisseur des plaquettes avant la prochaine sortie.",
+     "etat": {
+      "zoom": 1.6,
+      "cx": 540,
+      "cy": 470,
+      "demonte": 1,
+      "usure": 0.5,
+      "focus": [
+       "plaquette"
+      ],
+      "etiquettes": [
+       {
+        "cible": "temoin",
+        "texte": "Rainure témoin"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Et jamais de produit gras sur le disque.",
+     "etat": {
+      "zoom": 0.85,
+      "cx": 540,
+      "cy": 744,
+      "demonte": 0,
+      "focus": [
+       "disque"
+      ],
+      "etiquettes": [
+       {
+        "cible": "disque",
+        "texte": "Disque"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

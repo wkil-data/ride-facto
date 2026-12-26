@@ -1,0 +1,160 @@
+{
+ "lot": "2027-01-01-posts-photo",
+ "sortie": "content/publication/posts-photo",
+ "visuels": [
+  {
+   "fichier": "2027-01-01-preparation-cross.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1628996797202.jpg",
+    "cadrage": "50% 40%",
+    "badge": "Préparation cross",
+    "titre": "Ta moto de cross,|*prête pour la piste.*",
+    "sousTitre": "Moteur, suspensions, transmission et freins contrôlés avant la saison."
+   }
+  },
+  {
+   "fichier": "2027-01-01-amortisseur.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1667684446628.jpg",
+    "cadrage": "50% 55%",
+    "badge": "Suspensions",
+    "titre": "Ton amortisseur|*mérite une révision.*",
+    "sousTitre": "Huile neuve, joints neufs, remise sous azote : l'arrière retrouve son amorti."
+   }
+  },
+  {
+   "fichier": "2027-01-02-embrayage.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1705571135951.jpg",
+    "cadrage": "50% 60%",
+    "badge": "Embrayage",
+    "titre": "Il patine ou il broute ?|*On regarde l'embrayage.*",
+    "sousTitre": "Disques, ressorts et commande contrôlés, on remplace ce qui est usé."
+   }
+  },
+  {
+   "fichier": "2027-01-02-reglage-suspensions.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1599755609839.jpg",
+    "cadrage": "40% 60%",
+    "badge": "Réglage suspensions",
+    "titre": "Des suspensions|*réglées pour toi.*",
+    "sousTitre": "Enfoncement mesuré, ressort adapté à ton poids, réglages notés."
+   }
+  },
+  {
+   "fichier": "2027-01-03-roulements.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1569783899665.jpg",
+    "cadrage": "50% 50%",
+    "badge": "Roues",
+    "titre": "Un jeu dans la roue ?|*Les roulements parlent.*",
+    "sousTitre": "Contrôle et remplacement des roulements de roue, joints compris."
+   }
+  },
+  {
+   "fichier": "2027-01-03-carburation.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1592209944322.jpg",
+    "cadrage": "50% 50%",
+    "badge": "Carburation",
+    "titre": "Elle cale ou elle tousse ?|*On nettoie le carbu.*",
+    "sousTitre": "Nettoyage, gicleurs et réglage de la carburation, ou contrôle de l'injection."
+   }
+  },
+  {
+   "fichier": "2027-01-04-refroidissement.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1768410318523.jpg",
+    "cadrage": "50% 50%",
+    "badge": "Refroidissement",
+    "titre": "Elle chauffe ?|*On vérifie le circuit.*",
+    "sousTitre": "Liquide, radiateurs, durites et ventilateur : tout le circuit est contrôlé."
+   }
+  },
+  {
+   "fichier": "2027-01-04-fourche.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1668518047205.jpg",
+    "cadrage": "50% 50%",
+    "badge": "Fourche",
+    "titre": "De l'huile sur les tubes ?|*Les joints ont lâché.*",
+    "sousTitre": "Révision de fourche : joints spi, huile neuve, contrôle des tubes."
+   }
+  },
+  {
+   "fichier": "2027-01-05-batterie.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1755637042891.jpg",
+    "cadrage": "50% 50%",
+    "badge": "Batterie",
+    "titre": "L'hiver use|*ta batterie.*",
+    "sousTitre": "On teste la batterie et le circuit de charge avant que la moto te lâche."
+   }
+  },
+  {
+   "fichier": "2027-01-05-rayons.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1629292962422.jpg",
+    "cadrage": "50% 50%",
+    "badge": "Roues",
+    "titre": "Des rayons détendus ?|*La jante en souffre.*",
+    "sousTitre": "Contrôle de la tension des rayons et du voile de la jante."
+   }
+  },
+  {
+   "fichier": "2027-01-06-direction.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1762236092317.jpg",
+    "cadrage": "50% 60%",
+    "badge": "Direction",
+    "titre": "La direction accroche ?|*On contrôle le jeu.*",
+    "sousTitre": "Roulements de direction contrôlés, graissés ou remplacés."
+   }
+  },
+  {
+   "fichier": "2027-01-06-silencieux.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1762237962571.jpg",
+    "cadrage": "50% 60%",
+    "badge": "Échappement",
+    "titre": "Ton silencieux|*s'use aussi.*",
+    "sousTitre": "La laine s'use et le bruit monte : on la remplace et on contrôle les fixations."
+   }
+  },
+  {
+   "fichier": "2027-01-07-commandes.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1776419597903.jpg",
+    "cadrage": "50% 50%",
+    "badge": "Commandes",
+    "titre": "Des gaz qui accrochent ?|*On reprend les câbles.*",
+    "sousTitre": "Câbles de gaz et d'embrayage contrôlés, lubrifiés ou remplacés."
+   }
+  },
+  {
+   "fichier": "2027-01-07-protections.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1615398692404.jpg",
+    "cadrage": "50% 40%",
+    "badge": "Protections",
+    "titre": "Sabot, protège-mains,|*protège-radiateur.*",
+    "sousTitre": "On monte les protections qui gardent ta moto entière en cas de chute."
+   }
+  }
+ ]
+}

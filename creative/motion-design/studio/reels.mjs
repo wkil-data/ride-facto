@@ -173,7 +173,7 @@ async function produire(reel, serveUrl) {
   const outro = { debut: outroVoix - 10, voixDebut: outroVoix, voixFin: outroVoix + Math.round(vo.duree * FPS), titre: serie.outro.titre, texte: serie.outro.texte, voixSec: t };
   lignes.forEach((l, k) => (l.fin = k < lignes.length - 1 ? lignes[k + 1].debut : outro.debut));
   const duree = outro.voixFin + Math.round(1.7 * FPS);
-  const tl = { id: reel.id, numero: reel.numero, titre: reel.titre, serie: serie.etiquette ?? 'Piston', total: serie.reels.length, fps: FPS, duree, rendu: reel.rendu ?? serie.rendu ?? '2d', depart: reel.depart, lignes: lignes.map(({ voixSec, ...l }) => l), outro: (({ voixSec, ...o }) => o)(outro) };
+  const tl = { id: reel.id, numero: reel.numero, titre: reel.titre, serie: serie.etiquette ?? 'Piston', total: serie.reels.length, fps: FPS, duree, rendu: reel.rendu ?? serie.rendu ?? '2d', scene: serie.scene, depart: reel.depart, lignes: lignes.map(({ voixSec, ...l }) => l), outro: (({ voixSec, ...o }) => o)(outro) };
   fs.writeFileSync(path.join(timelinesDir, `${reel.id}.json`), JSON.stringify(tl, null, 2) + '\n');
 
   // Pistes audio

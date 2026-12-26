@@ -1,0 +1,141 @@
+{
+  "id": "37-erreurs",
+  "numero": "07",
+  "titre": "Les erreurs à éviter",
+  "serie": "Amortisseurs",
+  "total": 7,
+  "fps": 30,
+  "duree": 667,
+  "rendu": "3d",
+  "scene": "amortisseur",
+  "depart": {
+    "zoom": 0.92,
+    "cx": 600,
+    "cy": 627
+  },
+  "lignes": [
+    {
+      "texte": "Trois erreurs à éviter avec ton amortisseur.",
+      "etat": {
+        "zoom": 0.92,
+        "cx": 600,
+        "cy": 627
+      },
+      "debut": 0,
+      "fin": 85,
+      "voixDebut": 14,
+      "voixFin": 87
+    },
+    {
+      "texte": "Un : le jet haute pression sur le joint et la tige. L'eau passe, la saleté aussi.",
+      "etat": {
+        "zoom": 1.6,
+        "cx": 560,
+        "cy": 716,
+        "focus": [
+          "joint",
+          "tige"
+        ],
+        "etiquettes": [
+          {
+            "cible": "joint",
+            "texte": "Joint"
+          },
+          {
+            "cible": "tige",
+            "texte": "Tige"
+          }
+        ]
+      },
+      "debut": 85,
+      "fin": 234,
+      "voixDebut": 90,
+      "voixFin": 236
+    },
+    {
+      "texte": "Deux : tourner les molettes au hasard, sans noter tes réglages.",
+      "etat": {
+        "zoom": 1.6,
+        "cx": 540,
+        "cy": 880,
+        "reglage": 3,
+        "focus": [
+          "detente"
+        ],
+        "etiquettes": [
+          {
+            "cible": "detente",
+            "texte": "Molette"
+          }
+        ]
+      },
+      "lent": [
+        "reglage"
+      ],
+      "sons": [
+        {
+          "type": "clic",
+          "a": 0.3
+        },
+        {
+          "type": "clic",
+          "a": 0.4
+        },
+        {
+          "type": "clic",
+          "a": 0.5
+        },
+        {
+          "type": "clic",
+          "a": 0.6
+        }
+      ],
+      "debut": 234,
+      "fin": 336,
+      "voixDebut": 239,
+      "voixFin": 335
+    },
+    {
+      "texte": "Trois : rouler avec une tige rayée. Elle abîme le joint, même neuf.",
+      "etat": {
+        "zoom": 1.6,
+        "cx": 560,
+        "cy": 716,
+        "focus": [
+          "tige"
+        ],
+        "etiquettes": [
+          {
+            "cible": "tige",
+            "texte": "Tige"
+          }
+        ]
+      },
+      "debut": 336,
+      "fin": 458,
+      "voixDebut": 341,
+      "voixFin": 460
+    },
+    {
+      "texte": "Un doute ? On le contrôle à l'atelier.",
+      "etat": {
+        "zoom": 0.92,
+        "cx": 600,
+        "cy": 627,
+        "focus": [],
+        "etiquettes": []
+      },
+      "debut": 458,
+      "fin": 523,
+      "voixDebut": 463,
+      "voixFin": 529
+    }
+  ],
+  "outro": {
+    "debut": 523,
+    "voixDebut": 533,
+    "voixFin": 616,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

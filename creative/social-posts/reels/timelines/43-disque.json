@@ -1,0 +1,110 @@
+{
+  "id": "43-disque",
+  "numero": "03",
+  "titre": "Le disque",
+  "serie": "Freins",
+  "total": 7,
+  "fps": 30,
+  "duree": 601,
+  "rendu": "3d",
+  "scene": "frein",
+  "depart": {
+    "zoom": 0.85,
+    "cx": 540,
+    "cy": 744
+  },
+  "lignes": [
+    {
+      "texte": "Le disque s'use aussi, plus lentement que les plaquettes.",
+      "etat": {
+        "zoom": 0.85,
+        "cx": 540,
+        "cy": 744,
+        "roue": 1,
+        "focus": [
+          "disque"
+        ],
+        "etiquettes": [
+          {
+            "cible": "disque",
+            "texte": "Disque"
+          }
+        ]
+      },
+      "debut": 0,
+      "fin": 84,
+      "voixDebut": 14,
+      "voixFin": 86
+    },
+    {
+      "texte": "Son épaisseur minimale est souvent gravée dessus, sinon donnée par le constructeur.",
+      "etat": {
+        "zoom": 1.8,
+        "cx": 760,
+        "cy": 808,
+        "roue": 0,
+        "etiquettes": [
+          {
+            "cible": "epaisseur",
+            "texte": "Épaisseur"
+          }
+        ]
+      },
+      "debut": 84,
+      "fin": 208,
+      "voixDebut": 89,
+      "voixFin": 210
+    },
+    {
+      "texte": "On la contrôle au micromètre, à plusieurs endroits du disque.",
+      "etat": {
+        "etiquettes": [
+          {
+            "cible": "epaisseur",
+            "texte": "Au micromètre"
+          }
+        ]
+      },
+      "debut": 208,
+      "fin": 300,
+      "voixDebut": 213,
+      "voixFin": 300
+    },
+    {
+      "texte": "Un disque voilé fait pulser le levier au freinage.",
+      "etat": {
+        "zoom": 0.85,
+        "cx": 540,
+        "cy": 744,
+        "roue": 0.6,
+        "etiquettes": []
+      },
+      "debut": 300,
+      "fin": 385,
+      "voixDebut": 305,
+      "voixFin": 386
+    },
+    {
+      "texte": "Et un disque trop fin chauffe plus vite et freine moins bien.",
+      "etat": {
+        "roue": 0.2,
+        "chaleurDisque": 0.6,
+        "focus": []
+      },
+      "lent": [
+        "chaleurDisque"
+      ],
+      "debut": 385,
+      "fin": 463,
+      "voixDebut": 390,
+      "voixFin": 469
+    }
+  ],
+  "outro": {
+    "debut": 463,
+    "voixDebut": 473,
+    "voixFin": 550,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

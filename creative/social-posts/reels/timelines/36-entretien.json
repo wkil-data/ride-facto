@@ -1,0 +1,124 @@
+{
+  "id": "36-entretien",
+  "numero": "06",
+  "titre": "L'entretien",
+  "serie": "Amortisseurs",
+  "total": 7,
+  "fps": 30,
+  "duree": 702,
+  "rendu": "3d",
+  "scene": "amortisseur",
+  "depart": {
+    "zoom": 0.92,
+    "cx": 600,
+    "cy": 627
+  },
+  "lignes": [
+    {
+      "texte": "Un amortisseur s'entretient, même s'il ne fuit pas.",
+      "etat": {
+        "zoom": 0.92,
+        "cx": 600,
+        "cy": 627
+      },
+      "debut": 0,
+      "fin": 89,
+      "voixDebut": 14,
+      "voixFin": 91
+    },
+    {
+      "texte": "Avec les heures, l'huile s'use et perd ses qualités.",
+      "etat": {
+        "zoom": 1.9,
+        "cx": 560,
+        "cy": 579,
+        "focus": [
+          "huile"
+        ],
+        "rebond": 0.5,
+        "etiquettes": [
+          {
+            "cible": "huile",
+            "texte": "Huile"
+          }
+        ]
+      },
+      "debut": 89,
+      "fin": 173,
+      "voixDebut": 94,
+      "voixFin": 175
+    },
+    {
+      "texte": "La révision : huile neuve, joints neufs, contrôle des clapets et de la tige, puis remise sous azote.",
+      "etat": {
+        "zoom": 0.92,
+        "cx": 600,
+        "cy": 627,
+        "rebond": 0,
+        "focus": [
+          "joint",
+          "clapets",
+          "tige",
+          "azote"
+        ],
+        "etiquettes": [
+          {
+            "cible": "clapets",
+            "texte": "Clapets"
+          },
+          {
+            "cible": "joint",
+            "texte": "Joints"
+          },
+          {
+            "cible": "azote",
+            "texte": "Azote"
+          }
+        ]
+      },
+      "debut": 173,
+      "fin": 344,
+      "voixDebut": 178,
+      "voixFin": 345
+    },
+    {
+      "texte": "La fréquence dépend de ta pratique : le constructeur donne un intervalle en heures.",
+      "etat": {
+        "focus": [],
+        "etiquettes": []
+      },
+      "debut": 344,
+      "fin": 468,
+      "voixDebut": 349,
+      "voixFin": 469
+    },
+    {
+      "texte": "En enduro, l'eau et la boue usent les joints plus vite.",
+      "etat": {
+        "zoom": 1.6,
+        "cx": 560,
+        "cy": 716,
+        "focus": [
+          "joint"
+        ],
+        "etiquettes": [
+          {
+            "cible": "joint",
+            "texte": "Joint"
+          }
+        ]
+      },
+      "debut": 468,
+      "fin": 559,
+      "voixDebut": 473,
+      "voixFin": 565
+    }
+  ],
+  "outro": {
+    "debut": 559,
+    "voixDebut": 569,
+    "voixFin": 651,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}
