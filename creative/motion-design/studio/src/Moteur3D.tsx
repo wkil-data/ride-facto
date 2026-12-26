@@ -13,7 +13,7 @@ import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment
 import type { Etat } from './reelEtat';
 
 export const D3 = { R: 1.1, L: 3.0, axeHaut: 0.6, pistonH: 1.3, rPiston: 1.47, rAlesage: 1.5, rCyl: 1.72, bas: 1.2, toit: 5.2 };
-const W = 1080, H = 1920, FOV = 28;
+export const W = 1080, H = 1920, FOV = 28;
 const AZ = 0.5; // azimut de base de la caméra (radians) : le côté ouvert de l'écorché lui fait face
 const SOUPAPES = { adm: -0.74, ech: 0.74 };
 
@@ -51,10 +51,10 @@ const levee = (phi: number) => {
   const p = norm180(phi);
   return Math.abs(p) < 55 ? 0.4 * Math.cos((p * 90) / 55 * (Math.PI / 180)) ** 2 : 0;
 };
-const DIR_CAM = Math.atan2(-Math.cos(AZ), Math.sin(AZ)); // angle (repère de la forme) tourné vers la caméra
+export const DIR_CAM = Math.atan2(-Math.cos(AZ), Math.sin(AZ)); // angle (repère de la forme) tourné vers la caméra
 
 /** Couronne ouverte (écorché) extrudée verticalement, de y = 0 à y = h. */
-function couronne(rIn: number, rOut: number, h: number, ouverture = 1.9) {
+export function couronne(rIn: number, rOut: number, h: number, ouverture = 1.9) {
   const a0 = DIR_CAM + ouverture / 2, a1 = DIR_CAM + 2 * Math.PI - ouverture / 2;
   const s = new THREE.Shape();
   s.absarc(0, 0, rOut, a0, a1, false);
@@ -66,7 +66,7 @@ function couronne(rIn: number, rOut: number, h: number, ouverture = 1.9) {
 }
 
 /** Faces de coupe d'une couronne (peintes en orange, comme les moteurs en écorché d'exposition). */
-function facesCoupe(rIn: number, rOut: number, h: number, ouverture = 1.9) {
+export function facesCoupe(rIn: number, rOut: number, h: number, ouverture = 1.9) {
   const g: THREE.BufferGeometry[] = [];
   for (const a of [DIR_CAM + ouverture / 2, DIR_CAM - ouverture / 2]) {
     const p = new THREE.PlaneGeometry(rOut - rIn, h);
@@ -79,7 +79,7 @@ function facesCoupe(rIn: number, rOut: number, h: number, ouverture = 1.9) {
 }
 
 /** Ressort de soupape. */
-function ressort(r: number, h: number, spires = 6) {
+export function ressort(r: number, h: number, spires = 6) {
   const pts: THREE.Vector3[] = [];
   for (let i = 0; i <= spires * 40; i++) {
     const t = i / (spires * 40), a = t * spires * Math.PI * 2;
@@ -128,7 +128,7 @@ function volant() {
 }
 
 /** Texture de sprite : halo doux. */
-function texHalo(couleurs: [number, string][]) {
+export function texHalo(couleurs: [number, string][]) {
   const c = document.createElement('canvas');
   c.width = c.height = 256;
   const x = c.getContext('2d')!;
@@ -178,7 +178,7 @@ function useCadran() {
 }
 
 // ---------- Matières ----------
-function useMateriaux() {
+export function useMateriaux() {
   return useMemo(() => {
     const m = (o: THREE.MeshPhysicalMaterialParameters) => new THREE.MeshPhysicalMaterial({ envMapIntensity: 1.6, ...o });
     return {
@@ -202,7 +202,7 @@ function useMateriaux() {
   }, []);
 }
 
-const Ambiance: React.FC = () => {
+export const Ambiance: React.FC = () => {
   const { gl, scene } = useThree();
   useEffect(() => {
     const pm = new THREE.PMREMGenerator(gl);

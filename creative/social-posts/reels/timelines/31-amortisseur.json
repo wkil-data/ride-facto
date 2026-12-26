@@ -1,0 +1,130 @@
+{
+  "id": "31-amortisseur",
+  "numero": "01",
+  "titre": "Comment marche un amortisseur",
+  "serie": "Amortisseurs",
+  "total": 7,
+  "fps": 30,
+  "duree": 644,
+  "rendu": "3d",
+  "scene": "amortisseur",
+  "depart": {
+    "zoom": 0.92,
+    "cx": 600,
+    "cy": 627
+  },
+  "lignes": [
+    {
+      "texte": "Ton amortisseur arrière, c'est deux pièces en une : un ressort et un frein hydraulique.",
+      "etat": {
+        "zoom": 0.92,
+        "cx": 600,
+        "cy": 627,
+        "etiquettes": [
+          {
+            "cible": "ressort",
+            "texte": "Ressort"
+          },
+          {
+            "cible": "corps",
+            "texte": "Corps"
+          }
+        ]
+      },
+      "debut": 0,
+      "fin": 159,
+      "voixDebut": 14,
+      "voixFin": 161
+    },
+    {
+      "texte": "Le ressort porte le poids de la moto et du pilote.",
+      "etat": {
+        "course": 0.3,
+        "focus": [
+          "ressort"
+        ],
+        "etiquettes": [
+          {
+            "cible": "ressort",
+            "texte": "Ressort"
+          }
+        ]
+      },
+      "debut": 159,
+      "fin": 239,
+      "voixDebut": 164,
+      "voixFin": 240
+    },
+    {
+      "texte": "Mais seul, il rebondirait sans fin.",
+      "etat": {
+        "rebond": 1,
+        "course": 0.35,
+        "etiquettes": []
+      },
+      "sons": [
+        {
+          "type": "whoosh",
+          "a": 0
+        }
+      ],
+      "debut": 239,
+      "fin": 302,
+      "voixDebut": 244,
+      "voixFin": 303
+    },
+    {
+      "texte": "Alors l'huile traverse les clapets du piston, et freine le mouvement.",
+      "etat": {
+        "zoom": 1.9,
+        "cx": 560,
+        "cy": 579,
+        "flux": 1,
+        "rebond": 0.8,
+        "focus": [
+          "piston",
+          "clapets"
+        ],
+        "etiquettes": [
+          {
+            "cible": "clapets",
+            "texte": "Clapets"
+          }
+        ]
+      },
+      "debut": 302,
+      "fin": 421,
+      "voixDebut": 307,
+      "voixFin": 422
+    },
+    {
+      "texte": "Résultat : la roue suit le terrain, sans rebondir.",
+      "etat": {
+        "zoom": 0.92,
+        "cx": 600,
+        "cy": 627,
+        "flux": 0,
+        "rebond": 0.25,
+        "focus": [],
+        "etiquettes": []
+      },
+      "sons": [
+        {
+          "type": "whoosh",
+          "a": 0
+        }
+      ],
+      "debut": 421,
+      "fin": 503,
+      "voixDebut": 426,
+      "voixFin": 508
+    }
+  ],
+  "outro": {
+    "debut": 503,
+    "voixDebut": 513,
+    "voixFin": 593,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

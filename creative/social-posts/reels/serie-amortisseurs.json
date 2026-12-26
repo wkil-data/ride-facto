@@ -1,0 +1,719 @@
+{
+ "serie": "amortisseurs",
+ "etiquette": "Amortisseurs",
+ "sortie": "content/a-valider/reels-motion-design/serie-amortisseurs",
+ "voix": {
+  "moteur": "elevenlabs",
+  "voix": "aQROLel5sQbj1vuIVi6B",
+  "nom": "Nicolas - Narrator (bibliothèque ElevenLabs)",
+  "modele": "eleven_multilingual_v2",
+  "prise": "continue",
+  "reglages": {
+   "stability": 0.38,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.06
+  }
+ },
+ "outro": {
+  "voix": "Si tu veux en savoir plus sur la mécanique, suis-nous !",
+  "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+  "texte": ""
+ },
+ "notes": "Comme serie-4temps.json ; scene choisit la pièce 3D (src/Amortisseur3D.tsx).",
+ "rendu": "3d",
+ "scene": "amortisseur",
+ "reels": [
+  {
+   "id": "31-amortisseur",
+   "numero": "01",
+   "titre": "Comment marche un amortisseur",
+   "depart": {
+    "zoom": 0.92,
+    "cx": 600,
+    "cy": 627
+   },
+   "lignes": [
+    {
+     "texte": "Ton amortisseur arrière, c'est deux pièces en une : un ressort et un frein hydraulique.",
+     "etat": {
+      "zoom": 0.92,
+      "cx": 600,
+      "cy": 627,
+      "etiquettes": [
+       {
+        "cible": "ressort",
+        "texte": "Ressort"
+       },
+       {
+        "cible": "corps",
+        "texte": "Corps"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Le ressort porte le poids de la moto et du pilote.",
+     "etat": {
+      "course": 0.3,
+      "focus": [
+       "ressort"
+      ],
+      "etiquettes": [
+       {
+        "cible": "ressort",
+        "texte": "Ressort"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Mais seul, il rebondirait sans fin.",
+     "etat": {
+      "rebond": 1,
+      "course": 0.35,
+      "etiquettes": []
+     },
+     "sons": [
+      {
+       "type": "whoosh",
+       "a": 0
+      }
+     ]
+    },
+    {
+     "texte": "Alors l'huile traverse les clapets du piston, et freine le mouvement.",
+     "etat": {
+      "zoom": 1.9,
+      "cx": 560,
+      "cy": 579,
+      "flux": 1,
+      "rebond": 0.8,
+      "focus": [
+       "piston",
+       "clapets"
+      ],
+      "etiquettes": [
+       {
+        "cible": "clapets",
+        "texte": "Clapets"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Résultat : la roue suit le terrain, sans rebondir.",
+     "etat": {
+      "zoom": 0.92,
+      "cx": 600,
+      "cy": 627,
+      "flux": 0,
+      "rebond": 0.25,
+      "focus": [],
+      "etiquettes": []
+     },
+     "sons": [
+      {
+       "type": "whoosh",
+       "a": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "32-ressort",
+   "numero": "02",
+   "titre": "Le ressort et l'enfoncement",
+   "depart": {
+    "zoom": 0.92,
+    "cx": 600,
+    "cy": 627
+   },
+   "lignes": [
+    {
+     "texte": "Ton ressort doit être adapté à ton poids, tout équipé.",
+     "etat": {
+      "zoom": 0.92,
+      "cx": 600,
+      "cy": 627,
+      "course": 0.1,
+      "focus": [
+       "ressort"
+      ],
+      "etiquettes": [
+       {
+        "cible": "ressort",
+        "texte": "Ressort"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Pour le vérifier, on mesure l'enfoncement : moto posée sur ses roues, puis avec toi dessus.",
+     "etat": {
+      "course": 0.35,
+      "etiquettes": [
+       {
+        "cible": "ressort",
+        "texte": "Enfoncement"
+       }
+      ]
+     },
+     "lent": [
+      "course"
+     ]
+    },
+    {
+     "texte": "La bague de précharge règle cet enfoncement. Elle ne change pas la raideur du ressort.",
+     "etat": {
+      "zoom": 1.6,
+      "cx": 580,
+      "cy": 450,
+      "precharge": 1,
+      "focus": [
+       "precharge"
+      ],
+      "etiquettes": [
+       {
+        "cible": "precharge",
+        "texte": "Bague de précharge"
+       }
+      ]
+     },
+     "lent": [
+      "precharge"
+     ],
+     "sons": [
+      {
+       "type": "clic",
+       "a": 0.3
+      },
+      {
+       "type": "clic",
+       "a": 0.5
+      }
+     ]
+    },
+    {
+     "texte": "Si l'enfoncement reste hors des valeurs, c'est le ressort qu'il faut changer.",
+     "etat": {
+      "zoom": 0.92,
+      "cx": 600,
+      "cy": 627,
+      "precharge": 0.5,
+      "focus": [
+       "ressort"
+      ],
+      "etiquettes": []
+     }
+    },
+    {
+     "texte": "Les valeurs de référence, c'est ton constructeur qui les donne.",
+     "etat": {
+      "focus": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "33-compression-detente",
+   "numero": "03",
+   "titre": "Compression et détente",
+   "depart": {
+    "zoom": 0.92,
+    "cx": 600,
+    "cy": 627
+   },
+   "lignes": [
+    {
+     "texte": "Un amortisseur travaille dans les deux sens.",
+     "etat": {
+      "zoom": 0.92,
+      "cx": 600,
+      "cy": 627,
+      "course": 0.1
+     }
+    },
+    {
+     "texte": "En compression, la roue monte, et l'huile traverse les clapets vers le bas.",
+     "etat": {
+      "zoom": 1.9,
+      "cx": 560,
+      "cy": 579,
+      "course": 0.75,
+      "flux": 1,
+      "focus": [
+       "piston",
+       "clapets"
+      ],
+      "etiquettes": [
+       {
+        "cible": "clapets",
+        "texte": "Compression"
+       }
+      ]
+     },
+     "lent": [
+      "course"
+     ]
+    },
+    {
+     "texte": "En détente, le ressort repousse, et l'huile repasse dans l'autre sens.",
+     "etat": {
+      "course": 0.1,
+      "etiquettes": [
+       {
+        "cible": "clapets",
+        "texte": "Détente"
+       }
+      ]
+     },
+     "lent": [
+      "course"
+     ]
+    },
+    {
+     "texte": "Le réservoir sépare l'huile de l'azote sous pression, grâce à un piston flottant.",
+     "etat": {
+      "zoom": 1.7,
+      "cx": 690,
+      "cy": 457,
+      "flux": 0,
+      "rebond": 0.6,
+      "focus": [
+       "reservoir",
+       "flottant",
+       "azote"
+      ],
+      "etiquettes": [
+       {
+        "cible": "azote",
+        "texte": "Azote"
+       },
+       {
+        "cible": "flottant",
+        "texte": "Piston flottant"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Ça évite que l'huile mousse, et l'amortissement reste régulier.",
+     "etat": {
+      "zoom": 0.92,
+      "cx": 600,
+      "cy": 627,
+      "rebond": 0.3,
+      "focus": [],
+      "etiquettes": []
+     },
+     "sons": [
+      {
+       "type": "whoosh",
+       "a": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "34-reglages",
+   "numero": "04",
+   "titre": "Les réglages",
+   "depart": {
+    "zoom": 0.92,
+    "cx": 600,
+    "cy": 627
+   },
+   "lignes": [
+    {
+     "texte": "Sur beaucoup d'amortisseurs tout-terrain, deux réglages se font à la main.",
+     "etat": {
+      "zoom": 0.92,
+      "cx": 600,
+      "cy": 627
+     }
+    },
+    {
+     "texte": "La compression, souvent en haut du réservoir : la résistance quand la roue monte.",
+     "etat": {
+      "zoom": 1.7,
+      "cx": 690,
+      "cy": 457,
+      "reglage": 1,
+      "focus": [
+       "compression"
+      ],
+      "etiquettes": [
+       {
+        "cible": "compression",
+        "texte": "Compression"
+       }
+      ]
+     },
+     "lent": [
+      "reglage"
+     ],
+     "sons": [
+      {
+       "type": "clic",
+       "a": 0.4
+      },
+      {
+       "type": "clic",
+       "a": 0.55
+      },
+      {
+       "type": "clic",
+       "a": 0.7
+      }
+     ]
+    },
+    {
+     "texte": "La détente, en bas : la vitesse à laquelle l'amortisseur revient.",
+     "etat": {
+      "zoom": 1.6,
+      "cx": 540,
+      "cy": 880,
+      "reglage": 2,
+      "focus": [
+       "detente"
+      ],
+      "etiquettes": [
+       {
+        "cible": "detente",
+        "texte": "Détente"
+       }
+      ]
+     },
+     "lent": [
+      "reglage"
+     ],
+     "sons": [
+      {
+       "type": "clic",
+       "a": 0.4
+      },
+      {
+       "type": "clic",
+       "a": 0.6
+      }
+     ]
+    },
+    {
+     "texte": "Règle par petits pas, en comptant les clics depuis la position fermée.",
+     "etat": {
+      "reglage": 2.5
+     },
+     "lent": [
+      "reglage"
+     ],
+     "sons": [
+      {
+       "type": "clic",
+       "a": 0.3
+      },
+      {
+       "type": "clic",
+       "a": 0.45
+      },
+      {
+       "type": "clic",
+       "a": 0.6
+      }
+     ]
+    },
+    {
+     "texte": "Et note tout : c'est ta base pour revenir en arrière.",
+     "etat": {
+      "zoom": 0.92,
+      "cx": 600,
+      "cy": 627,
+      "focus": [],
+      "etiquettes": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "35-symptomes",
+   "numero": "05",
+   "titre": "Un amortisseur fatigué",
+   "depart": {
+    "zoom": 0.92,
+    "cx": 600,
+    "cy": 627
+   },
+   "lignes": [
+    {
+     "texte": "Ton amortisseur te prévient quand il fatigue.",
+     "etat": {
+      "zoom": 0.92,
+      "cx": 600,
+      "cy": 627
+     }
+    },
+    {
+     "texte": "L'arrière pompe et rebondit après une bosse : l'huile ne freine plus assez.",
+     "etat": {
+      "rebond": 1,
+      "course": 0.4,
+      "focus": [
+       "huile"
+      ]
+     },
+     "sons": [
+      {
+       "type": "whoosh",
+       "a": 0
+      }
+     ]
+    },
+    {
+     "texte": "Il talonne trop facilement, ou il devient mou d'un coup.",
+     "etat": {
+      "rebond": 0,
+      "course": 0.97,
+      "focus": []
+     },
+     "sons": [
+      {
+       "type": "tink",
+       "a": 0.3
+      }
+     ]
+    },
+    {
+     "texte": "De l'huile sur la tige ou sous le corps : le joint fuit.",
+     "etat": {
+      "zoom": 1.6,
+      "cx": 560,
+      "cy": 716,
+      "course": 0.2,
+      "fuiteHuile": 1,
+      "focus": [
+       "joint"
+      ],
+      "etiquettes": [
+       {
+        "cible": "joint",
+        "texte": "Joint"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Dans ces cas-là, on l'ouvre et on contrôle avant de rouler plus loin.",
+     "etat": {
+      "zoom": 0.92,
+      "cx": 600,
+      "cy": 627,
+      "fuiteHuile": 0,
+      "focus": [],
+      "etiquettes": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "36-entretien",
+   "numero": "06",
+   "titre": "L'entretien",
+   "depart": {
+    "zoom": 0.92,
+    "cx": 600,
+    "cy": 627
+   },
+   "lignes": [
+    {
+     "texte": "Un amortisseur s'entretient, même s'il ne fuit pas.",
+     "etat": {
+      "zoom": 0.92,
+      "cx": 600,
+      "cy": 627
+     }
+    },
+    {
+     "texte": "Avec les heures, l'huile s'use et perd ses qualités.",
+     "etat": {
+      "zoom": 1.9,
+      "cx": 560,
+      "cy": 579,
+      "focus": [
+       "huile"
+      ],
+      "rebond": 0.5,
+      "etiquettes": [
+       {
+        "cible": "huile",
+        "texte": "Huile"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "La révision : huile neuve, joints neufs, contrôle des clapets et de la tige, puis remise sous azote.",
+     "etat": {
+      "zoom": 0.92,
+      "cx": 600,
+      "cy": 627,
+      "rebond": 0,
+      "focus": [
+       "joint",
+       "clapets",
+       "tige",
+       "azote"
+      ],
+      "etiquettes": [
+       {
+        "cible": "clapets",
+        "texte": "Clapets"
+       },
+       {
+        "cible": "joint",
+        "texte": "Joints"
+       },
+       {
+        "cible": "azote",
+        "texte": "Azote"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "La fréquence dépend de ta pratique : le constructeur donne un intervalle en heures.",
+     "etat": {
+      "focus": [],
+      "etiquettes": []
+     }
+    },
+    {
+     "texte": "En enduro, l'eau et la boue usent les joints plus vite.",
+     "etat": {
+      "zoom": 1.6,
+      "cx": 560,
+      "cy": 716,
+      "focus": [
+       "joint"
+      ],
+      "etiquettes": [
+       {
+        "cible": "joint",
+        "texte": "Joint"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "37-erreurs",
+   "numero": "07",
+   "titre": "Les erreurs à éviter",
+   "depart": {
+    "zoom": 0.92,
+    "cx": 600,
+    "cy": 627
+   },
+   "lignes": [
+    {
+     "texte": "Trois erreurs à éviter avec ton amortisseur.",
+     "etat": {
+      "zoom": 0.92,
+      "cx": 600,
+      "cy": 627
+     }
+    },
+    {
+     "texte": "Un : le jet haute pression sur le joint et la tige. L'eau passe, la saleté aussi.",
+     "etat": {
+      "zoom": 1.6,
+      "cx": 560,
+      "cy": 716,
+      "focus": [
+       "joint",
+       "tige"
+      ],
+      "etiquettes": [
+       {
+        "cible": "joint",
+        "texte": "Joint"
+       },
+       {
+        "cible": "tige",
+        "texte": "Tige"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Deux : tourner les molettes au hasard, sans noter tes réglages.",
+     "etat": {
+      "zoom": 1.6,
+      "cx": 540,
+      "cy": 880,
+      "reglage": 3,
+      "focus": [
+       "detente"
+      ],
+      "etiquettes": [
+       {
+        "cible": "detente",
+        "texte": "Molette"
+       }
+      ]
+     },
+     "lent": [
+      "reglage"
+     ],
+     "sons": [
+      {
+       "type": "clic",
+       "a": 0.3
+      },
+      {
+       "type": "clic",
+       "a": 0.4
+      },
+      {
+       "type": "clic",
+       "a": 0.5
+      },
+      {
+       "type": "clic",
+       "a": 0.6
+      }
+     ]
+    },
+    {
+     "texte": "Trois : rouler avec une tige rayée. Elle abîme le joint, même neuf.",
+     "etat": {
+      "zoom": 1.6,
+      "cx": 560,
+      "cy": 716,
+      "focus": [
+       "tige"
+      ],
+      "etiquettes": [
+       {
+        "cible": "tige",
+        "texte": "Tige"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Un doute ? On le contrôle à l'atelier.",
+     "etat": {
+      "zoom": 0.92,
+      "cx": 600,
+      "cy": 627,
+      "focus": [],
+      "etiquettes": []
+     }
+    }
+   ]
+  }
+ ]
+}

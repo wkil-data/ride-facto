@@ -1,0 +1,111 @@
+{
+  "id": "44-liquide",
+  "numero": "04",
+  "titre": "Le liquide de frein",
+  "serie": "Freins",
+  "total": 7,
+  "fps": 30,
+  "duree": 664,
+  "rendu": "3d",
+  "scene": "frein",
+  "depart": {
+    "zoom": 0.85,
+    "cx": 540,
+    "cy": 744
+  },
+  "lignes": [
+    {
+      "texte": "Ton liquide de frein vieillit, même si la moto ne roule pas.",
+      "etat": {
+        "zoom": 1.8,
+        "cx": 490,
+        "cy": 440,
+        "liquide": 0.5,
+        "focus": [
+          "liquide",
+          "durite"
+        ],
+        "etiquettes": [
+          {
+            "cible": "liquide",
+            "texte": "Liquide de frein"
+          }
+        ]
+      },
+      "lent": [
+        "liquide"
+      ],
+      "debut": 0,
+      "fin": 104,
+      "voixDebut": 14,
+      "voixFin": 106
+    },
+    {
+      "texte": "Il absorbe l'humidité de l'air, et son point d'ébullition baisse.",
+      "etat": {
+        "liquide": 0.8
+      },
+      "lent": [
+        "liquide"
+      ],
+      "debut": 104,
+      "fin": 209,
+      "voixDebut": 109,
+      "voixFin": 209
+    },
+    {
+      "texte": "Dans une longue descente, il peut bouillir : des bulles se forment, et le levier devient mou.",
+      "etat": {
+        "bulles": 1,
+        "etiquettes": [
+          {
+            "cible": "liquide",
+            "texte": "Bulles"
+          }
+        ]
+      },
+      "debut": 209,
+      "fin": 359,
+      "voixDebut": 214,
+      "voixFin": 361
+    },
+    {
+      "texte": "Un liquide foncé, c'est le signe qu'il faut le changer.",
+      "etat": {
+        "bulles": 0,
+        "liquide": 1,
+        "etiquettes": [
+          {
+            "cible": "liquide",
+            "texte": "Liquide foncé"
+          }
+        ]
+      },
+      "debut": 359,
+      "fin": 435,
+      "voixDebut": 364,
+      "voixFin": 436
+    },
+    {
+      "texte": "L'intervalle de remplacement, c'est ton constructeur qui le donne.",
+      "etat": {
+        "zoom": 0.85,
+        "cx": 540,
+        "cy": 744,
+        "focus": [],
+        "etiquettes": []
+      },
+      "debut": 435,
+      "fin": 522,
+      "voixDebut": 440,
+      "voixFin": 529
+    }
+  ],
+  "outro": {
+    "debut": 522,
+    "voixDebut": 532,
+    "voixFin": 613,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

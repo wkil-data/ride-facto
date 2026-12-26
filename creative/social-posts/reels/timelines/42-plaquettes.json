@@ -1,0 +1,121 @@
+{
+  "id": "42-plaquettes",
+  "numero": "02",
+  "titre": "Les plaquettes",
+  "serie": "Freins",
+  "total": 7,
+  "fps": 30,
+  "duree": 668,
+  "rendu": "3d",
+  "scene": "frein",
+  "depart": {
+    "zoom": 0.85,
+    "cx": 540,
+    "cy": 744
+  },
+  "lignes": [
+    {
+      "texte": "Tes plaquettes s'usent à chaque freinage.",
+      "etat": {
+        "zoom": 0.85,
+        "cx": 540,
+        "cy": 744,
+        "roue": 1
+      },
+      "debut": 0,
+      "fin": 76,
+      "voixDebut": 14,
+      "voixFin": 76
+    },
+    {
+      "texte": "Beaucoup ont une rainure au milieu : quand elle disparaît, il est temps de les changer.",
+      "etat": {
+        "zoom": 1.6,
+        "cx": 540,
+        "cy": 470,
+        "roue": 0,
+        "demonte": 1,
+        "usure": 0.75,
+        "focus": [
+          "plaquette"
+        ],
+        "etiquettes": [
+          {
+            "cible": "temoin",
+            "texte": "Rainure témoin"
+          }
+        ]
+      },
+      "lent": [
+        "usure"
+      ],
+      "debut": 76,
+      "fin": 202,
+      "voixDebut": 81,
+      "voixFin": 203
+    },
+    {
+      "texte": "Ne descends jamais jusqu'au support métallique : là, c'est le disque qui trinque.",
+      "etat": {
+        "usure": 1,
+        "etiquettes": [
+          {
+            "cible": "plaquette",
+            "texte": "Support métallique"
+          }
+        ]
+      },
+      "lent": [
+        "usure"
+      ],
+      "debut": 202,
+      "fin": 337,
+      "voixDebut": 207,
+      "voixFin": 338
+    },
+    {
+      "texte": "Change toujours les deux plaquettes d'un même étrier ensemble.",
+      "etat": {
+        "zoom": 2,
+        "cx": 570,
+        "cy": 630,
+        "demonte": 0,
+        "usure": 0,
+        "focus": [
+          "plaquette"
+        ],
+        "etiquettes": [
+          {
+            "cible": "plaquette",
+            "texte": "Plaquettes"
+          }
+        ]
+      },
+      "debut": 337,
+      "fin": 435,
+      "voixDebut": 342,
+      "voixFin": 437
+    },
+    {
+      "texte": "L'épaisseur minimale, ton constructeur l'indique.",
+      "etat": {
+        "zoom": 0.85,
+        "cx": 540,
+        "cy": 744,
+        "focus": [],
+        "etiquettes": []
+      },
+      "debut": 435,
+      "fin": 513,
+      "voixDebut": 440,
+      "voixFin": 520
+    }
+  ],
+  "outro": {
+    "debut": 513,
+    "voixDebut": 523,
+    "voixFin": 617,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

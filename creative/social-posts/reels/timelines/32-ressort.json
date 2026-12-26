@@ -1,0 +1,128 @@
+{
+  "id": "32-ressort",
+  "numero": "02",
+  "titre": "Le ressort et l'enfoncement",
+  "serie": "Amortisseurs",
+  "total": 7,
+  "fps": 30,
+  "duree": 697,
+  "rendu": "3d",
+  "scene": "amortisseur",
+  "depart": {
+    "zoom": 0.92,
+    "cx": 600,
+    "cy": 627
+  },
+  "lignes": [
+    {
+      "texte": "Ton ressort doit être adapté à ton poids, tout équipé.",
+      "etat": {
+        "zoom": 0.92,
+        "cx": 600,
+        "cy": 627,
+        "course": 0.1,
+        "focus": [
+          "ressort"
+        ],
+        "etiquettes": [
+          {
+            "cible": "ressort",
+            "texte": "Ressort"
+          }
+        ]
+      },
+      "debut": 0,
+      "fin": 94,
+      "voixDebut": 14,
+      "voixFin": 96
+    },
+    {
+      "texte": "Pour le vérifier, on mesure l'enfoncement : moto posée sur ses roues, puis avec toi dessus.",
+      "etat": {
+        "course": 0.35,
+        "etiquettes": [
+          {
+            "cible": "ressort",
+            "texte": "Enfoncement"
+          }
+        ]
+      },
+      "lent": [
+        "course"
+      ],
+      "debut": 94,
+      "fin": 235,
+      "voixDebut": 99,
+      "voixFin": 236
+    },
+    {
+      "texte": "La bague de précharge règle cet enfoncement. Elle ne change pas la raideur du ressort.",
+      "etat": {
+        "zoom": 1.6,
+        "cx": 580,
+        "cy": 450,
+        "precharge": 1,
+        "focus": [
+          "precharge"
+        ],
+        "etiquettes": [
+          {
+            "cible": "precharge",
+            "texte": "Bague de précharge"
+          }
+        ]
+      },
+      "lent": [
+        "precharge"
+      ],
+      "sons": [
+        {
+          "type": "clic",
+          "a": 0.3
+        },
+        {
+          "type": "clic",
+          "a": 0.5
+        }
+      ],
+      "debut": 235,
+      "fin": 365,
+      "voixDebut": 240,
+      "voixFin": 367
+    },
+    {
+      "texte": "Si l'enfoncement reste hors des valeurs, c'est le ressort qu'il faut changer.",
+      "etat": {
+        "zoom": 0.92,
+        "cx": 600,
+        "cy": 627,
+        "precharge": 0.5,
+        "focus": [
+          "ressort"
+        ],
+        "etiquettes": []
+      },
+      "debut": 365,
+      "fin": 476,
+      "voixDebut": 370,
+      "voixFin": 477
+    },
+    {
+      "texte": "Les valeurs de référence, c'est ton constructeur qui les donne.",
+      "etat": {
+        "focus": []
+      },
+      "debut": 476,
+      "fin": 556,
+      "voixDebut": 481,
+      "voixFin": 563
+    }
+  ],
+  "outro": {
+    "debut": 556,
+    "voixDebut": 566,
+    "voixFin": 646,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

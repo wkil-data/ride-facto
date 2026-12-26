@@ -8,6 +8,8 @@ import React, { useMemo } from 'react';
 import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame } from 'remotion';
 import { inter, mono, Titre } from './SitePosts';
 import { Moteur3D, camera3D, projeter } from './Moteur3D';
+import { Amortisseur3D, ancreAmortisseur } from './Amortisseur3D';
+import { Frein3D, ancreFrein, anglesDisque } from './Frein3D';
 import { angles, etatA, etatsCumules, type Etat, type Etiquette, type Timeline } from './reelEtat';
 
 const C = { fond: '#F5F5F7', texte: '#1D1D1F', second: '#636366', accent: '#C2410C', degrade: ['#EA580C', '#DC2626', '#E11D48'] as const };
@@ -69,6 +71,7 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
   const f = useCurrentFrame();
   const cumul = useMemo(() => etatsCumules(tl), [tl]);
   const ths = useMemo(() => angles(tl, cumul), [tl, cumul]);
+  const disque = useMemo(() => (tl.scene === 'frein' ? anglesDisque(tl, cumul) : new Float64Array(1)), [tl, cumul]);
   const I = etatA(tl, cumul, f);
   const e: Etat = I.etat;
   const th = ths[Math.min(f, ths.length - 1)];
@@ -112,6 +115,8 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
   // Caméra
   const camera2D = `translate(${ECRAN.x + secousse} ${ECRAN.y}) scale(${e.zoom}) translate(${-e.cx} ${-e.cy})`;
   const en3D = tl.rendu === '3d';
+  // Pièce montrée en 3D : le moteur par défaut (séries existantes inchangées).
+  const piece = tl.scene ?? 'moteur';
   const cam3 = en3D ? camera3D(e, f, secousse) : null;
   const versEcran = (x: number, y: number) =>
     cam3 ? projeter(cam3, (x - CX) / 100, -(y - CY) / 100, 0) : { x: ECRAN.x + secousse + (x - e.cx) * e.zoom, y: ECRAN.y + (y - e.cy) * e.zoom };
@@ -155,8 +160,9 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
   ]
     .filter((v) => v.op > 0.01)
     .map((v) => {
-      const [ax, ay] = ancre(v.x.cible);
-      const p = versEcran(ax, ay);
+      const p = piece === 'amortisseur' && cam3 ? projeter(cam3, ...ancreAmortisseur(v.x.cible, e, f))
+        : piece === 'frein' && cam3 ? projeter(cam3, ...ancreFrein(v.x.cible, e))
+        : versEcran(...ancre(v.x.cible));
       return { ...v, ax: p.x, ay: p.y, ly: p.y };
     })
     .sort((a, b) => a.ay - b.ay);
@@ -185,7 +191,9 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
     <AbsoluteFill style={{ background: C.fond, overflow: 'hidden' }}>
       <div style={{ position: 'absolute', left: '50%', top: 1000, width: 1150, height: 1150, transform: 'translate(-50%, -50%)', background: 'radial-gradient(circle, #FF5A00 0%, transparent 65%)', opacity: (0.07 + 0.25 * flamme + 0.12 * e.chaleur) * sortie }} />
 
-      {en3D ? <Moteur3D e={e} th={th} f={f} poids={poids} secousse={secousse} opacite={sortie} /> : null}
+      {en3D && piece === 'amortisseur' ? <Amortisseur3D e={e} f={f} poids={poids} secousse={secousse} opacite={sortie} /> : null}
+      {en3D && piece === 'frein' ? <Frein3D e={e} f={f} poids={poids} secousse={secousse} opacite={sortie} angle={disque[Math.min(f, disque.length - 1)]} /> : null}
+      {en3D && piece === 'moteur' ? <Moteur3D e={e} th={th} f={f} poids={poids} secousse={secousse} opacite={sortie} /> : null}
       <svg viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0, opacity: sortie }}>
         <defs>
           <linearGradient id="deg" x1="300" y1="200" x2="780" y2="1300" gradientUnits="userSpaceOnUse">

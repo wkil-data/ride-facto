@@ -1,0 +1,120 @@
+{
+  "id": "45-purge",
+  "numero": "05",
+  "titre": "La purge",
+  "serie": "Freins",
+  "total": 7,
+  "fps": 30,
+  "duree": 707,
+  "rendu": "3d",
+  "scene": "frein",
+  "depart": {
+    "zoom": 0.85,
+    "cx": 540,
+    "cy": 744
+  },
+  "lignes": [
+    {
+      "texte": "Un levier mou, spongieux ? Souvent, il y a de l'air dans le circuit.",
+      "etat": {
+        "zoom": 1.8,
+        "cx": 490,
+        "cy": 440,
+        "bulles": 1,
+        "focus": [
+          "liquide",
+          "durite"
+        ],
+        "etiquettes": [
+          {
+            "cible": "liquide",
+            "texte": "Air"
+          }
+        ]
+      },
+      "debut": 0,
+      "fin": 132,
+      "voixDebut": 14,
+      "voixFin": 133
+    },
+    {
+      "texte": "L'air se comprime, lui : ta force part dans les bulles au lieu des plaquettes.",
+      "etat": {
+        "etiquettes": []
+      },
+      "debut": 132,
+      "fin": 257,
+      "voixDebut": 137,
+      "voixFin": 259
+    },
+    {
+      "texte": "La purge chasse cet air par la vis de purge, sur l'étrier.",
+      "etat": {
+        "zoom": 1.9,
+        "cx": 460,
+        "cy": 569,
+        "focus": [
+          "purge"
+        ],
+        "etiquettes": [
+          {
+            "cible": "purge",
+            "texte": "Vis de purge"
+          }
+        ]
+      },
+      "debut": 257,
+      "fin": 374,
+      "voixDebut": 262,
+      "voixFin": 375
+    },
+    {
+      "texte": "On remplit avec du liquide neuf, du type indiqué sur le bocal.",
+      "etat": {
+        "zoom": 1.8,
+        "cx": 490,
+        "cy": 440,
+        "bulles": 0,
+        "liquide": 0,
+        "focus": [
+          "liquide",
+          "durite"
+        ],
+        "etiquettes": [
+          {
+            "cible": "liquide",
+            "texte": "Liquide neuf"
+          }
+        ]
+      },
+      "lent": [
+        "liquide"
+      ],
+      "debut": 374,
+      "fin": 474,
+      "voixDebut": 379,
+      "voixFin": 475
+    },
+    {
+      "texte": "Puis on vérifie que le levier est bien ferme avant de rouler.",
+      "etat": {
+        "zoom": 0.85,
+        "cx": 540,
+        "cy": 744,
+        "focus": [],
+        "etiquettes": []
+      },
+      "debut": 474,
+      "fin": 565,
+      "voixDebut": 479,
+      "voixFin": 572
+    }
+  ],
+  "outro": {
+    "debut": 565,
+    "voixDebut": 575,
+    "voixFin": 656,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

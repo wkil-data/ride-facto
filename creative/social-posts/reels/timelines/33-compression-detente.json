@@ -1,0 +1,134 @@
+{
+  "id": "33-compression-detente",
+  "numero": "03",
+  "titre": "Compression et détente",
+  "serie": "Amortisseurs",
+  "total": 7,
+  "fps": 30,
+  "duree": 663,
+  "rendu": "3d",
+  "scene": "amortisseur",
+  "depart": {
+    "zoom": 0.92,
+    "cx": 600,
+    "cy": 627
+  },
+  "lignes": [
+    {
+      "texte": "Un amortisseur travaille dans les deux sens.",
+      "etat": {
+        "zoom": 0.92,
+        "cx": 600,
+        "cy": 627,
+        "course": 0.1
+      },
+      "debut": 0,
+      "fin": 77,
+      "voixDebut": 14,
+      "voixFin": 78
+    },
+    {
+      "texte": "En compression, la roue monte, et l'huile traverse les clapets vers le bas.",
+      "etat": {
+        "zoom": 1.9,
+        "cx": 560,
+        "cy": 579,
+        "course": 0.75,
+        "flux": 1,
+        "focus": [
+          "piston",
+          "clapets"
+        ],
+        "etiquettes": [
+          {
+            "cible": "clapets",
+            "texte": "Compression"
+          }
+        ]
+      },
+      "lent": [
+        "course"
+      ],
+      "debut": 77,
+      "fin": 185,
+      "voixDebut": 82,
+      "voixFin": 187
+    },
+    {
+      "texte": "En détente, le ressort repousse, et l'huile repasse dans l'autre sens.",
+      "etat": {
+        "course": 0.1,
+        "etiquettes": [
+          {
+            "cible": "clapets",
+            "texte": "Détente"
+          }
+        ]
+      },
+      "lent": [
+        "course"
+      ],
+      "debut": 185,
+      "fin": 298,
+      "voixDebut": 190,
+      "voixFin": 299
+    },
+    {
+      "texte": "Le réservoir sépare l'huile de l'azote sous pression, grâce à un piston flottant.",
+      "etat": {
+        "zoom": 1.7,
+        "cx": 690,
+        "cy": 457,
+        "flux": 0,
+        "rebond": 0.6,
+        "focus": [
+          "reservoir",
+          "flottant",
+          "azote"
+        ],
+        "etiquettes": [
+          {
+            "cible": "azote",
+            "texte": "Azote"
+          },
+          {
+            "cible": "flottant",
+            "texte": "Piston flottant"
+          }
+        ]
+      },
+      "debut": 298,
+      "fin": 431,
+      "voixDebut": 303,
+      "voixFin": 433
+    },
+    {
+      "texte": "Ça évite que l'huile mousse, et l'amortissement reste régulier.",
+      "etat": {
+        "zoom": 0.92,
+        "cx": 600,
+        "cy": 627,
+        "rebond": 0.3,
+        "focus": [],
+        "etiquettes": []
+      },
+      "sons": [
+        {
+          "type": "whoosh",
+          "a": 0
+        }
+      ],
+      "debut": 431,
+      "fin": 524,
+      "voixDebut": 436,
+      "voixFin": 530
+    }
+  ],
+  "outro": {
+    "debut": 524,
+    "voixDebut": 534,
+    "voixFin": 612,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

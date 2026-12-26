@@ -1,0 +1,129 @@
+{
+  "id": "41-freinage",
+  "numero": "01",
+  "titre": "Comment ça freine",
+  "serie": "Freins",
+  "total": 7,
+  "fps": 30,
+  "duree": 600,
+  "rendu": "3d",
+  "scene": "frein",
+  "depart": {
+    "zoom": 0.85,
+    "cx": 540,
+    "cy": 744
+  },
+  "lignes": [
+    {
+      "texte": "Quand tu serres le levier, tu pousses du liquide dans la durite.",
+      "etat": {
+        "zoom": 1.8,
+        "cx": 490,
+        "cy": 440,
+        "roue": 1,
+        "focus": [
+          "durite",
+          "liquide"
+        ],
+        "etiquettes": [
+          {
+            "cible": "liquide",
+            "texte": "Liquide de frein"
+          }
+        ]
+      },
+      "debut": 0,
+      "fin": 110,
+      "voixDebut": 14,
+      "voixFin": 112
+    },
+    {
+      "texte": "Ce liquide ne se comprime pas : il pousse les pistons de l'étrier.",
+      "etat": {
+        "zoom": 2,
+        "cx": 570,
+        "cy": 630,
+        "serrage": 0.6,
+        "focus": [
+          "piston"
+        ],
+        "etiquettes": [
+          {
+            "cible": "piston",
+            "texte": "Pistons"
+          }
+        ]
+      },
+      "debut": 110,
+      "fin": 216,
+      "voixDebut": 115,
+      "voixFin": 218
+    },
+    {
+      "texte": "Les pistons plaquent les plaquettes contre le disque.",
+      "etat": {
+        "serrage": 1,
+        "roue": 0.3,
+        "focus": [
+          "piston",
+          "plaquette"
+        ],
+        "etiquettes": [
+          {
+            "cible": "plaquette",
+            "texte": "Plaquettes"
+          }
+        ]
+      },
+      "lent": [
+        "roue"
+      ],
+      "debut": 216,
+      "fin": 297,
+      "voixDebut": 221,
+      "voixFin": 298
+    },
+    {
+      "texte": "Le frottement transforme ta vitesse en chaleur.",
+      "etat": {
+        "zoom": 0.85,
+        "cx": 540,
+        "cy": 744,
+        "roue": 0,
+        "chaleurDisque": 0.8,
+        "focus": [],
+        "etiquettes": [
+          {
+            "cible": "disque",
+            "texte": "Disque"
+          }
+        ]
+      },
+      "lent": [
+        "roue",
+        "chaleurDisque"
+      ],
+      "debut": 297,
+      "fin": 369,
+      "voixDebut": 302,
+      "voixFin": 370
+    },
+    {
+      "texte": "C'est pour ça qu'un disque chauffe autant après une longue descente.",
+      "etat": {
+        "etiquettes": []
+      },
+      "debut": 369,
+      "fin": 457,
+      "voixDebut": 374,
+      "voixFin": 463
+    }
+  ],
+  "outro": {
+    "debut": 457,
+    "voixDebut": 467,
+    "voixFin": 549,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

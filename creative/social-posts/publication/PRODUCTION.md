@@ -46,6 +46,8 @@ Débats uniquement sur des sujets moto (technique, entretien, pratique) : jamais
   un nom de marque, une plaque d'immatriculation ou un écusson est lisible (moto, casque, tenue, pneu, banderole) et tout ce qui
   n'est pas moto tout-terrain, trail ou aventure. Les silhouettes, contre-jours et motos vues de loin passent le plus souvent.
 - Rendre le visuel puis le regarder en entier : le titre ne doit pas cacher le sujet de la photo (ajuster `cadrage`, ex. `50% 100%`).
+  Le titre occupe le bas du visuel : préférer les photos où la moto est dans la moitié haute. Si elle est trop basse,
+  recadrer en 4:5 et prolonger le bas par un reflet flouté et assombri (noté dans `SOURCES.md`).
 - Photo retenue : `creative/motion-design/studio/public/photos/unsplash-<id>.jpg` (1600 px de large) + une ligne dans `SOURCES.md`.
   Une photo déjà publiée ou utilisée en publicité ne revient pas avant 8 semaines, et alors avec un autre cadrage et un autre titre.
 - Lot `creative/social-posts/lots/<AAAA-MM-JJ>-posts-photo.json` (composition `PubPhoto`, sortie `content/publication/posts-photo`),
@@ -65,6 +67,8 @@ Débats uniquement sur des sujets moto (technique, entretien, pratique) : jamais
   (`reels.mjs` le passe dans la timeline, `SeriePiston.tsx` affiche la scène et les repères correspondants ; le moteur reste la scène
   par défaut, les séries existantes ne doivent pas changer). Construire et vérifier la pièce sur 2 ou 3 images fixes avant de rendre la série.
   Mécanique exacte et prudente : la pièce doit ressembler à la vraie, sans détail inventé.
+  Scènes existantes : `amortisseur` (`src/Amortisseur3D.tsx`, monoamortisseur à réservoir en écorché) et `frein`
+  (`src/Frein3D.tsx`, disque et étrier flottant coupé). Prochaines pièces : embrayage, pneus, chaîne et transmission.
 - Voix courte : 30 secondes au plus, environ 400 caractères par réel. Crédits ElevenLabs : 40 000 caractères par mois (renouvellement
   le 15), vérifier le solde avant de générer ; s'il ne suffit pas, réduire les textes ou s'arrêter et le signaler au gérant (une offre
   supérieure est une dépense à faire valider).

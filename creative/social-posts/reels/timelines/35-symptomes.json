@@ -1,0 +1,113 @@
+{
+  "id": "35-symptomes",
+  "numero": "05",
+  "titre": "Un amortisseur fatigué",
+  "serie": "Amortisseurs",
+  "total": 7,
+  "fps": 30,
+  "duree": 648,
+  "rendu": "3d",
+  "scene": "amortisseur",
+  "depart": {
+    "zoom": 0.92,
+    "cx": 600,
+    "cy": 627
+  },
+  "lignes": [
+    {
+      "texte": "Ton amortisseur te prévient quand il fatigue.",
+      "etat": {
+        "zoom": 0.92,
+        "cx": 600,
+        "cy": 627
+      },
+      "debut": 0,
+      "fin": 84,
+      "voixDebut": 14,
+      "voixFin": 86
+    },
+    {
+      "texte": "L'arrière pompe et rebondit après une bosse : l'huile ne freine plus assez.",
+      "etat": {
+        "rebond": 1,
+        "course": 0.4,
+        "focus": [
+          "huile"
+        ]
+      },
+      "sons": [
+        {
+          "type": "whoosh",
+          "a": 0
+        }
+      ],
+      "debut": 84,
+      "fin": 210,
+      "voixDebut": 89,
+      "voixFin": 211
+    },
+    {
+      "texte": "Il talonne trop facilement, ou il devient mou d'un coup.",
+      "etat": {
+        "rebond": 0,
+        "course": 0.97,
+        "focus": []
+      },
+      "sons": [
+        {
+          "type": "tink",
+          "a": 0.3
+        }
+      ],
+      "debut": 210,
+      "fin": 299,
+      "voixDebut": 215,
+      "voixFin": 300
+    },
+    {
+      "texte": "De l'huile sur la tige ou sous le corps : le joint fuit.",
+      "etat": {
+        "zoom": 1.6,
+        "cx": 560,
+        "cy": 716,
+        "course": 0.2,
+        "fuiteHuile": 1,
+        "focus": [
+          "joint"
+        ],
+        "etiquettes": [
+          {
+            "cible": "joint",
+            "texte": "Joint"
+          }
+        ]
+      },
+      "debut": 299,
+      "fin": 397,
+      "voixDebut": 304,
+      "voixFin": 399
+    },
+    {
+      "texte": "Dans ces cas-là, on l'ouvre et on contrôle avant de rouler plus loin.",
+      "etat": {
+        "zoom": 0.92,
+        "cx": 600,
+        "cy": 627,
+        "fuiteHuile": 0,
+        "focus": [],
+        "etiquettes": []
+      },
+      "debut": 397,
+      "fin": 494,
+      "voixDebut": 402,
+      "voixFin": 500
+    }
+  ],
+  "outro": {
+    "debut": 494,
+    "voixDebut": 504,
+    "voixFin": 597,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}
