@@ -52,7 +52,7 @@
     {
      "nom": "Bilan reprise offert",
      "image": "content/a-valider/2026-12-promotions/01-bilan-reprise-offert.jpg",
-     "page": "/contact",
+     "page": "/offres",
      "texte": "Avant de reprendre la saison, on contrôle ta moto. C'est offert, sans engagement, sur rendez-vous à Mons.",
      "titre": "Bilan reprise de saison offert",
      "description": "Garage moto off-road à Mons"
@@ -60,7 +60,7 @@
     {
      "nom": "Révision d'hiver",
      "image": "content/a-valider/2026-12-promotions/02-revision-hiver.jpg",
-     "page": "/services/entretien",
+     "page": "/offres",
      "texte": "L'hiver, c'est le bon moment pour réviser ta moto. Vidange, filtres, transmission, freins : devis avant toute intervention.",
      "titre": "Révision d'hiver à Mons",
      "description": "Prête au printemps"
@@ -68,7 +68,7 @@
     {
      "nom": "Forfait enduro",
      "image": "content/a-valider/2026-12-promotions/03-forfait-enduro.jpg",
-     "page": "/services/entretien",
+     "page": "/offres",
      "texte": "Ton enduro entretenu au forfait : vidange, filtre à air, transmission, serrages. Main-d'œuvre forfaitaire, pièces au réel.",
      "titre": "Forfait entretien enduro",
      "description": "Atelier off-road à Mons"
@@ -76,7 +76,7 @@
     {
      "nom": "Forfait trail",
      "image": "content/a-valider/2026-12-promotions/04-forfait-trail.jpg",
-     "page": "/services/entretien",
+     "page": "/offres",
      "texte": "Révision complète de ton trail avant tes sorties et tes voyages. Main-d'œuvre forfaitaire, pièces au réel.",
      "titre": "Forfait entretien trail",
      "description": "Atelier off-road à Mons"
@@ -84,7 +84,7 @@
     {
      "nom": "Parrainage",
      "image": "content/a-valider/2026-12-promotions/05-parrainage.jpg",
-     "page": "/contact",
+     "page": "/offres",
      "texte": "Recommande-nous à un pote : à sa première visite, une prestation offerte pour toi et pour lui.",
      "titre": "Parrainage Ride Factory",
      "description": "Garage moto à Mons"

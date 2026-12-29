@@ -186,3 +186,6 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
   20 h 30 ; plus de post illustré ni de visuel interaction ; légendes de 4 à 8 lignes avec une question qui invite à commenter ;
   une série 3D par pièce (`PRODUCTION.md`). Du 26 au 31 décembre : posts illustrés et interactions retirés, posts photo à 20 h 30, pas de
   réel à 12 h (les nouvelles pièces 3D arrivent avec la production du 26 pour la semaine du 1er janvier).
+- 2026-12-29 : référencement (le gérant : « Oui vas y ») : page `/offres` (les 5 offres des visuels promotionnels, aucun prix ni condition
+  inventés) devenue la page d'arrivée des publicités ; carte avis Google avec code QR et message après intervention
+  (`content/a-valider/avis-google/`, jamais de contrepartie à un avis) ; IndexNow après chaque mise en ligne (`scripts/indexnow.mjs`).

@@ -1,0 +1,15 @@
+# Prévient Bing et les autres moteurs IndexNow des pages modifiées, après chaque mise en ligne du site.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['src/**', 'public/**', 'index.html', 'scripts/prerender.mjs']
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # shortcut: attente fixe le temps que Hostinger reconstruise ; à remplacer par un contrôle du déploiement s'il devient plus long.
+      - run: sleep 420
+      - run: node scripts/indexnow.mjs

@@ -16,6 +16,7 @@ Positions : relevées dans Search Console (Performances > Requêtes, filtre pays
 | préparation rallye raid, préparation moto voyage, préparation enduro | `/services/preparation-voyage-competition` | — | — |
 | remise en route moto, moto immobilisée, moto qui ne démarre plus | `/services/remise-en-route` | — | — |
 | hivernage moto | `/hivernage` | — | — |
+| révision moto hiver Mons, entretien moto forfait, offre garage moto | `/offres` | — | — |
 | préparation moto printemps, reprise de saison | `/preparation-printemps` | — | — |
 | garage KTM Mons, entretien KTM EXC | `/garage-ktm` | — | — |
 | entretien Husqvarna, garage Husqvarna Hainaut | `/garage-husqvarna` | — | — |

@@ -2,7 +2,7 @@
 /**
  * Publicités Meta (Facebook + Instagram) de Ride Factory, d'après business/meta-ads/campagnes.json.
  *
- *   node scripts/meta-ads.mjs creer     -> crée les campagnes absentes TOUT EN PAUSE, aligne budget, ciblage et publicités des existantes,
+ *   node scripts/meta-ads.mjs creer     -> crée les campagnes absentes TOUT EN PAUSE, aligne budget, ciblage, publicités et page d'arrivée des existantes,
  *                                          met en pause celles de « enPause »
  *   node scripts/meta-ads.mjs rapport   -> résultats des 7 derniers jours par campagne (Markdown)
  *   node scripts/meta-ads.mjs pixel     -> relie le pixel du site aux publicités (suivi des visites, contacts, demandes)
@@ -60,10 +60,17 @@ async function creer() {
       const ensembleId = deja.adsets.data[0].id;
       await api(ensembleId, { name: `${c.nom} · ${c.rayonKm} km`, daily_budget: String(c.parJour * 100), targeting: ciblage(c) });
       console.log(`= ${c.nom} : ${c.parJour} €/jour, ciblage aligné sur le plan`);
-      const pubs = (await api(`${ensembleId}/ads`, { fields: 'name,effective_status', limit: 100 }, 'GET')).data.filter((a) => a.effective_status !== 'ARCHIVED');
+      const pubs = (await api(`${ensembleId}/ads`, { fields: 'name,effective_status,creative{object_story_spec}', limit: 100 }, 'GET')).data.filter((a) => a.effective_status !== 'ARCHIVED');
       for (const a of pubs.filter((a) => !c.publicites.some((p) => p.nom === a.name))) {
         await api(a.id, { status: 'ARCHIVED' });
         console.log(`- ${c.nom} : « ${a.name} » archivée`);
+      }
+      // Page d'arrivée changée dans le plan : nouveau créatif sur la même publicité (état, budget et ciblage inchangés).
+      for (const p of c.publicites.filter((p) => !p.instagram)) {
+        const a = pubs.find((a) => a.name === p.nom);
+        if (!a || (a.creative?.object_story_spec?.link_data?.link ?? '').startsWith(`${plan.lien}${p.page}?`)) continue;
+        await api(a.id, { creative: { creative_id: (await creerCreatif(c, p)).id } });
+        console.log(`~ ${c.nom} : « ${p.nom} » renvoie vers ${p.page}`);
       }
       for (const p of c.publicites.filter((p) => !pubs.some((a) => a.name === p.nom))) {
         await creerPublicite(c, p, ensembleId);
@@ -94,6 +101,11 @@ async function creer() {
 }
 
 async function creerPublicite(c, p, ensembleId) {
+  const creatif = await creerCreatif(c, p);
+  await api(`${compte}/ads`, { name: p.nom, adset_id: ensembleId, creative: { creative_id: creatif.id }, status: 'PAUSED', tracking_specs: suivi });
+}
+
+async function creerCreatif(c, p) {
   let creation;
   if (p.instagram) {
     creation = { name: p.nom, object_id: page, instagram_user_id: ig, source_instagram_media_id: p.instagram };
@@ -110,8 +122,7 @@ async function creerPublicite(c, p, ensembleId) {
       },
     };
   }
-  const creatif = await api(`${compte}/adcreatives`, creation);
-  await api(`${compte}/ads`, { name: p.nom, adset_id: ensembleId, creative: { creative_id: creatif.id }, status: 'PAUSED', tracking_specs: suivi });
+  return api(`${compte}/adcreatives`, creation);
 }
 
 /** Pixel du site (src/config/site.ts) : relie visites, appels, WhatsApp et demandes aux publicités. */

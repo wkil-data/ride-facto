@@ -106,5 +106,65 @@ export const LANDING_PAGES: LandingPage[] = [
     bookingLabel: 'Préparation printemps',
     relatedService: 'entretien',
   },
+  {
+    slug: 'offres',
+    metaTitle: "Offres de l'atelier moto à Mons : bilan reprise offert",
+    metaDescription:
+      "Bilan de reprise offert, révision d'hiver, forfaits d'entretien enduro et trail, parrainage : les offres de l'atelier moto RIDE FACTORY à Mons.",
+    kicker: 'Offres',
+    h1: "Les offres de l'atelier : bilan reprise offert, révision d'hiver et forfaits",
+    intro:
+      "Cinq façons de faire entretenir votre moto à Mons au bon moment, sans surprise sur la facture. Toutes les offres se font sur rendez-vous ; les conditions et les disponibilités vous sont précisées à la prise de rendez-vous, et aucun travail n'est réalisé sans devis accepté.",
+    bullets: [
+      'Bilan de reprise de saison offert, sans engagement',
+      "Révision d'hiver : l'entretien complet pendant la période calme",
+      "Forfait d'entretien enduro, 2 temps et 4 temps",
+      "Forfait d'entretien trail, avant vos sorties et vos voyages",
+      'Parrainage : une prestation offerte à vous et à votre proche',
+    ],
+    sections: [
+      {
+        title: 'Bilan de reprise de saison offert',
+        text: "Avant de reprendre la route ou les pistes, nous contrôlons les points essentiels : pneus, freinage, batterie, transmission, niveaux et éclairage. Le contrôle est offert. Si des travaux sont nécessaires, vous recevez un devis et vous décidez librement.",
+      },
+      {
+        title: "Révision d'hiver",
+        text: "L'hiver est le moment idéal pour l'entretien complet : vous n'êtes pas privé de votre moto pendant la saison et vous repartez au printemps avec une moto prête. Le contenu de la révision suit le carnet de votre constructeur ; le devis vous est remis avant toute intervention.",
+      },
+      {
+        title: "Forfait d'entretien enduro",
+        text: "Vidange, filtre à air, transmission, freinage, roues, commandes et serrage général, selon une liste de contrôle complète. La main-d'œuvre est forfaitaire, les pièces sont facturées au réel. Une enduro s'use en heures : un entretien à temps coûte bien moins qu'une casse moteur.",
+      },
+      {
+        title: "Forfait d'entretien trail",
+        text: "Une révision complète avant vos sorties et vos voyages, du moteur aux suspensions. Main-d'œuvre forfaitaire selon le type de moto, pièces au réel, devis avant toute intervention.",
+      },
+      {
+        title: 'Parrainage',
+        text: "Vous recommandez l'atelier à un proche : à sa première intervention, une prestation est offerte à chacun de vous deux. Il suffit qu'il indique votre nom lors de sa demande. La prestation offerte et les conditions vous sont précisées à l'atelier.",
+      },
+    ],
+    faq: [
+      {
+        q: 'Le bilan de reprise est-il vraiment offert ?',
+        a: "Oui, le contrôle est offert et sans engagement. Si des travaux sont nécessaires, vous recevez un devis et vous décidez librement.",
+      },
+      {
+        q: 'Quel est le prix des forfaits enduro et trail ?',
+        a: "La main-d'œuvre est forfaitaire et dépend du type de moto (2 temps ou 4 temps, monocylindre ou bicylindre). Le prix vous est communiqué lors de votre demande ; les pièces sont facturées au réel.",
+      },
+      {
+        q: 'Jusqu’à quand les offres sont-elles valables ?',
+        a: "Les dates et les places disponibles vous sont précisées lors de la prise de rendez-vous.",
+      },
+      {
+        q: 'Comment profiter d’une offre ?',
+        a: "Indiquez l'offre dans votre demande : formulaire du site, appel ou WhatsApp au 0472 98 72 53. Nous vous proposons un créneau à l'atelier de Mons.",
+      },
+    ],
+    cta: 'Profiter d’une offre',
+    bookingLabel: 'Offre atelier',
+    relatedService: 'entretien',
+  },
   ...BRAND_PAGES,
 ];

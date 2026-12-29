@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr-BE">
+<head>
+<meta charset="utf-8">
+<title>Carte avis Google — Ride Factory</title>
+<style>
+  @page { size: 105mm 148mm; margin: 0; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 105mm; height: 148mm; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", Inter, Helvetica, Arial, sans-serif;
+    color: #1D1D1F; background: #FFFFFF;
+    display: flex; flex-direction: column; align-items: center; text-align: center;
+    padding: 11mm 9mm 8mm;
+  }
+  .logo { height: 11mm; }
+  h1 { margin-top: 8mm; font-size: 25pt; line-height: 1.02; font-weight: 800; letter-spacing: -0.03em; }
+  h1 span { background: linear-gradient(90deg, #FF5A00, #E0193A 60%, #D6246E); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  p { margin-top: 4mm; font-size: 10.5pt; line-height: 1.35; color: #3A3A3C; }
+  .qr { margin-top: 6mm; width: 46mm; height: 46mm; padding: 2.5mm; border: 0.5mm solid #FF5A00; border-radius: 3mm; }
+  .qr img { width: 100%; height: 100%; display: block; }
+  .scan { margin-top: 3mm; font-family: "JetBrains Mono", ui-monospace, Menlo, monospace; font-size: 8pt; letter-spacing: 0.08em; color: #C2410C; text-transform: uppercase; }
+  footer { margin-top: auto; font-size: 8pt; color: #636366; }
+</style>
+</head>
+<body>
+  <img class="logo" src="../../../public/logo-sombre.svg" alt="Ride Factory">
+  <h1>Ta moto roule ?<br><span>Dis-le sur Google.</span></h1>
+  <p>Ton avis aide d'autres motards à trouver un garage de confiance. Merci&nbsp;!</p>
+  <div class="qr"><img src="qr-avis.svg" alt="Code QR vers le formulaire d'avis Google de Ride Factory"></div>
+  <div class="scan">Scanne le code avec ton téléphone</div>
+  <footer>Ride Factory · Petite Rue des Prés 1, 7000 Mons<br>0472&nbsp;98&nbsp;72&nbsp;53 · ride-factory.be</footer>
+</body>
+</html>
