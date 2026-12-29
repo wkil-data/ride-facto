@@ -112,7 +112,7 @@ export const LANDING_PAGES: LandingPage[] = [
     metaDescription:
       "Bilan de reprise offert, révision d'hiver, forfaits d'entretien enduro et trail, parrainage : les offres de l'atelier moto RIDE FACTORY à Mons.",
     kicker: 'Offres',
-    h1: "Les offres de l'atelier : bilan reprise offert, révision d'hiver et forfaits",
+    h1: "Les offres de l'atelier\u00a0: bilan reprise offert, révision d'hiver et forfaits",
     intro:
       "Cinq façons de faire entretenir votre moto à Mons au bon moment, sans surprise sur la facture. Toutes les offres se font sur rendez-vous ; les conditions et les disponibilités vous sont précisées à la prise de rendez-vous, et aucun travail n'est réalisé sans devis accepté.",
     bullets: [
