@@ -48,6 +48,11 @@ const PAGES: Record<string, Omit<PageSeo, 'path'>> = {
     description:
       'Rendez-vous, dépôt de la moto, entretien, pneus, préparation voyage, devis : les réponses aux questions les plus posées à l’atelier Ride Factory à Mons.',
   },
+  rendezvous: {
+    title: 'Prendre rendez-vous en ligne — garage moto Mons | Ride Factory',
+    description:
+      'Choisissez la prestation, le jour et l’heure de votre passage à l’atelier Ride Factory à Mons : entretien, révision, pneus, bilan. Réponse par e-mail.',
+  },
   glossaire: {
     title: 'Glossaire de la mécanique moto tout-terrain | Ride Factory',
     description:

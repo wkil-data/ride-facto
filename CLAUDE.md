@@ -189,3 +189,7 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
 - 2026-12-29 : référencement (le gérant : « Oui vas y ») : page `/offres` (les 5 offres des visuels promotionnels, aucun prix ni condition
   inventés) devenue la page d'arrivée des publicités ; carte avis Google avec code QR et message après intervention
   (`content/a-valider/avis-google/`, jamais de contrepartie à un avis) ; IndexNow après chaque mise en ligne (`scripts/indexnow.mjs`).
+- 2026-12-30 : réservation en ligne Fleety (le gérant : « Vas-y go ») : page `/rendez-vous` qui affiche dans le site la page de
+  réservation Fleety (`SITE.reservationUrl`) ; tous les boutons de rendez-vous y mènent, le formulaire de `/contact` reste pour les
+  pannes, devis et photos. Tant que `reservationUrl` est vide, la page n'existe pas et les boutons ouvrent le formulaire comme avant.
+  Confidentialité : Fleety mentionné comme sous-traitant dès que le lien est renseigné.

@@ -8,6 +8,7 @@ import { LEGAL_PAGES } from '../data/legalPages';
 import { findArticle } from '../data/articles';
 import { Markdown } from './Markdown';
 import { isLiveLink } from '../lib/links';
+import { SITE } from '../config/site';
 import { Crumbs, CtaBand, Faq, LinkCard, PageHead } from './pageParts';
 
 type Book = (label?: string) => void;
@@ -210,6 +211,31 @@ export function ZoneView({ onBook }: { onBook: Book }) {
       </div>
       <Faq items={ZONE_FAQ} />
       <CtaBand title="Prévoir votre passage" text="Convenez d’un créneau : nous préparons les pièces avant votre arrivée." label="Prendre rendez-vous" onBook={() => onBook()} />
+    </Shell>
+  );
+}
+
+/* ---------------- /rendez-vous ---------------- */
+export function RendezVousView() {
+  return (
+    <Shell>
+      <Crumbs items={[{ label: 'Accueil', href: '/' }, { label: 'Prendre rendez-vous' }]} />
+      <PageHead
+        kicker="Rendez-vous"
+        title="Choisissez votre créneau à l’atelier."
+        intro="Choisissez la prestation, puis le jour et l’heure qui vous conviennent. Vous recevez un e-mail dès votre réservation, avec un lien pour l’annuler si besoin."
+      />
+      {/* Hauteur fixe imposée par la page Fleety (D-072 côté Fleety). */}
+      <iframe
+        src={SITE.reservationUrl}
+        title="Réservation d’un rendez-vous à l’atelier Ride Factory"
+        className="block w-full h-[900px] rounded-2xl bg-white border border-[#E0E0E5]"
+      />
+      <p className="mt-8 max-w-3xl text-[#636366] leading-relaxed">
+        Une panne, un devis de préparation ou des photos à nous montrer ?{' '}
+        <a href="/contact" className="text-[#C2410C] font-semibold underline underline-offset-4">Écrivez-nous</a> ou appelez le{' '}
+        <a href={`tel:${SITE.phoneE164}`} className="text-[#C2410C] font-semibold underline underline-offset-4 whitespace-nowrap">{SITE.phoneDisplay}</a>.
+      </p>
     </Shell>
   );
 }

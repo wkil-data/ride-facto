@@ -1,3 +1,4 @@
+import { SITE } from '../config/site';
 /**
  * Pages légales. Faits repris de CLAUDE.md (exploitant, BCE, siège) et du fonctionnement réel du site
  * (public/api/lead.php : aucune donnée stockée sur le serveur, e-mail vers info@ride-factory.be).
@@ -73,7 +74,9 @@ Ces données servent uniquement à répondre à votre demande, à organiser votr
 
 La demande est transmise par e-mail à la boîte info@ride-factory.be et un accusé de réception vous est envoyé. Le site lui-même ne conserve pas vos données : il ne garde qu'un journal technique sans donnée personnelle et une empreinte irréversible de votre adresse IP pendant une heure, pour limiter les envois abusifs.
 
-Si vous nous contactez par WhatsApp ou par téléphone, les conditions de ces services s'appliquent en plus de la présente politique.
+${SITE.reservationUrl ? `Si vous réservez un créneau sur la page « Prendre rendez-vous », vos coordonnées et celles de votre moto sont enregistrées dans Fleety, le logiciel de gestion de notre atelier, qui les traite pour notre compte en tant que sous-traitant, et vous recevez par e-mail la confirmation et un lien pour annuler.
+
+` : ''}Si vous nous contactez par WhatsApp ou par téléphone, les conditions de ces services s'appliquent en plus de la présente politique.
 
 ## Durée de conservation
 
