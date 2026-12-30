@@ -67,6 +67,25 @@ function onContactClick(e: MouseEvent) {
   }
 }
 
+/**
+ * Réservation aboutie dans la page Fleety intégrée (/rendez-vous, /bilan-offert) : Fleety envoie
+ * { type: 'fleety:reservation', offre } à la page parente, sans donnée personnelle.
+ */
+function onReservation(e: MessageEvent) {
+  if (!SITE.reservationUrl || e.origin !== new URL(SITE.reservationUrl).origin) return;
+  const d = e.data as { type?: unknown; offre?: unknown } | null;
+  if (d?.type !== 'fleety:reservation') return;
+  const offre = typeof d.offre === 'string' ? d.offre.slice(0, 80) : '';
+  const w = window as unknown as Mesure & { gtag?: (...a: unknown[]) => void };
+  try {
+    w.umami?.track('Réservation', { offre, page: window.location.pathname });
+    w.gtag?.('event', 'generate_lead', { lead_type: 'reservation' });
+    w.fbq?.('track', 'Schedule', { content_name: offre });
+  } catch {
+    /* mesure optionnelle */
+  }
+}
+
 /** Retient d'où vient le visiteur (lien de publicité ou site référent) pour l'indiquer dans sa demande. */
 function noterOrigine() {
   try {
@@ -95,7 +114,11 @@ export function CookieBanner() {
     loadUmami(SITE.analytics.umamiId);
     noterOrigine();
     document.addEventListener('click', onContactClick, true);
-    return () => document.removeEventListener('click', onContactClick, true);
+    window.addEventListener('message', onReservation);
+    return () => {
+      document.removeEventListener('click', onContactClick, true);
+      window.removeEventListener('message', onReservation);
+    };
   }, []);
 
   useEffect(() => {

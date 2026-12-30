@@ -125,7 +125,7 @@ export const LANDING_PAGES: LandingPage[] = [
     sections: [
       {
         title: 'Bilan de reprise de saison offert',
-        text: "Avant de reprendre la route ou les pistes, nous contrôlons les points essentiels : pneus, freinage, batterie, transmission, niveaux et éclairage. Le contrôle est offert. Si des travaux sont nécessaires, vous recevez un devis et vous décidez librement.",
+        text: "Avant de reprendre la route ou les pistes, nous contrôlons les points essentiels : pneus, freinage, batterie, transmission, niveaux et éclairage. Le contrôle est offert. Si des travaux sont nécessaires, vous recevez un devis et vous décidez librement. [Réservez votre bilan offert en ligne](/bilan-offert).",
       },
       {
         title: "Révision d'hiver",
@@ -165,6 +165,71 @@ export const LANDING_PAGES: LandingPage[] = [
     cta: 'Profiter d’une offre',
     bookingLabel: 'Offre atelier',
     relatedService: 'entretien',
+  },
+  {
+    // Page d'arrivée des publicités « bilan offert » : réservation Fleety intégrée.
+    slug: 'bilan-offert',
+    metaTitle: 'Bilan moto offert à Mons : réservez votre créneau en ligne',
+    metaDescription:
+      "Bilan de reprise offert et sans engagement à l'atelier RIDE FACTORY à Mons : pneus, freins, batterie, transmission, niveaux, éclairage. Réservez en ligne.",
+    kicker: 'Bilan offert',
+    h1: 'Bilan de reprise offert : votre moto contrôlée avant de rouler',
+    intro:
+      "Pneus, freinage, batterie, transmission, niveaux, éclairage : l'atelier RIDE FACTORY à Mons contrôle les points essentiels de votre moto, gratuitement et sans engagement. Choisissez votre créneau en ligne, l'atelier vous confirme le rendez-vous par e-mail.",
+    bullets: [
+      'Contrôle offert et sans engagement',
+      'Les points essentiels : pneus, freins, batterie, transmission, niveaux, éclairage',
+      'Un devis si des travaux sont nécessaires : vous décidez librement',
+      'Toutes motos et toutes marques, spécialité tout-terrain',
+      'Réservation en ligne, confirmation par e-mail',
+      'Atelier au centre de Mons, accès E19/E42, stationnement remorque',
+    ],
+    checks: [
+      { title: 'Pneus et freinage', items: ['Usure et état des pneus', 'Pression des pneus', 'Plaquettes et disques de frein', 'Liquide de frein'] },
+      { title: 'Batterie et éclairage', items: ['Charge de la batterie', 'Phare, feux et clignotants'] },
+      { title: 'Transmission', items: ['Tension de la chaîne', 'Usure de la chaîne, de la couronne et du pignon'] },
+      { title: 'Niveaux', items: ['Huile moteur', 'Liquide de refroidissement', 'Liquide de frein et d’embrayage'] },
+    ],
+    sections: [
+      {
+        title: 'Pourquoi un bilan avant de reprendre',
+        text: "Après quelques semaines ou quelques mois à l'arrêt, une moto perd un peu de tout : la batterie se décharge, les pneus perdent de la pression, la chaîne sèche et le liquide de frein vieillit. Rien de spectaculaire, mais ce sont ces détails qui gâchent une première sortie, ou la rendent dangereuse. Le bilan les repère avant vous.",
+      },
+      {
+        title: 'Comment se passe le bilan',
+        text: "Vous choisissez votre créneau en ligne et l'atelier vous confirme le rendez-vous par e-mail. Le jour venu, vous déposez votre moto à Mons : le mécanicien contrôle chaque point et vous explique ce qu'il a constaté. Si des travaux sont nécessaires, vous recevez un devis et vous décidez librement : rien n'est fait sans votre accord.",
+      },
+      {
+        title: 'Spécialité tout-terrain, toutes motos acceptées',
+        text: "Enduro, motocross, trail, rallye raid : le tout-terrain est notre spécialité, mais l'atelier accueille toutes les motos et toutes les marques, de KTM, Husqvarna, GasGas, Sherco et Beta à Honda, Yamaha, Kawasaki et Suzuki.",
+      },
+    ],
+    faq: [
+      {
+        q: 'Le bilan est-il vraiment offert ?',
+        a: "Oui. Le contrôle est offert et sans engagement. Si des travaux sont nécessaires, vous recevez un devis et vous décidez librement.",
+      },
+      {
+        q: 'Quelles motos acceptez-vous ?',
+        a: 'Toutes les motos et toutes les marques. Le tout-terrain est notre spécialité : enduro, motocross, trail et rallye raid.',
+      },
+      {
+        q: 'Comment réserver ?',
+        a: "Choisissez le bilan, puis le jour et l'heure dans le calendrier de cette page. L'atelier vous confirme le rendez-vous par e-mail. Vous préférez en parler ? Appelez-nous ou écrivez-nous sur WhatsApp au 0472 98 72 53.",
+      },
+      {
+        q: 'Puis-je annuler mon rendez-vous ?',
+        a: "Oui. L'e-mail de réservation contient un lien pour l'annuler. Pour changer de jour, annulez puis choisissez un autre créneau, ou appelez-nous.",
+      },
+      {
+        q: 'Jusqu’à quand l’offre est-elle valable ?',
+        a: 'Les créneaux disponibles s’affichent dans le calendrier. Les conditions de l’offre vous sont précisées par l’atelier à la confirmation du rendez-vous.',
+      },
+    ],
+    cta: 'Réserver mon bilan offert',
+    bookingLabel: 'Bilan reprise offert',
+    relatedService: 'remise-en-route',
+    reservation: true,
   },
   ...BRAND_PAGES,
 ];
