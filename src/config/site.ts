@@ -35,7 +35,7 @@ export const SITE = {
    * Page de réservation en ligne Fleety (https://app.fleety.solutions/reserver/<identifiant>), affichée dans /rendez-vous.
    * Vide : /rendez-vous n'existe pas et les boutons de rendez-vous ouvrent le formulaire de demande.
    */
-  reservationUrl: '' as string,
+  reservationUrl: 'https://app.fleety.solutions/reserver/4c1bca107d9b9a00' as string,
   /**
    * Les fiches motos actuelles sont des exemples générés (photos IA, annonces non confirmées).
    * Tant que le stock réel n'est pas saisi, la page Motos affiche un service d'inspection / recherche

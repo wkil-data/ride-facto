@@ -57,7 +57,7 @@ Voir la [politique de confidentialité](/confidentialite).`,
     metaTitle: 'Confidentialité et données personnelles | Ride Factory',
     metaDescription:
       'Données des formulaires, mesure d’audience sans cookie et cookies publicitaires Meta (sur accord) : comment Ride Factory les traite et quels sont vos droits.',
-    updated: '2026-12-16',
+    updated: '2026-12-30',
     body: `## Responsable du traitement
 
 WILDERNESS SRL (Ride Factory), Rue Bonneels 13, 1210 Saint-Josse-ten-Noode, BCE BE0803.247.694. Contact : [info@ride-factory.be](mailto:info@ride-factory.be).
