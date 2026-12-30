@@ -37,6 +37,8 @@ export interface LandingPage {
   faq: FaqItem[]; // 3-5
   cta: string; // texte du bouton
   bookingLabel: string;
+  /** Réservation Fleety intégrée dans la page (si SITE.reservationUrl) : les boutons y descendent. */
+  reservation?: boolean;
   relatedService: ServicePage['slug'];
 }
 

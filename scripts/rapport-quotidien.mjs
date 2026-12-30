@@ -45,7 +45,7 @@ async function visites() {
     .filter(([u]) => u.startsWith('https://ride-factory.be'))
     .map(([u, n]) => [u.replace('https://ride-factory.be', '') || '/', n])
     .sort((a, b) => b[1] - a[1]);
-  return { vues: pages.reduce((s, [, n]) => s + n, 0), pages, contacts: evenements.Contact ?? 0, demandes: evenements.Lead ?? 0 };
+  return { vues: pages.reduce((s, [, n]) => s + n, 0), pages, contacts: evenements.Contact ?? 0, demandes: evenements.Lead ?? 0, rdv: evenements.Schedule ?? 0 };
 }
 
 async function pubs(since, until) {
@@ -62,10 +62,10 @@ const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&l
 
 function tableauPubs(titre, lignes) {
   const tot = (f) => lignes.reduce((s, l) => s + f(l), 0);
-  const ligne = (nom, l) => `<tr><td>${esc(nom)}</td><td>${eur(l.spend)}</td><td>${l.reach ?? 0}</td><td>${l.inline_link_clicks ?? 0}</td><td>${action(l, 'landing_page_view')}</td><td>${action(l, 'contact')}</td><td>${action(l, 'lead')}</td></tr>`;
-  return `<h3>${titre}</h3><table><tr><th>Campagne</th><th>Dépense</th><th>Personnes</th><th>Clics</th><th>Arrivées site</th><th>Appels / WhatsApp</th><th>Demandes</th></tr>
+  const ligne = (nom, l) => `<tr><td>${esc(nom)}</td><td>${eur(l.spend)}</td><td>${l.reach ?? 0}</td><td>${l.inline_link_clicks ?? 0}</td><td>${action(l, 'landing_page_view')}</td><td>${action(l, 'contact')}</td><td>${action(l, 'lead')}</td><td>${action(l, 'schedule')}</td></tr>`;
+  return `<h3>${titre}</h3><table><tr><th>Campagne</th><th>Dépense</th><th>Personnes</th><th>Clics</th><th>Arrivées site</th><th>Appels / WhatsApp</th><th>Demandes</th><th>Rendez-vous réservés</th></tr>
 ${lignes.map((l) => ligne(l.campaign_name, l)).join('\n')}
-<tr><th>Total</th><th>${eur(tot((l) => Number(l.spend ?? 0)))}</th><th>–</th><th>${tot((l) => Number(l.inline_link_clicks ?? 0))}</th><th>${tot((l) => action(l, 'landing_page_view'))}</th><th>${tot((l) => action(l, 'contact'))}</th><th>${tot((l) => action(l, 'lead'))}</th></tr></table>`;
+<tr><th>Total</th><th>${eur(tot((l) => Number(l.spend ?? 0)))}</th><th>–</th><th>${tot((l) => Number(l.inline_link_clicks ?? 0))}</th><th>${tot((l) => action(l, 'landing_page_view'))}</th><th>${tot((l) => action(l, 'contact'))}</th><th>${tot((l) => action(l, 'lead'))}</th><th>${tot((l) => action(l, 'schedule'))}</th></tr></table>`;
 }
 
 const [v, pHier, p7, pMois] = await Promise.all([visites(), pubs(hier, hier), pubs(jour(-7), hier), pubs(debutMois, hier)]);
@@ -76,8 +76,8 @@ const html = `<!doctype html><html><body style="font-family:-apple-system,Segoe 
 <style>table{border-collapse:collapse;font-size:13px;margin-bottom:8px}td,th{border:1px solid #E0E0E5;padding:6px 8px;text-align:left}th{background:#F5F5F7}h2{color:#C2410C}</style>
 <h2>Ride Factory — journée du ${esc(dateLisible)}</h2>
 <h3>Site ride-factory.be</h3>
-<table><tr><th>Pages vues</th><th>Clics Appel / WhatsApp</th><th>Demandes envoyées</th></tr>
-<tr><td>${v.vues}</td><td>${v.contacts}</td><td>${v.demandes}</td></tr></table>
+<table><tr><th>Pages vues</th><th>Clics Appel / WhatsApp</th><th>Demandes envoyées</th><th>Rendez-vous réservés</th></tr>
+<tr><td>${v.vues}</td><td>${v.contacts}</td><td>${v.demandes}</td><td>${v.rdv}</td></tr></table>
 ${v.pages.length ? `<table><tr><th>Page</th><th>Vues</th></tr>${v.pages.slice(0, 8).map(([u, n]) => `<tr><td>${esc(u)}</td><td>${n}</td></tr>`).join('')}</table>` : ''}
 <p style="font-size:12px;color:#636366">Compté par le pixel Meta : seulement les visiteurs qui ont accepté les cookies publicitaires. Le nombre réel de visites est plus élevé.</p>
 ${tableauPubs('Publicités — hier', pHier)}

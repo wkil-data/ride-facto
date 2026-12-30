@@ -193,3 +193,9 @@ Articles programmés : un article daté dans le futur n'apparaît qu'à sa date 
   réservation Fleety (`SITE.reservationUrl`) ; tous les boutons de rendez-vous y mènent, le formulaire de `/contact` reste pour les
   pannes, devis et photos. Tant que `reservationUrl` est vide, la page n'existe pas et les boutons ouvrent le formulaire comme avant.
   Confidentialité : Fleety mentionné comme sous-traitant dès que le lien est renseigné.
+- 2026-12-30 : page de vente `/bilan-offert` (le gérant : « faire une page de vente pour parler du bilan offert avec le planning de prise de
+  rendez-vous, on réalisera des publicités qui renverra les gens directement dessus, ajoute un tracker […] statistiques de conversion ») :
+  landing avec réservation Fleety intégrée (`reservation: true` dans `LANDING_PAGES`), boutons qui descendent au calendrier.
+  Mesure : Fleety envoie `postMessage({ type: 'fleety:reservation', offre })` à la page parente (aucune donnée personnelle) ;
+  le site, origine vérifiée, envoie « Schedule » au pixel Meta (après accord) et « Réservation » à Umami ; colonne
+  « Rendez-vous réservés » dans le rapport quotidien. Liens des publicités : `https://ride-factory.be/bilan-offert?utm_source=meta&utm_campaign=…`.

@@ -115,15 +115,29 @@ export function ServicePageView({ slug, onBook }: { slug: string; onBook: Book }
 }
 
 /* ---------------- /<landing> ---------------- */
+/** Page de réservation Fleety intégrée. Hauteur fixe : la page Fleety défile dans le cadre (D-072 côté Fleety). */
+const Reservation = () => (
+  <iframe
+    src={SITE.reservationUrl}
+    title="Réservation d’un rendez-vous à l’atelier Ride Factory"
+    className="block w-full h-[900px] rounded-2xl bg-white border border-[#E0E0E5]"
+  />
+);
+
 export function LandingView({ slug, onBook }: { slug: string; onBook: Book }) {
   const l = LANDING_PAGES.find((x) => x.slug === slug)!;
   const svc = SERVICE_PAGES.find((s) => s.slug === l.relatedService);
+  const enLigne = Boolean(l.reservation && SITE.reservationUrl);
+  // Réservation dans la page : les boutons descendent au calendrier au lieu de quitter la page.
+  const book = enLigne
+    ? () => document.getElementById('reserver')?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
+    : () => onBook(l.bookingLabel);
   return (
     <Shell>
       <Crumbs items={[{ label: 'Accueil', href: '/' }, { label: l.kicker }]} />
       <PageHead kicker={l.kicker} title={l.h1} intro={l.intro}>
         <button
-          onClick={() => onBook(l.bookingLabel)}
+          onClick={book}
           className="mt-8 inline-flex px-6 py-3 bg-[#FF5A00] hover:bg-[#E04E00] text-[#1D1D1F] text-sm font-medium rounded-lg transition-colors cursor-pointer"
         >
           {l.cta}
@@ -157,6 +171,13 @@ export function LandingView({ slug, onBook }: { slug: string; onBook: Book }) {
           </div>
         </section>
       )}
+      {enLigne && (
+        <section id="reserver" className="mb-14 scroll-mt-24">
+          <h2 className="font-heading font-bold text-2xl mb-2">Choisissez votre créneau</h2>
+          <p className="text-[#636366] mb-6">Sélectionnez la prestation, puis le jour et l’heure. L’atelier vous confirme le rendez-vous par e-mail.</p>
+          <Reservation />
+        </section>
+      )}
       <div className="max-w-3xl space-y-10">
         {l.sections.map((sec) => (
           <section key={sec.title}>
@@ -171,7 +192,12 @@ export function LandingView({ slug, onBook }: { slug: string; onBook: Book }) {
           <LinkCard href={`/services/${svc.slug}`} kicker="Service associé" title={svc.navTitle} text={svc.intro} />
         </section>
       )}
-      <CtaBand title={l.h1} text="Un message suffit pour réserver un créneau à l’atelier." label={l.cta} onBook={() => onBook(l.bookingLabel)} />
+      <CtaBand
+        title={l.h1}
+        text={enLigne ? 'Choisissez votre créneau en ligne : l’atelier vous confirme le rendez-vous par e-mail.' : 'Un message suffit pour réserver un créneau à l’atelier.'}
+        label={l.cta}
+        onBook={book}
+      />
     </Shell>
   );
 }
@@ -225,12 +251,7 @@ export function RendezVousView() {
         title="Choisissez votre créneau à l’atelier."
         intro="Choisissez la prestation, puis le jour et l’heure qui vous conviennent. Vous recevez un e-mail dès votre réservation, avec un lien pour l’annuler si besoin."
       />
-      {/* Hauteur fixe imposée par la page Fleety (D-072 côté Fleety). */}
-      <iframe
-        src={SITE.reservationUrl}
-        title="Réservation d’un rendez-vous à l’atelier Ride Factory"
-        className="block w-full h-[900px] rounded-2xl bg-white border border-[#E0E0E5]"
-      />
+      <Reservation />
       <p className="mt-8 max-w-3xl text-[#636366] leading-relaxed">
         Une panne, un devis de préparation ou des photos à nous montrer ?{' '}
         <a href="/contact" className="text-[#C2410C] font-semibold underline underline-offset-4">Écrivez-nous</a> ou appelez le{' '}
