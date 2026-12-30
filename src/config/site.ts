@@ -32,6 +32,11 @@ export const SITE = {
   /** Point d'entrée PHP qui transmet les demandes par email (public/api/lead.php). */
   leadEndpoint: '/api/lead.php',
   /**
+   * Page de réservation en ligne Fleety (https://app.fleety.solutions/reserver/<identifiant>), affichée dans /rendez-vous.
+   * Vide : /rendez-vous n'existe pas et les boutons de rendez-vous ouvrent le formulaire de demande.
+   */
+  reservationUrl: '' as string,
+  /**
    * Les fiches motos actuelles sont des exemples générés (photos IA, annonces non confirmées).
    * Tant que le stock réel n'est pas saisi, la page Motos affiche un service d'inspection / recherche
    * au lieu d'annonces fictives. Passer à true uniquement avec de vraies motos et de vraies photos.

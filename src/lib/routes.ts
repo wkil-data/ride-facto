@@ -2,6 +2,7 @@ import { findArticle } from '../data/articles';
 import { SERVICE_PAGES } from '../data/servicePages';
 import { LANDING_PAGES } from '../data/landingPages';
 import { LEGAL_PAGES } from '../data/legalPages';
+import { SITE } from '../config/site';
 
 export type View =
   | 'home'
@@ -14,6 +15,7 @@ export type View =
   | 'faq'
   | 'glossaire'
   | 'legal'
+  | 'rendezvous'
   | 'notfound';
 
 export interface Route {
@@ -32,6 +34,8 @@ const STATIC: Partial<Record<View, string>> = {
   zone: '/zone-intervention',
   faq: '/faq',
   glossaire: '/glossaire',
+  // Réservation en ligne Fleety : la page n'existe que si son adresse est renseignée.
+  ...(SITE.reservationUrl ? { rendezvous: '/rendez-vous' } : {}),
 };
 
 /**

@@ -26,6 +26,7 @@ const ZoneView = lazy(() => import('./components/ContentViews').then((m) => ({ d
 const FaqView = lazy(() => import('./components/ContentViews').then((m) => ({ default: m.FaqView })));
 const GlossaryView = lazy(() => import('./components/ContentViews').then((m) => ({ default: m.GlossaryView })));
 const LegalView = lazy(() => import('./components/ContentViews').then((m) => ({ default: m.LegalView })));
+const RendezVousView = lazy(() => import('./components/ContentViews').then((m) => ({ default: m.RendezVousView })));
 const NotFoundView = lazy(() => import('./components/ContentViews').then((m) => ({ default: m.NotFoundView })));
 
 export default function App({ initialPath }: { initialPath?: string } = {}) {
@@ -87,6 +88,8 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
   };
 
   const handleOpenBooking = (service?: string) => {
+    // Réservation en ligne Fleety en service : tous les boutons de rendez-vous mènent à /rendez-vous.
+    if (SITE.reservationUrl) return handleNavigate('rendezvous');
     setPreselectedBookingService(service);
     setBookingModalOpen(true);
   };
@@ -143,6 +146,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
           {currentView === 'zone' && <ZoneView onBook={handleOpenBooking} />}
           {currentView === 'faq' && <FaqView onBook={handleOpenBooking} />}
           {currentView === 'glossaire' && <GlossaryView />}
+          {currentView === 'rendezvous' && <RendezVousView />}
           {currentView === 'notfound' && <NotFoundView />}
 
           {currentView === 'legal' && route.slug && <LegalView key={route.slug} slug={route.slug} />}
