@@ -1,0 +1,105 @@
+{
+  "id": "54-garde",
+  "numero": "04",
+  "titre": "La garde au levier",
+  "serie": "Embrayage",
+  "total": 7,
+  "fps": 30,
+  "duree": 668,
+  "rendu": "3d",
+  "scene": "embrayage",
+  "depart": {
+    "zoom": 1,
+    "cx": 540,
+    "cy": 950,
+    "roue": 1
+  },
+  "lignes": [
+    {
+      "texte": "Le levier d'embrayage doit avoir un peu de jeu avant d'agir.",
+      "etat": {
+        "zoom": 1.5,
+        "cx": 560,
+        "cy": 930,
+        "roue": 1,
+        "focus": [
+          "tige"
+        ],
+        "etiquettes": [
+          {
+            "cible": "tige",
+            "texte": "Tige de débrayage"
+          }
+        ]
+      },
+      "debut": 0,
+      "fin": 101,
+      "voixDebut": 14,
+      "voixFin": 103
+    },
+    {
+      "texte": "Sans jeu, le plateau reste légèrement soulevé : l'embrayage patine.",
+      "etat": {
+        "debraye": 0.25,
+        "patine": 0.8,
+        "focus": [
+          "plateau"
+        ],
+        "etiquettes": [
+          {
+            "cible": "plateau",
+            "texte": "Plateau jamais plaqué"
+          }
+        ]
+      },
+      "debut": 101,
+      "fin": 222,
+      "voixDebut": 106,
+      "voixFin": 223
+    },
+    {
+      "texte": "Trop de jeu, il ne débraye plus complètement : les vitesses passent mal.",
+      "etat": {
+        "debraye": 0.35,
+        "patine": 0,
+        "focus": [
+          "garni",
+          "garniture",
+          "lisse"
+        ],
+        "etiquettes": [
+          {
+            "cible": "garni",
+            "texte": "Disques encore serrés"
+          }
+        ]
+      },
+      "debut": 222,
+      "fin": 336,
+      "voixDebut": 227,
+      "voixFin": 338
+    },
+    {
+      "texte": "Sur un câble, ça se règle à la molette, à la valeur du manuel. Sur une commande hydraulique, un levier qui change se contrôle.",
+      "etat": {
+        "zoom": 1,
+        "cx": 540,
+        "cy": 950,
+        "debraye": 0,
+        "focus": [],
+        "etiquettes": []
+      },
+      "debut": 336,
+      "fin": 523,
+      "voixDebut": 341,
+      "voixFin": 529
+    }
+  ],
+  "outro": {
+    "debut": 523,
+    "voixDebut": 533,
+    "voixFin": 617,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

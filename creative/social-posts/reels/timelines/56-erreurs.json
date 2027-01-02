@@ -1,0 +1,111 @@
+{
+  "id": "56-erreurs",
+  "numero": "06",
+  "titre": "Les erreurs qui l'usent",
+  "serie": "Embrayage",
+  "total": 7,
+  "fps": 30,
+  "duree": 627,
+  "rendu": "3d",
+  "scene": "embrayage",
+  "depart": {
+    "zoom": 1,
+    "cx": 540,
+    "cy": 950,
+    "roue": 1
+  },
+  "lignes": [
+    {
+      "texte": "Rester longtemps au point de patinage, c'est ce qui use le plus un embrayage.",
+      "etat": {
+        "zoom": 1.65,
+        "cx": 600,
+        "cy": 1010,
+        "roue": 1.2,
+        "patine": 0.8,
+        "chaleurDisque": 0.6,
+        "focus": [
+          "garni",
+          "garniture"
+        ],
+        "etiquettes": [
+          {
+            "cible": "garni",
+            "texte": "Point de patinage"
+          }
+        ]
+      },
+      "lent": [
+        "chaleurDisque"
+      ],
+      "debut": 0,
+      "fin": 134,
+      "voixDebut": 14,
+      "voixFin": 136
+    },
+    {
+      "texte": "En enduro, le patinage sert dans le technique, mais par petites touches.",
+      "etat": {
+        "patine": 0.3,
+        "chaleurDisque": 0.2,
+        "focus": [
+          "garni",
+          "garniture"
+        ],
+        "etiquettes": []
+      },
+      "debut": 134,
+      "fin": 258,
+      "voixDebut": 139,
+      "voixFin": 259
+    },
+    {
+      "texte": "Démarrer en deuxième ou garder la main sur le levier en roulant, ça chauffe aussi.",
+      "etat": {
+        "zoom": 1.5,
+        "cx": 560,
+        "cy": 930,
+        "patine": 0.6,
+        "chaleurDisque": 0.5,
+        "debraye": 0.15,
+        "focus": [
+          "plateau"
+        ],
+        "etiquettes": [
+          {
+            "cible": "plateau",
+            "texte": "Plateau mal plaqué"
+          }
+        ]
+      },
+      "debut": 258,
+      "fin": 383,
+      "voixDebut": 263,
+      "voixFin": 384
+    },
+    {
+      "texte": "Un embrayage qui sent le brûlé après une sortie mérite un contrôle.",
+      "etat": {
+        "zoom": 1,
+        "cx": 540,
+        "cy": 950,
+        "patine": 0,
+        "debraye": 0,
+        "chaleurDisque": 0.4,
+        "focus": [],
+        "etiquettes": []
+      },
+      "debut": 383,
+      "fin": 483,
+      "voixDebut": 388,
+      "voixFin": 489
+    }
+  ],
+  "outro": {
+    "debut": 483,
+    "voixDebut": 493,
+    "voixFin": 576,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

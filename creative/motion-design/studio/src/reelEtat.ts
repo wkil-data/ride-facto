@@ -19,6 +19,10 @@ export type Etat = {
   /** Scènes amortisseur et frein (0 par défaut : sans effet sur le moteur). */
   course: number; rebond: number; precharge: number; flux: number; fuiteHuile: number; reglage: number;
   serrage: number; usure: number; chaleurDisque: number; bulles: number; liquide: number; roue: number; demonte: number;
+  /** Scène embrayage : levier tiré (0 à 1), glissement des disques. */
+  debraye: number; patine: number;
+  /** Scène pneu : gonflage de la chambre, bib mousse à la place de la chambre. */
+  gonflage: number; mousse: number;
   etiquettes: Etiquette[]; puces: string[]; focus: string[];
 };
 
@@ -34,7 +38,7 @@ export type Timeline = {
   /** '3d' : moteur en 3D (Moteur3D.tsx) au lieu du dessin au trait. */
   rendu?: '2d' | '3d';
   /** Pièce montrée en 3D (par défaut : le moteur). */
-  scene?: 'moteur' | 'amortisseur' | 'frein';
+  scene?: 'moteur' | 'amortisseur' | 'frein' | 'embrayage' | 'pneu';
 };
 
 export const DEFAUT: Etat = {
@@ -50,6 +54,8 @@ export const DEFAUT: Etat = {
   loupe: 0, fleche: 0, couple: 0, vidange: 0, stop: 0, rayures: 0,
   course: 0, rebond: 0, precharge: 0, flux: 0, fuiteHuile: 0, reglage: 0,
   serrage: 0, usure: 0, chaleurDisque: 0, bulles: 0, liquide: 0, roue: 0, demonte: 0,
+  debraye: 0, patine: 0,
+  gonflage: 1, mousse: 0,
   etiquettes: [], puces: [], focus: [],
 };
 

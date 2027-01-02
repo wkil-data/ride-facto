@@ -1,0 +1,104 @@
+{
+  "id": "65-montage",
+  "numero": "05",
+  "titre": "Le montage",
+  "serie": "Pneus",
+  "total": 7,
+  "fps": 30,
+  "duree": 528,
+  "rendu": "3d",
+  "scene": "pneu",
+  "depart": {
+    "zoom": 1.05,
+    "cx": 540,
+    "cy": 1060,
+    "roue": 1
+  },
+  "lignes": [
+    {
+      "texte": "Démonter un pneu tout-terrain, ça demande de la méthode.",
+      "etat": {
+        "zoom": 1.05,
+        "cx": 540,
+        "cy": 1060,
+        "roue": 0.3
+      },
+      "debut": 0,
+      "fin": 86,
+      "voixDebut": 14,
+      "voixFin": 88
+    },
+    {
+      "texte": "Pour sortir, le talon doit passer dans le creux de la jante.",
+      "etat": {
+        "zoom": 2.1,
+        "cx": 560,
+        "cy": 1060,
+        "focus": [
+          "talon",
+          "jante"
+        ],
+        "etiquettes": [
+          {
+            "cible": "talon",
+            "texte": "Talon"
+          },
+          {
+            "cible": "creux",
+            "texte": "Creux de jante"
+          }
+        ]
+      },
+      "debut": 86,
+      "fin": 175,
+      "voixDebut": 91,
+      "voixFin": 176
+    },
+    {
+      "texte": "Au remontage, un démonte-pneu mal placé pince la chambre.",
+      "etat": {
+        "focus": [
+          "chambre"
+        ],
+        "etiquettes": [
+          {
+            "cible": "chambre",
+            "texte": "Chambre pincée"
+          }
+        ]
+      },
+      "debut": 175,
+      "fin": 282,
+      "voixDebut": 180,
+      "voixFin": 284
+    },
+    {
+      "texte": "On gonfle, puis on vérifie que le talon est bien en place tout autour.",
+      "etat": {
+        "zoom": 1.7,
+        "cx": 560,
+        "cy": 1000,
+        "focus": [
+          "talon"
+        ],
+        "etiquettes": [
+          {
+            "cible": "talon",
+            "texte": "Talon en place"
+          }
+        ]
+      },
+      "debut": 282,
+      "fin": 384,
+      "voixDebut": 287,
+      "voixFin": 390
+    }
+  ],
+  "outro": {
+    "debut": 384,
+    "voixDebut": 394,
+    "voixFin": 477,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

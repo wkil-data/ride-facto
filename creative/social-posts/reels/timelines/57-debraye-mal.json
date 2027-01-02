@@ -1,0 +1,126 @@
+{
+  "id": "57-debraye-mal",
+  "numero": "07",
+  "titre": "Quand il débraye mal",
+  "serie": "Embrayage",
+  "total": 7,
+  "fps": 30,
+  "duree": 623,
+  "rendu": "3d",
+  "scene": "embrayage",
+  "depart": {
+    "zoom": 1,
+    "cx": 540,
+    "cy": 950,
+    "roue": 1
+  },
+  "lignes": [
+    {
+      "texte": "Le matin, la première passe en claquant et la moto fait un bond ?",
+      "etat": {
+        "zoom": 1,
+        "cx": 540,
+        "cy": 950,
+        "roue": 1,
+        "debraye": 1,
+        "focus": [
+          "garni",
+          "garniture",
+          "lisse"
+        ],
+        "etiquettes": []
+      },
+      "sons": [
+        {
+          "type": "clic",
+          "a": 0.55
+        }
+      ],
+      "debut": 0,
+      "fin": 114,
+      "voixDebut": 14,
+      "voixFin": 116
+    },
+    {
+      "texte": "À froid, l'huile colle un peu les disques entre eux.",
+      "etat": {
+        "zoom": 1.65,
+        "cx": 600,
+        "cy": 1010,
+        "debraye": 0.4,
+        "focus": [
+          "garni",
+          "garniture",
+          "lisse"
+        ],
+        "etiquettes": [
+          {
+            "cible": "lisse",
+            "texte": "Disques collés"
+          }
+        ]
+      },
+      "debut": 114,
+      "fin": 195,
+      "voixDebut": 119,
+      "voixFin": 196
+    },
+    {
+      "texte": "Si ça continue à chaud, on cherche plus loin.",
+      "etat": {
+        "debraye": 0.6,
+        "focus": [],
+        "etiquettes": []
+      },
+      "debut": 195,
+      "fin": 265,
+      "voixDebut": 200,
+      "voixFin": 267
+    },
+    {
+      "texte": "Un câble mal réglé, de l'air dans la commande hydraulique ou des disques voilés.",
+      "etat": {
+        "zoom": 1.25,
+        "cx": 540,
+        "cy": 1060,
+        "debraye": 0.6,
+        "focus": [
+          "tige",
+          "lisse"
+        ],
+        "etiquettes": [
+          {
+            "cible": "tige",
+            "texte": "Commande"
+          }
+        ]
+      },
+      "debut": 265,
+      "fin": 403,
+      "voixDebut": 270,
+      "voixFin": 405
+    },
+    {
+      "texte": "Une vitesse qui craque, c'est un embrayage à contrôler.",
+      "etat": {
+        "zoom": 1,
+        "cx": 540,
+        "cy": 950,
+        "debraye": 0,
+        "focus": [],
+        "etiquettes": []
+      },
+      "debut": 403,
+      "fin": 480,
+      "voixDebut": 408,
+      "voixFin": 486
+    }
+  ],
+  "outro": {
+    "debut": 480,
+    "voixDebut": 490,
+    "voixFin": 572,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

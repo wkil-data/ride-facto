@@ -1,0 +1,117 @@
+{
+  "id": "53-patinage",
+  "numero": "03",
+  "titre": "Un embrayage qui patine",
+  "serie": "Embrayage",
+  "total": 7,
+  "fps": 30,
+  "duree": 549,
+  "rendu": "3d",
+  "scene": "embrayage",
+  "depart": {
+    "zoom": 1,
+    "cx": 540,
+    "cy": 950,
+    "roue": 1
+  },
+  "lignes": [
+    {
+      "texte": "Tu accélères, le moteur prend des tours, mais la moto n'avance pas plus vite.",
+      "etat": {
+        "zoom": 1,
+        "cx": 540,
+        "cy": 950,
+        "roue": 1.6,
+        "patine": 1,
+        "focus": [
+          "noix"
+        ],
+        "etiquettes": [
+          {
+            "cible": "noix",
+            "texte": "La noix traîne"
+          }
+        ]
+      },
+      "debut": 0,
+      "fin": 125,
+      "voixDebut": 14,
+      "voixFin": 127
+    },
+    {
+      "texte": "Les disques glissent au lieu de serrer.",
+      "etat": {
+        "zoom": 1.65,
+        "cx": 600,
+        "cy": 1010,
+        "focus": [
+          "garni",
+          "garniture",
+          "lisse"
+        ],
+        "etiquettes": [
+          {
+            "cible": "garni",
+            "texte": "Disque garni"
+          },
+          {
+            "cible": "lisse",
+            "texte": "Disque lisse"
+          }
+        ]
+      },
+      "debut": 125,
+      "fin": 184,
+      "voixDebut": 130,
+      "voixFin": 185
+    },
+    {
+      "texte": "Les garnitures chauffent et s'usent, les disques lisses peuvent bleuir.",
+      "etat": {
+        "chaleurDisque": 1,
+        "usure": 0.6,
+        "focus": [
+          "garni",
+          "garniture",
+          "lisse"
+        ],
+        "etiquettes": [
+          {
+            "cible": "garniture",
+            "texte": "Garnitures brûlées"
+          }
+        ]
+      },
+      "lent": [
+        "chaleurDisque",
+        "usure"
+      ],
+      "debut": 184,
+      "fin": 310,
+      "voixDebut": 189,
+      "voixFin": 312
+    },
+    {
+      "texte": "Plus tu roules comme ça, plus il y a de pièces à changer.",
+      "etat": {
+        "zoom": 1,
+        "cx": 540,
+        "cy": 950,
+        "roue": 1,
+        "focus": [],
+        "etiquettes": []
+      },
+      "debut": 310,
+      "fin": 398,
+      "voixDebut": 315,
+      "voixFin": 404
+    }
+  ],
+  "outro": {
+    "debut": 398,
+    "voixDebut": 408,
+    "voixFin": 498,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

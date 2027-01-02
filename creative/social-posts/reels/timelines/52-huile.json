@@ -1,0 +1,111 @@
+{
+  "id": "52-huile",
+  "numero": "02",
+  "titre": "Un embrayage dans l'huile",
+  "serie": "Embrayage",
+  "total": 7,
+  "fps": 30,
+  "duree": 619,
+  "rendu": "3d",
+  "scene": "embrayage",
+  "depart": {
+    "zoom": 1,
+    "cx": 540,
+    "cy": 950,
+    "roue": 1
+  },
+  "lignes": [
+    {
+      "texte": "Sur la plupart des motos, l'embrayage baigne dans l'huile moteur.",
+      "etat": {
+        "zoom": 1,
+        "cx": 540,
+        "cy": 950,
+        "roue": 1,
+        "focus": [
+          "cloche",
+          "garni",
+          "garniture",
+          "lisse"
+        ],
+        "etiquettes": [
+          {
+            "cible": "huile",
+            "texte": "Bain d'huile"
+          }
+        ]
+      },
+      "debut": 0,
+      "fin": 119,
+      "voixDebut": 14,
+      "voixFin": 121
+    },
+    {
+      "texte": "Cette huile refroidit les disques et adoucit leur mise en contact.",
+      "etat": {
+        "zoom": 1.65,
+        "cx": 600,
+        "cy": 1010,
+        "focus": [
+          "garni",
+          "garniture",
+          "lisse"
+        ],
+        "etiquettes": [
+          {
+            "cible": "garni",
+            "texte": "Disques garnis"
+          }
+        ]
+      },
+      "debut": 119,
+      "fin": 228,
+      "voixDebut": 124,
+      "voixFin": 230
+    },
+    {
+      "texte": "Mais une huile qui n'est pas faite pour les embrayages humides peut les faire patiner.",
+      "etat": {
+        "patine": 0.7,
+        "chaleurDisque": 0.5,
+        "focus": [
+          "garni",
+          "garniture"
+        ],
+        "etiquettes": [
+          {
+            "cible": "garni",
+            "texte": "Ça glisse"
+          }
+        ]
+      },
+      "debut": 228,
+      "fin": 365,
+      "voixDebut": 233,
+      "voixFin": 364
+    },
+    {
+      "texte": "Prends une huile moto adaptée, à la norme indiquée par le constructeur.",
+      "etat": {
+        "zoom": 1,
+        "cx": 540,
+        "cy": 950,
+        "patine": 0,
+        "chaleurDisque": 0,
+        "focus": [],
+        "etiquettes": []
+      },
+      "debut": 365,
+      "fin": 477,
+      "voixDebut": 370,
+      "voixFin": 484
+    }
+  ],
+  "outro": {
+    "debut": 477,
+    "voixDebut": 487,
+    "voixFin": 568,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "63-mousse",
+  "numero": "03",
+  "titre": "Chambre ou bib mousse",
+  "serie": "Pneus",
+  "total": 7,
+  "fps": 30,
+  "duree": 565,
+  "rendu": "3d",
+  "scene": "pneu",
+  "depart": {
+    "zoom": 1.05,
+    "cx": 540,
+    "cy": 1060,
+    "roue": 1
+  },
+  "lignes": [
+    {
+      "texte": "Une chambre à air, c'est léger, mais ça crève.",
+      "etat": {
+        "zoom": 1.7,
+        "cx": 560,
+        "cy": 1000,
+        "focus": [
+          "chambre"
+        ],
+        "etiquettes": [
+          {
+            "cible": "chambre",
+            "texte": "Chambre à air"
+          }
+        ]
+      },
+      "debut": 0,
+      "fin": 94,
+      "voixDebut": 14,
+      "voixFin": 95
+    },
+    {
+      "texte": "Le bib mousse remplace la chambre : plus de crevaison à plat.",
+      "etat": {
+        "mousse": 1,
+        "focus": [
+          "mousse"
+        ],
+        "etiquettes": [
+          {
+            "cible": "mousse",
+            "texte": "Bib mousse"
+          }
+        ]
+      },
+      "lent": [
+        "mousse"
+      ],
+      "debut": 94,
+      "fin": 196,
+      "voixDebut": 99,
+      "voixFin": 198
+    },
+    {
+      "texte": "Il se monte avec un outillage et une graisse spécifiques.",
+      "etat": {
+        "zoom": 2.1,
+        "cx": 560,
+        "cy": 1060,
+        "focus": [
+          "talon",
+          "jante"
+        ],
+        "etiquettes": [
+          {
+            "cible": "talon",
+            "texte": "Montage serré"
+          }
+        ]
+      },
+      "debut": 196,
+      "fin": 291,
+      "voixDebut": 201,
+      "voixFin": 292
+    },
+    {
+      "texte": "Avec la chaleur et les heures, il se tasse : on le contrôle et on le remplace.",
+      "etat": {
+        "zoom": 1.7,
+        "cx": 560,
+        "cy": 1000,
+        "mousse": 0.6,
+        "gonflage": 0,
+        "focus": [
+          "mousse"
+        ],
+        "etiquettes": [
+          {
+            "cible": "mousse",
+            "texte": "Mousse tassée"
+          }
+        ]
+      },
+      "lent": [
+        "mousse"
+      ],
+      "debut": 291,
+      "fin": 413,
+      "voixDebut": 296,
+      "voixFin": 420
+    }
+  ],
+  "outro": {
+    "debut": 413,
+    "voixDebut": 423,
+    "voixFin": 514,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}
