@@ -10,6 +10,8 @@ import { inter, mono, Titre } from './SitePosts';
 import { Moteur3D, camera3D, projeter } from './Moteur3D';
 import { Amortisseur3D, ancreAmortisseur } from './Amortisseur3D';
 import { Frein3D, ancreFrein, anglesDisque } from './Frein3D';
+import { Embrayage3D, ancreEmbrayage, anglesEmbrayage } from './Embrayage3D';
+import { Pneu3D, ancrePneu, anglesRoue } from './Pneu3D';
 import { angles, etatA, etatsCumules, type Etat, type Etiquette, type Timeline } from './reelEtat';
 
 const C = { fond: '#F5F5F7', texte: '#1D1D1F', second: '#636366', accent: '#C2410C', degrade: ['#EA580C', '#DC2626', '#E11D48'] as const };
@@ -72,6 +74,8 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
   const cumul = useMemo(() => etatsCumules(tl), [tl]);
   const ths = useMemo(() => angles(tl, cumul), [tl, cumul]);
   const disque = useMemo(() => (tl.scene === 'frein' ? anglesDisque(tl, cumul) : new Float64Array(1)), [tl, cumul]);
+  const roueP = useMemo(() => (tl.scene === 'pneu' ? anglesRoue(tl, cumul) : null), [tl, cumul]);
+  const emb = useMemo(() => (tl.scene === 'embrayage' ? anglesEmbrayage(tl, cumul) : null), [tl, cumul]);
   const I = etatA(tl, cumul, f);
   const e: Etat = I.etat;
   const th = ths[Math.min(f, ths.length - 1)];
@@ -162,6 +166,8 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
     .map((v) => {
       const p = piece === 'amortisseur' && cam3 ? projeter(cam3, ...ancreAmortisseur(v.x.cible, e, f))
         : piece === 'frein' && cam3 ? projeter(cam3, ...ancreFrein(v.x.cible, e))
+        : piece === 'embrayage' && cam3 ? projeter(cam3, ...ancreEmbrayage(v.x.cible, e))
+        : piece === 'pneu' && cam3 ? projeter(cam3, ...ancrePneu(v.x.cible, e))
         : versEcran(...ancre(v.x.cible));
       return { ...v, ax: p.x, ay: p.y, ly: p.y };
     })
@@ -193,6 +199,8 @@ export const ReelPiston: React.FC<{ tl: Timeline }> = ({ tl }) => {
 
       {en3D && piece === 'amortisseur' ? <Amortisseur3D e={e} f={f} poids={poids} secousse={secousse} opacite={sortie} /> : null}
       {en3D && piece === 'frein' ? <Frein3D e={e} f={f} poids={poids} secousse={secousse} opacite={sortie} angle={disque[Math.min(f, disque.length - 1)]} /> : null}
+      {en3D && piece === 'embrayage' && emb ? <Embrayage3D e={e} f={f} poids={poids} secousse={secousse} opacite={sortie} cloche={emb.cloche[Math.min(f, emb.cloche.length - 1)]} noix={emb.noix[Math.min(f, emb.noix.length - 1)]} /> : null}
+      {en3D && piece === 'pneu' && roueP ? <Pneu3D e={e} f={f} poids={poids} secousse={secousse} opacite={sortie} angle={roueP[Math.min(f, roueP.length - 1)]} /> : null}
       {en3D && piece === 'moteur' ? <Moteur3D e={e} th={th} f={f} poids={poids} secousse={secousse} opacite={sortie} /> : null}
       <svg viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0, opacity: sortie }}>
         <defs>

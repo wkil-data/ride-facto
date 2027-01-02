@@ -1,0 +1,114 @@
+{
+  "id": "64-crampons",
+  "numero": "04",
+  "titre": "Les crampons usés",
+  "serie": "Pneus",
+  "total": 7,
+  "fps": 30,
+  "duree": 561,
+  "rendu": "3d",
+  "scene": "pneu",
+  "depart": {
+    "zoom": 1.05,
+    "cx": 540,
+    "cy": 1060,
+    "roue": 1
+  },
+  "lignes": [
+    {
+      "texte": "Regarde tes crampons de près.",
+      "etat": {
+        "zoom": 2.2,
+        "cx": 560,
+        "cy": 940,
+        "roue": 0.6,
+        "focus": [
+          "crampon"
+        ],
+        "etiquettes": []
+      },
+      "debut": 0,
+      "fin": 66,
+      "voixDebut": 14,
+      "voixFin": 59
+    },
+    {
+      "texte": "Neufs, leurs arêtes sont vives : ils accrochent.",
+      "etat": {
+        "focus": [
+          "crampon"
+        ],
+        "etiquettes": [
+          {
+            "cible": "crampon",
+            "texte": "Arêtes vives"
+          }
+        ]
+      },
+      "debut": 66,
+      "fin": 154,
+      "voixDebut": 71,
+      "voixFin": 156
+    },
+    {
+      "texte": "Usés, ils s'arrondissent et raccourcissent.",
+      "etat": {
+        "usure": 1,
+        "focus": [
+          "crampon"
+        ],
+        "etiquettes": [
+          {
+            "cible": "crampon",
+            "texte": "Crampons arrondis"
+          }
+        ]
+      },
+      "lent": [
+        "usure"
+      ],
+      "debut": 154,
+      "fin": 232,
+      "voixDebut": 159,
+      "voixFin": 233
+    },
+    {
+      "texte": "Au freinage et dans les montées, la moto décroche plus tôt.",
+      "etat": {
+        "zoom": 1.05,
+        "cx": 540,
+        "cy": 1060,
+        "roue": 1,
+        "focus": [],
+        "etiquettes": []
+      },
+      "debut": 232,
+      "fin": 330,
+      "voixDebut": 237,
+      "voixFin": 332
+    },
+    {
+      "texte": "L'arrière s'use plus vite que l'avant : contrôle les deux.",
+      "etat": {
+        "zoom": 1.7,
+        "cx": 560,
+        "cy": 1000,
+        "focus": [
+          "crampon"
+        ],
+        "etiquettes": []
+      },
+      "debut": 330,
+      "fin": 416,
+      "voixDebut": 335,
+      "voixFin": 422
+    }
+  ],
+  "outro": {
+    "debut": 416,
+    "voixDebut": 426,
+    "voixFin": 510,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "67-terrain",
+  "numero": "07",
+  "titre": "Le bon pneu pour ton terrain",
+  "serie": "Pneus",
+  "total": 7,
+  "fps": 30,
+  "duree": 581,
+  "rendu": "3d",
+  "scene": "pneu",
+  "depart": {
+    "zoom": 1.05,
+    "cx": 540,
+    "cy": 1060,
+    "roue": 1
+  },
+  "lignes": [
+    {
+      "texte": "Un pneu ne fait pas tout, partout.",
+      "etat": {
+        "zoom": 1.05,
+        "cx": 540,
+        "cy": 1060,
+        "roue": 1
+      },
+      "debut": 0,
+      "fin": 68,
+      "voixDebut": 14,
+      "voixFin": 70
+    },
+    {
+      "texte": "Dans la boue, des crampons hauts et espacés, qui se vident.",
+      "etat": {
+        "zoom": 2.2,
+        "cx": 560,
+        "cy": 940,
+        "focus": [
+          "crampon"
+        ],
+        "etiquettes": [
+          {
+            "cible": "crampon",
+            "texte": "Boue"
+          }
+        ]
+      },
+      "debut": 68,
+      "fin": 167,
+      "voixDebut": 73,
+      "voixFin": 168
+    },
+    {
+      "texte": "Sur sol dur et caillouteux, des crampons plus bas et plus serrés.",
+      "etat": {
+        "focus": [
+          "crampon"
+        ],
+        "etiquettes": [
+          {
+            "cible": "crampon",
+            "texte": "Sol dur"
+          }
+        ]
+      },
+      "debut": 167,
+      "fin": 272,
+      "voixDebut": 172,
+      "voixFin": 273
+    },
+    {
+      "texte": "Pour le trail, un pneu mixte tient aussi sur la route.",
+      "etat": {
+        "zoom": 1.7,
+        "cx": 560,
+        "cy": 1000,
+        "focus": [
+          "carcasse"
+        ],
+        "etiquettes": [
+          {
+            "cible": "carcasse",
+            "texte": "Mixte"
+          }
+        ]
+      },
+      "debut": 272,
+      "fin": 368,
+      "voixDebut": 277,
+      "voixFin": 369
+    },
+    {
+      "texte": "Dis-nous où tu roules : on t'aide à choisir.",
+      "etat": {
+        "zoom": 1.05,
+        "cx": 540,
+        "cy": 1060,
+        "focus": [],
+        "etiquettes": []
+      },
+      "debut": 368,
+      "fin": 436,
+      "voixDebut": 373,
+      "voixFin": 440
+    }
+  ],
+  "outro": {
+    "debut": 436,
+    "voixDebut": 446,
+    "voixFin": 530,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

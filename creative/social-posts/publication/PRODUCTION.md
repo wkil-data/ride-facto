@@ -67,8 +67,13 @@ Débats uniquement sur des sujets moto (technique, entretien, pratique) : jamais
   (`reels.mjs` le passe dans la timeline, `SeriePiston.tsx` affiche la scène et les repères correspondants ; le moteur reste la scène
   par défaut, les séries existantes ne doivent pas changer). Construire et vérifier la pièce sur 2 ou 3 images fixes avant de rendre la série.
   Mécanique exacte et prudente : la pièce doit ressembler à la vraie, sans détail inventé.
-  Scènes existantes : `amortisseur` (`src/Amortisseur3D.tsx`, monoamortisseur à réservoir en écorché) et `frein`
-  (`src/Frein3D.tsx`, disque et étrier flottant coupé). Prochaines pièces : embrayage, pneus, chaîne et transmission.
+  Scènes existantes : `amortisseur` (`src/Amortisseur3D.tsx`, monoamortisseur à réservoir en écorché), `frein`
+  (`src/Frein3D.tsx`, disque et étrier flottant coupé), `embrayage` (`src/Embrayage3D.tsx`, multidisque à bain d'huile en
+  écorché : cloche, disques garnis et lisses, noix, plateau, ressorts, tige de débrayage) et `pneu` (`src/Pneu3D.tsx`, roue
+  coupée dans son axe : crampons, carcasse, talons, jante, chambre ou bib mousse). Prochaines pièces : chaîne et transmission,
+  refroidissement, injection et carburation, batterie et circuit de charge.
+  Images fixes de contrôle : un `remotion still` isolé sort sans éclairage d'environnement (métal noir) ; contrôler plutôt sur un
+  court `remotion render` (`--frames=`) d'une timeline d'essai.
 - Voix courte : 30 secondes au plus, environ 400 caractères par réel. Crédits ElevenLabs : 40 000 caractères par mois (renouvellement
   le 15), vérifier le solde avant de générer ; s'il ne suffit pas, réduire les textes ou s'arrêter et le signaler au gérant (une offre
   supérieure est une dépense à faire valider).

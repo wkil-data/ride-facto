@@ -1,0 +1,634 @@
+{
+ "serie": "pneus",
+ "etiquette": "Pneus",
+ "sortie": "content/a-valider/reels-motion-design/serie-pneus",
+ "voix": {
+  "moteur": "elevenlabs",
+  "voix": "aQROLel5sQbj1vuIVi6B",
+  "nom": "Nicolas - Narrator (bibliothèque ElevenLabs)",
+  "modele": "eleven_multilingual_v2",
+  "prise": "continue",
+  "reglages": {
+   "stability": 0.38,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.06
+  }
+ },
+ "outro": {
+  "voix": "Si tu veux en savoir plus sur la mécanique, suis-nous !",
+  "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+  "texte": ""
+ },
+ "notes": "Comme serie-freins.json ; scene pneu (src/Pneu3D.tsx).",
+ "rendu": "3d",
+ "scene": "pneu",
+ "reels": [
+  {
+   "id": "61-structure",
+   "numero": "01",
+   "titre": "Lire un pneu tout-terrain",
+   "depart": {
+    "zoom": 1.05,
+    "cx": 540,
+    "cy": 1060,
+    "roue": 1
+   },
+   "lignes": [
+    {
+     "texte": "Ton pneu tout-terrain, ce n'est pas qu'une gomme : c'est une structure.",
+     "etat": {
+      "zoom": 1.05,
+      "cx": 540,
+      "cy": 1060,
+      "roue": 1
+     }
+    },
+    {
+     "texte": "En haut, les crampons mordent dans le terrain.",
+     "etat": {
+      "zoom": 2.2,
+      "cx": 560,
+      "cy": 940,
+      "focus": [
+       "crampon"
+      ],
+      "etiquettes": [
+       {
+        "cible": "crampon",
+        "texte": "Crampons"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Sous eux, la carcasse tient la forme et les flancs encaissent les chocs.",
+     "etat": {
+      "zoom": 1.7,
+      "cx": 560,
+      "cy": 1000,
+      "focus": [
+       "carcasse",
+       "flanc"
+      ],
+      "etiquettes": [
+       {
+        "cible": "carcasse",
+        "texte": "Carcasse"
+       },
+       {
+        "cible": "flanc",
+        "texte": "Flanc"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "En bas, le talon se loge dans les crochets de la jante.",
+     "etat": {
+      "zoom": 2.1,
+      "cx": 560,
+      "cy": 1060,
+      "focus": [
+       "talon",
+       "jante"
+      ],
+      "etiquettes": [
+       {
+        "cible": "talon",
+        "texte": "Talon"
+       },
+       {
+        "cible": "jante",
+        "texte": "Jante"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Et dedans, une chambre à air ou une mousse.",
+     "etat": {
+      "zoom": 1.7,
+      "cx": 560,
+      "cy": 1000,
+      "focus": [
+       "chambre"
+      ],
+      "etiquettes": [
+       {
+        "cible": "chambre",
+        "texte": "Chambre à air"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "62-pression",
+   "numero": "02",
+   "titre": "La pression",
+   "depart": {
+    "zoom": 1.05,
+    "cx": 540,
+    "cy": 1060,
+    "roue": 1
+   },
+   "lignes": [
+    {
+     "texte": "En tout-terrain, on roule souvent moins gonflé que sur la route.",
+     "etat": {
+      "zoom": 1.7,
+      "cx": 560,
+      "cy": 1000,
+      "gonflage": 0.8,
+      "focus": [
+       "chambre"
+      ],
+      "etiquettes": [
+       {
+        "cible": "chambre",
+        "texte": "Moins de pression"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Le pneu s'écrase un peu plus et les crampons mordent mieux.",
+     "etat": {
+      "zoom": 2.2,
+      "cx": 560,
+      "cy": 940,
+      "focus": [
+       "crampon"
+      ],
+      "etiquettes": [
+       {
+        "cible": "crampon",
+        "texte": "Plus d'accroche"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Trop bas, la chambre peut se pincer contre la jante au premier choc.",
+     "etat": {
+      "zoom": 2.1,
+      "cx": 560,
+      "cy": 1060,
+      "gonflage": 0.45,
+      "focus": [
+       "chambre",
+       "jante"
+      ],
+      "etiquettes": [
+       {
+        "cible": "jante",
+        "texte": "Jante"
+       }
+      ]
+     },
+     "lent": [
+      "gonflage"
+     ]
+    },
+    {
+     "texte": "Trop haut, la moto rebondit et décroche.",
+     "etat": {
+      "zoom": 1.05,
+      "cx": 540,
+      "cy": 1060,
+      "gonflage": 1,
+      "focus": [],
+      "etiquettes": []
+     }
+    },
+    {
+     "texte": "La bonne valeur dépend du pneu, du terrain et de ta moto. Contrôle-la à froid, avant de rouler.",
+     "etat": {
+      "zoom": 1.7,
+      "cx": 560,
+      "cy": 1000,
+      "focus": [
+       "chambre"
+      ],
+      "etiquettes": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "63-mousse",
+   "numero": "03",
+   "titre": "Chambre ou bib mousse",
+   "depart": {
+    "zoom": 1.05,
+    "cx": 540,
+    "cy": 1060,
+    "roue": 1
+   },
+   "lignes": [
+    {
+     "texte": "Une chambre à air, c'est léger, mais ça crève.",
+     "etat": {
+      "zoom": 1.7,
+      "cx": 560,
+      "cy": 1000,
+      "focus": [
+       "chambre"
+      ],
+      "etiquettes": [
+       {
+        "cible": "chambre",
+        "texte": "Chambre à air"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Le bib mousse remplace la chambre : plus de crevaison à plat.",
+     "etat": {
+      "mousse": 1,
+      "focus": [
+       "mousse"
+      ],
+      "etiquettes": [
+       {
+        "cible": "mousse",
+        "texte": "Bib mousse"
+       }
+      ]
+     },
+     "lent": [
+      "mousse"
+     ]
+    },
+    {
+     "texte": "Il se monte avec un outillage et une graisse spécifiques.",
+     "etat": {
+      "zoom": 2.1,
+      "cx": 560,
+      "cy": 1060,
+      "focus": [
+       "talon",
+       "jante"
+      ],
+      "etiquettes": [
+       {
+        "cible": "talon",
+        "texte": "Montage serré"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Avec la chaleur et les heures, il se tasse : on le contrôle et on le remplace.",
+     "etat": {
+      "zoom": 1.7,
+      "cx": 560,
+      "cy": 1000,
+      "mousse": 0.6,
+      "gonflage": 0,
+      "focus": [
+       "mousse"
+      ],
+      "etiquettes": [
+       {
+        "cible": "mousse",
+        "texte": "Mousse tassée"
+       }
+      ]
+     },
+     "lent": [
+      "mousse"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "64-crampons",
+   "numero": "04",
+   "titre": "Les crampons usés",
+   "depart": {
+    "zoom": 1.05,
+    "cx": 540,
+    "cy": 1060,
+    "roue": 1
+   },
+   "lignes": [
+    {
+     "texte": "Regarde tes crampons de près.",
+     "etat": {
+      "zoom": 2.2,
+      "cx": 560,
+      "cy": 940,
+      "roue": 0.6,
+      "focus": [
+       "crampon"
+      ],
+      "etiquettes": []
+     }
+    },
+    {
+     "texte": "Neufs, leurs arêtes sont vives : ils accrochent.",
+     "etat": {
+      "focus": [
+       "crampon"
+      ],
+      "etiquettes": [
+       {
+        "cible": "crampon",
+        "texte": "Arêtes vives"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Usés, ils s'arrondissent et raccourcissent.",
+     "etat": {
+      "usure": 1,
+      "focus": [
+       "crampon"
+      ],
+      "etiquettes": [
+       {
+        "cible": "crampon",
+        "texte": "Crampons arrondis"
+       }
+      ]
+     },
+     "lent": [
+      "usure"
+     ]
+    },
+    {
+     "texte": "Au freinage et dans les montées, la moto décroche plus tôt.",
+     "etat": {
+      "zoom": 1.05,
+      "cx": 540,
+      "cy": 1060,
+      "roue": 1,
+      "focus": [],
+      "etiquettes": []
+     }
+    },
+    {
+     "texte": "L'arrière s'use plus vite que l'avant : contrôle les deux.",
+     "etat": {
+      "zoom": 1.7,
+      "cx": 560,
+      "cy": 1000,
+      "focus": [
+       "crampon"
+      ],
+      "etiquettes": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "65-montage",
+   "numero": "05",
+   "titre": "Le montage",
+   "depart": {
+    "zoom": 1.05,
+    "cx": 540,
+    "cy": 1060,
+    "roue": 1
+   },
+   "lignes": [
+    {
+     "texte": "Démonter un pneu tout-terrain, ça demande de la méthode.",
+     "etat": {
+      "zoom": 1.05,
+      "cx": 540,
+      "cy": 1060,
+      "roue": 0.3
+     }
+    },
+    {
+     "texte": "Pour sortir, le talon doit passer dans le creux de la jante.",
+     "etat": {
+      "zoom": 2.1,
+      "cx": 560,
+      "cy": 1060,
+      "focus": [
+       "talon",
+       "jante"
+      ],
+      "etiquettes": [
+       {
+        "cible": "talon",
+        "texte": "Talon"
+       },
+       {
+        "cible": "creux",
+        "texte": "Creux de jante"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Au remontage, un démonte-pneu mal placé pince la chambre.",
+     "etat": {
+      "focus": [
+       "chambre"
+      ],
+      "etiquettes": [
+       {
+        "cible": "chambre",
+        "texte": "Chambre pincée"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "On gonfle, puis on vérifie que le talon est bien en place tout autour.",
+     "etat": {
+      "zoom": 1.7,
+      "cx": 560,
+      "cy": 1000,
+      "focus": [
+       "talon"
+      ],
+      "etiquettes": [
+       {
+        "cible": "talon",
+        "texte": "Talon en place"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "66-pincement",
+   "numero": "06",
+   "titre": "La crevaison par pincement",
+   "depart": {
+    "zoom": 1.05,
+    "cx": 540,
+    "cy": 1060,
+    "roue": 1
+   },
+   "lignes": [
+    {
+     "texte": "Un choc franc sur une pierre : le pneu s'écrase jusqu'à la jante.",
+     "etat": {
+      "zoom": 2.1,
+      "cx": 560,
+      "cy": 1060,
+      "roue": 1,
+      "gonflage": 0.5,
+      "focus": [
+       "jante"
+      ],
+      "etiquettes": []
+     },
+     "sons": [
+      {
+       "type": "blocage",
+       "a": 0.3
+      }
+     ]
+    },
+    {
+     "texte": "La chambre se fait pincer entre les deux.",
+     "etat": {
+      "focus": [
+       "chambre"
+      ],
+      "etiquettes": [
+       {
+        "cible": "chambre",
+        "texte": "Pincement"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Résultat : deux petits trous côte à côte.",
+     "etat": {
+      "zoom": 1.7,
+      "cx": 560,
+      "cy": 1000,
+      "focus": [
+       "chambre"
+      ],
+      "etiquettes": [
+       {
+        "cible": "chambre",
+        "texte": "Deux petits trous"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Souvent, la pression était trop basse pour le terrain.",
+     "etat": {
+      "focus": [],
+      "etiquettes": []
+     }
+    },
+    {
+     "texte": "Avec un bib mousse, ce risque disparaît.",
+     "etat": {
+      "mousse": 1,
+      "focus": [
+       "mousse"
+      ],
+      "etiquettes": [
+       {
+        "cible": "mousse",
+        "texte": "Bib mousse"
+       }
+      ]
+     },
+     "lent": [
+      "mousse"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "67-terrain",
+   "numero": "07",
+   "titre": "Le bon pneu pour ton terrain",
+   "depart": {
+    "zoom": 1.05,
+    "cx": 540,
+    "cy": 1060,
+    "roue": 1
+   },
+   "lignes": [
+    {
+     "texte": "Un pneu ne fait pas tout, partout.",
+     "etat": {
+      "zoom": 1.05,
+      "cx": 540,
+      "cy": 1060,
+      "roue": 1
+     }
+    },
+    {
+     "texte": "Dans la boue, des crampons hauts et espacés, qui se vident.",
+     "etat": {
+      "zoom": 2.2,
+      "cx": 560,
+      "cy": 940,
+      "focus": [
+       "crampon"
+      ],
+      "etiquettes": [
+       {
+        "cible": "crampon",
+        "texte": "Boue"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Sur sol dur et caillouteux, des crampons plus bas et plus serrés.",
+     "etat": {
+      "focus": [
+       "crampon"
+      ],
+      "etiquettes": [
+       {
+        "cible": "crampon",
+        "texte": "Sol dur"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Pour le trail, un pneu mixte tient aussi sur la route.",
+     "etat": {
+      "zoom": 1.7,
+      "cx": 560,
+      "cy": 1000,
+      "focus": [
+       "carcasse"
+      ],
+      "etiquettes": [
+       {
+        "cible": "carcasse",
+        "texte": "Mixte"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Dis-nous où tu roules : on t'aide à choisir.",
+     "etat": {
+      "zoom": 1.05,
+      "cx": 540,
+      "cy": 1060,
+      "focus": [],
+      "etiquettes": []
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "55-usure",
+  "numero": "05",
+  "titre": "Les disques usés",
+  "serie": "Embrayage",
+  "total": 7,
+  "fps": 30,
+  "duree": 573,
+  "rendu": "3d",
+  "scene": "embrayage",
+  "depart": {
+    "zoom": 1,
+    "cx": 540,
+    "cy": 950,
+    "roue": 1
+  },
+  "lignes": [
+    {
+      "texte": "Les garnitures s'usent un peu à chaque démarrage.",
+      "etat": {
+        "zoom": 1.65,
+        "cx": 600,
+        "cy": 1010,
+        "roue": 1,
+        "usure": 0.8,
+        "focus": [
+          "garni",
+          "garniture"
+        ],
+        "etiquettes": [
+          {
+            "cible": "garniture",
+            "texte": "Garniture"
+          }
+        ]
+      },
+      "lent": [
+        "usure"
+      ],
+      "debut": 0,
+      "fin": 85,
+      "voixDebut": 14,
+      "voixFin": 87
+    },
+    {
+      "texte": "Au contrôle, on sort tout l'empilage.",
+      "etat": {
+        "zoom": 0.62,
+        "cx": 540,
+        "cy": 640,
+        "roue": 0.3,
+        "demonte": 1,
+        "focus": [],
+        "etiquettes": []
+      },
+      "sons": [
+        {
+          "type": "glisse",
+          "a": 0.15
+        }
+      ],
+      "debut": 85,
+      "fin": 150,
+      "voixDebut": 90,
+      "voixFin": 151
+    },
+    {
+      "texte": "On mesure l'épaisseur des disques garnis et la planéité des disques lisses.",
+      "etat": {
+        "focus": [
+          "garni",
+          "garniture",
+          "lisse"
+        ],
+        "etiquettes": [
+          {
+            "cible": "garni",
+            "texte": "Épaisseur"
+          },
+          {
+            "cible": "lisse",
+            "texte": "Planéité"
+          }
+        ]
+      },
+      "debut": 150,
+      "fin": 272,
+      "voixDebut": 155,
+      "voixFin": 273
+    },
+    {
+      "texte": "Les ressorts fatiguent aussi : on mesure leur longueur.",
+      "etat": {
+        "focus": [
+          "ressort"
+        ],
+        "etiquettes": [
+          {
+            "cible": "ressort",
+            "texte": "Ressorts"
+          }
+        ]
+      },
+      "debut": 272,
+      "fin": 366,
+      "voixDebut": 277,
+      "voixFin": 367
+    },
+    {
+      "texte": "Tout se compare aux cotes du constructeur.",
+      "etat": {
+        "zoom": 1,
+        "cx": 540,
+        "cy": 950,
+        "demonte": 0,
+        "usure": 0,
+        "roue": 1,
+        "focus": [],
+        "etiquettes": []
+      },
+      "debut": 366,
+      "fin": 428,
+      "voixDebut": 371,
+      "voixFin": 435
+    }
+  ],
+  "outro": {
+    "debut": 428,
+    "voixDebut": 438,
+    "voixFin": 522,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

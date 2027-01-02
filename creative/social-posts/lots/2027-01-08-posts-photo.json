@@ -1,0 +1,160 @@
+{
+ "lot": "2027-01-08-posts-photo",
+ "sortie": "content/publication/posts-photo",
+ "visuels": [
+  {
+   "fichier": "2027-01-08-vidange.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1762700048621.jpg",
+    "cadrage": "50% 50%",
+    "badge": "Vidange",
+    "titre": "Après les gués,|*contrôle ton huile.*",
+    "sousTitre": "Huile laiteuse, niveau qui monte : on vidange et on cherche l'entrée d'eau."
+   }
+  },
+  {
+   "fichier": "2027-01-08-filtre-a-air.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1729442045642.jpg",
+    "cadrage": "50% 50%",
+    "badge": "Filtre à air",
+    "titre": "La poussière,|*ton filtre la retient.*",
+    "sousTitre": "Nettoyé, huilé ou remplacé selon le modèle, boîte à air contrôlée."
+   }
+  },
+  {
+   "fichier": "2027-01-09-bougie-allumage.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1619849040164.jpg",
+    "cadrage": "50% 60%",
+    "badge": "Bougie et allumage",
+    "titre": "Une étincelle franche,|*un moteur qui tourne rond.*",
+    "sousTitre": "Bougie, antiparasite et bobine contrôlés, remplacés si besoin."
+   }
+  },
+  {
+   "fichier": "2027-01-09-soupapes.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1762236093087.jpg",
+    "cadrage": "50% 100%",
+    "badge": "Soupapes",
+    "titre": "Dur à démarrer ?|*Vérifie le jeu aux soupapes.*",
+    "sousTitre": "Jeu mesuré et réglé aux valeurs du constructeur, sur les 4 temps."
+   }
+  },
+  {
+   "fichier": "2027-01-10-moteur-2-temps.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1630561482197.jpg",
+    "cadrage": "50% 80%",
+    "badge": "Moteur 2 temps",
+    "titre": "Ton 2 temps manque|*de patate ?*",
+    "sousTitre": "Compression mesurée, piston et segments contrôlés, haut moteur refait si besoin."
+   }
+  },
+  {
+   "fichier": "2027-01-10-demarrage.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1794654577131.jpg",
+    "cadrage": "50% 50%",
+    "badge": "Démarrage",
+    "titre": "Elle tousse|*et refuse de partir ?*",
+    "sousTitre": "Batterie, démarreur, bougie et alimentation contrôlés dans l'ordre."
+   }
+  },
+  {
+   "fichier": "2027-01-11-electricite.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1661244934201.jpg",
+    "cadrage": "50% 50%",
+    "badge": "Électricité",
+    "titre": "Un phare qui faiblit,|*un voyant qui s'allume ?*",
+    "sousTitre": "Circuit de charge, faisceau et connexions contrôlés au multimètre."
+   }
+  },
+  {
+   "fichier": "2027-01-11-injection.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1621655217561.jpg",
+    "cadrage": "50% 50%",
+    "badge": "Injection",
+    "titre": "Elle hésite|*à l'accélération ?*",
+    "sousTitre": "Lecture des codes défaut, capteurs et alimentation contrôlés."
+   }
+  },
+  {
+   "fichier": "2027-01-12-apres-chute.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1550149550.jpg",
+    "cadrage": "50% 50%",
+    "badge": "Après une chute",
+    "titre": "Une chute, même bête ?|*On contrôle tout.*",
+    "sousTitre": "Leviers, commandes, direction, roues et fuites vérifiés avant de repartir."
+   }
+  },
+  {
+   "fichier": "2027-01-12-poste-de-pilotage.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1781343199643.jpg",
+    "cadrage": "50% 50%",
+    "badge": "Poste de pilotage",
+    "titre": "Une moto réglée|*à ta taille.*",
+    "sousTitre": "Guidon, leviers, sélecteur et frein arrière placés pour toi."
+   }
+  },
+  {
+   "fichier": "2027-01-13-biellettes.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1782199537612.jpg",
+    "cadrage": "50% 50%",
+    "badge": "Biellettes",
+    "titre": "Un arrière qui grince|*ou qui cogne ?*",
+    "sousTitre": "Roulements de biellettes et de bras oscillant démontés, graissés ou remplacés."
+   }
+  },
+  {
+   "fichier": "2027-01-13-bib-mousse.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1626086459590.jpg",
+    "cadrage": "50% 60%",
+    "badge": "Bib mousse",
+    "titre": "Fini les crevaisons|*en enduro.*",
+    "sousTitre": "Bib mousse monté avec l'outillage adapté, usure contrôlée."
+   }
+  },
+  {
+   "fichier": "2027-01-14-tubeless.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1582092722995.jpg",
+    "cadrage": "50% 100%",
+    "badge": "Tubeless",
+    "titre": "Ton pneu tubeless,|*bien étanche.*",
+    "sousTitre": "Montage, jante et valve contrôlées, réparation de crevaison."
+   }
+  },
+  {
+   "fichier": "2027-01-14-avant-la-rando.jpg",
+   "composition": "PubPhoto",
+   "props": {
+    "photo": "photos/unsplash-1730988126850.jpg",
+    "cadrage": "50% 100%",
+    "badge": "Avant la rando",
+    "titre": "Une sortie entre potes ?|*On prépare ta moto.*",
+    "sousTitre": "Pneus, freins, chaîne, niveaux et éclairage contrôlés avant de partir."
+   }
+  }
+ ]
+}

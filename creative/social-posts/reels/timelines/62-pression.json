@@ -1,0 +1,126 @@
+{
+  "id": "62-pression",
+  "numero": "02",
+  "titre": "La pression",
+  "serie": "Pneus",
+  "total": 7,
+  "fps": 30,
+  "duree": 693,
+  "rendu": "3d",
+  "scene": "pneu",
+  "depart": {
+    "zoom": 1.05,
+    "cx": 540,
+    "cy": 1060,
+    "roue": 1
+  },
+  "lignes": [
+    {
+      "texte": "En tout-terrain, on roule souvent moins gonflé que sur la route.",
+      "etat": {
+        "zoom": 1.7,
+        "cx": 560,
+        "cy": 1000,
+        "gonflage": 0.8,
+        "focus": [
+          "chambre"
+        ],
+        "etiquettes": [
+          {
+            "cible": "chambre",
+            "texte": "Moins de pression"
+          }
+        ]
+      },
+      "debut": 0,
+      "fin": 104,
+      "voixDebut": 14,
+      "voixFin": 104
+    },
+    {
+      "texte": "Le pneu s'écrase un peu plus et les crampons mordent mieux.",
+      "etat": {
+        "zoom": 2.2,
+        "cx": 560,
+        "cy": 940,
+        "focus": [
+          "crampon"
+        ],
+        "etiquettes": [
+          {
+            "cible": "crampon",
+            "texte": "Plus d'accroche"
+          }
+        ]
+      },
+      "debut": 104,
+      "fin": 192,
+      "voixDebut": 109,
+      "voixFin": 194
+    },
+    {
+      "texte": "Trop bas, la chambre peut se pincer contre la jante au premier choc.",
+      "etat": {
+        "zoom": 2.1,
+        "cx": 560,
+        "cy": 1060,
+        "gonflage": 0.45,
+        "focus": [
+          "chambre",
+          "jante"
+        ],
+        "etiquettes": [
+          {
+            "cible": "jante",
+            "texte": "Jante"
+          }
+        ]
+      },
+      "lent": [
+        "gonflage"
+      ],
+      "debut": 192,
+      "fin": 299,
+      "voixDebut": 197,
+      "voixFin": 301
+    },
+    {
+      "texte": "Trop haut, la moto rebondit et décroche.",
+      "etat": {
+        "zoom": 1.05,
+        "cx": 540,
+        "cy": 1060,
+        "gonflage": 1,
+        "focus": [],
+        "etiquettes": []
+      },
+      "debut": 299,
+      "fin": 396,
+      "voixDebut": 304,
+      "voixFin": 397
+    },
+    {
+      "texte": "La bonne valeur dépend du pneu, du terrain et de ta moto. Contrôle-la à froid, avant de rouler.",
+      "etat": {
+        "zoom": 1.7,
+        "cx": 560,
+        "cy": 1000,
+        "focus": [
+          "chambre"
+        ],
+        "etiquettes": []
+      },
+      "debut": 396,
+      "fin": 551,
+      "voixDebut": 401,
+      "voixFin": 558
+    }
+  ],
+  "outro": {
+    "debut": 551,
+    "voixDebut": 561,
+    "voixFin": 642,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

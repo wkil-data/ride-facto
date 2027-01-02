@@ -1,0 +1,141 @@
+{
+  "id": "51-principe",
+  "numero": "01",
+  "titre": "Comment ça marche",
+  "serie": "Embrayage",
+  "total": 7,
+  "fps": 30,
+  "duree": 699,
+  "rendu": "3d",
+  "scene": "embrayage",
+  "depart": {
+    "zoom": 1,
+    "cx": 540,
+    "cy": 950,
+    "roue": 1
+  },
+  "lignes": [
+    {
+      "texte": "Ton embrayage relie le moteur à la boîte de vitesses.",
+      "etat": {
+        "zoom": 1,
+        "cx": 540,
+        "cy": 950,
+        "roue": 1
+      },
+      "debut": 0,
+      "fin": 99,
+      "voixDebut": 14,
+      "voixFin": 101
+    },
+    {
+      "texte": "La cloche tourne avec le moteur, et les disques garnis tournent avec elle.",
+      "etat": {
+        "zoom": 1.65,
+        "cx": 600,
+        "cy": 1010,
+        "focus": [
+          "cloche",
+          "garni",
+          "garniture"
+        ],
+        "etiquettes": [
+          {
+            "cible": "cloche",
+            "texte": "Cloche"
+          },
+          {
+            "cible": "garni",
+            "texte": "Disque garni"
+          }
+        ]
+      },
+      "debut": 99,
+      "fin": 221,
+      "voixDebut": 104,
+      "voixFin": 222
+    },
+    {
+      "texte": "Entre eux, des disques lisses tournent avec la noix, côté boîte.",
+      "etat": {
+        "focus": [
+          "lisse",
+          "noix"
+        ],
+        "etiquettes": [
+          {
+            "cible": "lisse",
+            "texte": "Disque lisse"
+          },
+          {
+            "cible": "noix",
+            "texte": "Noix"
+          }
+        ]
+      },
+      "debut": 221,
+      "fin": 331,
+      "voixDebut": 226,
+      "voixFin": 333
+    },
+    {
+      "texte": "Les ressorts serrent le tout : le moteur entraîne la roue.",
+      "etat": {
+        "zoom": 1.5,
+        "cx": 560,
+        "cy": 930,
+        "focus": [
+          "ressort",
+          "plateau"
+        ],
+        "etiquettes": [
+          {
+            "cible": "ressort",
+            "texte": "Ressorts"
+          },
+          {
+            "cible": "plateau",
+            "texte": "Plateau de pression"
+          }
+        ]
+      },
+      "debut": 331,
+      "fin": 416,
+      "voixDebut": 336,
+      "voixFin": 417
+    },
+    {
+      "texte": "Tu tires le levier : le plateau se soulève, les disques se séparent, le moteur tourne seul.",
+      "etat": {
+        "debraye": 1,
+        "focus": [
+          "plateau",
+          "tige"
+        ],
+        "etiquettes": [
+          {
+            "cible": "plateau",
+            "texte": "Plateau soulevé"
+          }
+        ]
+      },
+      "sons": [
+        {
+          "type": "clic",
+          "a": 0.1
+        }
+      ],
+      "debut": 416,
+      "fin": 555,
+      "voixDebut": 421,
+      "voixFin": 561
+    }
+  ],
+  "outro": {
+    "debut": 555,
+    "voixDebut": 565,
+    "voixFin": 648,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

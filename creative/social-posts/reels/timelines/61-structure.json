@@ -1,0 +1,133 @@
+{
+  "id": "61-structure",
+  "numero": "01",
+  "titre": "Lire un pneu tout-terrain",
+  "serie": "Pneus",
+  "total": 7,
+  "fps": 30,
+  "duree": 607,
+  "rendu": "3d",
+  "scene": "pneu",
+  "depart": {
+    "zoom": 1.05,
+    "cx": 540,
+    "cy": 1060,
+    "roue": 1
+  },
+  "lignes": [
+    {
+      "texte": "Ton pneu tout-terrain, ce n'est pas qu'une gomme : c'est une structure.",
+      "etat": {
+        "zoom": 1.05,
+        "cx": 540,
+        "cy": 1060,
+        "roue": 1
+      },
+      "debut": 0,
+      "fin": 101,
+      "voixDebut": 14,
+      "voixFin": 102
+    },
+    {
+      "texte": "En haut, les crampons mordent dans le terrain.",
+      "etat": {
+        "zoom": 2.2,
+        "cx": 560,
+        "cy": 940,
+        "focus": [
+          "crampon"
+        ],
+        "etiquettes": [
+          {
+            "cible": "crampon",
+            "texte": "Crampons"
+          }
+        ]
+      },
+      "debut": 101,
+      "fin": 183,
+      "voixDebut": 106,
+      "voixFin": 185
+    },
+    {
+      "texte": "Sous eux, la carcasse tient la forme et les flancs encaissent les chocs.",
+      "etat": {
+        "zoom": 1.7,
+        "cx": 560,
+        "cy": 1000,
+        "focus": [
+          "carcasse",
+          "flanc"
+        ],
+        "etiquettes": [
+          {
+            "cible": "carcasse",
+            "texte": "Carcasse"
+          },
+          {
+            "cible": "flanc",
+            "texte": "Flanc"
+          }
+        ]
+      },
+      "debut": 183,
+      "fin": 296,
+      "voixDebut": 188,
+      "voixFin": 298
+    },
+    {
+      "texte": "En bas, le talon se loge dans les crochets de la jante.",
+      "etat": {
+        "zoom": 2.1,
+        "cx": 560,
+        "cy": 1060,
+        "focus": [
+          "talon",
+          "jante"
+        ],
+        "etiquettes": [
+          {
+            "cible": "talon",
+            "texte": "Talon"
+          },
+          {
+            "cible": "jante",
+            "texte": "Jante"
+          }
+        ]
+      },
+      "debut": 296,
+      "fin": 389,
+      "voixDebut": 301,
+      "voixFin": 390
+    },
+    {
+      "texte": "Et dedans, une chambre à air ou une mousse.",
+      "etat": {
+        "zoom": 1.7,
+        "cx": 560,
+        "cy": 1000,
+        "focus": [
+          "chambre"
+        ],
+        "etiquettes": [
+          {
+            "cible": "chambre",
+            "texte": "Chambre à air"
+          }
+        ]
+      },
+      "debut": 389,
+      "fin": 460,
+      "voixDebut": 394,
+      "voixFin": 464
+    }
+  ],
+  "outro": {
+    "debut": 460,
+    "voixDebut": 470,
+    "voixFin": 556,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}

@@ -717,7 +717,7 @@
    "source": [
     "content/a-valider/reels-motion-design/serie-amortisseurs/31-amortisseur.mp4"
    ],
-   "couverture": 6.0,
+   "couverture": 6,
    "legende": "Ton amortisseur, c'est un ressort et un frein hydraulique. On t'explique comment les deux travaillent ensemble.\n\nÉpisode 1 sur 7 de la série amortisseurs.\n\nTon amortisseur a déjà été révisé, ou il est d'origine ? Dis-le en commentaire."
   },
   {
@@ -1056,6 +1056,356 @@
     "content/publication/posts-photo/2027-01-07-protections.jpg"
    ],
    "legende": "Sabot, protège-mains, protège-radiateur.\n\nEn tout-terrain, la chute arrive. Les bonnes protections évitent qu'un levier cassé ou un radiateur percé ne termine ta sortie. On les monte à l'atelier.\n\nC'est quoi la protection que tu ne retires jamais de ta moto ? Dis-le en commentaire.\n\nRendez-vous au 0472 98 72 53 ou sur ride-factory.be."
+  },
+  {
+   "date": "2027-01-08",
+   "heure": "12:00",
+   "type": "reel",
+   "medias": [
+    "2027-01-08-reel-midi.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-embrayage/51-principe.mp4"
+   ],
+   "couverture": 3.8,
+   "legende": "Ton embrayage, c'est une pile de disques serrés par des ressorts.\n\nÉpisode 1 de la série embrayage : comment le moteur entraîne la roue, et ce qui se passe quand tu tires le levier.\n\nTu savais qu'il y avait autant de disques là-dedans ? Dis-le en commentaire.\n\nRide Factory, Mons. 0472 98 72 53."
+  },
+  {
+   "date": "2027-01-08",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2027-01-08-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2027-01-08-vidange.jpg"
+   ],
+   "legende": "Après les gués, contrôle ton huile.\n\nUne huile laiteuse ou un niveau qui monte, c'est souvent de l'eau dans le moteur. On vidange, on cherche par où elle est entrée et on remet ta moto en état.\n\nTu as déjà traversé un gué un peu trop profond ? Raconte en commentaire.\n\nRide Factory, Petite Rue des Prés 1 à Mons. 0472 98 72 53."
+  },
+  {
+   "date": "2027-01-08",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2027-01-08-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-pneus/61-structure.mp4"
+   ],
+   "couverture": 3.8,
+   "legende": "Ton pneu tout-terrain, ce n'est pas qu'une gomme.\n\nÉpisode 1 de la série pneus : crampons, carcasse, flancs, talon et chambre, chacun a son rôle.\n\nTu regardes l'état de tes pneus avant chaque sortie ? Dis-le en commentaire.\n\nRide Factory, Mons. 0472 98 72 53."
+  },
+  {
+   "date": "2027-01-08",
+   "heure": "20:30",
+   "type": "post",
+   "medias": [
+    "2027-01-08-photo-soir.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2027-01-08-filtre-a-air.jpg"
+   ],
+   "legende": "La poussière, ton filtre à air la retient.\n\nEn tout-terrain, un filtre encrassé fait perdre de la puissance et laisse passer ce qui use le moteur. On le nettoie, on l'huile ou on le remplace selon le modèle, et on contrôle la boîte à air.\n\nTu nettoies ton filtre après chaque sortie ? Sois honnête en commentaire.\n\nRendez-vous au 0472 98 72 53 ou sur ride-factory.be."
+  },
+  {
+   "date": "2027-01-09",
+   "heure": "12:00",
+   "type": "reel",
+   "medias": [
+    "2027-01-09-reel-midi.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-embrayage/52-huile.mp4"
+   ],
+   "couverture": 3.5,
+   "legende": "Ton embrayage baigne dans l'huile moteur. Et ça change tout.\n\nL'huile refroidit les disques. Une huile pas prévue pour les embrayages humides peut les faire patiner : prends celle que demande le constructeur.\n\nTu choisis ton huile comment : le manuel, le vendeur ou le prix ? Sois honnête en commentaire."
+  },
+  {
+   "date": "2027-01-09",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2027-01-09-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2027-01-09-bougie-allumage.jpg"
+   ],
+   "legende": "Une étincelle franche, un moteur qui tourne rond.\n\nRatés, démarrages difficiles, moteur qui hésite : on contrôle la bougie, l'antiparasite et la bobine, et on remplace ce qui est usé.\n\nTu sais lire la couleur d'une bougie ? Dis-le en commentaire.\n\nRide Factory, Petite Rue des Prés 1 à Mons. 0472 98 72 53."
+  },
+  {
+   "date": "2027-01-09",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2027-01-09-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-pneus/62-pression.mp4"
+   ],
+   "couverture": 3.5,
+   "legende": "En tout-terrain, la pression change tout.\n\nUn peu moins gonflé, le pneu accroche mieux. Trop bas, la chambre se pince au premier choc. La bonne valeur dépend du pneu, du terrain et de ta moto : contrôle-la à froid.\n\nTu roules à combien en tout-terrain ? Dis-le en commentaire."
+  },
+  {
+   "date": "2027-01-09",
+   "heure": "20:30",
+   "type": "post",
+   "medias": [
+    "2027-01-09-photo-soir.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2027-01-09-soupapes.jpg"
+   ],
+   "legende": "Dur à démarrer à chaud ? Vérifie le jeu aux soupapes.\n\nSur un 4 temps, un jeu qui se resserre peut rendre le démarrage difficile et abîmer les soupapes. On le mesure et on le règle aux valeurs du constructeur.\n\nTon jeu aux soupapes, il a été contrôlé quand pour la dernière fois ? Dis-le en commentaire.\n\nRendez-vous au 0472 98 72 53 ou sur ride-factory.be."
+  },
+  {
+   "date": "2027-01-10",
+   "heure": "12:00",
+   "type": "reel",
+   "medias": [
+    "2027-01-10-reel-midi.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-embrayage/53-patinage.mp4"
+   ],
+   "couverture": 3.5,
+   "legende": "Le moteur prend des tours, la moto n'accélère pas. Ton embrayage patine.\n\nLes disques glissent au lieu de serrer, chauffent et s'usent. Plus tu attends, plus il y a de pièces à changer.\n\nÇa t'est déjà arrivé en pleine montée ? Raconte en commentaire.\n\nRide Factory, Mons. 0472 98 72 53."
+  },
+  {
+   "date": "2027-01-10",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2027-01-10-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2027-01-10-moteur-2-temps.jpg"
+   ],
+   "legende": "Ton 2 temps manque de patate ?\n\nOn mesure la compression, on contrôle le piston et les segments, et on refait le haut moteur s'il le faut. Ton moteur retrouve sa pêche.\n\n2 temps ou 4 temps, tu es de quel camp ? Dis-le en commentaire.\n\nRide Factory, Petite Rue des Prés 1 à Mons. 0472 98 72 53."
+  },
+  {
+   "date": "2027-01-10",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2027-01-10-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-pneus/63-mousse.mp4"
+   ],
+   "couverture": 3.5,
+   "legende": "Chambre à air ou bib mousse ?\n\nLe bib mousse supprime la crevaison à plat, mais il se monte avec un outillage spécifique et se tasse avec le temps. La chambre reste plus légère.\n\nTu es team chambre ou team mousse ? Dis-le en commentaire.\n\nRide Factory, Mons. 0472 98 72 53."
+  },
+  {
+   "date": "2027-01-10",
+   "heure": "20:30",
+   "type": "post",
+   "medias": [
+    "2027-01-10-photo-soir.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2027-01-10-demarrage.jpg"
+   ],
+   "legende": "Elle tousse et refuse de partir ?\n\nOn cherche dans l'ordre : batterie, démarreur, bougie, alimentation. Pas de pièce changée au hasard, on trouve la cause.\n\nC'est quoi ta technique quand elle refuse de démarrer ? Dis-le en commentaire.\n\nRendez-vous au 0472 98 72 53 ou sur ride-factory.be."
+  },
+  {
+   "date": "2027-01-11",
+   "heure": "12:00",
+   "type": "reel",
+   "medias": [
+    "2027-01-11-reel-midi.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-embrayage/54-garde.mp4"
+   ],
+   "couverture": 3.8,
+   "legende": "Un peu de jeu au levier, c'est normal. Et c'est même indispensable.\n\nSans jeu, l'embrayage patine. Trop de jeu, il débraye mal et les vitesses accrochent. La bonne valeur est dans le manuel de ta moto.\n\nCâble ou hydraulique, tu as quoi sur ta moto ? Dis-le en commentaire."
+  },
+  {
+   "date": "2027-01-11",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2027-01-11-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2027-01-11-electricite.jpg"
+   ],
+   "legende": "Un phare qui faiblit, un voyant qui s'allume ?\n\nOn contrôle le circuit de charge, le faisceau et les connexions au multimètre. Un faux contact se trouve, il ne se devine pas.\n\nTu as déjà eu une panne électrique en pleine balade ? Raconte en commentaire.\n\nRide Factory, Petite Rue des Prés 1 à Mons. 0472 98 72 53."
+  },
+  {
+   "date": "2027-01-11",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2027-01-11-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-pneus/64-crampons.mp4"
+   ],
+   "couverture": 3.2,
+   "legende": "Des crampons arrondis, c'est de l'accroche en moins.\n\nNeufs, leurs arêtes sont vives. Usés, ils s'arrondissent et la moto décroche plus tôt au freinage et en montée. L'arrière s'use plus vite que l'avant.\n\nTu changes tes pneus tous les combien ? Dis-le en commentaire."
+  },
+  {
+   "date": "2027-01-11",
+   "heure": "20:30",
+   "type": "post",
+   "medias": [
+    "2027-01-11-photo-soir.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2027-01-11-injection.jpg"
+   ],
+   "legende": "Elle hésite à l'accélération ?\n\nSur une moto à injection, on lit les codes défaut, on contrôle les capteurs et l'alimentation en carburant. On répare la cause, pas le symptôme.\n\nInjection ou carbu, tu préfères quoi sur une tout-terrain ? Dis-le en commentaire.\n\nRendez-vous au 0472 98 72 53 ou sur ride-factory.be."
+  },
+  {
+   "date": "2027-01-12",
+   "heure": "12:00",
+   "type": "reel",
+   "medias": [
+    "2027-01-12-reel-midi.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-embrayage/55-usure.mp4"
+   ],
+   "couverture": 4,
+   "legende": "Un embrayage s'use un peu à chaque démarrage.\n\nAu contrôle, on sort l'empilage, on mesure l'épaisseur des disques garnis, la planéité des lisses et la longueur des ressorts, puis on compare aux cotes du constructeur.\n\nTon embrayage a combien d'heures ou de kilomètres ? Dis-le en commentaire.\n\nRide Factory, Mons. 0472 98 72 53."
+  },
+  {
+   "date": "2027-01-12",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2027-01-12-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2027-01-12-apres-chute.jpg"
+   ],
+   "legende": "Une chute, même bête ? On contrôle tout.\n\nLevier tordu, commande qui force, direction faussée, fuite discrète : après une chute, on vérifie avant que tu repartes.\n\nTa chute la plus bête, c'était quoi ? Raconte en commentaire.\n\nRide Factory, Petite Rue des Prés 1 à Mons. 0472 98 72 53."
+  },
+  {
+   "date": "2027-01-12",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2027-01-12-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-pneus/65-montage.mp4"
+   ],
+   "couverture": 3.5,
+   "legende": "Démonter un pneu tout-terrain, ça se fait avec méthode.\n\nLe talon doit passer dans le creux de la jante pour sortir. Au remontage, un démonte-pneu mal placé pince la chambre.\n\nTu montes tes pneus toi-même ? Raconte ta pire galère en commentaire.\n\nRide Factory, Mons. 0472 98 72 53."
+  },
+  {
+   "date": "2027-01-12",
+   "heure": "20:30",
+   "type": "post",
+   "medias": [
+    "2027-01-12-photo-soir.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2027-01-12-poste-de-pilotage.jpg"
+   ],
+   "legende": "Une moto réglée à ta taille, ça se sent dès les premiers mètres.\n\nGuidon, leviers, sélecteur et frein arrière : on place tout pour ta taille et ta façon de rouler, debout comme assis.\n\nTu as déjà réglé tes leviers, ou tu roules comme à la sortie du magasin ? Dis-le en commentaire.\n\nRendez-vous au 0472 98 72 53 ou sur ride-factory.be."
+  },
+  {
+   "date": "2027-01-13",
+   "heure": "12:00",
+   "type": "reel",
+   "medias": [
+    "2027-01-13-reel-midi.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-embrayage/56-erreurs.mp4"
+   ],
+   "couverture": 3.5,
+   "legende": "Ce qui use le plus un embrayage ? Rester au point de patinage.\n\nEn enduro, le patinage sert dans le technique, mais par petites touches. Démarrer en deuxième ou garder deux doigts sur le levier, ça chauffe aussi.\n\nTu roules avec deux doigts sur le levier ? Avoue en commentaire."
+  },
+  {
+   "date": "2027-01-13",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2027-01-13-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2027-01-13-biellettes.jpg"
+   ],
+   "legende": "Un arrière qui grince ou qui cogne ?\n\nLes roulements de biellettes et de bras oscillant prennent l'eau et la boue. On démonte, on nettoie, on graisse ou on remplace.\n\nTu les as déjà graissées, tes biellettes ? Sois honnête en commentaire.\n\nRide Factory, Petite Rue des Prés 1 à Mons. 0472 98 72 53."
+  },
+  {
+   "date": "2027-01-13",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2027-01-13-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-pneus/66-pincement.mp4"
+   ],
+   "couverture": 3.2,
+   "legende": "Deux petits trous côte à côte dans ta chambre ? C'est un pincement.\n\nUn choc franc écrase le pneu jusqu'à la jante et la chambre se fait pincer. Souvent, la pression était trop basse pour le terrain.\n\nTu as déjà crevé comme ça en pleine sortie ? Dis-le en commentaire."
+  },
+  {
+   "date": "2027-01-13",
+   "heure": "20:30",
+   "type": "post",
+   "medias": [
+    "2027-01-13-photo-soir.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2027-01-13-bib-mousse.jpg"
+   ],
+   "legende": "Fini les crevaisons en enduro.\n\nLe bib mousse remplace la chambre à air. On le monte avec l'outillage adapté et on contrôle son usure, parce qu'il se tasse avec le temps.\n\nBib mousse ou chambre, tu roules avec quoi ? Dis-le en commentaire.\n\nRendez-vous au 0472 98 72 53 ou sur ride-factory.be."
+  },
+  {
+   "date": "2027-01-14",
+   "heure": "12:00",
+   "type": "reel",
+   "medias": [
+    "2027-01-14-reel-midi.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-embrayage/57-debraye-mal.mp4"
+   ],
+   "couverture": 3.5,
+   "legende": "La première qui claque le matin, la moto qui fait un bond : ton embrayage débraye mal.\n\nDernier épisode de la série embrayage. À froid, l'huile colle un peu les disques. Si ça continue à chaud, on cherche du côté du réglage, de la commande ou des disques.\n\nÇa te fait ça le matin, à toi aussi ? Dis-le en commentaire.\n\nRide Factory, Mons. 0472 98 72 53."
+  },
+  {
+   "date": "2027-01-14",
+   "heure": "15:30",
+   "type": "post",
+   "medias": [
+    "2027-01-14-photo.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2027-01-14-tubeless.jpg"
+   ],
+   "legende": "Ton pneu tubeless, bien étanche.\n\nMontage, contrôle de la jante et de la valve, réparation de crevaison : on s'assure que ton pneu tient l'air.\n\nTubeless ou chambre sur ton trail ? Dis-le en commentaire.\n\nRide Factory, Petite Rue des Prés 1 à Mons. 0472 98 72 53."
+  },
+  {
+   "date": "2027-01-14",
+   "heure": "18:30",
+   "type": "reel",
+   "medias": [
+    "2027-01-14-reel.mp4"
+   ],
+   "source": [
+    "content/a-valider/reels-motion-design/serie-pneus/67-terrain.mp4"
+   ],
+   "couverture": 3.5,
+   "legende": "Boue, cailloux ou trail : chaque terrain a son pneu.\n\nDernier épisode de la série pneus. Dans la boue, des crampons hauts et espacés. Sur sol dur, plus bas et plus serrés. Pour le trail, un mixte.\n\nTu roules surtout sur quel terrain ? Dis-le en commentaire.\n\nRide Factory, Mons. 0472 98 72 53."
+  },
+  {
+   "date": "2027-01-14",
+   "heure": "20:30",
+   "type": "post",
+   "medias": [
+    "2027-01-14-photo-soir.jpg"
+   ],
+   "source": [
+    "content/publication/posts-photo/2027-01-14-avant-la-rando.jpg"
+   ],
+   "legende": "Une sortie entre potes ? On prépare ta moto.\n\nPneus, freins, chaîne, niveaux et éclairage contrôlés avant de partir. Tu roules l'esprit tranquille.\n\nTa prochaine rando, c'est où ? Dis-le en commentaire.\n\nRendez-vous au 0472 98 72 53 ou sur ride-factory.be."
   }
  ]
 }

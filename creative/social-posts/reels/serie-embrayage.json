@@ -1,0 +1,658 @@
+{
+ "serie": "embrayage",
+ "etiquette": "Embrayage",
+ "sortie": "content/a-valider/reels-motion-design/serie-embrayage",
+ "voix": {
+  "moteur": "elevenlabs",
+  "voix": "aQROLel5sQbj1vuIVi6B",
+  "nom": "Nicolas - Narrator (bibliothèque ElevenLabs)",
+  "modele": "eleven_multilingual_v2",
+  "prise": "continue",
+  "reglages": {
+   "stability": 0.38,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.06
+  }
+ },
+ "outro": {
+  "voix": "Si tu veux en savoir plus sur la mécanique, suis-nous !",
+  "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+  "texte": ""
+ },
+ "notes": "Comme serie-freins.json ; scene embrayage (src/Embrayage3D.tsx).",
+ "rendu": "3d",
+ "scene": "embrayage",
+ "reels": [
+  {
+   "id": "51-principe",
+   "numero": "01",
+   "titre": "Comment ça marche",
+   "depart": {
+    "zoom": 1,
+    "cx": 540,
+    "cy": 950,
+    "roue": 1
+   },
+   "lignes": [
+    {
+     "texte": "Ton embrayage relie le moteur à la boîte de vitesses.",
+     "etat": {
+      "zoom": 1,
+      "cx": 540,
+      "cy": 950,
+      "roue": 1
+     }
+    },
+    {
+     "texte": "La cloche tourne avec le moteur, et les disques garnis tournent avec elle.",
+     "etat": {
+      "zoom": 1.65,
+      "cx": 600,
+      "cy": 1010,
+      "focus": [
+       "cloche",
+       "garni",
+       "garniture"
+      ],
+      "etiquettes": [
+       {
+        "cible": "cloche",
+        "texte": "Cloche"
+       },
+       {
+        "cible": "garni",
+        "texte": "Disque garni"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Entre eux, des disques lisses tournent avec la noix, côté boîte.",
+     "etat": {
+      "focus": [
+       "lisse",
+       "noix"
+      ],
+      "etiquettes": [
+       {
+        "cible": "lisse",
+        "texte": "Disque lisse"
+       },
+       {
+        "cible": "noix",
+        "texte": "Noix"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Les ressorts serrent le tout : le moteur entraîne la roue.",
+     "etat": {
+      "zoom": 1.5,
+      "cx": 560,
+      "cy": 930,
+      "focus": [
+       "ressort",
+       "plateau"
+      ],
+      "etiquettes": [
+       {
+        "cible": "ressort",
+        "texte": "Ressorts"
+       },
+       {
+        "cible": "plateau",
+        "texte": "Plateau de pression"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Tu tires le levier : le plateau se soulève, les disques se séparent, le moteur tourne seul.",
+     "etat": {
+      "debraye": 1,
+      "focus": [
+       "plateau",
+       "tige"
+      ],
+      "etiquettes": [
+       {
+        "cible": "plateau",
+        "texte": "Plateau soulevé"
+       }
+      ]
+     },
+     "sons": [
+      {
+       "type": "clic",
+       "a": 0.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "52-huile",
+   "numero": "02",
+   "titre": "Un embrayage dans l'huile",
+   "depart": {
+    "zoom": 1,
+    "cx": 540,
+    "cy": 950,
+    "roue": 1
+   },
+   "lignes": [
+    {
+     "texte": "Sur la plupart des motos, l'embrayage baigne dans l'huile moteur.",
+     "etat": {
+      "zoom": 1,
+      "cx": 540,
+      "cy": 950,
+      "roue": 1,
+      "focus": [
+       "cloche",
+       "garni",
+       "garniture",
+       "lisse"
+      ],
+      "etiquettes": [
+       {
+        "cible": "huile",
+        "texte": "Bain d'huile"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Cette huile refroidit les disques et adoucit leur mise en contact.",
+     "etat": {
+      "zoom": 1.65,
+      "cx": 600,
+      "cy": 1010,
+      "focus": [
+       "garni",
+       "garniture",
+       "lisse"
+      ],
+      "etiquettes": [
+       {
+        "cible": "garni",
+        "texte": "Disques garnis"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Mais une huile qui n'est pas faite pour les embrayages humides peut les faire patiner.",
+     "etat": {
+      "patine": 0.7,
+      "chaleurDisque": 0.5,
+      "focus": [
+       "garni",
+       "garniture"
+      ],
+      "etiquettes": [
+       {
+        "cible": "garni",
+        "texte": "Ça glisse"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Prends une huile moto adaptée, à la norme indiquée par le constructeur.",
+     "etat": {
+      "zoom": 1,
+      "cx": 540,
+      "cy": 950,
+      "patine": 0,
+      "chaleurDisque": 0,
+      "focus": [],
+      "etiquettes": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "53-patinage",
+   "numero": "03",
+   "titre": "Un embrayage qui patine",
+   "depart": {
+    "zoom": 1,
+    "cx": 540,
+    "cy": 950,
+    "roue": 1
+   },
+   "lignes": [
+    {
+     "texte": "Tu accélères, le moteur prend des tours, mais la moto n'avance pas plus vite.",
+     "etat": {
+      "zoom": 1,
+      "cx": 540,
+      "cy": 950,
+      "roue": 1.6,
+      "patine": 1,
+      "focus": [
+       "noix"
+      ],
+      "etiquettes": [
+       {
+        "cible": "noix",
+        "texte": "La noix traîne"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Les disques glissent au lieu de serrer.",
+     "etat": {
+      "zoom": 1.65,
+      "cx": 600,
+      "cy": 1010,
+      "focus": [
+       "garni",
+       "garniture",
+       "lisse"
+      ],
+      "etiquettes": [
+       {
+        "cible": "garni",
+        "texte": "Disque garni"
+       },
+       {
+        "cible": "lisse",
+        "texte": "Disque lisse"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Les garnitures chauffent et s'usent, les disques lisses peuvent bleuir.",
+     "etat": {
+      "chaleurDisque": 1,
+      "usure": 0.6,
+      "focus": [
+       "garni",
+       "garniture",
+       "lisse"
+      ],
+      "etiquettes": [
+       {
+        "cible": "garniture",
+        "texte": "Garnitures brûlées"
+       }
+      ]
+     },
+     "lent": [
+      "chaleurDisque",
+      "usure"
+     ]
+    },
+    {
+     "texte": "Plus tu roules comme ça, plus il y a de pièces à changer.",
+     "etat": {
+      "zoom": 1,
+      "cx": 540,
+      "cy": 950,
+      "roue": 1,
+      "focus": [],
+      "etiquettes": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "54-garde",
+   "numero": "04",
+   "titre": "La garde au levier",
+   "depart": {
+    "zoom": 1,
+    "cx": 540,
+    "cy": 950,
+    "roue": 1
+   },
+   "lignes": [
+    {
+     "texte": "Le levier d'embrayage doit avoir un peu de jeu avant d'agir.",
+     "etat": {
+      "zoom": 1.5,
+      "cx": 560,
+      "cy": 930,
+      "roue": 1,
+      "focus": [
+       "tige"
+      ],
+      "etiquettes": [
+       {
+        "cible": "tige",
+        "texte": "Tige de débrayage"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Sans jeu, le plateau reste légèrement soulevé : l'embrayage patine.",
+     "etat": {
+      "debraye": 0.25,
+      "patine": 0.8,
+      "focus": [
+       "plateau"
+      ],
+      "etiquettes": [
+       {
+        "cible": "plateau",
+        "texte": "Plateau jamais plaqué"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Trop de jeu, il ne débraye plus complètement : les vitesses passent mal.",
+     "etat": {
+      "debraye": 0.35,
+      "patine": 0,
+      "focus": [
+       "garni",
+       "garniture",
+       "lisse"
+      ],
+      "etiquettes": [
+       {
+        "cible": "garni",
+        "texte": "Disques encore serrés"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Sur un câble, ça se règle à la molette, à la valeur du manuel. Sur une commande hydraulique, un levier qui change se contrôle.",
+     "etat": {
+      "zoom": 1,
+      "cx": 540,
+      "cy": 950,
+      "debraye": 0,
+      "focus": [],
+      "etiquettes": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "55-usure",
+   "numero": "05",
+   "titre": "Les disques usés",
+   "depart": {
+    "zoom": 1,
+    "cx": 540,
+    "cy": 950,
+    "roue": 1
+   },
+   "lignes": [
+    {
+     "texte": "Les garnitures s'usent un peu à chaque démarrage.",
+     "etat": {
+      "zoom": 1.65,
+      "cx": 600,
+      "cy": 1010,
+      "roue": 1,
+      "usure": 0.8,
+      "focus": [
+       "garni",
+       "garniture"
+      ],
+      "etiquettes": [
+       {
+        "cible": "garniture",
+        "texte": "Garniture"
+       }
+      ]
+     },
+     "lent": [
+      "usure"
+     ]
+    },
+    {
+     "texte": "Au contrôle, on sort tout l'empilage.",
+     "etat": {
+      "zoom": 0.62,
+      "cx": 540,
+      "cy": 640,
+      "roue": 0.3,
+      "demonte": 1,
+      "focus": [],
+      "etiquettes": []
+     },
+     "sons": [
+      {
+       "type": "glisse",
+       "a": 0.15
+      }
+     ]
+    },
+    {
+     "texte": "On mesure l'épaisseur des disques garnis et la planéité des disques lisses.",
+     "etat": {
+      "focus": [
+       "garni",
+       "garniture",
+       "lisse"
+      ],
+      "etiquettes": [
+       {
+        "cible": "garni",
+        "texte": "Épaisseur"
+       },
+       {
+        "cible": "lisse",
+        "texte": "Planéité"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Les ressorts fatiguent aussi : on mesure leur longueur.",
+     "etat": {
+      "focus": [
+       "ressort"
+      ],
+      "etiquettes": [
+       {
+        "cible": "ressort",
+        "texte": "Ressorts"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Tout se compare aux cotes du constructeur.",
+     "etat": {
+      "zoom": 1,
+      "cx": 540,
+      "cy": 950,
+      "demonte": 0,
+      "usure": 0,
+      "roue": 1,
+      "focus": [],
+      "etiquettes": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "56-erreurs",
+   "numero": "06",
+   "titre": "Les erreurs qui l'usent",
+   "depart": {
+    "zoom": 1,
+    "cx": 540,
+    "cy": 950,
+    "roue": 1
+   },
+   "lignes": [
+    {
+     "texte": "Rester longtemps au point de patinage, c'est ce qui use le plus un embrayage.",
+     "etat": {
+      "zoom": 1.65,
+      "cx": 600,
+      "cy": 1010,
+      "roue": 1.2,
+      "patine": 0.8,
+      "chaleurDisque": 0.6,
+      "focus": [
+       "garni",
+       "garniture"
+      ],
+      "etiquettes": [
+       {
+        "cible": "garni",
+        "texte": "Point de patinage"
+       }
+      ]
+     },
+     "lent": [
+      "chaleurDisque"
+     ]
+    },
+    {
+     "texte": "En enduro, le patinage sert dans le technique, mais par petites touches.",
+     "etat": {
+      "patine": 0.3,
+      "chaleurDisque": 0.2,
+      "focus": [
+       "garni",
+       "garniture"
+      ],
+      "etiquettes": []
+     }
+    },
+    {
+     "texte": "Démarrer en deuxième ou garder la main sur le levier en roulant, ça chauffe aussi.",
+     "etat": {
+      "zoom": 1.5,
+      "cx": 560,
+      "cy": 930,
+      "patine": 0.6,
+      "chaleurDisque": 0.5,
+      "debraye": 0.15,
+      "focus": [
+       "plateau"
+      ],
+      "etiquettes": [
+       {
+        "cible": "plateau",
+        "texte": "Plateau mal plaqué"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Un embrayage qui sent le brûlé après une sortie mérite un contrôle.",
+     "etat": {
+      "zoom": 1,
+      "cx": 540,
+      "cy": 950,
+      "patine": 0,
+      "debraye": 0,
+      "chaleurDisque": 0.4,
+      "focus": [],
+      "etiquettes": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "57-debraye-mal",
+   "numero": "07",
+   "titre": "Quand il débraye mal",
+   "depart": {
+    "zoom": 1,
+    "cx": 540,
+    "cy": 950,
+    "roue": 1
+   },
+   "lignes": [
+    {
+     "texte": "Le matin, la première passe en claquant et la moto fait un bond ?",
+     "etat": {
+      "zoom": 1,
+      "cx": 540,
+      "cy": 950,
+      "roue": 1,
+      "debraye": 1,
+      "focus": [
+       "garni",
+       "garniture",
+       "lisse"
+      ],
+      "etiquettes": []
+     },
+     "sons": [
+      {
+       "type": "clic",
+       "a": 0.55
+      }
+     ]
+    },
+    {
+     "texte": "À froid, l'huile colle un peu les disques entre eux.",
+     "etat": {
+      "zoom": 1.65,
+      "cx": 600,
+      "cy": 1010,
+      "debraye": 0.4,
+      "focus": [
+       "garni",
+       "garniture",
+       "lisse"
+      ],
+      "etiquettes": [
+       {
+        "cible": "lisse",
+        "texte": "Disques collés"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Si ça continue à chaud, on cherche plus loin.",
+     "etat": {
+      "debraye": 0.6,
+      "focus": [],
+      "etiquettes": []
+     }
+    },
+    {
+     "texte": "Un câble mal réglé, de l'air dans la commande hydraulique ou des disques voilés.",
+     "etat": {
+      "zoom": 1.25,
+      "cx": 540,
+      "cy": 1060,
+      "debraye": 0.6,
+      "focus": [
+       "tige",
+       "lisse"
+      ],
+      "etiquettes": [
+       {
+        "cible": "tige",
+        "texte": "Commande"
+       }
+      ]
+     }
+    },
+    {
+     "texte": "Une vitesse qui craque, c'est un embrayage à contrôler.",
+     "etat": {
+      "zoom": 1,
+      "cx": 540,
+      "cy": 950,
+      "debraye": 0,
+      "focus": [],
+      "etiquettes": []
+     }
+    }
+   ]
+  }
+ ]
+}

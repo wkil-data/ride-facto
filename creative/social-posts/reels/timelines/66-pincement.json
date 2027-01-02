@@ -1,0 +1,122 @@
+{
+  "id": "66-pincement",
+  "numero": "06",
+  "titre": "La crevaison par pincement",
+  "serie": "Pneus",
+  "total": 7,
+  "fps": 30,
+  "duree": 501,
+  "rendu": "3d",
+  "scene": "pneu",
+  "depart": {
+    "zoom": 1.05,
+    "cx": 540,
+    "cy": 1060,
+    "roue": 1
+  },
+  "lignes": [
+    {
+      "texte": "Un choc franc sur une pierre : le pneu s'écrase jusqu'à la jante.",
+      "etat": {
+        "zoom": 2.1,
+        "cx": 560,
+        "cy": 1060,
+        "roue": 1,
+        "gonflage": 0.5,
+        "focus": [
+          "jante"
+        ],
+        "etiquettes": []
+      },
+      "sons": [
+        {
+          "type": "blocage",
+          "a": 0.3
+        }
+      ],
+      "debut": 0,
+      "fin": 102,
+      "voixDebut": 14,
+      "voixFin": 103
+    },
+    {
+      "texte": "La chambre se fait pincer entre les deux.",
+      "etat": {
+        "focus": [
+          "chambre"
+        ],
+        "etiquettes": [
+          {
+            "cible": "chambre",
+            "texte": "Pincement"
+          }
+        ]
+      },
+      "debut": 102,
+      "fin": 159,
+      "voixDebut": 107,
+      "voixFin": 160
+    },
+    {
+      "texte": "Résultat : deux petits trous côte à côte.",
+      "etat": {
+        "zoom": 1.7,
+        "cx": 560,
+        "cy": 1000,
+        "focus": [
+          "chambre"
+        ],
+        "etiquettes": [
+          {
+            "cible": "chambre",
+            "texte": "Deux petits trous"
+          }
+        ]
+      },
+      "debut": 159,
+      "fin": 225,
+      "voixDebut": 164,
+      "voixFin": 226
+    },
+    {
+      "texte": "Souvent, la pression était trop basse pour le terrain.",
+      "etat": {
+        "focus": [],
+        "etiquettes": []
+      },
+      "debut": 225,
+      "fin": 293,
+      "voixDebut": 230,
+      "voixFin": 295
+    },
+    {
+      "texte": "Avec un bib mousse, ce risque disparaît.",
+      "etat": {
+        "mousse": 1,
+        "focus": [
+          "mousse"
+        ],
+        "etiquettes": [
+          {
+            "cible": "mousse",
+            "texte": "Bib mousse"
+          }
+        ]
+      },
+      "lent": [
+        "mousse"
+      ],
+      "debut": 293,
+      "fin": 359,
+      "voixDebut": 298,
+      "voixFin": 365
+    }
+  ],
+  "outro": {
+    "debut": 359,
+    "voixDebut": 369,
+    "voixFin": 450,
+    "titre": "Si tu veux en savoir|plus sur la mécanique,|*suis-nous !*",
+    "texte": ""
+  }
+}
